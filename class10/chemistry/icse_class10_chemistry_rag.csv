@@ -1,0 +1,790 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment
+Periodic Properties and Variations of Properties,Periodic table,Definition,"A tabular arrangement of elements in order of increasing atomic number, grouping elements with similar properties in the same vertical column (group).",,,,
+Periodic Properties and Variations of Properties,Periodicity,Definition,The recurrence of similar physical and chemical properties of elements at regular intervals when elements are arranged in order of increasing atomic number.,,,,
+Periodic Properties and Variations of Properties,Group (family),Definition,A vertical column in the periodic table; elements in the same group have the same number of valence electrons and similar chemical properties (18 groups in the modern table).,,,,
+Periodic Properties and Variations of Properties,Period,Definition,A horizontal row in the periodic table; there are 7 periods. Elements in a period have the same number of electron shells.,,,,
+Periodic Properties and Variations of Properties,Atomic size (atomic radius),Definition,"The distance from the nucleus to the outermost electron shell of an atom, usually measured in picometres (pm) or angstroms (Å).",,,,
+Periodic Properties and Variations of Properties,Metallic character,Definition,The tendency of an element to lose electrons and form positive ions (cations); metals are electropositive.,,,,
+Periodic Properties and Variations of Properties,Non-metallic character,Definition,The tendency of an element to gain electrons and form negative ions (anions); non-metals are electronegative.,,,,
+Periodic Properties and Variations of Properties,Ionization energy (ionization potential),Definition,The energy required to remove the most loosely bound electron from a neutral gaseous atom to form a cation.,,,,
+Periodic Properties and Variations of Properties,Electron affinity,Definition,The energy released when an electron is added to a neutral gaseous atom to form an anion.,,,,
+Periodic Properties and Variations of Properties,Electronegativity,Definition,The tendency of an atom in a molecule to attract the shared pair of electrons toward itself (measured on the Pauling scale).,,,,
+Periodic Properties and Variations of Properties,Valence electrons,Definition,The electrons present in the outermost (valence) shell of an atom; they determine the chemical properties and valency.,,,,
+Periodic Properties and Variations of Properties,Noble gases,Definition,"Elements of Group 18 (He, Ne, Ar, Kr, Xe, Rn) with a complete octet (duplet for He); they are chemically inert due to stable electronic configuration.",,,,
+Periodic Properties and Variations of Properties,Alkali metals,Definition,"Elements of Group 1 (Li, Na, K, Rb, Cs, Fr); highly reactive metals with one valence electron.",,,,
+Periodic Properties and Variations of Properties,Alkaline earth metals,Definition,"Elements of Group 2 (Be, Mg, Ca, Sr, Ba, Ra); reactive metals with two valence electrons.",,,,
+Periodic Properties and Variations of Properties,Halogens,Definition,"Elements of Group 17 (F, Cl, Br, I, At); highly reactive non-metals with seven valence electrons.",,,,
+Periodic Properties and Variations of Properties,Transition elements,Definition,"Elements of Groups 3–12 (d-block); have partially filled d-orbitals, show variable oxidation states, and form coloured compounds.",,,,
+Periodic Properties and Variations of Properties,Metalloids,Definition,"Elements with properties intermediate between metals and non-metals (e.g., B, Si, Ge, As, Sb, Te); lie along the staircase line.",,,,
+Periodic Properties and Variations of Properties,Dobereiner's triads,Definition,Groups of three elements with similar properties where the atomic mass of the middle element is approximately the average of the other two.,,,,
+Periodic Properties and Variations of Properties,Newlands' law of octaves,Definition,"When elements are arranged by increasing atomic mass, every eighth element has properties similar to the first (valid only up to calcium).",,,,
+Periodic Properties and Variations of Properties,Mendeleev's periodic law,Definition,The properties of elements are a periodic function of their atomic masses.,,,,
+Periodic Properties and Variations of Properties,Modern periodic law,Definition,"The properties of elements are a periodic function of their atomic numbers (proposed by Henry Moseley, 1913).",,,,
+Periodic Properties and Variations of Properties,Anomaly of Mendeleev's table,Definition,"Some elements were placed against increasing atomic mass order (e.g., Co/Ni, Te/I) to keep them in correct groups; resolved by using atomic number.",,,,
+Periodic Properties and Variations of Properties,Modern Table Basis,Key Concept,The modern periodic table is based on atomic number (not atomic mass). Elements are arranged in 7 periods and 18 groups.,,,,
+Periodic Properties and Variations of Properties,Group Trend Valence,Key Concept,"All elements in a group have the same number of valence electrons, hence similar chemical properties and the same valency.",,,,
+Periodic Properties and Variations of Properties,Period Trend Shells,Key Concept,All elements in a period have the same number of electron shells; valence electrons increase from 1 to 8 across a period.,,,,
+Periodic Properties and Variations of Properties,Atomic Size Trend Group,Key Concept,"Atomic size increases down a group as new electron shells are added, increasing the distance from the nucleus.",,,,
+Periodic Properties and Variations of Properties,Atomic Size Trend Period,Key Concept,"Atomic size decreases across a period (left to right) because nuclear charge increases while shells remain the same, pulling electrons closer.",,,,
+Periodic Properties and Variations of Properties,Metallic Trend,Key Concept,"Metallic character decreases across a period (elements hold electrons more tightly) and increases down a group (outer electrons are farther, easier to lose).",,,,
+Periodic Properties and Variations of Properties,Nonmetallic Trend,Key Concept,Non-metallic character increases across a period and decreases down a group.,,,,
+Periodic Properties and Variations of Properties,Ionization Energy Trend,Key Concept,"Ionization energy increases across a period (smaller size, higher nuclear charge) and decreases down a group (larger size, shielding).",,,,
+Periodic Properties and Variations of Properties,Electronegativity Trend,Key Concept,Electronegativity increases across a period and decreases down a group. Fluorine (4.0) is the most electronegative element.,,,,
+Periodic Properties and Variations of Properties,Electron Affinity Trend,Key Concept,Electron affinity generally becomes more negative (more energy released) across a period and less negative down a group. Halogens have the highest electron affinity.,,,,
+Periodic Properties and Variations of Properties,Noble Gas Stability,Key Concept,"Noble gases have a stable octet (He: duplet), so they have very high ionization energy, near-zero electron affinity, and are chemically inert.",,,,
+Periodic Properties and Variations of Properties,Shielding Effect,Key Concept,"Inner-shell electrons repel outer-shell electrons, reducing the effective nuclear charge felt by valence electrons; increases down a group.",,,,
+Periodic Properties and Variations of Properties,Variable Valency,Key Concept,"Transition elements show variable valency because both ns and (n-1)d electrons can participate in bonding (e.g., Fe²⁺/Fe³⁺, Cu⁺/Cu²⁺).",,,,
+Periodic Properties and Variations of Properties,Group Trend,Worked Example,"Q: Why do elements in the same group have similar chemical properties?
+A: Elements in the same group have the same number of valence electrons, which determine chemical behaviour. For example, all Group 1 elements (Li, Na, K) have 1 valence electron and form +1 ions, reacting vigorously with water.",,,,
+Periodic Properties and Variations of Properties,Atomic Size,Worked Example,"Q: Arrange Na, Mg, Al, Si in order of increasing atomic size. Explain.
+A: Si < Al < Mg < Na. All are in Period 3. Across a period, atomic size decreases because nuclear charge increases while the number of shells stays the same, pulling electrons closer.",,,,
+Periodic Properties and Variations of Properties,Metallic Character,Worked Example,"Q: Which is more metallic: Na or Mg? Why?
+A: Na is more metallic than Mg. Both are in Period 3, but Na is to the left. Metallic character decreases across a period as nuclear charge increases, making it harder to lose electrons.",,,,
+Periodic Properties and Variations of Properties,Electronegativity,Worked Example,"Q: Arrange F, Cl, Br, I in order of decreasing electronegativity.
+A: F > Cl > Br > I. All are Group 17 (halogens). Electronegativity decreases down a group as atomic size increases and the nucleus attracts bonding electrons less strongly.",,,,
+Periodic Properties and Variations of Properties,Noble Gases,Worked Example,"Q: Why are noble gases chemically inert?
+A: Noble gases have a stable octet (full valence shell: ns²np⁶, except He which has 1s²). This stable configuration gives them very high ionization energy and no tendency to gain, lose, or share electrons.",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: State the Modern Periodic Law.
+A: The properties of elements are a periodic function of their atomic numbers.",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: How many periods and groups are in the modern periodic table?
+A: 7 periods and 18 groups.",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: Why does atomic size increase down a group?
+A: Down a group, each successive element has an additional electron shell, increasing the distance between the nucleus and the outermost electrons, so atomic size increases.",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: Arrange Li, Na, K in order of increasing reactivity. Explain.
+A: Li < Na < K. All are Group 1 alkali metals. Reactivity increases down the group as atomic size increases and the single valence electron is lost more easily (lower ionization energy).",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: Which element has the highest electronegativity? What is its value?
+A: Fluorine (F), with an electronegativity of 4.0 on the Pauling scale.",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: What is the valency of elements in Group 17? Why?
+A: Valency is 1. Group 17 elements (halogens) have 7 valence electrons and need 1 more electron to complete their octet, so they gain 1 electron to form -1 ions.",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: Why are transition elements called 'transition' elements?
+A: They lie between the highly reactive s-block metals and the less reactive p-block elements, showing intermediate properties. They also have partially filled d-orbitals.",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: State two anomalies of Mendeleev's periodic table.
+A: 1. Some elements were placed against increasing atomic mass order (e.g., Co before Ni). 2. Isotopes could not be given separate places. Both were resolved by using atomic number.",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: Identify the type of element: atomic number 12. Give its group and period.
+A: Atomic number 12 is magnesium (Mg), electronic configuration 2,8,2. It is in Group 2 (2 valence electrons) and Period 3 (3 shells). It is an alkaline earth metal.",,,,
+Periodic Properties and Variations of Properties,Exercise,Practice Question,"Q: Explain why ionization energy decreases down a group.
+A: Down a group, atomic size increases and the shielding effect of inner shells increases. The outermost electron is farther from the nucleus and less strongly attracted, so less energy is needed to remove it.",,,,
+Periodic Properties and Variations of Properties,Key Fact,Fact,"Mendeleev left gaps for undiscovered elements and correctly predicted gallium (eka-aluminium), scandium (eka-boron), and germanium (eka-silicon).",,,,
+Periodic Properties and Variations of Properties,Key Fact,Fact,"Moseley's work (1913) showed that X-ray frequency is related to atomic number, not atomic mass.",,,,
+Periodic Properties and Variations of Properties,Key Fact,Fact,Francium (Fr) is the most metallic element; fluorine (F) is the most non-metallic/electronegative.,,,,
+Periodic Properties and Variations of Properties,Key Fact,Fact,"Helium has only 2 valence electrons (1s²) but is placed in Group 18 because it has a stable, filled shell.",,,,
+Periodic Properties and Variations of Properties,Key Fact,Fact,The lanthanides and actinides (inner transition elements) are placed separately at the bottom of the table.,,,,
+Periodic Properties and Variations of Properties,Key Fact,Fact,Hydrogen is placed in Group 1 but shows properties of both alkali metals and halogens; its position is still debated.,,,,
+Periodic Properties and Variations of Properties,Key Fact,Fact,"There are 118 confirmed elements; the first 94 occur naturally, the rest are synthetic.",,,,
+Periodic Properties and Variations of Properties,Key Fact,Fact,"Elements in Group 18 were once called 'inert gases' but xenon and krypton compounds (e.g., XeF₂, XeF₄) have been synthesized (Neil Bartlett, 1962).",,,,
+Chemical Bonding,Chemical bond,Definition,"A strong attractive force that holds atoms or ions together in a molecule or crystal, resulting in a more stable, lower-energy arrangement.",,,,
+Chemical Bonding,Ionic bond (electrovalent bond),Definition,"A bond formed by the complete transfer of one or more electrons from a metal atom to a non-metal atom, resulting in oppositely charged ions held together by electrostatic attraction.",,,,
+Chemical Bonding,Covalent bond,Definition,A bond formed by the mutual sharing of one or more pairs of electrons between two non-metal atoms.,,,,
+Chemical Bonding,Coordinate (dative) bond,Definition,"A covalent bond in which both shared electrons come from the same atom (the donor), which donates a lone pair to an acceptor atom.",,,,
+Chemical Bonding,Lone pair,Definition,"A pair of valence electrons that is not shared in bonding and remains on one atom (e.g., the lone pair on N in NH₃).",,,,
+Chemical Bonding,Shared pair (bonding pair),Definition,A pair of electrons shared between two atoms in a covalent bond.,,,,
+Chemical Bonding,Octet rule,Definition,"Atoms tend to gain, lose, or share electrons to achieve a stable configuration of 8 electrons in their valence shell (like noble gases).",,,,
+Chemical Bonding,Duplet rule,Definition,"Atoms (like H, He, Li) tend to achieve 2 electrons in their valence shell for stability.",,,,
+Chemical Bonding,Electrovalency,Definition,"The number of electrons an atom loses, gains, or shares to form an ionic bond (e.g., Na⁺ has electrovalency +1, Cl⁻ has −1).",,,,
+Chemical Bonding,Covalency,Definition,"The number of electron pairs an atom shares to form covalent bonds (e.g., C in CH₄ has covalency 4).",,,,
+Chemical Bonding,Polar covalent bond,Definition,"A covalent bond between atoms of different electronegativities, where the shared electrons are displaced toward the more electronegative atom (e.g., H–Cl).",,,,
+Chemical Bonding,Non-polar covalent bond,Definition,"A covalent bond between identical atoms with equal sharing of electrons (e.g., H–H, Cl–Cl).",,,,
+Chemical Bonding,Electrolyte,Definition,"A substance that conducts electricity in molten or aqueous state due to the presence of free ions (e.g., NaCl solution).",,,,
+Chemical Bonding,Non-electrolyte,Definition,"A substance that does not conduct electricity in any state because it has no free ions (e.g., sugar, urea).",,,,
+Chemical Bonding,Strong electrolyte,Definition,"A substance that ionizes completely in solution (e.g., strong acids, strong bases, most salts).",,,,
+Chemical Bonding,Weak electrolyte,Definition,"A substance that ionizes only partially in solution (e.g., acetic acid, ammonia).",,,,
+Chemical Bonding,Redox reaction,Definition,A reaction involving simultaneous oxidation (loss of electrons) and reduction (gain of electrons).,,,,
+Chemical Bonding,Oxidation,Definition,Loss of electrons (or increase in oxidation state); the substance losing electrons is the reducing agent.,,,,
+Chemical Bonding,Reduction,Definition,Gain of electrons (or decrease in oxidation state); the substance gaining electrons is the oxidizing agent.,,,,
+Chemical Bonding,Oxidation state (number),Definition,The hypothetical charge an atom would have if all bonds were 100% ionic.,,,,
+Chemical Bonding,VSEPR theory,Definition,Valence Shell Electron Pair Repulsion theory; predicts molecular shapes based on the repulsion between electron pairs around the central atom.,,,,
+Chemical Bonding,Hydrogen bond,Definition,"A weak electrostatic attraction between a hydrogen atom bonded to a highly electronegative atom (F, O, N) and a lone pair on another electronegative atom.",,,,
+Chemical Bonding,Ionic Formation,Key Concept,"Ionic bonds form between metals (low IE, electropositive) and non-metals (high EA, electronegative). The metal loses electrons to form a cation; the non-metal gains them to form an anion. Example: Na + Cl → Na⁺ + Cl⁻ → NaCl.",,,,
+Chemical Bonding,Covalent Formation,Key Concept,Covalent bonds form between non-metals with similar electronegativities. Atoms share electrons to complete their octets. Example: H + H → H:H (H₂); Cl + Cl → Cl:Cl (Cl₂).,,,,
+Chemical Bonding,Coordinate Formation,Key Concept,A coordinate bond forms when one atom has a lone pair and another has an empty orbital. Example: NH₃ + H⁺ → NH₄⁺ (N donates lone pair to H⁺); H₂O + H⁺ → H₃O⁺.,,,,
+Chemical Bonding,Octet Achievers,Key Concept,"Atoms achieve octet by losing (metals: Na→Na⁺), gaining (non-metals: Cl→Cl⁻), or sharing (covalent: C in CH₄) electrons. Exceptions: H/He (duplet), and molecules with incomplete (BF₃) or expanded (PCl₅, SF₆) octets.",,,,
+Chemical Bonding,Ionic Properties,Key Concept,"Ionic compounds: high melting/boiling points, hard and brittle, soluble in water (polar solvents), conduct electricity in molten/aqueous state (free ions), non-conductive as solids.",,,,
+Chemical Bonding,Covalent Properties,Key Concept,"Covalent compounds: low melting/boiling points, soft, soluble in organic (non-polar) solvents, non-conductive (no free ions), exist as gases/liquids/soft solids.",,,,
+Chemical Bonding,Polarity,Key Concept,"In polar covalent bonds, unequal sharing creates partial charges (δ⁺ and δ⁻), making the molecule polar (e.g., HCl, H₂O). Non-polar molecules have symmetric charge distribution (e.g., CO₂, CH₄).",,,,
+Chemical Bonding,Redox Electron Transfer,Key Concept,"In ionic bond formation, oxidation and reduction occur together. Na is oxidized (loses e⁻), Cl is reduced (gains e⁻). The oxidizing agent (Cl) gains electrons; the reducing agent (Na) loses them.",,,,
+Chemical Bonding,Vsepr Shapes,Key Concept,Molecular shapes: 2 bond pairs → linear (CO₂); 3 bond pairs → trigonal planar (BF₃); 4 bond pairs → tetrahedral (CH₄); 2 bond + 1 lone → bent (H₂O); 3 bond + 1 lone → trigonal pyramidal (NH₃).,,,,
+Chemical Bonding,Hydrogen Bonding,Key Concept,"Hydrogen bonding occurs in H₂O, NH₃, HF where H is bonded to F, O, or N. It explains high boiling points, ice's lower density, and the structure of DNA/proteins. It is stronger than van der Waals forces but weaker than covalent/ionic bonds.",,,,
+Chemical Bonding,Electronegativity Difference,Key Concept,Bond type depends on electronegativity difference (ΔEN): ΔEN > 1.7 → ionic; 0.4 < ΔEN < 1.7 → polar covalent; ΔEN < 0.4 → non-polar covalent.,,,,
+Chemical Bonding,Lattice Energy,Key Concept,The energy released when gaseous ions combine to form one mole of an ionic crystal. Higher lattice energy → higher melting point and greater stability (depends on ion charge and size).,,,,
+Chemical Bonding,Ionic Bond,Worked Example,"Q: Explain the formation of NaCl by electron transfer.
+A: Sodium (2,8,1) loses 1 electron to form Na⁺ (2,8), achieving a stable octet. Chlorine (2,8,7) gains 1 electron to form Cl⁻ (2,8,8). The oppositely charged ions attract electrostatically to form NaCl. Na is oxidized (reducing agent); Cl is reduced (oxidizing agent).",,,,
+Chemical Bonding,Covalent Bond,Worked Example,"Q: Show the formation of a chlorine molecule (Cl₂) by sharing.
+A: Each Cl atom (2,8,7) has 7 valence electrons and needs 1 more. Two Cl atoms share one pair of electrons, each achieving an octet: Cl:Cl or Cl–Cl. This is a single non-polar covalent bond.",,,,
+Chemical Bonding,Coordinate Bond,Worked Example,"Q: Explain the formation of the ammonium ion (NH₄⁺).
+A: NH₃ has a lone pair on nitrogen. When it reacts with H⁺ (which has an empty orbital), N donates its lone pair to H⁺, forming a coordinate bond: NH₃ + H⁺ → NH₄⁺. All four N–H bonds in NH₄⁺ are identical.",,,,
+Chemical Bonding,Polarity,Worked Example,"Q: Why is HCl a polar molecule?
+A: Cl (EN 3.0) is more electronegative than H (EN 2.1). The shared electron pair is displaced toward Cl, giving Cl a partial negative charge (δ⁻) and H a partial positive charge (δ⁺), making HCl polar.",,,,
+Chemical Bonding,Molecular Shape,Worked Example,"Q: Predict the shape of a water molecule (H₂O).
+A: O in H₂O has 2 bond pairs and 2 lone pairs (4 electron pairs total). According to VSEPR, this gives a bent (V-shaped) geometry with a bond angle of ~104.5° (less than 109.5° due to lone pair repulsion).",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: Define an ionic bond. Give one example.
+A: An ionic bond is formed by the complete transfer of electrons from a metal to a non-metal, creating oppositely charged ions held by electrostatic attraction. Example: NaCl (sodium chloride).",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: What is a covalent bond? Show the formation of H₂.
+A: A covalent bond is formed by mutual sharing of electron pairs between non-metal atoms. In H₂, two H atoms (1s¹) share one pair: H:H, each achieving a duplet.",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: Explain a coordinate bond with an example.
+A: A coordinate bond is a covalent bond where both shared electrons come from one atom (the donor). Example: In NH₄⁺, N donates its lone pair to H⁺. In H₃O⁺, O donates a lone pair to H⁺.",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: State the octet rule. Give two exceptions.
+A: The octet rule states that atoms tend to gain, lose, or share electrons to achieve 8 valence electrons. Exceptions: (1) Incomplete octet — BF₃ (B has 6 electrons); (2) Expanded octet — PCl₅ (P has 10 electrons), SF₆ (S has 12).",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: Why do ionic compounds conduct electricity in molten state but not in solid state?
+A: In solid state, ions are fixed in a lattice and cannot move. In molten (or aqueous) state, ions are free to move and carry electric charge.",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: Differentiate between polar and non-polar covalent bonds.
+A: Polar covalent: unequal sharing of electrons due to electronegativity difference (e.g., H–Cl). Non-polar covalent: equal sharing between identical atoms (e.g., Cl–Cl).",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: What is a redox reaction? Identify oxidation and reduction in 2Mg + O₂ → 2MgO.
+A: A redox reaction involves simultaneous oxidation (loss of e⁻) and reduction (gain of e⁻). Mg is oxidized (Mg → Mg²⁺ + 2e⁻); O₂ is reduced (O₂ + 4e⁻ → 2O²⁻). Mg is the reducing agent; O₂ is the oxidizing agent.",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: Predict the shape of methane (CH₄) and ammonia (NH₃).
+A: CH₄: 4 bond pairs, 0 lone pairs → tetrahedral (109.5°). NH₃: 3 bond pairs, 1 lone pair → trigonal pyramidal (107°).",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: Why does water have a higher boiling point than H₂S?
+A: Water molecules form strong intermolecular hydrogen bonds (H bonded to O), requiring more energy to break. H₂S has weaker van der Waals forces (S is less electronegative, no significant H-bonding), so it boils at a lower temperature.",,,,
+Chemical Bonding,Exercise,Practice Question,"Q: Classify as electrolyte or non-electrolyte: NaCl, sugar, acetic acid, glucose.
+A: Electrolytes: NaCl (strong), acetic acid (weak). Non-electrolytes: sugar, glucose (no ions in solution).",,,,
+Chemical Bonding,Key Fact,Fact,Lewis dot structures use dots to represent valence electrons around an element's symbol.,,,,
+Chemical Bonding,Key Fact,Fact,The ionic bond is non-directional; covalent bonds are directional (have specific orientations).,,,,
+Chemical Bonding,Key Fact,Fact,"Diamond (C) has a giant covalent network, giving it extreme hardness and high melting point.",,,,
+Chemical Bonding,Key Fact,Fact,"Graphite (C) has layered covalent structure with delocalized electrons, making it a conductor and lubricant.",,,,
+Chemical Bonding,Key Fact,Fact,The bond length is the distance between the nuclei of two bonded atoms; bond energy is the energy needed to break the bond.,,,,
+Chemical Bonding,Key Fact,Fact,"Multiple bonds: double (O=O, C=O) and triple (N≡N, C≡C) are shorter and stronger than single bonds.",,,,
+Chemical Bonding,Key Fact,Fact,Hydrogen bonding is responsible for the double-helix structure of DNA (base pairing).,,,,
+Chemical Bonding,Key Fact,Fact,"Pauling's electronegativity scale is the most widely used; fluorine = 4.0, francium ≈ 0.7.",,,,
+"Acids, Bases and Salts",Acid,Definition,A substance that releases hydrogen ions (H⁺) or hydronium ions (H₃O⁺) as the only positive ions when dissolved in water (Arrhenius definition).,,,,
+"Acids, Bases and Salts",Base,Definition,A substance that releases hydroxide ions (OH⁻) as the only negative ions when dissolved in water (Arrhenius definition).,,,,
+"Acids, Bases and Salts",Alkali,Definition,"A soluble base; a base that dissolves in water to give OH⁻ ions (e.g., NaOH, KOH).",,,,
+"Acids, Bases and Salts",Hydronium ion (H₃O⁺),Definition,The ion formed when an H⁺ ion combines with a water molecule; the actual form of 'acidic hydrogen' in solution.,,,,
+"Acids, Bases and Salts",Monoprotic acid,Definition,"An acid that ionizes to give one H⁺ (H₃O⁺) per molecule (e.g., HCl, HNO₃).",,,,
+"Acids, Bases and Salts",Diprotic acid,Definition,"An acid that gives two H⁺ per molecule (e.g., H₂SO₄, H₂CO₃).",,,,
+"Acids, Bases and Salts",Triprotic acid,Definition,"An acid that gives three H⁺ per molecule (e.g., H₃PO₄).",,,,
+"Acids, Bases and Salts",Basicity of an acid,Definition,The number of ionizable H⁺ ions per molecule of the acid.,,,,
+"Acids, Bases and Salts",Acidity of a base,Definition,"The number of OH⁻ ions per molecule of the base (e.g., NaOH = 1, Ca(OH)₂ = 2).",,,,
+"Acids, Bases and Salts",Strong acid,Definition,"An acid that ionizes completely in water (e.g., HCl, H₂SO₄, HNO₃).",,,,
+"Acids, Bases and Salts",Weak acid,Definition,"An acid that ionizes partially in water (e.g., CH₃COOH, H₂CO₃, citric acid).",,,,
+"Acids, Bases and Salts",Strong base,Definition,"A base that dissociates completely in water (e.g., NaOH, KOH).",,,,
+"Acids, Bases and Salts",Weak base,Definition,"A base that dissociates partially in water (e.g., NH₄OH, Ca(OH)₂).",,,,
+"Acids, Bases and Salts",pH scale,Definition,"A scale from 0–14 measuring the acidity or alkalinity of a solution; pH = −log[H⁺]. pH < 7 acidic, = 7 neutral, > 7 alkaline.",,,,
+"Acids, Bases and Salts",Neutralization,Definition,The reaction between an acid and a base to form a salt and water only.,,,,
+"Acids, Bases and Salts",Salt,Definition,A compound formed by the replacement of one or more H⁺ of an acid by a metal or ammonium ion.,,,,
+"Acids, Bases and Salts",Normal salt,Definition,"A salt formed by complete replacement of all ionizable H⁺ of an acid (e.g., NaCl, Na₂SO₄).",,,,
+"Acids, Bases and Salts",Acid salt,Definition,"A salt formed by partial replacement of H⁺ of a polybasic acid (e.g., NaHCO₃, NaHSO₄).",,,,
+"Acids, Bases and Salts",Basic salt,Definition,"A salt containing OH⁻ groups along with a metal and acid radical (e.g., Pb(OH)Cl, basic copper carbonate).",,,,
+"Acids, Bases and Salts",Double salt,Definition,"A salt that dissociates into two or more different cations or anions in solution (e.g., Mohr's salt (NH₄)₂Fe(SO₄)₂·6H₂O, potash alum).",,,,
+"Acids, Bases and Salts",Complex salt,Definition,"A salt that contains a complex ion which does not dissociate further (e.g., K₄[Fe(CN)₆], [Cu(NH₃)₄]SO₄).",,,,
+"Acids, Bases and Salts",Indicator,Definition,"A substance that changes colour in acidic, basic, or neutral solutions (e.g., litmus, methyl orange, phenolphthalein).",,,,
+"Acids, Bases and Salts",Universal indicator,Definition,"A mixture of indicators that gives different colours at different pH values, used to estimate pH.",,,,
+"Acids, Bases and Salts",Buffer solution,Definition,"A solution that resists changes in pH on the addition of small amounts of acid or base (e.g., blood, acetic acid + sodium acetate).",,,,
+"Acids, Bases and Salts",Deliquescence,Definition,"The absorption of moisture from air by a substance until it dissolves in the absorbed water (e.g., NaOH, CaCl₂).",,,,
+"Acids, Bases and Salts",Efflorescence,Definition,"The loss of water of crystallization to the atmosphere, causing a crystalline salt to become powdery (e.g., Na₂CO₃·10H₂O → Na₂CO₃).",,,,
+"Acids, Bases and Salts",Hygroscopy,Definition,"The absorption of moisture from air without dissolving (e.g., concentrated H₂SO₄, silica gel).",,,,
+"Acids, Bases and Salts",Arrhenius Theory,Key Concept,Arrhenius acids produce H⁺(H₃O⁺) in water; bases produce OH⁻. Limitation: only applies to aqueous solutions and doesn't explain NH₃ (a base without OH⁻).,,,,
+"Acids, Bases and Salts",Bronsted Lowry Theory,Key Concept,Acid = proton (H⁺) donor; Base = proton acceptor. Explains NH₃ as a base (accepts H⁺ to form NH₄⁺). Introduces conjugate acid-base pairs.,,,,
+"Acids, Bases and Salts",Hydronium Formation,Key Concept,H⁺ cannot exist alone; it combines with H₂O: H⁺ + H₂O → H₃O⁺. Acids are always represented as producing H₃O⁺ in water.,,,,
+"Acids, Bases and Salts",Ph Calculation,Key Concept,"pH = −log[H₃O⁺]. Pure water: [H₃O⁺] = 10⁻⁷, pH = 7. Acid: pH < 7; Base: pH > 7. pOH = −log[OH⁻]; pH + pOH = 14.",,,,
+"Acids, Bases and Salts",Strength Vs Concentration,Key Concept,Strength refers to degree of ionization (strong/weak); concentration refers to amount per volume (dilute/concentrated). A dilute strong acid can have higher pH than a concentrated weak acid.,,,,
+"Acids, Bases and Salts",Neutralization Reaction,Key Concept,"Acid + Base → Salt + Water. Example: HCl + NaOH → NaCl + H₂O. It is exothermic. At equivalence point, pH depends on the salt (neutral for strong acid + strong base).",,,,
+"Acids, Bases and Salts",Salt Preparation,Key Concept,"Methods: (1) Direct combination (Fe + S → FeS), (2) Acid + metal (Zn + H₂SO₄ → ZnSO₄ + H₂), (3) Acid + base (neutralization), (4) Acid + carbonate (CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O), (5) Precipitation (double decomposition).",,,,
+"Acids, Bases and Salts",Indicators,Key Concept,"Litmus: red in acid, blue in base. Methyl orange: red in acid, yellow in base. Phenolphthalein: colourless in acid, pink in base. Universal indicator gives a full pH colour range.",,,,
+"Acids, Bases and Salts",Ph Importance,Key Concept,Blood pH 7.35–7.45 (buffered); stomach pH 1.5–3.5 (HCl for digestion); soil pH affects plant growth; acid rain pH < 5.6 damages ecosystems.,,,,
+"Acids, Bases and Salts",Common Acids,Key Concept,"HCl (hydrochloric), H₂SO₄ (sulphuric), HNO₃ (nitric) — mineral/strong acids. CH₃COOH (acetic), citric, tartaric, lactic — organic/weak acids found in food.",,,,
+"Acids, Bases and Salts",Common Bases,Key Concept,"NaOH (caustic soda), KOH (caustic potash), NH₄OH (ammonia solution), Ca(OH)₂ (slaked lime), Mg(OH)₂ (milk of magnesia).",,,,
+"Acids, Bases and Salts",Water Of Crystallization,Key Concept,"Some salts crystallize with a fixed number of water molecules (e.g., CuSO₄·5H₂O blue vitriol, Na₂CO₃·10H₂O washing soda). Heating removes it, changing colour/structure.",,,,
+"Acids, Bases and Salts",pH Calculation,Worked Example,"Q: What is the pH of a solution with [H⁺] = 10⁻³ M? Is it acidic or basic?
+A: pH = −log(10⁻³) = 3. Since pH < 7, the solution is acidic.",,,,
+"Acids, Bases and Salts",Neutralization,Worked Example,"Q: Write the balanced equation for the reaction between sulphuric acid and sodium hydroxide.
+A: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. This is a neutralization reaction producing sodium sulphate (a normal salt) and water.",,,,
+"Acids, Bases and Salts",Acid Salt,Worked Example,"Q: How is NaHCO₃ formed? Why is it an acid salt?
+A: NaHCO₃ (sodium hydrogen carbonate) is formed by partial neutralization of H₂CO₃: H₂CO₃ + NaOH → NaHCO₃ + H₂O. It is an acid salt because one H⁺ of the diprotic acid H₂CO₃ is still replaceable.",,,,
+"Acids, Bases and Salts",Strong vs Weak Acid,Worked Example,"Q: Why is HCl a strong acid but CH₃COOH a weak acid?
+A: HCl ionizes completely in water (HCl → H⁺ + Cl⁻), so it is strong. CH₃COOH ionizes only partially (CH₃COOH ⇌ CH₃COO⁻ + H⁺), so it is weak. Strength depends on the degree of ionization, not concentration.",,,,
+"Acids, Bases and Salts",Indicator,Worked Example,"Q: What colour does phenolphthalein show in NaOH solution and in HCl solution?
+A: Phenolphthalein is pink in NaOH (basic) and colourless in HCl (acidic). It is a useful indicator for strong acid–strong base titrations.",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: Define an acid and a base according to Arrhenius.
+A: An acid is a substance that yields H⁺ (H₃O⁺) ions as the only positive ions in water. A base is a substance that yields OH⁻ ions as the only negative ions in water.",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: What is the pH of pure water? What does it signify?
+A: Pure water has pH 7 at 25°C, meaning [H⁺] = [OH⁻] = 10⁻⁷ M. It is neutral — neither acidic nor basic.",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: Differentiate between a strong acid and a concentrated acid.
+A: A strong acid ionizes completely in water (e.g., HCl). Concentration refers to the amount of acid per unit volume (dilute vs concentrated). A strong acid can be dilute, and a weak acid can be concentrated.",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: Write the equation for the formation of hydronium ion.
+A: H⁺ + H₂O → H₃O⁺. (Or HCl + H₂O → H₃O⁺ + Cl⁻.)",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: Name an acid salt and a normal salt. How are they different?
+A: Acid salt: NaHCO₃ (sodium hydrogen carbonate) — formed by partial replacement of H⁺. Normal salt: NaCl (sodium chloride) — formed by complete replacement of H⁺.",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: What happens when blue litmus is dipped in an acid? What about red litmus in a base?
+A: Blue litmus turns red in an acid. Red litmus turns blue in a base.",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: Explain why NH₃ is a base even though it has no OH group.
+A: According to the Brønsted-Lowry theory, a base is a proton acceptor. NH₃ accepts H⁺ from water: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, producing OH⁻ ions, making the solution basic.",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: How would you prepare copper sulphate crystals from copper oxide?
+A: React copper(II) oxide with dilute sulphuric acid: CuO + H₂SO₄ → CuSO₄ + H₂O. Filter off excess CuO, evaporate the filtrate, and crystallize to obtain blue CuSO₄·5H₂O crystals.",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: What is a buffer solution? Give one example.
+A: A buffer solution resists pH change on adding small amounts of acid or base. Example: blood (bicarbonate buffer), or a mixture of acetic acid and sodium acetate.",,,,
+"Acids, Bases and Salts",Exercise,Practice Question,"Q: What is efflorescence? Give an example.
+A: Efflorescence is the loss of water of crystallization to the air, turning a crystalline salt into a powder. Example: Washing soda (Na₂CO₃·10H₂O) effloresces to form Na₂CO₃.",,,,
+"Acids, Bases and Salts",Key Fact,Fact,"The word 'acid' comes from Latin 'acidus' meaning 'sour' (e.g., vinegar, lemon).",,,,
+"Acids, Bases and Salts",Key Fact,Fact,"Stomach acid is dilute HCl (pH ~1.5–3.5), essential for digestion and killing bacteria.",,,,
+"Acids, Bases and Salts",Key Fact,Fact,"Antacids (e.g., Mg(OH)₂, NaHCO₃) neutralize excess stomach acid to relieve acidity.",,,,
+"Acids, Bases and Salts",Key Fact,Fact,"Acid rain (pH < 5.6) is caused by SO₂ and NOₓ dissolving in rainwater, damaging buildings and aquatic life.",,,,
+"Acids, Bases and Salts",Key Fact,Fact,Vinegar contains ~5% acetic acid (CH₃COOH); lemon juice contains citric acid.,,,,
+"Acids, Bases and Salts",Key Fact,Fact,Sodium hydroxide (NaOH) is deliquescent; it absorbs moisture and CO₂ from air.,,,,
+"Acids, Bases and Salts",Key Fact,Fact,Glauber's salt (Na₂SO₄·10H₂O) and Epsom salt (MgSO₄·7H₂O) are common hydrated salts.,,,,
+"Acids, Bases and Salts",Key Fact,Fact,The pH of blood is tightly maintained at 7.35–7.45; deviation causes acidosis or alkalosis.,,,,
+Analytical Chemistry,Analytical chemistry,Definition,The branch of chemistry concerned with the identification (qualitative) and determination (quantitative) of the composition of substances.,,,,
+Analytical Chemistry,Qualitative analysis,Definition,Analysis to identify the ions (cation and anion) present in a substance.,,,,
+Analytical Chemistry,Cation,Definition,"A positively charged ion (e.g., Na⁺, Ca²⁺, Fe³⁺, NH₄⁺).",,,,
+Analytical Chemistry,Anion,Definition,"A negatively charged ion (e.g., Cl⁻, SO₄²⁻, NO₃⁻, CO₃²⁻).",,,,
+Analytical Chemistry,Reagent,Definition,"A substance used in a chemical reaction to detect, measure, or transform another substance.",,,,
+Analytical Chemistry,Precipitate,Definition,An insoluble solid that forms when two solutions are mixed.,,,,
+Analytical Chemistry,Amphoteric hydroxide,Definition,"A hydroxide that dissolves in both acids and alkalis (e.g., Al(OH)₃, Zn(OH)₂, Pb(OH)₂).",,,,
+Analytical Chemistry,Selective precipitation,Definition,Using a specific reagent to precipitate one ion in the presence of others.,,,,
+Analytical Chemistry,Sodium hydroxide test,Definition,Adding NaOH to a salt solution to identify cations by the colour and solubility of the precipitate formed.,,,,
+Analytical Chemistry,Ammonium hydroxide test,Definition,Adding NH₄OH to a salt solution to identify cations by the precipitate's colour and solubility in excess reagent.,,,,
+Analytical Chemistry,Flame test,Definition,"A test where a metal ion imparts a characteristic colour to a non-luminous flame (e.g., Na⁺ → golden yellow, Cu²⁺ → blue-green).",,,,
+Analytical Chemistry,Confirmatory test,Definition,A specific test that definitively identifies an ion.,,,,
+Analytical Chemistry,Wet analysis,Definition,Qualitative analysis carried out in solution.,,,,
+Analytical Chemistry,Dry analysis,Definition,"Qualitative analysis involving heating, flame tests, and bead tests without dissolving the sample.",,,,
+Analytical Chemistry,Lime water test,Definition,A test for CO₂; CO₂ turns lime water (Ca(OH)₂) milky due to CaCO₃ formation.,,,,
+Analytical Chemistry,Brown ring test,Definition,A confirmatory test for nitrate (NO₃⁻); a brown ring of [Fe(NO)]SO₄ forms at the junction of two layers.,,,,
+Analytical Chemistry,Chlorine test,Definition,Moist starch-iodide paper turns blue-black in the presence of chlorine.,,,,
+Analytical Chemistry,Sulphate test,Definition,Adding BaCl₂ to a solution acidified with HCl; a white precipitate of BaSO₄ (insoluble in acids) confirms SO₄²⁻.,,,,
+Analytical Chemistry,Chloride test,Definition,Adding AgNO₃ to a solution acidified with HNO₃; a white precipitate of AgCl (soluble in NH₄OH) confirms Cl⁻.,,,,
+Analytical Chemistry,Naoh Cation Id,Key Concept,"NaOH identifies cations by precipitate colour and solubility in excess: Cu²⁺ (blue ppt, insoluble), Fe²⁺ (dirty green, insoluble), Fe³⁺ (reddish-brown, insoluble), Zn²⁺ (white, soluble in excess), Al³⁺ (white, soluble in excess), Pb²⁺ (white, soluble in excess), Ca²⁺ (white, insoluble), Mg²⁺ (white, insoluble).",,,,
+Analytical Chemistry,Nh4Oh Cation Id,Key Concept,"NH₄OH identifies cations: Cu²⁺ (pale blue ppt, soluble in excess → deep blue), Zn²⁺ (white ppt, soluble in excess), Al³⁺ (white ppt, insoluble in excess), Pb²⁺ (white ppt, insoluble in excess), Fe²⁺/Fe³⁺ (insoluble ppts).",,,,
+Analytical Chemistry,Amphoteric Hydroxides,Key Concept,"Al(OH)₃, Zn(OH)₂, Pb(OH)₂ are amphoteric — they dissolve in both acids (forming salts) and alkalis (forming aluminates, zincates, plumbites). This distinguishes them from basic hydroxides like Ca(OH)₂, Mg(OH)₂.",,,,
+Analytical Chemistry,Flame Test Colors,Key Concept,Na⁺ → golden yellow; K⁺ → lilac (violet); Ca²⁺ → brick red; Ba²⁺ → apple green; Cu²⁺ → blue-green (apple green with HCl). Flame tests give quick cation identification.,,,,
+Analytical Chemistry,Anion Deduction,Key Concept,"Anions are identified by their reactions with acids and specific reagents: CO₃²⁻ (effervescence with acid, CO₂ turns lime water milky), SO₄²⁻ (white BaSO₄ ppt with BaCl₂/HCl), Cl⁻ (white AgCl with AgNO₃/HNO₃), NO₃⁻ (brown ring test).",,,,
+Analytical Chemistry,Precipitate Colors,Key Concept,"Common precipitates: Cu(OH)₂ (blue), Fe(OH)₂ (dirty green), Fe(OH)₃ (reddish-brown), Zn(OH)₂/Al(OH)₃/Pb(OH)₂ (white), CaCO₃ (white), BaSO₄ (white), AgCl (white), AgBr (pale yellow), AgI (yellow).",,,,
+Analytical Chemistry,Solubility Rules,Key Concept,"All nitrates are soluble. All sodium, potassium, and ammonium salts are soluble. Most chlorides are soluble (except AgCl, PbCl₂). Most sulphates are soluble (except BaSO₄, PbSO₄, CaSO₄). Most carbonates are insoluble (except Na₂CO₃, K₂CO₃, (NH₄)₂CO₃).",,,,
+Analytical Chemistry,Cation Colours In Solution,Key Concept,"Cu²⁺ (blue), Fe²⁺ (pale green), Fe³⁺ (yellow/brown), Mn²⁺ (pale pink), Co²⁺ (pink), Ni²⁺ (green), Cr³⁺ (green/violet). Coloured solutions indicate transition metal cations.",,,,
+Analytical Chemistry,Ammonium Test,Key Concept,"NH₄⁺ is confirmed by warming with NaOH; ammonia gas (NH₃) is released, which turns moist red litmus blue and gives white fumes with HCl.",,,,
+Analytical Chemistry,Cation Identification,Worked Example,"Q: A salt solution gives a reddish-brown precipitate with NaOH, insoluble in excess. Identify the cation.
+A: The cation is Fe³⁺ (iron(III)). Fe³⁺ + 3OH⁻ → Fe(OH)₃ (reddish-brown ppt), which is insoluble in excess NaOH.",,,,
+Analytical Chemistry,Amphoteric Hydroxide,Worked Example,"Q: A white precipitate forms with NaOH and dissolves in excess. Name two possible cations.
+A: Zn²⁺ or Al³⁺ or Pb²⁺. Their hydroxides (Zn(OH)₂, Al(OH)₃, Pb(OH)₂) are amphoteric — white ppts soluble in excess NaOH forming zincate, aluminate, plumbite.",,,,
+Analytical Chemistry,Anion Identification,Worked Example,"Q: A salt reacts with dil. HCl to give a gas that turns lime water milky. Identify the anion.
+A: The anion is carbonate (CO₃²⁻). CO₃²⁻ + 2H⁺ → CO₂ + H₂O. CO₂ turns lime water (Ca(OH)₂) milky due to CaCO₃ formation.",,,,
+Analytical Chemistry,Flame Test,Worked Example,"Q: A salt gives a golden-yellow flame. Identify the cation.
+A: The cation is Na⁺ (sodium). Sodium gives a characteristic golden-yellow flame.",,,,
+Analytical Chemistry,Brown Ring Test,Worked Example,"Q: What is the brown ring test used for and what is the brown compound formed?
+A: The brown ring test confirms nitrate (NO₃⁻). Concentrated H₂SO₄ is added down the side of a test tube containing the nitrate solution and fresh FeSO₄. A brown ring of [Fe(NO)]SO₄ (nitrosoferrous sulphate) forms at the junction.",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: What is qualitative analysis?
+A: Qualitative analysis is the identification of the components (cations and anions) present in a substance or mixture, without determining their quantities.",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: Name the reagent used to identify Cu²⁺ ions. What is observed?
+A: NaOH or NH₄OH. With NaOH: blue precipitate of Cu(OH)₂, insoluble in excess. With NH₄OH: pale blue ppt soluble in excess to give a deep blue solution (tetraamminecopper(II) complex).",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: How will you distinguish between Zn²⁺ and Ca²⁺ using NaOH?
+A: Add NaOH: both give white precipitates. Zn(OH)₂ dissolves in excess NaOH (amphoteric); Ca(OH)₂ is insoluble in excess. This distinguishes them.",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: Describe the test for sulphate ion (SO₄²⁻).
+A: Add BaCl₂ solution to the test solution acidified with dil. HCl. A white precipitate of BaSO₄, insoluble in acids, confirms SO₄²⁻.",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: What is observed when NH₄Cl is heated with NaOH?
+A: Ammonia gas (NH₃) is released, which has a pungent smell, turns moist red litmus blue, and gives white fumes of NH₄Cl with a glass rod dipped in HCl.",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: Name three amphoteric hydroxides.
+A: Zn(OH)₂ (zinc hydroxide), Al(OH)₃ (aluminium hydroxide), Pb(OH)₂ (lead hydroxide). They dissolve in both acids and alkalis.",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: How do you test for chloride ion?
+A: Add AgNO₃ solution to the test solution acidified with dil. HNO₃. A white precipitate of AgCl, soluble in ammonium hydroxide, confirms Cl⁻.",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: What is the flame test colour of potassium? How is it viewed to confirm?
+A: Potassium gives a lilac (violet) flame. It is viewed through blue cobalt glass to filter out the yellow sodium impurity, making the lilac colour distinct.",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: Distinguish between Fe²⁺ and Fe³⁺ using NaOH.
+A: Fe²⁺ gives a dirty green precipitate of Fe(OH)₂ (insoluble in excess). Fe³⁺ gives a reddish-brown precipitate of Fe(OH)₃ (insoluble in excess).",,,,
+Analytical Chemistry,Exercise,Practice Question,"Q: What is the brown ring test? Write the formula of the brown complex.
+A: It is a confirmatory test for nitrate. Fresh FeSO₄ and conc. H₂SO₄ are added to the nitrate solution; a brown ring of [Fe(NO)]SO₄ (nitrosoferrous sulphate) forms at the junction.",,,,
+Analytical Chemistry,Key Fact,Fact,"Qualitative analysis is divided into preliminary tests, cation analysis, and anion analysis.",,,,
+Analytical Chemistry,Key Fact,Fact,The systematic scheme uses group reagents to precipitate cations in groups I–V.,,,,
+Analytical Chemistry,Key Fact,Fact,Group I cations (Pb²⁺) are precipitated as chlorides with dil. HCl.,,,,
+Analytical Chemistry,Key Fact,Fact,"Group II cations (Cu²⁺, Pb²⁺) are precipitated as sulphides with H₂S in acidic medium.",,,,
+Analytical Chemistry,Key Fact,Fact,"Group III cations (Fe³⁺, Al³⁺) are precipitated as hydroxides with NH₄OH in presence of NH₄Cl.",,,,
+Analytical Chemistry,Key Fact,Fact,"Group IV cations (Zn²⁺, Mn²⁺, Ni²⁺) are precipitated as sulphides with H₂S in alkaline medium.",,,,
+Analytical Chemistry,Key Fact,Fact,"Group V cations (Ca²⁺, Ba²⁺, Sr²⁺) are precipitated as carbonates with (NH₄)₂CO₃.",,,,
+Analytical Chemistry,Key Fact,Fact,Group VI cation (Mg²⁺) is identified by the magnesium ammonium phosphate test.,,,,
+Mole Concept and Stoichiometry,Mole,Definition,"The SI unit of amount of substance. One mole contains exactly 6.022 × 10²³ elementary entities (atoms, molecules, ions, etc.). This number is Avogadro's constant (Nₐ).",,,,
+Mole Concept and Stoichiometry,Avogadro's number (Nₐ),Definition,6.022 × 10²³ — the number of particles in one mole of any substance.,,,,
+Mole Concept and Stoichiometry,Molar mass,Definition,"The mass of one mole of a substance, expressed in g/mol. Numerically equal to the relative molecular/atomic mass.",,,,
+Mole Concept and Stoichiometry,Molar volume,Definition,"The volume occupied by one mole of any gas at STP (0°C, 1 atm) = 22.4 litres (22.4 dm³).",,,,
+Mole Concept and Stoichiometry,STP (Standard Temperature and Pressure),Definition,"0°C (273.15 K) and 1 atm (101.325 kPa). At STP, 1 mole of any gas occupies 22.4 L.",,,,
+Mole Concept and Stoichiometry,Relative atomic mass (Aᵣ),Definition,The average mass of an atom of an element compared to 1/12 of the mass of a carbon-12 atom.,,,,
+Mole Concept and Stoichiometry,Relative molecular mass (Mᵣ),Definition,The sum of the relative atomic masses of all atoms in a molecule.,,,,
+Mole Concept and Stoichiometry,Empirical formula,Definition,The simplest whole-number ratio of atoms of each element in a compound.,,,,
+Mole Concept and Stoichiometry,Molecular formula,Definition,The actual number of atoms of each element in a molecule; a whole-number multiple of the empirical formula.,,,,
+Mole Concept and Stoichiometry,Stoichiometry,Definition,The calculation of reactants and products in a chemical reaction based on the balanced equation.,,,,
+Mole Concept and Stoichiometry,Limiting reagent,Definition,"The reactant that is completely consumed first in a reaction, limiting the amount of product formed.",,,,
+Mole Concept and Stoichiometry,Percentage yield,Definition,"The ratio of actual yield to theoretical yield, expressed as a percentage.",,,,
+Mole Concept and Stoichiometry,Avogadro's law,Definition,"Equal volumes of all gases, at the same temperature and pressure, contain equal numbers of molecules.",,,,
+Mole Concept and Stoichiometry,Gay-Lussac's law,Definition,Gases combine in simple whole-number ratios by volume (when measured at the same T and P).,,,,
+Mole Concept and Stoichiometry,Ideal gas,Definition,A gas that obeys the ideal gas equation PV = nRT under all conditions.,,,,
+Mole Concept and Stoichiometry,Standard molar volume,Definition,22.4 L — the volume occupied by 1 mole of any ideal gas at STP.,,,,
+Mole Concept and Stoichiometry,Mole Relationships,Key Concept,"1 mole = 6.022 × 10²³ particles = molar mass in grams = 22.4 L (for gases at STP). These relationships link mass, number of particles, and volume.",,,,
+Mole Concept and Stoichiometry,Calculating Moles,Key Concept,Moles = mass (g) / molar mass (g/mol). For gases: moles = volume (L at STP) / 22.4. For particles: moles = number of particles / 6.022 × 10²³.,,,,
+Mole Concept and Stoichiometry,Empirical Vs Molecular,Key Concept,"Empirical formula gives the simplest ratio; molecular formula = (empirical formula)ₙ, where n = molecular mass / empirical formula mass.",,,,
+Mole Concept and Stoichiometry,Stoichiometry Steps,Key Concept,1. Write balanced equation. 2. Convert given quantities to moles. 3. Use mole ratio from equation. 4. Convert moles back to required quantity (mass/volume/particles).,,,,
+Mole Concept and Stoichiometry,Limiting Reagent,Key Concept,The reactant that produces the least product is the limiting reagent. It determines the theoretical yield. The other reactant is in excess.,,,,
+Mole Concept and Stoichiometry,Percentage Yield,Key Concept,"Percentage yield = (actual yield / theoretical yield) × 100. Actual yield is usually less than theoretical due to side reactions, incomplete reactions, or losses.",,,,
+Mole Concept and Stoichiometry,Avogadro Law Application,Key Concept,Avogadro's law explains Gay-Lussac's law of combining volumes. It allows volume-volume stoichiometry for gaseous reactions without converting to moles.,,,,
+Mole Concept and Stoichiometry,Gas Density,Key Concept,Density of a gas at STP = molar mass / 22.4 L/mol. Heavier gases are denser. This relates molecular mass to measurable density.,,,,
+Mole Concept and Stoichiometry,Percentage Composition,Key Concept,Percentage by mass of an element = (mass of element in 1 mole / molar mass of compound) × 100. Used to find empirical formula.,,,,
+Mole Concept and Stoichiometry,Water Of Crystallisation,Key Concept,"Some salts contain fixed numbers of water molecules in their crystal lattice (e.g., CuSO₄·5H₂O). These are called water of crystallisation and affect molar mass calculations.",,,,
+Mole Concept and Stoichiometry,Mole Calculation,Worked Example,"Q: Calculate the number of moles in 88 g of CO₂. (C=12, O=16)
+A: Molar mass of CO₂ = 12 + 2(16) = 44 g/mol. Moles = 88 / 44 = 2 moles.",,,,
+Mole Concept and Stoichiometry,Gas Volume at STP,Worked Example,"Q: What volume will 3.011 × 10²³ molecules of O₂ occupy at STP?
+A: Moles = 3.011 × 10²³ / 6.022 × 10²³ = 0.5 mol. Volume = 0.5 × 22.4 = 11.2 L at STP.",,,,
+Mole Concept and Stoichiometry,Empirical Formula,Worked Example,"Q: A compound contains 40% C, 6.7% H, 53.3% O. Find its empirical formula.
+A: Moles: C = 40/12 = 3.33, H = 6.7/1 = 6.7, O = 53.3/16 = 3.33. Ratio = 1:2:1. Empirical formula = CH₂O.",,,,
+Mole Concept and Stoichiometry,Stoichiometry,Worked Example,"Q: How much CO₂ is produced when 10 g of CaCO₃ decomposes? (Ca=40, C=12, O=16)
+A: CaCO₃ → CaO + CO₂. Molar mass CaCO₃ = 100, CO₂ = 44. 100 g CaCO₃ gives 44 g CO₂. So 10 g gives 4.4 g CO₂.",,,,
+Mole Concept and Stoichiometry,Limiting Reagent,Worked Example,"Q: 2 mol H₂ reacts with 1 mol O₂ to form water. Which is limiting? (2H₂ + O₂ → 2H₂O)
+A: Ratio needed: 2 H₂ : 1 O₂. We have 2 mol H₂ and 1 mol O₂ — exactly stoichiometric. Neither is in excess; both are fully consumed.",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: Define a mole. What is Avogadro's number?
+A: A mole is the amount of substance containing 6.022 × 10²³ particles (atoms, molecules, ions). Avogadro's number = 6.022 × 10²³.",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: Calculate the molar mass of H₂SO₄. (H=1, S=32, O=16)
+A: Molar mass = 2(1) + 32 + 4(16) = 2 + 32 + 64 = 98 g/mol.",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: What volume will 2 moles of N₂ occupy at STP?
+A: Volume = 2 × 22.4 = 44.8 L at STP.",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: Differentiate between empirical and molecular formula. Give an example.
+A: Empirical formula is the simplest ratio (e.g., CH₂O for glucose). Molecular formula is the actual number of atoms (C₆H₁₂O₆ for glucose). Molecular = (empirical)ₙ.",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: What is a limiting reagent? Why is it important?
+A: The limiting reagent is the reactant completely consumed first, limiting product formation. It determines the theoretical yield of the reaction.",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: Calculate the percentage of oxygen in NaOH. (Na=23, O=16, H=1)
+A: Molar mass NaOH = 23 + 16 + 1 = 40. % O = (16/40) × 100 = 40%.",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: State Avogadro's law. How does it explain Gay-Lussac's law?
+A: Avogadro's law: equal volumes of gases at same T and P contain equal numbers of molecules. Since molecules combine in whole-number ratios, volumes also combine in whole-number ratios (Gay-Lussac's law).",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: What is the mass of 11.2 L of CO₂ at STP?
+A: Moles = 11.2 / 22.4 = 0.5 mol. Mass = 0.5 × 44 = 22 g.",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: Define percentage yield. Why is it usually less than 100%?
+A: Percentage yield = (actual yield / theoretical yield) × 100. It is less than 100% due to incomplete reactions, side reactions, and losses during purification.",,,,
+Mole Concept and Stoichiometry,Exercise,Practice Question,"Q: A compound has empirical formula CH₂O and molecular mass 180. Find its molecular formula.
+A: Empirical formula mass = 12 + 2 + 16 = 30. n = 180 / 30 = 6. Molecular formula = (CH₂O)₆ = C₆H₁₂O₆ (glucose).",,,,
+Mole Concept and Stoichiometry,Key Fact,Fact,Avogadro's number (6.022 × 10²³) is one of the largest numbers used in chemistry.,,,,
+Mole Concept and Stoichiometry,Key Fact,Fact,1 mole of any gas at STP occupies 22.4 L (molar volume).,,,,
+Mole Concept and Stoichiometry,Key Fact,Fact,"The mole concept links the microscopic (atoms) to the macroscopic (grams, litres).",,,,
+Mole Concept and Stoichiometry,Key Fact,Fact,Avogadro's hypothesis was ignored for 50 years before Cannizzaro revived it.,,,,
+Mole Concept and Stoichiometry,Key Fact,Fact,The number 6.022 × 10²³ is so large that a mole of grains of sand would cover the Earth several metres deep.,,,,
+Mole Concept and Stoichiometry,Key Fact,Fact,"STP was redefined by IUPAC in 1982 to 0°C and 1 bar (100 kPa), giving molar volume 22.7 L, but 22.4 L (1 atm) is still widely used in schools.",,,,
+Mole Concept and Stoichiometry,Key Fact,Fact,"The empirical formula of acetic acid (CH₃COOH) is CH₂O, same as glucose, but molecular formulas differ.",,,,
+Electrochemistry,Electrochemistry,Definition,The branch of chemistry that deals with the relationship between electrical energy and chemical changes.,,,,
+Electrochemistry,Electrolyte,Definition,"A substance that conducts electricity in molten or aqueous state by ionisation and undergoes chemical decomposition (e.g., NaCl, HCl, CuSO₄).",,,,
+Electrochemistry,Non-electrolyte,Definition,"A substance that does not conduct electricity in molten or aqueous state and does not ionise (e.g., sugar, ethanol, urea).",,,,
+Electrochemistry,Strong electrolyte,Definition,"An electrolyte that is almost completely ionised in solution (e.g., strong acids, strong bases, most salts).",,,,
+Electrochemistry,Weak electrolyte,Definition,"An electrolyte that is only partially ionised in solution (e.g., acetic acid, NH₄OH, carbonic acid).",,,,
+Electrochemistry,Electrolysis,Definition,The decomposition of an electrolyte by passing an electric current through it (in molten or aqueous state).,,,,
+Electrochemistry,Electrode,Definition,A conductor (usually metal or graphite) through which current enters or leaves the electrolyte.,,,,
+Electrochemistry,Anode,Definition,The electrode connected to the positive terminal of the battery; oxidation occurs here (anions are discharged).,,,,
+Electrochemistry,Cathode,Definition,The electrode connected to the negative terminal of the battery; reduction occurs here (cations are discharged).,,,,
+Electrochemistry,Oxidation,Definition,Loss of electrons (OIL — Oxidation Is Loss). Occurs at the anode.,,,,
+Electrochemistry,Reduction,Definition,Gain of electrons (RIG — Reduction Is Gain). Occurs at the cathode.,,,,
+Electrochemistry,Oxidising agent,Definition,A substance that accepts electrons (gets reduced) and causes oxidation of another substance.,,,,
+Electrochemistry,Reducing agent,Definition,A substance that donates electrons (gets oxidised) and causes reduction of another substance.,,,,
+Electrochemistry,Selective discharge,Definition,"The preferential discharge of one ion over another at an electrode, based on position in the electrochemical series, concentration, and electrode nature.",,,,
+Electrochemistry,Electrochemical series,Definition,The arrangement of elements in order of their standard electrode potentials (reactivity).,,,,
+Electrochemistry,Electroplating,Definition,The process of depositing a thin layer of one metal on another using electrolysis.,,,,
+Electrochemistry,Electrorefining,Definition,"The purification of a metal by electrolysis, where impure metal is the anode and pure metal is the cathode.",,,,
+Electrochemistry,Faraday's laws,Definition,Laws relating the amount of substance deposited/liberated during electrolysis to the quantity of electricity passed.,,,,
+Electrochemistry,Redox reaction,Definition,A reaction involving simultaneous oxidation and reduction (electron transfer).,,,,
+Electrochemistry,Galvanic cell,Definition,"A cell that converts chemical energy into electrical energy (e.g., battery, Daniel cell).",,,,
+Electrochemistry,Electrolysis Principle,Key Concept,"During electrolysis, cations move to the cathode (negative) and gain electrons (reduction); anions move to the anode (positive) and lose electrons (oxidation). The electrolyte conducts via ion movement, while the external circuit conducts via electrons.",,,,
+Electrochemistry,Anode Cathode Memory,Key Concept,ANODE = ANION goes here (oxidation). CATHODE = CATION goes here (reduction). Anode is positive in electrolytic cells; cathode is negative.,,,,
+Electrochemistry,Selective Discharge Factors,Key Concept,"Three factors determine which ion is discharged: (1) position in electrochemical series (lower = easier to discharge), (2) concentration of ions (higher concentration favours discharge), (3) nature of electrode (inert vs reactive).",,,,
+Electrochemistry,Electrolysis Of Fused Vs Aqueous,Key Concept,"In fused (molten) electrolytes, only the electrolyte's ions are present. In aqueous solutions, H⁺ and OH⁻ from water also compete for discharge, complicating the products.",,,,
+Electrochemistry,Electroplating Requirements,Key Concept,The object to be plated is the cathode; the plating metal is the anode; the electrolyte is a salt solution of the plating metal. This ensures metal dissolves from anode and deposits on cathode.,,,,
+Electrochemistry,Electrorefining Copper,Key Concept,"Impure copper anode dissolves (Cu → Cu²⁺ + 2e⁻); pure copper deposits on cathode (Cu²⁺ + 2e⁻ → Cu). Impurities (Ag, Au, Pt) fall as anode mud; Fe, Zn dissolve but don't deposit.",,,,
+Electrochemistry,Redox In Electrolysis,Key Concept,"Electrolysis is always a redox process: oxidation at anode, reduction at cathode. The overall reaction is non-spontaneous and requires electrical energy input.",,,,
+Electrochemistry,Reactivity And Discharge,Key Concept,"In the electrochemical series, metals higher up (K, Na, Ca, Mg, Al) are harder to discharge (prefer H⁺ in aqueous solution). Metals below hydrogen (Cu, Ag, Au) are easily discharged.",,,,
+Electrochemistry,Faraday First Law,Key Concept,"The mass of substance deposited/liberated is directly proportional to the quantity of electricity (Q = I × t) passed: m = ZIt, where Z is the electrochemical equivalent.",,,,
+Electrochemistry,Conductivity Types,Key Concept,Electrolytic conduction is due to ion movement (no matter transfer in external circuit); metallic conduction is due to electron flow (no chemical change in the metal).,,,,
+Electrochemistry,Electrolysis of Molten NaCl,Worked Example,"Q: What are the products at the anode and cathode during electrolysis of fused NaCl? Write the equations.
+A: Cathode (reduction): Na⁺ + e⁻ → Na (sodium metal). Anode (oxidation): 2Cl⁻ → Cl₂ + 2e⁻ (chlorine gas). Overall: 2NaCl → 2Na + Cl₂.",,,,
+Electrochemistry,Selective Discharge,Worked Example,"Q: In the electrolysis of aqueous NaCl, why is H₂ produced at the cathode instead of Na?
+A: In aqueous NaCl, both Na⁺ and H⁺ (from water) are present. H⁺ is lower in the electrochemical series (easier to discharge) than Na⁺, so H⁺ is reduced to H₂ at the cathode: 2H⁺ + 2e⁻ → H₂. Na⁺ remains in solution.",,,,
+Electrochemistry,Electroplating,Worked Example,"Q: How would you silver-plate a copper spoon? Describe the setup.
+A: Cathode: copper spoon (to be plated). Anode: silver metal. Electrolyte: sodium silver cyanide (Na[Ag(CN)₂]) solution. On passing current, Ag dissolves from anode (Ag → Ag⁺ + e⁻) and deposits on the spoon (Ag⁺ + e⁻ → Ag).",,,,
+Electrochemistry,Redox Identification,Worked Example,"Q: In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, identify the oxidised and reduced species.
+A: Zn loses 2 electrons (Zn → Zn²⁺ + 2e⁻) — oxidised, is the reducing agent. Cu²⁺ gains 2 electrons (Cu²⁺ + 2e⁻ → Cu) — reduced, is the oxidising agent.",,,,
+Electrochemistry,Electrorefining,Worked Example,"Q: Describe the electrorefining of copper. What happens to impurities?
+A: Impure Cu is the anode; pure Cu is the cathode; CuSO₄/H₂SO₄ is the electrolyte. Anode: Cu → Cu²⁺ + 2e⁻ (dissolves). Cathode: Cu²⁺ + 2e⁻ → Cu (deposits pure). Reactive impurities (Fe, Zn) dissolve but don't deposit. Noble impurities (Ag, Au, Pt) settle as anode mud/sludge.",,,,
+Electrochemistry,Exercise,Practice Question,"Q: Define electrolysis. What type of energy change occurs?
+A: Electrolysis is the decomposition of an electrolyte by electric current. Electrical energy is converted into chemical energy (non-spontaneous reaction).",,,,
+Electrochemistry,Exercise,Practice Question,"Q: Distinguish between anode and cathode in an electrolytic cell.
+A: Anode: connected to positive terminal; oxidation occurs; anions are discharged. Cathode: connected to negative terminal; reduction occurs; cations are discharged.",,,,
+Electrochemistry,Exercise,Practice Question,"Q: Why does solid NaCl not conduct electricity but molten NaCl does?
+A: In solid NaCl, ions are fixed in the lattice and cannot move. In molten NaCl, ions are free to move and carry current.",,,,
+Electrochemistry,Exercise,Practice Question,"Q: What is selective discharge? Name three factors affecting it.
+A: Selective discharge is the preferential discharge of one ion over another at an electrode. Factors: (1) position in electrochemical series, (2) concentration of ions, (3) nature of electrode.",,,,
+Electrochemistry,Exercise,Practice Question,"Q: Write the equations for the electrolysis of acidified water.
+A: Cathode: 2H⁺ + 2e⁻ → H₂. Anode: 4OH⁻ → O₂ + 2H₂O + 4e⁻ (or 2H₂O → O₂ + 4H⁺ + 4e⁻). Overall: 2H₂O → 2H₂ + O₂.",,,,
+Electrochemistry,Exercise,Practice Question,"Q: What is electroplating? State two purposes.
+A: Electroplating is depositing a thin layer of one metal on another by electrolysis. Purposes: (1) protection against corrosion, (2) decoration/appearance, (3) improving surface hardness.",,,,
+Electrochemistry,Exercise,Practice Question,"Q: Identify the oxidising and reducing agents in: 2Mg + O₂ → 2MgO.
+A: Mg is oxidised (loses electrons) — reducing agent. O₂ is reduced (gains electrons) — oxidising agent.",,,,
+Electrochemistry,Exercise,Practice Question,"Q: Why is the anode called the oxidation electrode?
+A: Oxidation (loss of electrons) always occurs at the anode during electrolysis. Anions lose electrons there.",,,,
+Electrochemistry,Exercise,Practice Question,"Q: Describe the electrorefining of copper with a labelled diagram description.
+A: Impure copper block = anode (+), pure copper sheet = cathode (−), acidified CuSO₄ = electrolyte. Cu dissolves from anode, deposits on cathode. Impurities: reactive ones dissolve; noble ones (Ag, Au) settle as anode mud.",,,,
+Electrochemistry,Exercise,Practice Question,"Q: State Faraday's first law of electrolysis.
+A: The mass of substance deposited or liberated at an electrode is directly proportional to the quantity of electricity (charge) passed through the electrolyte: m ∝ Q, or m = ZIt.",,,,
+Electrochemistry,Key Fact,Fact,"Michael Faraday coined the terms 'electrode', 'anode', 'cathode', 'ion', 'electrolyte' (suggested by William Whewell).",,,,
+Electrochemistry,Key Fact,Fact,"Davy isolated 7 elements (Na, K, Ca, Sr, Ba, Mg, B) by electrolysis.",,,,
+Electrochemistry,Key Fact,Fact,"In aqueous NaCl electrolysis (brine), the products are H₂ (cathode), Cl₂ (anode), and NaOH (in solution) — the chlor-alkali process.",,,,
+Electrochemistry,Key Fact,Fact,"Gold and silver plating use complex cyanide electrolytes for smooth, even deposits.",,,,
+Electrochemistry,Key Fact,Fact,"The anode mud from copper refining contains valuable metals (Ag, Au, Pt) — a major source of these metals.",,,,
+Electrochemistry,Key Fact,Fact,Aluminium is extracted by electrolysis of molten alumina (Hall-Héroult process) because it is too reactive to reduce chemically.,,,,
+Electrochemistry,Key Fact,Fact,"Faraday's constant (F) = 96,485 C/mol — the charge of 1 mole of electrons.",,,,
+Metallurgy,Metallurgy,Definition,The process of extracting and purifying metals from their ores.,,,,
+Metallurgy,Mineral,Definition,"A naturally occurring chemical compound of a metal, often with other elements, found in the Earth's crust.",,,,
+Metallurgy,Ore,Definition,A mineral from which a metal can be extracted economically and conveniently.,,,,
+Metallurgy,Gangue (matrix),Definition,"The worthless rocky impurities (sand, clay, stone) associated with an ore.",,,,
+Metallurgy,Flux,Definition,"A substance added during smelting to remove gangue by forming slag (e.g., limestone, silica).",,,,
+Metallurgy,Slag,Definition,"A fusible mass formed when flux reacts with gangue; easily removed (e.g., CaSiO₃).",,,,
+Metallurgy,Roasting,Definition,Heating an ore strongly in excess air (below melting point) to convert sulphide ores to oxides and remove volatile impurities.,,,,
+Metallurgy,Calcination,Definition,"Heating a concentrated ore in limited or no air (below melting point) to remove volatile substances (CO₂, H₂O) and convert carbonates/hydrated oxides to oxides.",,,,
+Metallurgy,Smelting (reduction),Definition,Heating the roasted/calcined ore with a reducing agent (coke/CO) above its melting point to extract the metal.,,,,
+Metallurgy,Refining,Definition,The process of purifying the crude (impure) metal obtained after smelting.,,,,
+Metallurgy,Amphoteric oxide,Definition,"An oxide that reacts with both acids and bases to form salts (e.g., Al₂O₃, ZnO, PbO).",,,,
+Metallurgy,Basic oxide,Definition,"An oxide that reacts with acids to form salts (e.g., Na₂O, CaO, MgO, FeO).",,,,
+Metallurgy,Acidic oxide,Definition,"An oxide that reacts with bases to form salts (e.g., CO₂, SO₂, P₂O₅).",,,,
+Metallurgy,Alloy,Definition,"A homogeneous mixture of two or more metals, or a metal and a non-metal, with metallic properties.",,,,
+Metallurgy,Amalgam,Definition,"An alloy of mercury with another metal (e.g., dental amalgam = Hg + Ag/Sn).",,,,
+Metallurgy,Anode mud,Definition,"The insoluble impurities (Ag, Au, Pt) that settle below the anode during electrorefining.",,,,
+Metallurgy,Galvanisation,Definition,Coating iron/steel with a thin layer of zinc to prevent rusting.,,,,
+Metallurgy,Corrosion,Definition,"The gradual destruction of metals by reaction with the environment (oxygen, moisture, acids).",,,,
+Metallurgy,Rusting,Definition,"The corrosion of iron, forming hydrated iron(III) oxide (Fe₂O₃·xH₂O), a reddish-brown flaky substance.",,,,
+Metallurgy,Activity series,Definition,The arrangement of metals in order of decreasing reactivity.,,,,
+Metallurgy,Extraction Steps,Key Concept,"Three main steps: (1) Concentration of ore (removal of gangue), (2) Extraction of metal (reduction of oxide), (3) Refining (purification of crude metal).",,,,
+Metallurgy,Concentration Methods,Key Concept,"Methods: (1) Gravity separation (washing with water — heavy ore settles), (2) Froth flotation (for sulphide ores — oil wets ore, air bubbles carry it up), (3) Magnetic separation (for magnetic ores like Fe₃O₄), (4) Leaching (dissolving ore in a reagent).",,,,
+Metallurgy,Roasting Vs Calcination,Key Concept,"Roasting: in excess air, for sulphide ores (2ZnS + 3O₂ → 2ZnO + 2SO₂). Calcination: in limited/no air, for carbonates/hydrated ores (CaCO₃ → CaO + CO₂; Al₂O₃·2H₂O → Al₂O₃ + 2H₂O).",,,,
+Metallurgy,Reducing Agents,Key Concept,"Common reducing agents: coke (C), carbon monoxide (CO), hydrogen (H₂), aluminium (Al, thermite), and electrolysis (for very reactive metals like Na, Al). Choice depends on metal reactivity.",,,,
+Metallurgy,Reactivity And Extraction,Key Concept,"Highly reactive metals (K, Na, Ca, Mg, Al) — extracted by electrolysis of molten compounds. Medium reactive (Zn, Fe, Pb, Cu) — extracted by reduction with C/CO. Low reactive (Hg, Ag, Au) — found native or by simple heating.",,,,
+Metallurgy,Thermite Reaction,Key Concept,A highly exothermic displacement reaction: 2Al + Fe₂O₃ → Al₂O₃ + 2Fe + heat. Used for welding railway tracks and in incendiary devices. Aluminium is a strong reducing agent.,,,,
+Metallurgy,Alloy Properties,Key Concept,"Alloys are harder, stronger, more corrosion-resistant, and have lower melting points than pure metals. Examples: brass (Cu+Zn), bronze (Cu+Sn), stainless steel (Fe+Cr+Ni+C), duralumin (Al+Cu+Mg+Mn).",,,,
+Metallurgy,Rusting Conditions,Key Concept,"Rusting requires both oxygen (air) and water (moisture). Dry air or water free of air does not cause rusting. Salt accelerates rusting (electrolyte). Rust is porous and flaky, allowing further corrosion.",,,,
+Metallurgy,Prevention Of Rusting,Key Concept,"Methods: painting, greasing, galvanisation (Zn coating — sacrificial), tin plating, chrome plating, alloying (stainless steel), cathodic protection (sacrificial anode like Mg/Zn).",,,,
+Metallurgy,Electrorefining,Key Concept,"The impure metal is the anode; pure metal is the cathode; a salt solution of the metal is the electrolyte. Metal dissolves from anode and deposits on cathode. Used for Cu, Ag, Zn, Ni.",,,,
+Metallurgy,Aluminium Extraction,Key Concept,Aluminium is extracted by electrolysis of molten alumina (Al₂O₃) dissolved in cryolite (Na₃AlF₆) — the Hall-Héroult process. Cryolite lowers the melting point (2050°C → 950°C) and increases conductivity. Graphite anodes are consumed (form CO₂).,,,,
+Metallurgy,Amphoteric Behaviour,Key Concept,Al₂O₃ and ZnO react with both acids (forming salts) and bases (forming aluminates/zincates). This is why aluminium vessels react with both acidic and alkaline foods.,,,,
+Metallurgy,Roasting,Worked Example,"Q: Write the equation for roasting of zinc blende (ZnS).
+A: 2ZnS + 3O₂ → 2ZnO + 2SO₂. Zinc sulphide is converted to zinc oxide, and sulphur dioxide gas is released.",,,,
+Metallurgy,Calcination,Worked Example,"Q: What happens when limestone (CaCO₃) is calcined? Write the equation.
+A: CaCO₃ → CaO + CO₂. Limestone decomposes to quicklime (CaO) and carbon dioxide. This is calcination (heating in limited air).",,,,
+Metallurgy,Thermite Reaction,Worked Example,"Q: Write the thermite reaction and state one use.
+A: 2Al + Fe₂O₃ → Al₂O₃ + 2Fe + heat. The reaction is highly exothermic, producing molten iron. Used for welding railway tracks and cracked machine parts.",,,,
+Metallurgy,Aluminium Extraction,Worked Example,"Q: Why is cryolite added during the electrolysis of alumina?
+A: Cryolite (Na₃AlF₆) lowers the melting point of alumina from 2050°C to ~950°C and increases its electrical conductivity, making the electrolysis more economical.",,,,
+Metallurgy,Rusting,Worked Example,"Q: Why does rusting not occur in dry air or in boiled water?
+A: Rusting requires both oxygen and water. Dry air lacks moisture; boiled water (cooled without air) lacks dissolved oxygen. Without both, iron does not rust.",,,,
+Metallurgy,Exercise,Practice Question,"Q: Define ore and gangue. How is gangue removed?
+A: Ore is a mineral from which metal is extracted economically. Gangue is the rocky impurity. Gangue is removed by concentration methods: gravity separation, froth flotation, magnetic separation, or leaching.",,,,
+Metallurgy,Exercise,Practice Question,"Q: Distinguish between roasting and calcination.
+A: Roasting: in excess air, for sulphide ores, produces oxide + SO₂. Calcination: in limited/no air, for carbonates/hydrated ores, produces oxide + CO₂/H₂O.",,,,
+Metallurgy,Exercise,Practice Question,"Q: What is the role of flux in smelting? Give an example.
+A: Flux combines with gangue to form fusible slag, which is removed. Example: Limestone (CaCO₃ → CaO) is a basic flux that removes acidic gangue (SiO₂) as slag (CaSiO₃).",,,,
+Metallurgy,Exercise,Practice Question,"Q: Why is aluminium extracted by electrolysis and not by reduction with carbon?
+A: Aluminium is more reactive than carbon, so carbon cannot reduce Al₂O₃. Aluminium is extracted by electrolysis of molten alumina (Hall-Héroult process).",,,,
+Metallurgy,Exercise,Practice Question,"Q: What is an alloy? Give two examples with compositions.
+A: An alloy is a homogeneous mixture of metals (or metal + non-metal). Examples: Brass = Cu (60-80%) + Zn (20-40%); Stainless steel = Fe + Cr (17.25%) + Ni (8%) + C.",,,,
+Metallurgy,Exercise,Practice Question,"Q: Describe the conditions necessary for rusting of iron.
+A: Both oxygen (air) and water (moisture) are essential. Salt or acid accelerates rusting. Rusting is an electrochemical process forming hydrated Fe₂O₃.",,,,
+Metallurgy,Exercise,Practice Question,"Q: Name two methods to prevent rusting. Which is best for iron structures?
+A: Painting, greasing, galvanisation, tin plating, alloying. Galvanisation (zinc coating) is best for iron structures — zinc acts as a sacrificial protector.",,,,
+Metallurgy,Exercise,Practice Question,"Q: What is the thermite reaction? State one application.
+A: 2Al + Fe₂O₃ → Al₂O₃ + 2Fe + heat. Highly exothermic displacement reaction. Used for welding railway tracks and cracked iron parts.",,,,
+Metallurgy,Exercise,Practice Question,"Q: Explain why Al₂O₃ is called an amphoteric oxide. Write equations.
+A: Al₂O₃ reacts with both acids and bases. With acid: Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O. With base: Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O (sodium aluminate).",,,,
+Metallurgy,Exercise,Practice Question,"Q: Describe the electrorefining of copper with a diagram description.
+A: Impure Cu = anode (+), pure Cu = cathode (−), acidified CuSO₄ = electrolyte. Anode: Cu → Cu²⁺ + 2e⁻. Cathode: Cu²⁺ + 2e⁻ → Cu. Impurities: reactive dissolve; noble (Ag, Au) settle as anode mud.",,,,
+Metallurgy,Key Fact,Fact,Aluminium is the most abundant metal in the Earth's crust (~8% by mass) but was once more valuable than gold.,,,,
+Metallurgy,Key Fact,Fact,The Hall-Héroult process consumes huge amounts of electricity (~15 kWh per kg of Al).,,,,
+Metallurgy,Key Fact,Fact,Bauxite (Al₂O₃·2H₂O) is the principal ore of aluminium; it is purified by the Bayer process.,,,,
+Metallurgy,Key Fact,Fact,Cryolite is rare in nature; synthetic cryolite is now used in aluminium extraction.,,,,
+Metallurgy,Key Fact,Fact,"Stainless steel contains at least 10.5% chromium, which forms a protective oxide layer.",,,,
+Metallurgy,Key Fact,Fact,Galvanised iron has a zinc coating that protects even if scratched (sacrificial protection).,,,,
+Metallurgy,Key Fact,Fact,Gold and platinum are found in native (free) state due to their low reactivity.,,,,
+Metallurgy,Key Fact,Fact,Duralumin (Al-Cu-Mg-Mn) is used in aircraft due to its light weight and strength.,,,,
+Study of Compounds — Hydrogen Chloride,Hydrogen chloride (HCl),Definition,"A colourless, pungent-smelling acidic gas, highly soluble in water. Formed by combining H₂ and Cl₂ or by reacting NaCl with conc. H₂SO₄.",,,,
+Study of Compounds — Hydrogen Chloride,Muriatic acid,Definition,An old name for hydrochloric acid (impure HCl solution).,,,,
+Study of Compounds — Hydrogen Chloride,Fuming hydrochloric acid,Definition,Concentrated HCl that releases HCl gas fumes in moist air.,,,,
+Study of Compounds — Hydrogen Chloride,Chlor-alkali process,Definition,"The electrolysis of brine (concentrated NaCl solution) producing Cl₂ (anode), H₂ (cathode), and NaOH (solution).",,,,
+Study of Compounds — Hydrogen Chloride,Hydrochloric acid,Definition,"An aqueous solution of hydrogen chloride; a strong, monoprotic acid.",,,,
+Study of Compounds — Hydrogen Chloride,Aqua regia,Definition,A mixture of 3 parts conc. HCl and 1 part conc. HNO₃; dissolves gold and platinum.,,,,
+Study of Compounds — Hydrogen Chloride,Chloride,Definition,A salt or compound containing the Cl⁻ ion.,,,,
+Study of Compounds — Hydrogen Chloride,Fountain experiment,Definition,"A demonstration of the high solubility of HCl in water, creating a fountain effect.",,,,
+Study of Compounds — Hydrogen Chloride,Preparation Lab,Key Concept,HCl gas is prepared by heating NaCl with conc. H₂SO₄ below 200°C: NaCl + H₂SO₄ → NaHSO₄ + HCl. Dried through conc. H₂SO₄; collected by upward displacement of air (denser than air).,,,,
+Study of Compounds — Hydrogen Chloride,Solubility,Key Concept,"HCl is extremely soluble in water (~450 volumes per volume of water at 20°C), demonstrated by the fountain experiment.",,,,
+Study of Compounds — Hydrogen Chloride,Ionisation,Key Concept,HCl is a strong acid — ionises completely: HCl + H₂O → H₃O⁺ + Cl⁻. Strong electrolyte and powerful proton donor.,,,,
+Study of Compounds — Hydrogen Chloride,Chemical Properties,Key Concept,"HCl reacts with active metals (→ salt + H₂), bases (→ salt + water), carbonates (→ salt + CO₂ + H₂O), sulphites (→ salt + SO₂ + H₂O), metal oxides (→ salt + water), and AgNO₃ (→ white AgCl ppt).",,,,
+Study of Compounds — Hydrogen Chloride,Aqua Regia,Key Concept,"Aqua regia (3 HCl : 1 HNO₃) dissolves noble metals. HNO₃ oxidises HCl to nascent chlorine, which attacks Au/Pt: Au + 3Cl₂ + HCl → HAuCl₄.",,,,
+Study of Compounds — Hydrogen Chloride,Uses,Key Concept,"Manufacturing chlorides, dyes, drugs; cleaning metals (pickling); removing rust; stomach acid for digestion; laboratory reagent.",,,,
+Study of Compounds — Hydrogen Chloride,Identification,Key Concept,"HCl gas: pungent, turns blue litmus red, white fumes with NH₃. Cl⁻ ion: AgNO₃/HNO₃ → white AgCl ppt, soluble in NH₄OH.",,,,
+Study of Compounds — Hydrogen Chloride,Dry Vs Aqueous,Key Concept,Dry HCl is not acidic (no H₃O⁺); shows acidity only in aqueous solution when ionised. Does not affect dry litmus but turns moist litmus red.,,,,
+Study of Compounds — Hydrogen Chloride,Preparation,Worked Example,"Q: Write the equation for lab preparation of HCl. Why conc. H₂SO₄?
+A: NaCl + H₂SO₄ (conc.) → NaHSO₄ + HCl (below 200°C). Conc. H₂SO₄ is non-volatile and displaces volatile HCl.",,,,
+Study of Compounds — Hydrogen Chloride,Solubility,Worked Example,"Q: Describe the fountain experiment for HCl.
+A: A dry flask of HCl with a jet tube in litmus water. On opening, water rushes in as a red fountain — proves high solubility and acidic nature.",,,,
+Study of Compounds — Hydrogen Chloride,Reaction with Carbonate,Worked Example,"Q: What happens when HCl is added to Na₂CO₃?
+A: Brisk effervescence of CO₂: Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. CO₂ turns lime water milky.",,,,
+Study of Compounds — Hydrogen Chloride,Test for Chloride,Worked Example,"Q: How do you test for Cl⁻ ion?
+A: Add AgNO₃ acidified with dil. HNO₃. White ppt of AgCl forms, soluble in NH₄OH: Ag⁺ + Cl⁻ → AgCl.",,,,
+Study of Compounds — Hydrogen Chloride,Aqua Regia,Worked Example,"Q: What is aqua regia and how does it dissolve gold?
+A: 3 parts conc. HCl + 1 part conc. HNO₃. HNO₃ oxidises HCl to nascent Cl₂, which reacts: Au + 3Cl₂ + HCl → HAuCl₄ (soluble).",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: How is HCl gas prepared in the lab?
+A: By heating NaCl with conc. H₂SO₄ below 200°C: NaCl + H₂SO₄ → NaHSO₄ + HCl. Dried through conc. H₂SO₄, collected by upward displacement of air.",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: Why is HCl collected by upward displacement of air?
+A: HCl is ~1.26 times denser than air, so it settles at the bottom and displaces air upward.",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: What does the fountain experiment prove?
+A: HCl is highly soluble in water and forms an acidic solution (water turns red with litmus).",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: Write equations for HCl with (a) NaOH (b) Na₂CO₃ (c) Zn.
+A: (a) HCl + NaOH → NaCl + H₂O. (b) 2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂. (c) Zn + 2HCl → ZnCl₂ + H₂.",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: How will you convert HCl to Cl₂? Name the reagent.
+A: Oxidise with MnO₂: MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O.",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: What is aqua regia? Give composition and one use.
+A: 3 parts conc. HCl + 1 part conc. HNO₃. Dissolves gold and platinum; used for cleaning noble metals.",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: Why is conc. H₂SO₄ used to dry HCl but not NH₃?
+A: H₂SO₄ is acidic, doesn't react with acidic HCl. But it reacts with basic NH₃ (2NH₃ + H₂SO₄ → (NH₄)₂SO₄), so cannot dry NH₃.",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: What is observed when HCl gas meets ammonia gas?
+A: Dense white fumes of NH₄Cl: HCl + NH₃ → NH₄Cl.",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: State two uses of hydrochloric acid.
+A: 1. Manufacturing chlorides, dyes, drugs. 2. Cleaning metals (pickling), removing rust.",,,,
+Study of Compounds — Hydrogen Chloride,Exercise,Practice Question,"Q: Why does dry HCl not turn litmus red but moist HCl does?
+A: Dry HCl has no H₃O⁺ ions. In moisture, it ionises to H₃O⁺ + Cl⁻, showing acidity.",,,,
+Study of Compounds — Hydrogen Chloride,Key Fact,Fact,HCl gas is 1.26 times denser than air.,,,,
+Study of Compounds — Hydrogen Chloride,Key Fact,Fact,1 volume of water dissolves ~450 volumes of HCl at 20°C.,,,,
+Study of Compounds — Hydrogen Chloride,Key Fact,Fact,Concentrated HCl is ~36–38% HCl by mass.,,,,
+Study of Compounds — Hydrogen Chloride,Key Fact,Fact,HCl is a strong acid — 100% ionised in dilute solution.,,,,
+Study of Compounds — Hydrogen Chloride,Key Fact,Fact,Scheele discovered chlorine in 1774; Davy named it in 1810.,,,,
+Study of Compounds — Hydrogen Chloride,Key Fact,Fact,Aqua regia is 'royal water' — it dissolves gold and platinum.,,,,
+Study of Compounds — Hydrogen Chloride,Key Fact,Fact,"HCl is produced industrially as a by-product of chlorination (e.g., PVC production).",,,,
+Study of Compounds — Hydrogen Chloride,Key Fact,Fact,Dilute HCl in the stomach (gastric juice) aids digestion.,,,,
+Study of Compounds — Ammonia,Ammonia (NH₃),Definition,"A colourless, pungent-smelling alkaline gas, highly soluble in water. Composed of nitrogen and hydrogen (N:H = 1:3 by volume).",,,,
+Study of Compounds — Ammonia,Liquor ammonia,Definition,A saturated aqueous solution of ammonia.,,,,
+Study of Compounds — Ammonia,Ammonium hydroxide,Definition,Aqueous ammonia (NH₃ + H₂O ⇌ NH₄OH); a weak base.,,,,
+Study of Compounds — Ammonia,Ammonium salt,Definition,"A salt containing the NH₄⁺ ion (e.g., NH₄Cl, (NH₄)₂SO₄, NH₄NO₃).",,,,
+Study of Compounds — Ammonia,Haber process,Definition,The industrial process for synthesising ammonia from N₂ and H₂ under high pressure and temperature with an iron catalyst.,,,,
+Study of Compounds — Ammonia,Ostwald process,Definition,The industrial process for oxidising ammonia to nitric acid.,,,,
+Study of Compounds — Ammonia,Catalytic oxidation,Definition,Oxidation of ammonia with oxygen in the presence of a catalyst (Pt/Rh) to form NO.,,,,
+Study of Compounds — Ammonia,Liquefied ammonia,Definition,Ammonia gas compressed to a liquid (used as a refrigerant).,,,,
+Study of Compounds — Ammonia,Fertiliser,Definition,"A substance added to soil to supply essential nutrients (N, P, K); ammonia and its salts are major nitrogen fertilisers.",,,,
+Study of Compounds — Ammonia,Preparation Lab,Key Concept,NH₃ is prepared by heating a ammonium salt with a base: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃. Dried with quicklime (CaO); collected by downward displacement of air (lighter than air).,,,,
+Study of Compounds — Ammonia,Preparation Industrial Haber,Key Concept,"Haber process: N₂ + 3H₂ ⇌ 2NH₃ (ΔH = −92 kJ/mol). Conditions: 450–500°C, 200 atm, iron catalyst with Mo promoter. High pressure favours product (fewer moles); moderate temperature balances rate and yield.",,,,
+Study of Compounds — Ammonia,Solubility,Key Concept,"NH₃ is extremely soluble in water (~700 volumes per volume at 20°C), demonstrated by the fountain experiment. Forms NH₄OH (weakly alkaline).",,,,
+Study of Compounds — Ammonia,Ionisation,Key Concept,"NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. It is a weak base — partially ionises, giving a small concentration of OH⁻ (turns red litmus blue, phenolphthalein pink).",,,,
+Study of Compounds — Ammonia,Chemical Properties,Key Concept,"NH₃ reacts with: (1) acids → ammonium salts (NH₃ + HCl → NH₄Cl), (2) metal ions → precipitates then soluble complexes (Cu²⁺ → deep blue [Cu(NH₃)₄]²⁺), (3) metal oxides (reduces CuO to Cu), (4) Cl₂ (excess NH₃ → N₂ + NH₄Cl; excess Cl₂ → NCl₃), (5) CO₂ + H₂O → (NH₄)₂CO₃.",,,,
+Study of Compounds — Ammonia,Reducing Property,Key Concept,"NH₃ is a good reducing agent. It reduces CuO to Cu (2NH₃ + 3CuO → 3Cu + N₂ + 3H₂O) and Cl₂ to HCl. In the presence of O₂ with catalyst, it oxidises to NO (Ostwald process).",,,,
+Study of Compounds — Ammonia,Identification,Key Concept,"NH₃ gas: pungent smell, turns red litmus blue, gives white fumes with HCl (NH₄Cl). NH₄⁺ ion: warming with NaOH releases NH₃ (turns red litmus blue).",,,,
+Study of Compounds — Ammonia,Uses,Key Concept,"Fertilisers (urea, ammonium nitrate, ammonium sulphate), nitric acid (Ostwald process), refrigerant (liquefied NH₃), cleaning agent, synthesis of nylon, explosives, dyes, pharmaceuticals.",,,,
+Study of Compounds — Ammonia,Fountain Experiment,Key Concept,NH₃'s high solubility creates a fountain (water turns blue with litmus). Proves high solubility and alkaline nature.,,,,
+Study of Compounds — Ammonia, Haber Conditions Reasoning,Key Concept,High pressure (200 atm) shifts equilibrium to NH₃ (4 mol gas → 2 mol). Moderate temp (450°C) is a compromise: low temp gives high yield but slow rate; high temp gives fast rate but low yield. Catalyst (Fe) speeds up both forward and reverse reactions equally.,,,,
+Study of Compounds — Ammonia,Preparation,Worked Example,"Q: Write the equation for lab preparation of NH₃. Why is CaO used for drying?
+A: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃. CaO (quicklime) is used because it is a basic drying agent that doesn't react with basic NH₃ (unlike conc. H₂SO₄ or CaCl₂ which form addition compounds).",,,,
+Study of Compounds — Ammonia,Haber Process,Worked Example,"Q: State the conditions for the Haber process and explain why.
+A: N₂ + 3H₂ ⇌ 2NH₃. Conditions: 450–500°C, 200 atm, Fe catalyst. High pressure favours NH₃ (fewer moles). Moderate temp balances yield (favoured by low temp) and rate (favoured by high temp). Catalyst increases rate.",,,,
+Study of Compounds — Ammonia,Solubility,Worked Example,"Q: Describe the fountain experiment for ammonia.
+A: A dry flask of NH₃ with a jet tube in water + red litmus. Squeezing water in dissolves NH₃, creating vacuum; water fountains up and turns blue (alkaline). Proves high solubility and basic nature.",,,,
+Study of Compounds — Ammonia,Reducing Property,Worked Example,"Q: What happens when NH₃ passes over heated CuO? Write the equation.
+A: NH₃ reduces CuO to Cu: 2NH₃ + 3CuO → 3Cu + N₂ + 3H₂O. Black CuO turns reddish-brown Cu; nitrogen gas and water vapour are released.",,,,
+Study of Compounds — Ammonia,Catalytic Oxidation,Worked Example,"Q: Write the equation for the catalytic oxidation of ammonia. What is its use?
+A: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt/Rh catalyst, 800°C). This is the first step of the Ostwald process for manufacturing nitric acid.",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: How is ammonia prepared in the lab? Write the equation.
+A: By heating an ammonium salt with a base: 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃. Dried with CaO, collected by downward displacement of air.",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: Why is ammonia collected by downward displacement of air?
+A: Ammonia is lighter than air (vapour density 8.5 vs air 14.4), so it rises and displaces air downward.",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: State the conditions of the Haber process. Why is high pressure used?
+A: 450–500°C, 200 atm, Fe catalyst. High pressure (200 atm) shifts equilibrium to NH₃ because 4 moles of gas (N₂ + 3H₂) form 2 moles (2NH₃), so pressure favours the side with fewer moles.",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: What is observed in the fountain experiment for NH₃? What does it prove?
+A: Water fountains into the flask and turns blue (with red litmus). Proves NH₃ is highly soluble and forms an alkaline solution.",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: Write the equation for catalytic oxidation of ammonia. Name the catalyst.
+A: 4NH₃ + 5O₂ → 4NO + 6H₂O. Catalyst: platinum-rhodium (Pt/Rh) gauze at ~800°C.",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: How does ammonia act as a reducing agent? Give one example.
+A: NH₃ reduces metal oxides: 2NH₃ + 3CuO → 3Cu + N₂ + 3H₂O. CuO (black) is reduced to Cu (reddish-brown).",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: How do you test for ammonium ion (NH₄⁺) in a salt?
+A: Warm the salt with NaOH solution. Ammonia gas is released (pungent smell, turns red litmus blue, gives white fumes with HCl).",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: What happens when NH₃ reacts with (a) HCl (b) CuSO₄ solution?
+A: (a) NH₃ + HCl → NH₄Cl (white fumes). (b) First pale blue ppt of Cu(OH)₂, which dissolves in excess NH₃ to form deep blue [Cu(NH₃)₄]²⁺ (tetraamminecopper(II) complex).",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: State three uses of ammonia.
+A: 1. Manufacturing fertilisers (urea, ammonium nitrate, ammonium sulphate). 2. Production of nitric acid (Ostwald process). 3. Refrigerant (liquefied ammonia). (Also: cleaning agent, nylon synthesis.)",,,,
+Study of Compounds — Ammonia,Exercise,Practice Question,"Q: Why is conc. H₂SO₄ not used to dry ammonia?
+A: Conc. H₂SO₄ is acidic and reacts with basic NH₃ to form ammonium sulphate: 2NH₃ + H₂SO₄ → (NH₄)₂SO₄. Basic CaO is used instead.",,,,
+Study of Compounds — Ammonia,Key Fact,Fact,Ammonia is lighter than air (vapour density 8.5).,,,,
+Study of Compounds — Ammonia,Key Fact,Fact,1 volume of water dissolves ~700 volumes of NH₃ at 20°C (highest of common gases).,,,,
+Study of Compounds — Ammonia,Key Fact,Fact,The Haber process feeds ~50% of the world's food supply (via fertilisers).,,,,
+Study of Compounds — Ammonia,Key Fact,Fact,Fritz Haber won the 1918 Nobel Prize; his wife Clara Immerwahr (also a chemist) opposed his chemical weapons work.,,,,
+Study of Compounds — Ammonia,Key Fact,Fact,"Liquefied ammonia is used as a refrigerant in large industrial plants (better than CFCs, but toxic).",,,,
+Study of Compounds — Ammonia,Key Fact,Fact,Ammonia has a characteristic pungent smell — detectable at ~5 ppm.,,,,
+Study of Compounds — Ammonia,Key Fact,Fact,The Ostwald process converts NH₃ → NO → NO₂ → HNO₃ (nitric acid).,,,,
+Study of Compounds — Ammonia,Key Fact,Fact,Urea (NH₂)₂CO is the most concentrated solid nitrogen fertiliser (46% N).,,,,
+Study of Compounds — Nitric Acid,Nitric acid (HNO₃),Definition,"A strong, corrosive, oxidising acid. Pure HNO₃ is a colourless liquid; concentrated HNO₃ is ~68% and fumes in moist air.",,,,
+Study of Compounds — Nitric Acid,Aqua fortis,Definition,An old name for nitric acid ('strong water') because it dissolves many metals.,,,,
+Study of Compounds — Nitric Acid,Fuming nitric acid,Definition,"Concentrated HNO₃ (>86%) that releases NO₂ fumes, appearing yellow/brown.",,,,
+Study of Compounds — Nitric Acid,Ostwald process,Definition,The industrial method for manufacturing nitric acid by catalytic oxidation of ammonia.,,,,
+Study of Compounds — Nitric Acid,Passivity,Definition,"The state of a metal (Fe, Al, Cr) becoming unreactive due to a protective oxide layer formed by conc. HNO₃.",,,,
+Study of Compounds — Nitric Acid,Nitration,Definition,The substitution of an H atom in an organic compound by a nitro (–NO₂) group using HNO₃.,,,,
+Study of Compounds — Nitric Acid,Nitrate,Definition,A salt or compound containing the NO₃⁻ ion.,,,,
+Study of Compounds — Nitric Acid,Brown ring test,Definition,"A confirmatory test for nitrate ion (NO₃⁻), forming a brown ring of [Fe(NO)]SO₄.",,,,
+Study of Compounds — Nitric Acid,Dehydrating agent,Definition,A substance that removes water (H₂O) from other substances; conc. H₂SO₄ is one.,,,,
+Study of Compounds — Nitric Acid,Volatile acid,Definition,"An acid that evaporates easily (e.g., HCl, HNO₃); opposite of non-volatile (H₂SO₄, H₃PO₄).",,,,
+Study of Compounds — Nitric Acid,Preparation Lab,Key Concept,HNO₃ is prepared in the lab by heating KNO₃/NaNO₃ with conc. H₂SO₄ in a glass retort below 200°C: KNO₃ + H₂SO₄ → KHSO₄ + HNO₃. The vapour is condensed. Glass apparatus is used because HNO₃ corrodes rubber/cork.,,,,
+Study of Compounds — Nitric Acid,Preparation Industrial,Key Concept,"Ostwald process: (1) 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt/Rh, 800°C), (2) 2NO + O₂ → 2NO₂, (3) 3NO₂ + H₂O → 2HNO₃ + NO. Gives ~60% acid, concentrated to 68% or 98% (fuming).",,,,
+Study of Compounds — Nitric Acid,Acidic Properties,Key Concept,"HNO₃ is a strong acid — ionises completely: HNO₃ → H⁺ + NO₃⁻. Reacts with bases (→ nitrate + water), carbonates (→ nitrate + CO₂ + H₂O), and basic oxides (→ nitrate + water).",,,,
+Study of Compounds — Nitric Acid,Oxidising Property,Key Concept,"HNO₃ is a powerful oxidising agent (both dilute and conc.). It oxidises non-metals (C → CO₂, S → H₂SO₄, P → H₃PO₄), metals (but NOT H₂, because H⁺ is reduced to H₂O, not H₂), and compounds. Conc. HNO₃ is a stronger oxidiser than dilute.",,,,
+Study of Compounds — Nitric Acid,No H2 Evolution,Key Concept,"HNO₃ does not release H₂ with metals (unlike HCl, dil. H₂SO₄) because it is an oxidising acid. The H⁺ is reduced to H₂O, and the NO₃⁻ is reduced to NO (dilute) or NO₂ (conc.).",,,,
+Study of Compounds — Nitric Acid,Reaction With Metals,Key Concept,"Dilute HNO₃ + Cu → Cu(NO₃)₂ + 2NO + H₂O (colourless NO, turns brown in air). Conc. HNO₃ + Cu → Cu(NO₃)₂ + 2NO₂ + H₂O (brown NO₂ fumes). Very dilute HNO₃ + Mg/Mn → NH₄NO₃ (ammonium nitrate).",,,,
+Study of Compounds — Nitric Acid,Passivity,Key Concept,"Conc. HNO₃ renders Fe, Al, Cr 'passive' (unreactive) by forming a thin, protective oxide layer on the surface. The metal can then be stored in these acids. Removing the layer (e.g., by scratching) restores reactivity.",,,,
+Study of Compounds — Nitric Acid,Action On Organic,Key Concept,HNO₃ nitrates organic compounds: benzene → nitrobenzene (with conc. H₂SO₄ catalyst); toluene → TNT (trinitrotoluene). It also yellows protein (xanthoproteic reaction — skin turns yellow on contact).,,,,
+Study of Compounds — Nitric Acid,Brown Ring Test,Key Concept,"Confirmatory test for NO₃⁻: add fresh FeSO₄ to the nitrate solution, then carefully pour conc. H₂SO₄ down the side. A brown ring of [Fe(NO)]SO₄ (nitrosoferrous sulphate) forms at the junction.",,,,
+Study of Compounds — Nitric Acid,Storage,Key Concept,"HNO₃ is stored in glass bottles (not rubber/cork — it corrodes them). Concentrated HNO₃ turns yellow on standing due to decomposition: 4HNO₃ → 4NO₂ + 2H₂O + O₂ (NO₂ dissolves, giving yellow colour).",,,,
+Study of Compounds — Nitric Acid,Uses,Key Concept,"Manufacturing fertilisers (ammonium nitrate), explosives (TNT, nitroglycerin, RDX), dyes, drugs, nylon; etching metals; laboratory reagent; aqua regia component.",,,,
+Study of Compounds — Nitric Acid,Lab Preparation,Worked Example,"Q: Write the equation for lab preparation of HNO₃. Why is glass apparatus used?
+A: KNO₃ + H₂SO₄ (conc.) → KHSO₄ + HNO₃ (below 200°C). Glass is used because HNO₃ vapour corrodes rubber and cork stoppers/tubing.",,,,
+Study of Compounds — Nitric Acid,Oxidising Property,Worked Example,"Q: What happens when copper is treated with (a) dilute (b) concentrated HNO₃? Write equations.
+A: (a) 3Cu + 8HNO₃ (dil) → 3Cu(NO₃)₂ + 2NO + 4H₂O (colourless NO, turns brown in air). (b) Cu + 4HNO₃ (conc.) → Cu(NO₃)₂ + 2NO₂ + 2H₂O (brown NO₂ fumes).",,,,
+Study of Compounds — Nitric Acid,Brown Ring Test,Worked Example,"Q: Describe the brown ring test for nitrate ion.
+A: Add fresh FeSO₄ solution to the nitrate solution. Carefully pour conc. H₂SO₄ down the side. A brown ring of [Fe(NO)]SO₄ forms at the junction, confirming NO₃⁻.",,,,
+Study of Compounds — Nitric Acid,Passivity,Worked Example,"Q: Why can iron be stored in concentrated HNO₃?
+A: Conc. HNO₃ renders iron 'passive' by forming a thin, protective oxide layer (Fe₃O₄) on the surface, preventing further reaction. The metal becomes unreactive.",,,,
+Study of Compounds — Nitric Acid,Action on Carbon,Worked Example,"Q: What happens when conc. HNO₃ is heated with carbon? Write the equation.
+A: C + 4HNO₃ (conc.) → CO₂ + 4NO₂ + 2H₂O. HNO₃ oxidises carbon to CO₂, itself reduced to NO₂ (brown fumes).",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: How is nitric acid prepared in the lab? Write the equation.
+A: By heating KNO₃/NaNO₃ with conc. H₂SO₄ below 200°C: KNO₃ + H₂SO₄ → KHSO₄ + HNO₃. The vapour is condensed in a receiver. Glass apparatus is used.",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: Why is HNO₃ never stored in rubber or cork stoppers?
+A: HNO₃ is a strong oxidising agent that corrodes/attacks rubber and cork. It is stored in glass bottles with glass stoppers.",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: Why does concentrated HNO₃ turn yellow on standing?
+A: It decomposes on exposure to light/heat: 4HNO₃ → 4NO₂ + 2H₂O + O₂. The dissolved NO₂ (brown gas) gives the yellow colour.",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: Write the equation for the reaction of Cu with (a) dilute (b) conc. HNO₃.
+A: (a) 3Cu + 8HNO₃ (dil) → 3Cu(NO₃)₂ + 2NO + 4H₂O. (b) Cu + 4HNO₃ (conc.) → Cu(NO₃)₂ + 2NO₂ + 2H₂O.",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: Why doesn't HNO₃ release H₂ with metals?
+A: HNO₃ is an oxidising acid. Instead of H⁺ being reduced to H₂, the NO₃⁻ is reduced (to NO, NO₂, or NH₄⁺), and any H₂ formed is oxidised to H₂O.",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: Describe the brown ring test for nitrate.
+A: Add fresh FeSO₄ to the nitrate solution, then carefully add conc. H₂SO₄ down the side. A brown ring of [Fe(NO)]SO₄ forms at the junction, confirming NO₃⁻.",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: What is passivity? Which metals show it with conc. HNO₃?
+A: Passivity is the unreactive state of a metal due to a protective oxide layer. Fe, Al, and Cr become passive in conc. HNO₃.",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: Write the equation for the action of conc. HNO₃ on (a) carbon (b) sulphur.
+A: (a) C + 4HNO₃ → CO₂ + 4NO₂ + 2H₂O. (b) S + 6HNO₃ → H₂SO₄ + 6NO₂ + 2H₂O.",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: State three uses of nitric acid.
+A: 1. Manufacturing fertilisers (ammonium nitrate). 2. Making explosives (TNT, nitroglycerin). 3. Producing dyes, drugs, and nylon. (Also: etching metals, aqua regia, laboratory reagent.)",,,,
+Study of Compounds — Nitric Acid,Exercise,Practice Question,"Q: What is the Ostwald process? Name the catalyst.
+A: The industrial process for making HNO₃ by catalytic oxidation of NH₃: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt/Rh catalyst, 800°C), then 2NO + O₂ → 2NO₂, 3NO₂ + H₂O → 2HNO₃ + NO.",,,,
+Study of Compounds — Nitric Acid,Key Fact,Fact,Pure HNO₃ is a colourless liquid; concentrated is ~68%; fuming is >86%.,,,,
+Study of Compounds — Nitric Acid,Key Fact,Fact,HNO₃ turns skin yellow (xanthoproteic reaction) due to nitration of proteins.,,,,
+Study of Compounds — Nitric Acid,Key Fact,Fact,The name 'aqua fortis' means 'strong water' in Latin.,,,,
+Study of Compounds — Nitric Acid,Key Fact,Fact,Conc. HNO₃ is a stronger oxidising agent than dilute HNO₃.,,,,
+Study of Compounds — Nitric Acid,Key Fact,Fact,TNT (trinitrotoluene) is made by nitrating toluene with HNO₃/H₂SO₄.,,,,
+Study of Compounds — Nitric Acid,Key Fact,Fact,Ammonium nitrate (NH₄NO₃) is a major fertiliser and also an explosive.,,,,
+Study of Compounds — Nitric Acid,Key Fact,Fact,The Ostwald process produces ~98% of the world's nitric acid.,,,,
+Study of Compounds — Nitric Acid,Key Fact,Fact,HNO₃ decomposes in light — stored in dark amber bottles.,,,,
+Study of Compounds — Sulphuric Acid,Sulphuric acid (H₂SO₄),Definition,"A colourless, oily, dense, strong dibasic acid. Concentrated H₂SO₄ is ~98%, highly corrosive, and a powerful dehydrating and oxidising agent.",,,,
+Study of Compounds — Sulphuric Acid,Oil of vitriol,Definition,An old name for concentrated sulphuric acid.,,,,
+Study of Compounds — Sulphuric Acid,Dibasic acid,Definition,An acid that yields two H⁺ ions per molecule (H₂SO₄ → 2H⁺ + SO₄²⁻).,,,,
+Study of Compounds — Sulphuric Acid,Contact process,Definition,The industrial method for manufacturing sulphuric acid by catalytic oxidation of SO₂ to SO₃.,,,,
+Study of Compounds — Sulphuric Acid,Dehydrating agent,Definition,A substance that removes water (as H₂O) from other substances; conc. H₂SO₄ is a strong one.,,,,
+Study of Compounds — Sulphuric Acid,Non-volatile acid,Definition,An acid with a high boiling point (H₂SO₄ b.p. 337°C); used to prepare volatile acids from their salts.,,,,
+Study of Compounds — Sulphuric Acid,Passivity,Definition,"The unreactive state of a metal (Fe, Al) due to a protective oxide layer formed by conc. H₂SO₄.",,,,
+Study of Compounds — Sulphuric Acid,Charring,Definition,"The blackening of organic matter (sugar, wood, cloth) by conc. H₂SO₄ due to dehydration (removal of H and O as water, leaving carbon).",,,,
+Study of Compounds — Sulphuric Acid,V₂O₅,Definition,"Vanadium(V) oxide, the catalyst used in the Contact process.",,,,
+Study of Compounds — Sulphuric Acid,Oleum (fuming H₂SO₄),Definition,A solution of SO₃ in concentrated H₂SO₄ (H₂S₂O₇); an intermediate in the Contact process.,,,,
+Study of Compounds — Sulphuric Acid,Preparation Industrial Contact,Key Concept,"Contact process: (1) S + O₂ → SO₂ (or roast sulphide ores: 4FeS₂ + 11O₂ → 2Fe₂O₃ + 8SO₂), (2) 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅ catalyst, 450°C, 1-2 atm), (3) SO₃ + H₂SO₄ → H₂S₂O₇ (oleum), (4) H₂S₂O₇ + H₂O → 2H₂SO₄. SO₃ is NOT absorbed directly in water (too exothermic, forms mist).",,,,
+Study of Compounds — Sulphuric Acid,Acidic Properties,Key Concept,"H₂SO₄ is a strong dibasic acid — ionises in two steps: H₂SO₄ → H⁺ + HSO₄⁻; HSO₄⁻ ⇌ H⁺ + SO₄²⁻. Reacts with bases (→ sulphate/bisulphate + water), carbonates (→ sulphate + CO₂ + H₂O), and active metals (dilute → sulphate + H₂).",,,,
+Study of Compounds — Sulphuric Acid,Dilute Vs Conc,Key Concept,Dilute H₂SO₄ shows typical acid properties (releases H₂ with active metals: Zn + H₂SO₄ → ZnSO₄ + H₂). Concentrated H₂SO₄ acts as an oxidising and dehydrating agent (does NOT release H₂ with metals; produces SO₂).,,,,
+Study of Compounds — Sulphuric Acid,Dehydrating Property,Key Concept,"Conc. H₂SO₄ has a strong affinity for water. It removes H and O from organic compounds in the ratio 2:1 (as H₂O), leaving carbon (charring). Examples: sugar (C₁₂H₂₂O₁₁ → 12C + 11H₂O), wood, cloth, skin. It also dehydrates hydrates (CuSO₄·5H₂O → CuSO₄ + 5H₂O, blue to white).",,,,
+Study of Compounds — Sulphuric Acid,Oxidising Property,Key Concept,"Conc. H₂SO₄ is a strong oxidising agent when hot. It oxidises non-metals (C → CO₂, S → SO₂) and metals (Cu → CuSO₄ + SO₂ + H₂O). The S in +6 state is reduced to SO₂ (+4). Dilute H₂SO₄ does not show this oxidising property.",,,,
+Study of Compounds — Sulphuric Acid,Non Volatile Acid,Key Concept,"H₂SO₄ (b.p. 337°C) is non-volatile, so it displaces volatile acids (HCl, HNO₃) from their salts: NaCl + H₂SO₄ → NaHSO₄ + HCl; NaNO₃ + H₂SO₄ → NaHSO₄ + HNO₃. This is how HCl and HNO₃ are prepared in the lab.",,,,
+Study of Compounds — Sulphuric Acid,Dibasic Nature,Key Concept,"Being dibasic, H₂SO₄ forms two types of salts: normal sulphates (Na₂SO₄) and acid sulphates/bisulphates (NaHSO₄), depending on the amount of base. H₂SO₄ + NaOH → NaHSO₄ + H₂O (1:1); H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O (1:2).",,,,
+Study of Compounds — Sulphuric Acid,Passivity,Key Concept,"Cold, conc. H₂SO₄ renders Fe and Al passive (unreactive) by forming a protective oxide layer. Iron vessels can store conc. H₂SO₄.",,,,
+Study of Compounds — Sulphuric Acid,Safety,Key Concept,Always add acid to water (never water to acid) when diluting — the process is highly exothermic and can cause splattering/bursting. Conc. H₂SO₄ causes severe burns (dehydration of skin).,,,,
+Study of Compounds — Sulphuric Acid,Uses,Key Concept,"Largest industrial chemical ('king of chemicals'). Used in: fertilisers (superphosphate, ammonium sulphate), petroleum refining, metal processing (pickling), batteries (lead-acid), dyes, drugs, explosives, detergents, synthetic fibres (rayon), and as a dehydrating/drying agent.",,,,
+Study of Compounds — Sulphuric Acid,Contact Process,Worked Example,"Q: Write the key equation for the catalytic step in the Contact process. Name the catalyst and conditions.
+A: 2SO₂ + O₂ ⇌ 2SO₃. Catalyst: V₂O₅ (vanadium pentoxide). Conditions: 450°C, 1-2 atm. The reaction is exothermic and reversible; moderate temperature balances yield and rate.",,,,
+Study of Compounds — Sulphuric Acid,Dehydrating Property,Worked Example,"Q: What is observed when conc. H₂SO₄ is added to sugar? Explain.
+A: Sugar (white crystals) turns into a black, porous column of carbon (charring). Conc. H₂SO₄ dehydrates sugar: C₁₂H₂₂O₁₁ → 12C + 11H₂O. The acid removes H and O as water, leaving carbon.",,,,
+Study of Compounds — Sulphuric Acid,Oxidising Property,Worked Example,"Q: What happens when copper is heated with conc. H₂SO₄? Write the equation.
+A: Cu + 2H₂SO₄ (conc.) → CuSO₄ + SO₂ + 2H₂O. Conc. H₂SO₄ oxidises Cu to Cu²⁺ (blue solution), itself reduced to SO₂ (pungent gas). Dilute H₂SO₄ does not react with Cu.",,,,
+Study of Compounds — Sulphuric Acid,Non-volatile Acid,Worked Example,"Q: How is HCl prepared using H₂SO₄? Why is H₂SO₄ used?
+A: NaCl + H₂SO₄ (conc.) → NaHSO₄ + HCl. H₂SO₄ is used because it is non-volatile (high b.p.) and displaces the volatile HCl from its salt.",,,,
+Study of Compounds — Sulphuric Acid,Dibasic Nature,Worked Example,"Q: How does H₂SO₄ form two types of salts? Give examples.
+A: Being dibasic (2 H⁺), H₂SO₄ forms: (1) acid sulphates (bisulphates) with 1 equivalent of base: H₂SO₄ + NaOH → NaHSO₄ + H₂O. (2) normal sulphates with 2 equivalents: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O.",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: Describe the Contact process for manufacturing H₂SO₄. Write the key equations.
+A: 1. S + O₂ → SO₂. 2. 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅, 450°C, 1-2 atm). 3. SO₃ + H₂SO₄ → H₂S₂O₇ (oleum). 4. H₂S₂O₇ + H₂O → 2H₂SO₄. SO₃ is absorbed in H₂SO₄ (not water) to avoid mist.",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: Why is SO₃ not absorbed directly in water in the Contact process?
+A: SO₃ + H₂O → H₂SO₄ is highly exothermic and produces a fine mist of H₂SO₄ that is hard to condense. Instead, SO₃ is absorbed in conc. H₂SO₄ to form oleum (H₂S₂O₇), which is then diluted with water.",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: What is observed when conc. H₂SO₄ is added to sugar (C₁₂H₂₂O₁₁)? Explain.
+A: Sugar turns into a black, porous column of carbon (charring). Conc. H₂SO₄ dehydrates sugar: C₁₂H₂₂O₁₁ → 12C + 11H₂O. The acid removes water, leaving carbon.",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: Write the equation for the action of (a) dilute (b) conc. H₂SO₄ on copper.
+A: (a) No reaction (Cu is below H in reactivity series). (b) Cu + 2H₂SO₄ (conc.) → CuSO₄ + SO₂ + 2H₂O (conc. H₂SO₄ acts as oxidising agent).",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: How does H₂SO₄ act as a non-volatile acid? Give an example.
+A: H₂SO₄ (b.p. 337°C) displaces volatile acids from their salts: NaCl + H₂SO₄ → NaHSO₄ + HCl; NaNO₃ + H₂SO₄ → NaHSO₄ + HNO₃. Used to prepare HCl and HNO₃ in the lab.",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: Explain the dibasic nature of H₂SO₄ with equations.
+A: H₂SO₄ has 2 replaceable H⁺. With 1 eq base: H₂SO₄ + NaOH → NaHSO₄ + H₂O (acid sulphate). With 2 eq base: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O (normal sulphate).",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: Why must acid be added to water, not water to acid, when diluting H₂SO₄?
+A: Dilution of H₂SO₄ is highly exothermic. Adding water to acid causes localised boiling and splattering (dangerous). Adding acid to water allows heat to dissipate safely.",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: What is oleum? How is it formed and used?
+A: Oleum (fuming H₂SO₄, H₂S₂O₇) is SO₃ dissolved in conc. H₂SO₄. Formed: SO₃ + H₂SO₄ → H₂S₂O₇. It is an intermediate in the Contact process; diluted with water to make H₂SO₄.",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: State three uses of sulphuric acid.
+A: 1. Manufacturing fertilisers (superphosphate, ammonium sulphate). 2. Petroleum refining and metal processing (pickling). 3. Lead-acid batteries, dyes, drugs, explosives, detergents. (Known as 'king of chemicals'.) ",,,,
+Study of Compounds — Sulphuric Acid,Exercise,Practice Question,"Q: How does conc. H₂SO₄ turn blue vitriol (CuSO₄·5H₂O) white?
+A: Conc. H₂SO₄ dehydrates blue vitriol, removing the water of crystallisation: CuSO₄·5H₂O (blue) → CuSO₄ (white) + 5H₂O. This demonstrates its dehydrating property.",,,,
+Study of Compounds — Sulphuric Acid,Key Fact,Fact,H₂SO₄ is called the 'king of chemicals' — it has the largest industrial production of any chemical.,,,,
+Study of Compounds — Sulphuric Acid,Key Fact,Fact,Concentrated H₂SO₄ is ~98% and has a density of 1.84 g/cm³ (denser than water).,,,,
+Study of Compounds — Sulphuric Acid,Key Fact,Fact,The boiling point of H₂SO₄ is 337°C (non-volatile).,,,,
+Study of Compounds — Sulphuric Acid,Key Fact,Fact,H₂SO₄ is dibasic — forms sulphates and bisulphates.,,,,
+Study of Compounds — Sulphuric Acid,Key Fact,Fact,The Contact process uses V₂O₅ catalyst (Pt was used earlier but is expensive and easily poisoned).,,,,
+Study of Compounds — Sulphuric Acid,Key Fact,Fact,Conc. H₂SO₄ causes severe burns by dehydrating skin (charring).,,,,
+Study of Compounds — Sulphuric Acid,Key Fact,Fact,Lead-acid car batteries contain ~30-50% H₂SO₄.,,,,
+Study of Compounds — Sulphuric Acid,Key Fact,Fact,Global production of H₂SO₄ exceeds 200 million tonnes per year.,,,,
+Organic Chemistry,Organic chemistry,Definition,"The branch of chemistry that deals with hydrocarbons and their derivatives (compounds of carbon, except CO, CO₂, carbonates, and bicarbonates).",,,,
+Organic Chemistry,Catenation,Definition,"The unique ability of carbon atoms to link with each other to form long chains, branched chains, and rings.",,,,
+Organic Chemistry,Hydrocarbon,Definition,"An organic compound containing only carbon and hydrogen (e.g., methane, ethene, ethyne, benzene).",,,,
+Organic Chemistry,Saturated hydrocarbon (alkane),Definition,"A hydrocarbon with only single C–C bonds; general formula CₙH₂ₙ₊₂ (e.g., methane, ethane).",,,,
+Organic Chemistry,Unsaturated hydrocarbon,Definition,"A hydrocarbon with one or more C=C (alkene) or C≡C (alkyne) bonds (e.g., ethene, ethyne).",,,,
+Organic Chemistry,Alkane,Definition,"Saturated hydrocarbons (CₙH₂ₙ₊₂); also called paraffins. Examples: methane (CH₄), ethane (C₂H₆).",,,,
+Organic Chemistry,Alkene,Definition,"Unsaturated hydrocarbons with one C=C double bond (CₙH₂ₙ); also called olefins. Examples: ethene (C₂H₄), propene (C₃H₆).",,,,
+Organic Chemistry,Alkyne,Definition,"Unsaturated hydrocarbons with one C≡C triple bond (CₙH₂ₙ₋₂). Examples: ethyne (C₂H₂), propyne (C₃H₄).",,,,
+Organic Chemistry,Functional group,Definition,"An atom or group of atoms that determines the chemical properties of an organic compound (e.g., –OH alcohol, –COOH carboxylic acid).",,,,
+Organic Chemistry,Homologous series,Definition,"A family of organic compounds with the same functional group, similar chemical properties, and a general formula; consecutive members differ by –CH₂– (e.g., alkanes: CH₄, C₂H₆, C₃H₈).",,,,
+Organic Chemistry,Isomerism,Definition,The phenomenon where compounds have the same molecular formula but different structural formulas (different arrangements of atoms).,,,,
+Organic Chemistry,IUPAC nomenclature,Definition,The systematic method of naming organic compounds established by the International Union of Pure and Applied Chemistry.,,,,
+Organic Chemistry,Substitution reaction,Definition,A reaction where an atom (usually H) in a molecule is replaced by another atom/group (characteristic of alkanes).,,,,
+Organic Chemistry,Addition reaction,Definition,A reaction where atoms add across a double or triple bond (characteristic of alkenes and alkynes).,,,,
+Organic Chemistry,Combustion,Definition,Burning in oxygen; organic compounds burn to form CO₂ and H₂O (complete) or CO/C (incomplete).,,,,
+Organic Chemistry,Fermentation,Definition,The breakdown of glucose into ethanol and CO₂ by yeast enzymes (zymase) in the absence of air.,,,,
+Organic Chemistry,Denatured alcohol,Definition,"Ethanol made unfit for drinking by adding poisonous/bad-tasting substances (CuSO₄, pyridine, methanol).",,,,
+Organic Chemistry,Ester,Definition,A sweet-smelling compound formed by the reaction of a carboxylic acid with an alcohol (esterification).,,,,
+Organic Chemistry,Soap,Definition,"Sodium or potassium salts of long-chain fatty acids (e.g., sodium stearate, C₁₇H₃₅COONa).",,,,
+Organic Chemistry,Vinegar,Definition,"A dilute (5-8%) aqueous solution of acetic acid (ethanoic acid, CH₃COOH).",,,,
+Organic Chemistry,Why Organic,Key Concept,"Carbon forms 4 covalent bonds (tetravalency) and shows catenation (self-linking), enabling millions of organic compounds. Carbon bonds strongly with H, O, N, S, halogens. This diversity is unique to carbon.",,,,
+Organic Chemistry,Alkanes,Key Concept,"General formula CₙH₂ₙ₊₂. Saturated, single bonds only. First four: methane (CH₄), ethane (C₂H₆), propane (C₃H₈), butane (C₄H₁₀). Relatively unreactive (paraffins); undergo substitution (with halogens in sunlight) and combustion.",,,,
+Organic Chemistry,Alkenes,Key Concept,"General formula CₙH₂ₙ. One C=C double bond. First: ethene (C₂H₄), propene (C₃H₆). Unsaturated; more reactive than alkanes. Undergo addition reactions (with H₂, halogens, HX, H₂O). Decolourise bromine water (test for unsaturation).",,,,
+Organic Chemistry,Alkynes,Key Concept,"General formula CₙH₂ₙ₋₂. One C≡C triple bond. First: ethyne (C₂H₂, acetylene), propyne (C₃H₄). Highly unsaturated; undergo addition reactions. Ethyne burns with a sooty flame; used in welding (oxy-acetylene flame ~3000°C).",,,,
+Organic Chemistry,Homologous Series,Key Concept,"Members have: (1) same functional group, (2) same general formula, (3) similar chemical properties, (4) gradation in physical properties (m.p., b.p. increase with molecular mass), (5) consecutive members differ by –CH₂– (14 u). Examples: alkanes, alkenes, alcohols, carboxylic acids.",,,,
+Organic Chemistry,Isomerism,Key Concept,"Compounds with the same molecular formula but different structural arrangements. Examples: C₄H₁₀ has 2 isomers (n-butane, isobutane); C₅H₁₂ has 3 isomers; C₂H₆O has 2 (ethanol CH₃CH₂OH, dimethyl ether CH₃OCH₃). Isomers have different physical and chemical properties.",,,,
+Organic Chemistry,Substitution Vs Addition,Key Concept,Alkanes (saturated) undergo substitution: CH₄ + Cl₂ → CH₃Cl + HCl (in sunlight). Alkenes/alkynes (unsaturated) undergo addition: C₂H₄ + Br₂ → C₂H₄Br₂ (bromine water decolourised). This distinguishes saturated from unsaturated hydrocarbons.,,,,
+Organic Chemistry,Functional Groups,Key Concept,"Key groups: –OH (alcohol, -ol), –CHO (aldehyde, -al), –CO– (ketone, -one), –COOH (carboxylic acid, -oic acid), –NH₂ (amine, -amine), –X (halo, fluoro/chloro/bromo/iodo). The functional group determines reactivity.",,,,
+Organic Chemistry,Ethanol,Key Concept,"C₂H₅OH. Prepared by fermentation of sugars (C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂) or hydration of ethene. Colourless liquid, b.p. 78°C, miscible with water. Used as solvent, fuel, in beverages, and to make ethanoic acid. Denatured for industrial use.",,,,
+Organic Chemistry,Ethanoic Acid,Key Concept,"CH₃COOH (acetic acid). Prepared by oxidation of ethanol (with alkaline KMnO₄ or acidified K₂Cr₂O₇). Colourless liquid, b.p. 118°C, sour taste, pungent smell. Glacial acetic acid is pure (freezes at 17°C). Vinegar is 5-8% solution. Reacts with bases (→ acetate + water), carbonates (→ acetate + CO₂ + H₂O), and alcohols (→ ester + water).",,,,
+Organic Chemistry,Esterification,Key Concept,"Ethanoic acid + ethanol (conc. H₂SO₄ catalyst) → ethyl ethanoate (ester) + water: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Esters have sweet, fruity smells; used in perfumes and flavourings. The reaction is reversible (hydrolysis is the reverse).",,,,
+Organic Chemistry,Soap And Detergents,Key Concept,"Soap = sodium/potassium salts of fatty acids (e.g., sodium stearate C₁₇H₃₅COONa). Made by saponification (boiling fat/oil with NaOH). Cleans by forming micelles: the hydrophobic tail attaches to grease, the hydrophilic head faces water; agitation removes grease. Soap fails in hard water (forms scum with Ca²⁺/Mg²⁺). Detergents (sodium alkyl sulphates) work in hard water and are better cleaners.",,,,
+Organic Chemistry,Combustion,Key Concept,"Organic compounds burn in oxygen: complete combustion → CO₂ + H₂O + heat (clean blue flame for saturated); incomplete → CO or C (sooty flame for unsaturated/aromatic). Methane: CH₄ + 2O₂ → CO₂ + 2H₂O. Ethene: C₂H₄ + 3O₂ → 2CO₂ + 2H₂O. Used as fuels (natural gas, LPG, petrol).",,,,
+Organic Chemistry,Addition Of Hydrogen,Key Concept,Hydrogenation: adding H₂ to unsaturated hydrocarbons (alkene/alkyne → alkane) using Ni/Pt/Pd catalyst. Example: C₂H₄ + H₂ → C₂H₆ (ethene → ethane). Used to convert vegetable oils (unsaturated) to vanaspati ghee (saturated fat).,,,,
+Organic Chemistry,Oxidation Of Ethanol,Key Concept,"Ethanol is oxidised to ethanoic acid by oxidising agents (alkaline KMnO₄, acidified K₂Cr₂O₇): C₂H₅OH + 2[O] → CH₃COOH + H₂O. This is how vinegar is made industrially (acetobacter bacteria also do this slowly).",,,,
+Organic Chemistry,IUPAC Naming,Worked Example,"Q: Give the IUPAC name of C₃H₈ and C₂H₄.
+A: C₃H₈ is propane (alkane, 3 carbons). C₂H₄ is ethene (alkene, 2 carbons, double bond).",,,,
+Organic Chemistry,Homologous Series,Worked Example,"Q: What is a homologous series? Give two characteristics.
+A: A family of compounds with the same functional group and general formula, differing by –CH₂–. Characteristics: (1) similar chemical properties, (2) gradation in physical properties (b.p. increases with mass).",,,,
+Organic Chemistry,Isomerism,Worked Example,"Q: Draw two isomers of C₄H₁₀ and name them.
+A: n-Butane: CH₃–CH₂–CH₂–CH₃ (straight chain). Isobutane (2-methylpropane): CH₃–CH(CH₃)–CH₃ (branched). Both have formula C₄H₁₀ but different structures.",,,,
+Organic Chemistry,Substitution vs Addition,Worked Example,"Q: How do you distinguish between an alkane and an alkene chemically?
+A: Add bromine water (orange-brown). Alkene (unsaturated) decolourises it: C₂H₄ + Br₂ → C₂H₄Br₂ (colourless). Alkane (saturated) does not decolourise bromine water (unless in sunlight, where substitution occurs slowly).",,,,
+Organic Chemistry,Esterification,Worked Example,"Q: Write the equation for esterification. What is observed?
+A: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (conc. H₂SO₄ catalyst). A sweet, fruity smell of ethyl ethanoate (ester) is observed. The reaction is reversible.",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: What is organic chemistry? Why are there so many organic compounds?
+A: Organic chemistry studies hydrocarbons and their derivatives. The large number is due to carbon's tetravalency (4 bonds) and catenation (self-linking into chains, branches, rings).",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: Define catenation. Why is it unique to carbon?
+A: Catenation is the ability of carbon atoms to link with each other to form long chains, branches, and rings. It is unique to carbon because C–C bonds are very strong and stable, and carbon is tetravalent.",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: Give the general formulas of alkanes, alkenes, and alkynes. Name the first member of each.
+A: Alkane: CₙH₂ₙ₊₂ (methane CH₄). Alkene: CₙH₂ₙ (ethene C₂H₄). Alkyne: CₙH₂ₙ₋₂ (ethyne C₂H₂).",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: What is a homologous series? State two characteristics.
+A: A family of compounds with the same functional group, general formula, and similar chemical properties, differing by –CH₂–. Characteristics: similar chemical properties; gradation in physical properties.",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: What is isomerism? Draw an isomer of n-butane.
+A: Isomerism: same molecular formula, different structural formula. Isomer of n-butane (CH₃CH₂CH₂CH₃) is isobutane/2-methylpropane (CH₃CH(CH₃)CH₃).",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: How do you distinguish between ethane and ethene? Write the equation.
+A: Add bromine water. Ethene (unsaturated) decolourises it: C₂H₄ + Br₂ → C₂H₄Br₂ (colourless). Ethane (saturated) does not decolourise bromine water.",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: What is a substitution reaction? Give an example with an alkane.
+A: A reaction where an atom (H) is replaced by another atom/group. Example: CH₄ + Cl₂ → CH₃Cl + HCl (in sunlight, methane → chloromethane).",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: Write the equation for the fermentation of glucose. Name the enzyme.
+A: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ (zymase enzyme in yeast, absence of air). Glucose → ethanol + carbon dioxide.",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: What is esterification? Write the equation and state one use of esters.
+A: Esterification: acid + alcohol → ester + water (conc. H₂SO₄ catalyst). CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O. Esters are used in perfumes and flavourings (sweet fruity smell).",,,,
+Organic Chemistry,Exercise,Practice Question,"Q: How is soap made? Why does soap fail in hard water?
+A: Soap is made by saponification: boiling fat/oil with NaOH (→ glycerol + sodium salts of fatty acids). Soap fails in hard water because Ca²⁺/Mg²⁺ ions form insoluble scum (calcium stearate) instead of lather.",,,,
+Organic Chemistry,Key Fact,Fact,Carbon forms ~10 million known organic compounds — more than all other elements combined.,,,,
+Organic Chemistry,Key Fact,Fact,Friedrich Wöhler's synthesis of urea (1828) disproved the 'vital force' theory (that organic compounds could only come from living organisms).,,,,
+Organic Chemistry,Key Fact,Fact,Methane is the main component of natural gas (~80-95%).,,,,
+Organic Chemistry,Key Fact,Fact,Ethyne (acetylene) burns with a temperature of ~3000°C in oxygen — used in welding.,,,,
+Organic Chemistry,Key Fact,Fact,"Glacial acetic acid is pure ethanoic acid (freezes at 17°C, forming 'glaciers' of ice-like crystals).",,,,
+Organic Chemistry,Key Fact,Fact,Denatured alcohol is ethanol made undrinkable by adding methanol (poisonous) and pyridine (bad taste).,,,,
+Organic Chemistry,Key Fact,Fact,Vinegar is 5-8% acetic acid; glacial acetic acid is 99-100%.,,,,
+Organic Chemistry,Key Fact,Fact,Saponification literally means 'soap-making' (Latin: sapo = soap).,,,,
