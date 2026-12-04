@@ -1,0 +1,773 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment
+Object-Oriented Programming (OOP) Concepts,Object-Oriented Programming (OOP),Definition,"A programming paradigm that organises software design around data (objects) and the methods that operate on them, rather than functions and logic. Based on the concepts of classes and objects.",,,,
+Object-Oriented Programming (OOP) Concepts,Class,Definition,A blueprint or template that defines the properties (attributes/fields) and behaviours (methods) common to a group of objects. It is a logical entity and does not occupy memory until an object is created.,,,,
+Object-Oriented Programming (OOP) Concepts,Object,Definition,"A real-world entity that has state (attributes) and behaviour (methods). It is an instance of a class and occupies memory. Example: a car, a student, a book.",,,,
+Object-Oriented Programming (OOP) Concepts,Attribute (Field/Property),Definition,"A variable that holds the state/data of an object (e.g., a Car object has attributes like colour, model, speed).",,,,
+Object-Oriented Programming (OOP) Concepts,Method (Behaviour),Definition,"A function defined inside a class that describes what an object can do (e.g., a Car object has methods like start(), stop(), accelerate()).",,,,
+Object-Oriented Programming (OOP) Concepts,Encapsulation,Definition,"The bundling of data (attributes) and methods (behaviours) that operate on the data into a single unit (class), and restricting direct access to some components (data hiding).",,,,
+Object-Oriented Programming (OOP) Concepts,Abstraction,Definition,"The process of hiding implementation details and showing only the essential features of an object to the user (e.g., driving a car without knowing how the engine works).",,,,
+Object-Oriented Programming (OOP) Concepts,Inheritance,Definition,"The mechanism by which a new class (child/subclass) acquires the properties and behaviours of an existing class (parent/superclass), promoting code reusability.",,,,
+Object-Oriented Programming (OOP) Concepts,Polymorphism,Definition,"The ability of a message/function/method to behave in more than one form. 'Poly' = many, 'morph' = forms. Examples: method overloading and method overriding.",,,,
+Object-Oriented Programming (OOP) Concepts,Message Passing,Definition,The process by which objects communicate with each other by calling each other's methods (sending messages).,,,,
+Object-Oriented Programming (OOP) Concepts,Instance variable,Definition,A variable declared inside a class but outside any method; each object has its own copy.,,,,
+Object-Oriented Programming (OOP) Concepts,Constructor,Definition,A special method that is automatically called when an object is created; used to initialise the object's state. Has the same name as the class.,,,,
+Object-Oriented Programming (OOP) Concepts,this keyword,Definition,A reference variable in Java that refers to the current object; used to access instance variables and methods of the current object.,,,,
+Object-Oriented Programming (OOP) Concepts,Superclass (Parent class),Definition,The class being inherited from; also called the base class.,,,,
+Object-Oriented Programming (OOP) Concepts,Subclass (Child class),Definition,The class that inherits from another class; also called the derived class.,,,,
+Object-Oriented Programming (OOP) Concepts,Oop Vs Procedural,Key Concept,"Procedural programming focuses on functions and procedures (top-down), while OOP focuses on data and objects (bottom-up). OOP provides better data security (encapsulation), code reusability (inheritance), and flexibility (polymorphism).",,,,
+Object-Oriented Programming (OOP) Concepts,Class Is Template,Key Concept,"A class is a logical blueprint; it does not take memory. Objects are physical instances that occupy memory. Example: 'Student' is a class; 'Rahul, Class 10' is an object.",,,,
+Object-Oriented Programming (OOP) Concepts,Object Has State And Behaviour,Key Concept,"Every object has state (data/attributes) and behaviour (methods). A Dog object has state (colour, breed, age) and behaviour (bark, eat, sleep).",,,,
+Object-Oriented Programming (OOP) Concepts,Four Pillars Of Oop,Key Concept,"The four main features of OOP: (1) Encapsulation (data hiding), (2) Abstraction (hiding complexity), (3) Inheritance (code reusability), (4) Polymorphism (many forms).",,,,
+Object-Oriented Programming (OOP) Concepts,Encapsulation Data Hiding,Key Concept,Encapsulation wraps data and methods into a class and restricts access to internal data (using private access modifier). This protects data from accidental modification and external interference.,,,,
+Object-Oriented Programming (OOP) Concepts,Abstraction Implementation Hiding,Key Concept,"Abstraction shows only essential features and hides background details. Example: using a mobile phone (you know how to call, not how the circuit works). Achieved in Java using abstract classes and interfaces.",,,,
+Object-Oriented Programming (OOP) Concepts,Inheritance Reusability,Key Concept,"Inheritance allows a subclass to reuse code from the superclass, reducing redundancy. The subclass can add new features or override existing ones. Example: a 'Vehicle' class can be extended to 'Car', 'Bike', 'Truck'.",,,,
+Object-Oriented Programming (OOP) Concepts,Polymorphism Types,Key Concept,"Two types: (1) Compile-time (static) polymorphism — method overloading (same name, different parameters). (2) Runtime (dynamic) polymorphism — method overriding (same name, same parameters in parent and child).",,,,
+Object-Oriented Programming (OOP) Concepts,Message Passing,Key Concept,"Objects interact by calling each other's methods. Example: car1.start() sends a 'start' message to the car1 object, which executes the start() method.",,,,
+Object-Oriented Programming (OOP) Concepts,Instance Vs Local Variables,Key Concept,Instance variables are declared in a class (outside methods) and belong to each object. Local variables are declared inside a method and exist only during method execution.,,,,
+Object-Oriented Programming (OOP) Concepts,Constructors Initialise,Key Concept,"A constructor initialises an object when it is created. It has the same name as the class, no return type (not even void), and is called automatically using 'new'.",,,,
+Object-Oriented Programming (OOP) Concepts,This Refers Current Object,Key Concept,"The 'this' keyword refers to the current object. It is used to distinguish instance variables from parameters with the same name (e.g., this.name = name).",,,,
+Object-Oriented Programming (OOP) Concepts,Class and Object,Worked Example,"Q: Define a class and an object. How are they related?
+A: A class is a blueprint/template that defines attributes and methods. An object is an instance of a class. Example: 'Car' is a class; 'myCar' (a red Toyota) is an object created from the Car class.",,,,
+Object-Oriented Programming (OOP) Concepts,OOP Features,Worked Example,"Q: Name the four main features of OOP and briefly explain each.
+A: 1. Encapsulation — bundling data and methods, hiding internal details. 2. Abstraction — showing only essential features. 3. Inheritance — acquiring properties of a parent class. 4. Polymorphism — ability to take many forms.",,,,
+Object-Oriented Programming (OOP) Concepts,Object Creation,Worked Example,"Q: How do you create an object in Java? Write an example.
+A: Using the 'new' keyword: ClassName objName = new ClassName(); Example: Student s = new Student(); This allocates memory and calls the constructor.",,,,
+Object-Oriented Programming (OOP) Concepts,this Keyword,Worked Example,"Q: What is the use of the 'this' keyword? Give an example.
+A: 'this' refers to the current object. It distinguishes instance variables from parameters: void setName(String name) { this.name = name; }",,,,
+Object-Oriented Programming (OOP) Concepts,Message Passing,Worked Example,"Q: What is message passing? Give an example.
+A: Message passing is when one object calls another object's method. Example: car1.start() — the object car1 receives the 'start' message and executes its start() method.",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: What is Object-Oriented Programming? List its advantages.
+A: OOP is a programming paradigm based on objects containing data and methods. Advantages: code reusability (inheritance), data security (encapsulation), flexibility (polymorphism), easier maintenance and debugging.",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: Differentiate between a class and an object.
+A: Class: logical blueprint, no memory allocation, defined once. Object: physical instance, occupies memory, can create many from one class.",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: Explain encapsulation with an example.
+A: Encapsulation bundles data and methods in a class and hides data using private access. Example: a BankAccount class with private balance and public deposit()/withdraw() methods to control access.",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: What is abstraction? How is it different from encapsulation?
+A: Abstraction hides implementation details and shows only features (what an object does). Encapsulation hides data (how it's stored). Abstraction = design level; Encapsulation = implementation level.",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: Define inheritance. What is its main benefit?
+A: Inheritance is when a subclass acquires properties and methods of a superclass. Main benefit: code reusability — common code is written once in the parent and reused in children.",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: What is polymorphism? Name its two types.
+A: Polymorphism means 'many forms' — a method behaving differently in different situations. Types: (1) Compile-time (method overloading), (2) Runtime (method overriding).",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: What is a constructor? State its two main characteristics.
+A: A constructor initialises an object. Characteristics: (1) Same name as the class, (2) No return type (not even void). It is called automatically when an object is created.",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: What does the 'this' keyword refer to? When is it used?
+A: 'this' refers to the current object. It is used to access instance variables/methods of the current object, especially when parameter names shadow instance variable names.",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: Differentiate between instance variables and local variables.
+A: Instance variables: declared in a class (outside methods), one copy per object, default values assigned. Local variables: declared inside a method, exist only during method execution, must be initialised before use.",,,,
+Object-Oriented Programming (OOP) Concepts,Exercise,Practice Question,"Q: Write the syntax to create an object in Java and explain each part.
+A: ClassName objectName = new ClassName(); Left: ClassName (type), objectName (reference). Right: 'new' (allocates memory), ClassName() (calls constructor). Example: Student s = new Student();",,,,
+Object-Oriented Programming (OOP) Concepts,Key Fact,Fact,The term 'Object-Oriented Programming' was coined by Alan Kay in the 1960s.,,,,
+Object-Oriented Programming (OOP) Concepts,Key Fact,Fact,Simula (1960s) was the first programming language to introduce classes and objects.,,,,
+Object-Oriented Programming (OOP) Concepts,Key Fact,Fact,Java was released in 1995 by James Gosling at Sun Microsystems.,,,,
+Object-Oriented Programming (OOP) Concepts,Key Fact,Fact,Every Java program is written inside a class — Java is a purely object-oriented language.,,,,
+Object-Oriented Programming (OOP) Concepts,Key Fact,Fact,Objects communicate through message passing (calling each other's methods).,,,,
+Object-Oriented Programming (OOP) Concepts,Key Fact,Fact,A class is a logical entity (no memory); an object is a physical entity (occupies memory).,,,,
+Object-Oriented Programming (OOP) Concepts,Key Fact,Fact,"The four pillars of OOP are Encapsulation, Abstraction, Inheritance, and Polymorphism.",,,,
+Object-Oriented Programming (OOP) Concepts,Key Fact,Fact,"Smalltalk, developed by Alan Kay's team, was the first truly object-oriented language.",,,,
+Classes and Objects,Class,Definition,A user-defined blueprint or template from which objects are created. It defines the attributes (data members) and methods (member functions) that the objects will have.,,,,
+Classes and Objects,Object,Definition,"A real-world entity that is an instance of a class. It has state (attributes), behaviour (methods), and identity (unique reference).",,,,
+Classes and Objects,Data member (Field/Attribute),Definition,A variable declared inside a class that holds the data (state) of an object. Also called instance variable.,,,,
+Classes and Objects,Member function (Method),Definition,A function defined inside a class that describes the behaviour of an object.,,,,
+Classes and Objects,Object reference,Definition,A variable that holds the memory address (location) of an object. Used to access the object's members.,,,,
+Classes and Objects,new keyword,Definition,A Java keyword used to create (instantiate) an object. It allocates memory for the object and returns a reference to it.,,,,
+Classes and Objects,Default constructor,Definition,A no-argument constructor automatically provided by Java if no constructor is defined in the class.,,,,
+Classes and Objects,Parameterised constructor,Definition,A constructor that takes one or more arguments to initialise the object with specific values.,,,,
+Classes and Objects,Instance,Definition,Another term for an object — a specific occurrence of a class.,,,,
+Classes and Objects,Dot operator (.),Definition,"The operator used to access the members (variables and methods) of an object through its reference. Example: obj.method(), obj.variable.",,,,
+Classes and Objects,Garbage collector,Definition,A Java feature that automatically frees memory occupied by objects that are no longer referenced.,,,,
+Classes and Objects,null reference,Definition,A reference that does not point to any object. Attempting to access members through a null reference causes a NullPointerException.,,,,
+Classes and Objects,Access modifier,Definition,"Keywords (public, private, protected, default) that control the visibility of class members.",,,,
+Classes and Objects,Default value,Definition,"The initial value automatically assigned to instance variables if not explicitly initialised (0 for int, 0.0 for double, false for boolean, null for objects).",,,,
+Classes and Objects,Class body,Definition,"The content between the opening and closing braces of a class, containing data members and methods.",,,,
+Classes and Objects,Class Definition Syntax,Key Concept,A class is defined using the 'class' keyword: [access_modifier] class ClassName { // data members and methods }. Example: public class Student { int rollNo; String name; },,,,
+Classes and Objects,Object Instantiation,Key Concept,An object is created using 'new': ClassName obj = new ClassName(); The 'new' keyword allocates memory and returns a reference. Example: Student s = new Student();,,,,
+Classes and Objects,Two Part Object Creation,Key Concept,Object creation has two parts: (1) Declaration: Student s; (creates a reference variable). (2) Instantiation: s = new Student(); (creates the object and assigns its address to s). Can be combined: Student s = new Student();,,,,
+Classes and Objects,Accessing Members,Key Concept,Object members are accessed using the dot operator: obj.variableName and obj.methodName(). Example: s.rollNo = 1; s.display();,,,,
+Classes and Objects,Default Constructor,Key Concept,"If no constructor is defined, Java provides a default no-arg constructor that initialises instance variables to default values. Once a constructor is defined, the default one is NOT provided.",,,,
+Classes and Objects,Parameterised Constructor,Key Concept,"A constructor with parameters allows initialising an object with specific values at creation: Student(int r, String n) { rollNo = r; name = n; }. Created as: Student s = new Student(1, ""Rahul"");",,,,
+Classes and Objects,Instance Variables Per Object,Key Concept,Each object has its own copy of instance variables. Changing one object's variable does not affect another's. Example: s1.rollNo = 1; s2.rollNo = 2; — they are independent.,,,,
+Classes and Objects,Memory Allocation,Key Concept,"When 'new' is used, memory is allocated on the heap. The reference variable (on the stack) stores the address. When the object is no longer referenced, the garbage collector reclaims the memory.",,,,
+Classes and Objects,Null Pointer Exception,Key Concept,"If a reference is null (no object) and you try to access its members, Java throws a NullPointerException. Always ensure a reference points to a valid object before use.",,,,
+Classes and Objects,Access Modifiers,Key Concept,public — accessible everywhere; private — accessible only within the class; protected — accessible within the class and subclasses; default (no modifier) — accessible within the same package. Private data members are accessed through public methods (getters/setters).,,,,
+Classes and Objects,Default Values,Key Concept,"Instance variables get default values if not initialised: int→0, double→0.0, char→\0, boolean→false, object references→null. Local variables must be explicitly initialised before use.",,,,
+Classes and Objects,Class Is Logical Object Is Physical,Key Concept,"A class is a logical blueprint (no memory); an object is a physical instance (occupies memory). One class can create many objects, each with its own state.",,,,
+Classes and Objects,Class Definition,Worked Example,"Q: Define a class 'Book' with attributes title, author, and price.
+A: class Book { String title; String author; double price; } This defines a blueprint for Book objects with three attributes.",,,,
+Classes and Objects,Object Creation,Worked Example,"Q: Create two Book objects and assign values to them.
+A: Book b1 = new Book(); b1.title = ""Java""; b1.author = ""Gosling""; b1.price = 500.0; Book b2 = new Book(); b2.title = ""Python""; b2.author = ""Rossum""; b2.price = 450.0;",,,,
+Classes and Objects,Parameterised Constructor,Worked Example,"Q: Write a parameterised constructor for the Book class and create an object.
+A: class Book { String title; double price; Book(String t, double p) { title = t; price = p; } } Book b = new Book(""Java"", 500.0);",,,,
+Classes and Objects,Accessing Members,Worked Example,"Q: How do you access the title of object b1? Write the statement.
+A: Using the dot operator: b1.title. To assign: b1.title = ""Java""; To read: System.out.println(b1.title);",,,,
+Classes and Objects,Default Values,Worked Example,"Q: What are the default values of instance variables in a class?
+A: int→0, double→0.0, char→\0, boolean→false, String/object references→null. These are assigned automatically if not explicitly initialised.",,,,
+Classes and Objects,Exercise,Practice Question,"Q: What is a class? Write the syntax to define a class in Java.
+A: A class is a blueprint for objects. Syntax: [modifier] class ClassName { // data members and methods }. Example: public class Student { int rollNo; String name; }",,,,
+Classes and Objects,Exercise,Practice Question,"Q: What is an object? How do you create an object in Java?
+A: An object is an instance of a class with state and behaviour. Created using 'new': ClassName obj = new ClassName(); Example: Student s = new Student();",,,,
+Classes and Objects,Exercise,Practice Question,"Q: Differentiate between a class and an object.
+A: Class: logical template, no memory, defined once. Object: physical instance, occupies memory, can create many. Class is the blueprint; object is the building made from it.",,,,
+Classes and Objects,Exercise,Practice Question,"Q: What is the 'new' keyword? What does it do?
+A: 'new' is used to create (instantiate) an object. It allocates memory on the heap, calls the constructor, and returns a reference to the object. Example: Student s = new Student();",,,,
+Classes and Objects,Exercise,Practice Question,"Q: What is the dot operator? Give an example.
+A: The dot (.) operator accesses an object's members (variables and methods). Example: s.rollNo = 1; s.display(); where s is the object reference.",,,,
+Classes and Objects,Exercise,Practice Question,"Q: What happens if no constructor is defined in a class?
+A: Java provides a default no-argument constructor that initialises instance variables to their default values (0, 0.0, null, false).",,,,
+Classes and Objects,Exercise,Practice Question,"Q: What is a parameterised constructor? Write an example.
+A: A constructor that takes arguments to initialise an object. Example: Student(int r, String n) { rollNo = r; name = n; }. Created as: Student s = new Student(1, ""Rahul"");",,,,
+Classes and Objects,Exercise,Practice Question,"Q: What is a NullPointerException? When does it occur?
+A: A NullPointerException occurs when you try to access members of an object through a null reference (a reference that doesn't point to any object). Example: Student s = null; s.display(); // throws exception",,,,
+Classes and Objects,Exercise,Practice Question,"Q: What are access modifiers? Name the types in Java.
+A: Access modifiers control the visibility of class members. Types: public (everywhere), private (only in class), protected (class + subclasses), default (same package).",,,,
+Classes and Objects,Exercise,Practice Question,"Q: Why does each object have its own copy of instance variables? Illustrate.
+A: Each object occupies separate memory, so instance variables are independent. Example: Student s1 = new Student(); s1.rollNo = 1; Student s2 = new Student(); s2.rollNo = 2; — changing s1.rollNo doesn't affect s2.rollNo.",,,,
+Classes and Objects,Key Fact,Fact,The 'new' keyword allocates memory on the heap and returns a reference to the object.,,,,
+Classes and Objects,Key Fact,Fact,"If no constructor is defined, Java provides a default no-arg constructor.",,,,
+Classes and Objects,Key Fact,Fact,"Once a constructor is defined, the default constructor is NOT automatically provided.",,,,
+Classes and Objects,Key Fact,Fact,"Instance variables get default values (0, 0.0, null, false); local variables must be initialised.",,,,
+Classes and Objects,Key Fact,Fact,The garbage collector automatically reclaims memory of unreferenced objects.,,,,
+Classes and Objects,Key Fact,Fact,A NullPointerException occurs when accessing members through a null reference.,,,,
+Classes and Objects,Key Fact,Fact,Java is a purely object-oriented language — every program must be inside a class.,,,,
+Classes and Objects,Key Fact,Fact,The dot operator (.) is used to access object members: obj.member.,,,,
+Methods,Method,Definition,A block of code that performs a specific task and is defined inside a class. It describes the behaviour of an object. Also called a member function or procedure.,,,,
+Methods,Method signature,Definition,The combination of the method name and the parameter list (types and order). It identifies a method uniquely (used for overloading).,,,,
+Methods,Return type,Definition,The data type of the value a method returns. 'void' means the method returns nothing.,,,,
+Methods,Parameter (Formal parameter),Definition,A variable listed in the method definition that receives a value when the method is called.,,,,
+Methods,Argument (Actual parameter),Definition,The actual value passed to a method when it is called.,,,,
+Methods,Return statement,Definition,A statement that sends a value back to the caller and terminates the method. Syntax: return value; (or just 'return;' for void methods).,,,,
+Methods,Method call,Definition,The statement that invokes (executes) a method. Syntax: objectName.methodName(arguments); or methodName(arguments) within the same class.,,,,
+Methods,Void method,Definition,A method that does not return a value (return type is 'void'). It performs an action but returns nothing.,,,,
+Methods,Value-returning method,Definition,"A method that returns a value to the caller (return type is a data type like int, double, String).",,,,
+Methods,Method overloading,Definition,"Defining multiple methods with the same name but different parameter lists (number, type, or order of parameters) in the same class.",,,,
+Methods,Call by value,Definition,A method parameter passing mechanism where a copy of the argument's value is passed. Changes to the parameter inside the method do not affect the original argument.,,,,
+Methods,Call by reference,Definition,"Passing a reference (memory address) of an object to a method. Changes to the object's state inside the method affect the original object. (Java is always call by value, but for objects, the value is the reference.)",,,,
+Methods,Recursion,Definition,A method that calls itself to solve a problem. It must have a base case (termination condition) to avoid infinite recursion.,,,,
+Methods,Base case,Definition,The condition in a recursive method that stops the recursion (prevents infinite loops).,,,,
+Methods,Static method,Definition,A method that belongs to the class rather than an object. It can be called without creating an object: ClassName.methodName(). Cannot access non-static (instance) members directly.,,,,
+Methods,Method Definition Syntax,Key Concept,"A method is defined as: [modifier] return_type methodName(parameter_list) { // method body }. Example: public int add(int a, int b) { return a + b; }",,,,
+Methods,Method Call Syntax,Key Concept,"A method is called using: methodName(arguments); within the same class, or objectName.methodName(arguments); from another class. Example: int sum = add(3, 5);",,,,
+Methods,Void Vs Returning,Key Concept,"Void methods perform an action and return nothing (return type 'void'). Value-returning methods return a value (return type is the data type). Example: void display() { } vs int add(int a, int b) { return a+b; }",,,,
+Methods,Parameters And Arguments,Key Concept,"Parameters are variables in the method definition (formal). Arguments are the actual values passed when calling (actual). Example: int add(int a, int b) — a, b are parameters; add(3, 5) — 3, 5 are arguments.",,,,
+Methods,Return Statement,Key Concept,"The 'return' statement sends a value back to the caller and ends the method. For value-returning methods, the returned value must match the return type. For void methods, 'return;' (optional) just exits the method.",,,,
+Methods,Call By Value,Key Concept,"Java always passes arguments by value. For primitives, a copy of the value is passed (changes inside don't affect the original). For objects, a copy of the reference is passed (the method can modify the object's state, but cannot change which object the original reference points to).",,,,
+Methods,Method Overloading,Key Concept,"Multiple methods with the same name but different parameter lists (number, type, or order). The compiler selects the correct method based on the arguments. Example: add(int a, int b) and add(int a, int b, int c). Return type alone cannot distinguish overloaded methods.",,,,
+Methods,Recursion,Key Concept,"A method that calls itself. Must have a base case to terminate. Example: factorial(n) = n * factorial(n-1), with base case factorial(0) = 1. Each recursive call adds a stack frame; too many calls cause StackOverflowError.",,,,
+Methods,Static Methods,Key Concept,"Static methods belong to the class, not an object. Called as ClassName.methodName(). They cannot access non-static (instance) variables/methods directly (no 'this'). Example: Math.max(a, b), System.out.println(). The main() method is static.",,,,
+Methods,Scope Of Variables,Key Concept,Variables declared inside a method (local) are accessible only within that method. Parameters are local variables. Instance variables are accessible in all methods of the class.,,,,
+Methods,Modularity,Key Concept,"Methods break a program into smaller, reusable, testable units. This improves readability, maintainability, and code reuse (write once, call many times).",,,,
+Methods,Method Signature,Key Concept,The method name + parameter list (not return type) forms the signature. It uniquely identifies a method for overloading. Overloaded methods must have different signatures.,,,,
+Methods,Method Definition,Worked Example,"Q: Write a method to add two integers and return the sum.
+A: public int add(int a, int b) { return a + b; } Return type is int, parameters are a and b, returns the sum.",,,,
+Methods,Method Call,Worked Example,"Q: How do you call the add method and store the result? Write an example.
+A: int result = add(3, 5); This calls add with arguments 3 and 5, and stores the returned value (8) in result.",,,,
+Methods,Void Method,Worked Example,"Q: Write a void method to display a greeting.
+A: public void greet() { System.out.println(""Hello, Welcome!""); } It performs an action (prints) and returns nothing (void).",,,,
+Methods,Method Overloading,Worked Example,"Q: Write two overloaded methods named 'area' — one for a circle, one for a rectangle.
+A: double area(double r) { return 3.14 * r * r; } // circle double area(double l, double b) { return l * b; } // rectangle — same name, different parameters.",,,,
+Methods,Recursion,Worked Example,"Q: Write a recursive method to calculate the factorial of a number.
+A: int factorial(int n) { if (n == 0) return 1; // base case return n * factorial(n - 1); } factorial(5) = 5 * 4 * 3 * 2 * 1 = 120.",,,,
+Methods,Exercise,Practice Question,"Q: What is a method? What are its advantages?
+A: A method is a block of code that performs a specific task. Advantages: modularity (breaks code into units), reusability (call many times), readability, easier debugging and testing.",,,,
+Methods,Exercise,Practice Question,"Q: Write the syntax of a method and explain each part.
+A: [modifier] return_type methodName(param1, param2, ...) { // body }. Modifier (public/private), return_type (int/void), methodName (identifier), parameters (inputs), body (code to execute).",,,,
+Methods,Exercise,Practice Question,"Q: Differentiate between a void method and a value-returning method.
+A: Void method: return type 'void', performs an action, returns nothing. Value-returning method: return type is a data type (int, double, etc.), returns a value using 'return value;'.",,,,
+Methods,Exercise,Practice Question,"Q: What is the difference between a parameter and an argument?
+A: Parameter: variable in the method definition (formal). Argument: actual value passed when calling (actual). Example: int add(int a, int b) — a, b are parameters; add(3, 5) — 3, 5 are arguments.",,,,
+Methods,Exercise,Practice Question,"Q: What is method overloading? Give an example.
+A: Method overloading is defining multiple methods with the same name but different parameter lists. Example: add(int a, int b) and add(int a, int b, int c). The compiler chooses based on arguments.",,,,
+Methods,Exercise,Practice Question,"Q: What is call by value? Does Java support call by reference?
+A: Call by value passes a copy of the argument. Java is always call by value. For objects, the value passed is the reference (so the method can modify the object's state, but not reassign the original reference).",,,,
+Methods,Exercise,Practice Question,"Q: What is recursion? What is a base case? Why is it needed?
+A: Recursion is a method calling itself. A base case is the condition that stops recursion. It is needed to prevent infinite recursion (which causes StackOverflowError).",,,,
+Methods,Exercise,Practice Question,"Q: What is a static method? How is it called? Can it access instance variables?
+A: A static method belongs to the class, not an object. Called as ClassName.methodName(). It cannot access non-static (instance) variables directly (no 'this' available).",,,,
+Methods,Exercise,Practice Question,"Q: Write a recursive method to calculate the sum of first n natural numbers.
+A: int sum(int n) { if (n == 1) return 1; return n + sum(n - 1); } sum(5) = 5 + 4 + 3 + 2 + 1 = 15.",,,,
+Methods,Exercise,Practice Question,"Q: What happens if a value-returning method does not have a return statement? (Conceptual)
+A: The code will not compile — Java requires all paths in a value-returning method to end with a return statement that returns a value of the correct type.",,,,
+Methods,Key Fact,Fact,A method signature is the method name + parameter list (not return type).,,,,
+Methods,Key Fact,Fact,"Java is always call by value — even for objects, a copy of the reference is passed.",,,,
+Methods,Key Fact,Fact,"The main() method is static, so it can be called without creating an object.",,,,
+Methods,Key Fact,Fact,"Recursion must have a base case; otherwise, it causes a StackOverflowError.",,,,
+Methods,Key Fact,Fact,"Overloaded methods must differ in parameter list (number, type, or order) — not just return type.",,,,
+Methods,Key Fact,Fact,Static methods cannot access non-static (instance) members directly.,,,,
+Methods,Key Fact,Fact,Local variables must be initialised before use; instance variables get default values.,,,,
+Methods,Key Fact,Fact,The 'return' statement terminates the method and (for value-returning methods) sends a value back.,,,,
+Constructors,Constructor,Definition,A special block of code that is automatically called when an object is created. It initialises the object's state (instance variables). Has the same name as the class and no return type.,,,,
+Constructors,Default constructor,Definition,A no-argument constructor automatically provided by Java if no constructor is defined in the class. It initialises instance variables to default values.,,,,
+Constructors,Parameterised constructor,Definition,A constructor that takes one or more arguments to initialise the object with specific values at creation time.,,,,
+Constructors,Copy constructor,Definition,A constructor that takes an object of the same class as an argument and initialises the new object with the values of the passed object. (Java does not provide a built-in copy constructor; you must write one.),,,,
+Constructors,Constructor overloading,Definition,"Defining multiple constructors in a class with different parameter lists (number, type, or order of parameters).",,,,
+Constructors,this() keyword,Definition,A keyword used to call another constructor of the same class from within a constructor. It must be the first statement in the constructor.,,,,
+Constructors,Object initialisation,Definition,The process of setting initial values to an object's instance variables when it is created (done by the constructor).,,,,
+Constructors,Implicit constructor,Definition,The default no-arg constructor that Java provides automatically if no constructor is defined.,,,,
+Constructors,Explicit constructor,Definition,A constructor that the programmer defines in the class.,,,,
+Constructors,Constructor chaining,Definition,Calling one constructor from another within the same class (using this()) or from a subclass to a superclass (using super()).,,,,
+Constructors,Private constructor,Definition,"A constructor declared as private; it can only be called within the class. Used to prevent external instantiation (e.g., in singleton pattern or utility classes).",,,,
+Constructors,Singleton class,Definition,A class that allows only one instance to be created. Achieved using a private constructor and a static method to return the single instance.,,,,
+Constructors,Instance initialisation block,Definition,"A block of code (not a method) inside a class that runs every time an object is created, before the constructor body. Used for common initialisation.",,,,
+Constructors,No return type,Definition,"A constructor does not have a return type (not even void). If a return type is added, it becomes a regular method, not a constructor.",,,,
+Constructors,Automatic invocation,Definition,A constructor is called automatically when an object is created using 'new'; it is not called explicitly like a method.,,,,
+Constructors,Constructor Purpose,Key Concept,"A constructor initialises an object's state when it is created. It sets initial values to instance variables, ensuring the object is in a valid state from the start. Without a constructor, objects would have default (often meaningless) values.",,,,
+Constructors,Constructor Characteristics,Key Concept,"Two main characteristics: (1) Same name as the class. (2) No return type (not even void). If a return type is added, it becomes a method, not a constructor. It is called automatically when 'new' is used.",,,,
+Constructors,Default Constructor Provided,Key Concept,"If no constructor is defined, Java provides a default no-arg constructor that initialises instance variables to default values (0, 0.0, null, false). Once any constructor is defined, the default is NOT provided — you must define a no-arg constructor if needed.",,,,
+Constructors,Parameterised Constructor,Key Concept,"A constructor with parameters allows initialising an object with specific values: Student(int r, String n) { rollNo = r; name = n; }. Created as: Student s = new Student(1, ""Rahul""); This is more convenient than creating an object and setting values separately.",,,,
+Constructors,Constructor Overloading,Key Concept,"A class can have multiple constructors with different parameter lists (like method overloading). Example: Book() { price = 0; }, Book(String t) { title = t; price = 0; }, Book(String t, double p) { title = t; price = p; }. The appropriate constructor is called based on the arguments.",,,,
+Constructors,This Keyword In Constructor,Key Concept,"The 'this()' keyword calls another constructor in the same class. It must be the first statement. Example: Student() { this(0, ""Unknown""); } calls Student(int r, String n). This avoids code duplication (constructor chaining).",,,,
+Constructors,Copy Constructor,Key Concept,"A copy constructor creates a new object as a copy of an existing one: Student(Student s) { rollNo = s.rollNo; name = s.name; }. Java does not provide one automatically; you write it. Used to create duplicate objects. Note: assignment (s2 = s1) copies the reference, not the object; a copy constructor creates a new independent object.",,,,
+Constructors,Private Constructor,Key Concept,"A private constructor can only be called within the class. It prevents external code from creating objects. Used in the Singleton pattern (only one instance) and utility classes (e.g., Math, which has only static methods and should not be instantiated).",,,,
+Constructors,Singleton Pattern,Key Concept,"A design pattern that ensures a class has only one instance and provides a global point of access. Achieved by: (1) private constructor, (2) a private static instance variable, (3) a public static method (getInstance()) that returns the instance (creating it if null). Example: Math, Runtime.",,,,
+Constructors,Constructor Vs Method,Key Concept,"Constructor: same name as class, no return type, called automatically, initialises object. Method: any name, has a return type (or void), called explicitly, performs an action. A constructor is a special kind of method.",,,,
+Constructors,Constructor Chaining,Key Concept,Calling one constructor from another. Within the same class: this() (first statement). From subclass to superclass: super() (first statement). This ensures proper initialisation up the inheritance chain.,,,,
+Constructors,Automatic Invocation,Key Concept,A constructor is called automatically when an object is created with 'new'. It is not called like a method (you don't write obj.constructor()). The 'new' keyword triggers the constructor.,,,,
+Constructors,Default Constructor,Worked Example,"Q: What is a default constructor? When is it provided?
+A: A default constructor is a no-arg constructor that Java provides automatically if no constructor is defined. It initialises instance variables to default values. Once a constructor is defined, the default is NOT provided.",,,,
+Constructors,Parameterised Constructor,Worked Example,"Q: Write a parameterised constructor for a Student class and create an object.
+A: class Student { int rollNo; String name; Student(int r, String n) { rollNo = r; name = n; } } Student s = new Student(1, ""Rahul""); — rollNo = 1, name = ""Rahul"".",,,,
+Constructors,Constructor Overloading,Worked Example,"Q: Write two overloaded constructors for a Book class.
+A: Book() { price = 0; } Book(String t, double p) { title = t; price = p; } Book b1 = new Book(); Book b2 = new Book(""Java"", 500.0); — different constructors called based on arguments.",,,,
+Constructors,this() Keyword,Worked Example,"Q: What is the use of 'this()' in a constructor? Write an example.
+A: 'this()' calls another constructor in the same class (constructor chaining). Must be the first statement. Example: Student() { this(0, ""Unknown""); } calls Student(int r, String n).",,,,
+Constructors,Copy Constructor,Worked Example,"Q: Write a copy constructor for a Student class and use it.
+A: Student(Student s) { rollNo = s.rollNo; name = s.name; } Student s1 = new Student(1, ""Rahul""); Student s2 = new Student(s1); — s2 is a copy of s1 (independent object).",,,,
+Constructors,Exercise,Practice Question,"Q: What is a constructor? State its two main characteristics.
+A: A constructor initialises an object when it is created. Characteristics: (1) Same name as the class, (2) No return type (not even void). It is called automatically using 'new'.",,,,
+Constructors,Exercise,Practice Question,"Q: Differentiate between a default constructor and a parameterised constructor.
+A: Default constructor: no arguments, provided by Java if none is defined, initialises to default values. Parameterised constructor: takes arguments, defined by the programmer, initialises with specific values.",,,,
+Constructors,Exercise,Practice Question,"Q: What happens if you define a parameterised constructor? Is the default constructor still provided?
+A: No. Once any constructor is defined, Java does NOT provide the default no-arg constructor. If you need a no-arg constructor, you must define it explicitly.",,,,
+Constructors,Exercise,Practice Question,"Q: What is constructor overloading? Give an example.
+A: Defining multiple constructors with different parameter lists. Example: Book() { }, Book(String t) { }, Book(String t, double p) { } — called based on the arguments passed.",,,,
+Constructors,Exercise,Practice Question,"Q: What is the 'this()' keyword? Where must it be placed?
+A: 'this()' calls another constructor in the same class (constructor chaining). It must be the first statement in the constructor. Example: Student() { this(0, ""Unknown""); }",,,,
+Constructors,Exercise,Practice Question,"Q: What is a copy constructor? Why is it needed in Java?
+A: A copy constructor creates a new object as a copy of an existing one: Student(Student s) { ... }. Java does not provide one automatically, so you write it. Needed to create independent duplicate objects (assignment copies the reference, not the object).",,,,
+Constructors,Exercise,Practice Question,"Q: What is a private constructor? When is it used?
+A: A private constructor can only be called within the class. It prevents external instantiation. Used in the Singleton pattern (one instance) and utility classes (e.g., Math, which has only static methods).",,,,
+Constructors,Exercise,Practice Question,"Q: Explain the Singleton pattern with an example.
+A: Singleton ensures only one instance exists. Implementation: private constructor, private static instance, public static getInstance() method that returns the instance (creating it if null). Example: Runtime.getRuntime() returns the single Runtime object.",,,,
+Constructors,Exercise,Practice Question,"Q: Differentiate between a constructor and a method.
+A: Constructor: same name as class, no return type, called automatically, initialises object. Method: any name, has return type (or void), called explicitly, performs an action.",,,,
+Constructors,Exercise,Practice Question,"Q: What is constructor chaining? How is it achieved?
+A: Constructor chaining is calling one constructor from another. Within the same class: this() (first statement). From subclass to superclass: super() (first statement). Ensures proper initialisation up the inheritance chain.",,,,
+Constructors,Key Fact,Fact,A constructor has the same name as the class and no return type (not even void).,,,,
+Constructors,Key Fact,Fact,"If no constructor is defined, Java provides a default no-arg constructor.",,,,
+Constructors,Key Fact,Fact,"Once a constructor is defined, the default constructor is NOT automatically provided.",,,,
+Constructors,Key Fact,Fact,The 'this()' keyword calls another constructor in the same class (must be the first statement).,,,,
+Constructors,Key Fact,Fact,Java does not provide a built-in copy constructor; you must write one.,,,,
+Constructors,Key Fact,Fact,A private constructor prevents external instantiation (used in Singleton and utility classes).,,,,
+Constructors,Key Fact,Fact,Constructors are called automatically when an object is created with 'new'.,,,,
+Constructors,Key Fact,Fact,Constructor overloading allows multiple constructors with different parameter lists.,,,,
+Inheritance,Inheritance,Definition,The mechanism by which one class (subclass/derived class) acquires the properties (fields and methods) of another class (superclass/base class). Promotes code reusability.,,,,
+Inheritance,Superclass (base class/parent class),Definition,The class whose properties and methods are inherited. Also called the parent or base class.,,,,
+Inheritance,Subclass (derived class/child class),Definition,The class that inherits from the superclass. Also called the child or derived class.,,,,
+Inheritance,extends keyword,Definition,The Java keyword used to inherit from a class. Syntax: class Subclass extends Superclass { ... }.,,,,
+Inheritance,is-a relationship,Definition,"The relationship between a subclass and superclass; the subclass 'is a' type of the superclass (e.g., Dog is an Animal).",,,,
+Inheritance,has-a relationship,Definition,"Composition relationship where a class contains an instance of another class as a field (e.g., Car has an Engine).",,,,
+Inheritance,method overriding,Definition,"When a subclass provides a specific implementation of a method already defined in its superclass. The method must have the same name, return type, and parameters.",,,,
+Inheritance,super keyword,Definition,A reference variable used to refer to the immediate superclass. Used to call superclass constructor (super()) and methods (super.method()).,,,,
+Inheritance,final class,Definition,"A class that cannot be inherited (e.g., String). No subclass can extend a final class.",,,,
+Inheritance,multilevel inheritance,Definition,Inheritance chain where a class inherits from a subclass (A → B → C).,,,,
+Inheritance,hierarchical inheritance,Definition,"Multiple subclasses inherit from a single superclass (A → B, A → C).",,,,
+Inheritance,single inheritance,Definition,A subclass inherits from only one superclass (Java supports only single class inheritance).,,,,
+Inheritance,diamond problem,Definition,The ambiguity that arises in multiple inheritance when two parent classes have a method with the same signature. Java avoids this by not supporting multiple class inheritance.,,,,
+Inheritance,Object class,Definition,"The root of the class hierarchy in Java. Every class inherits from Object. It provides methods like toString(), equals(), hashCode(), clone(), getClass().",,,,
+Inheritance,runtime polymorphism,Definition,Polymorphism resolved at runtime through method overriding (dynamic method dispatch).,,,,
+Inheritance,abstraction via inheritance,Definition,"Using inheritance to create a general superclass and specific subclasses, hiding implementation details.",,,,
+Inheritance,Inheritance Benefits,Key Concept,"Code reusability (write once, use in many classes), method overriding (specialisation), hierarchical organisation, easier maintenance, and runtime polymorphism.",,,,
+Inheritance,Extends Syntax,Key Concept,class Child extends Parent { ... }. The Child class automatically has all non-private fields and methods of Parent. Private members are inherited but not directly accessible.,,,,
+Inheritance,Method Overriding Rules,Key Concept,"Same method name, same parameters, same or wider return type (covariant), same or wider access level, cannot override final/static/private methods. Use @Override annotation.",,,,
+Inheritance,Super Usage,Key Concept,super() calls superclass constructor (must be first statement); super.method() calls superclass method. Used to access hidden members and call parent constructor.,,,,
+Inheritance,Constructor In Inheritance,Key Concept,"Subclass constructor implicitly calls superclass no-arg constructor (super()) if not specified. If superclass has no no-arg constructor, must call super(args) explicitly. Superclass constructor always runs before subclass constructor.",,,,
+Inheritance,Types Of Inheritance,Key Concept,"Single (A→B), multilevel (A→B→C), hierarchical (A→B, A→C). Java does NOT support multiple inheritance (A→B, A→C, B and C both extend A, D extends B and C) for classes — avoids diamond problem. Interfaces support multiple inheritance of type.",,,,
+Inheritance,Object Class Methods,Key Concept,toString() — returns string representation; equals(Object) — compares objects; hashCode() — returns hash code; clone() — creates copy; getClass() — returns Class object; finalize() — called before garbage collection (deprecated).,,,,
+Inheritance,Overriding Vs Overloading,Key Concept,"Overriding: same method in parent and child (runtime polymorphism). Overloading: multiple methods with same name, different params in same class (compile-time).",,,,
+Inheritance,Final Keyword,Key Concept,final class — cannot be extended; final method — cannot be overridden; final variable — constant (value cannot change).,,,,
+Inheritance,Is A Vs Has A,Key Concept,Use inheritance (is-a) when there is a true 'is a type of' relationship (Dog is an Animal). Use composition (has-a) when one class contains another (Car has an Engine). Prefer composition for flexibility.,,,,
+Inheritance,Basic Inheritance,Worked Example,"Q: Create a class Animal with a method eat() and a class Dog that extends Animal. Override eat() in Dog. Write the code.
+A: class Animal { void eat() { System.out.println('Eating...'); } } class Dog extends Animal { void eat() { System.out.println('Dog eating bones...'); } } class Test { public static void main(String[] a) { Dog d = new Dog(); d.eat(); } } Output: 'Dog eating bones...' (overridden method).",,,,
+Inheritance,super Keyword,Worked Example,"Q: How do you call a superclass method from a subclass? Give an example.
+A: Use super.methodName(). Example: class Parent { void show() { System.out.println('Parent'); } } class Child extends Parent { void show() { super.show(); System.out.println('Child'); } } Output of Child.show(): 'Parent' then 'Child'.",,,,
+Inheritance,Constructor Chaining,Worked Example,"Q: What is the output? class A { A() { System.out.println('A'); } } class B extends A { B() { System.out.println('B'); } } class Test { public static void main(String[] a) { B b = new B(); } }
+A: Output: 'A' then 'B'. When B is instantiated, the implicit super() call invokes A's constructor first, then B's constructor body runs.",,,,
+Inheritance,Method Overriding,Worked Example,"Q: Can a subclass override a private method of the superclass? Why or why not?
+A: No. Private methods are not accessible in the subclass, so they cannot be overridden. If a subclass defines a method with the same name, it is a new method (method hiding), not overriding.",,,,
+Inheritance,Object Class,Worked Example,"Q: What does the toString() method of the Object class do? Why is it often overridden?
+A: toString() returns a string representation of the object. The default returns 'classname@hashcode' (e.g., Dog@15db9742). It is overridden to return meaningful information (e.g., 'Dog{name=Spot}'), which is useful for printing and debugging.",,,,
+Inheritance,Exercise,Practice Question,"Q: Define inheritance. What are its advantages?
+A: Inheritance is the mechanism where a subclass acquires properties of a superclass. Advantages: code reusability, method overriding, hierarchical classification, easier maintenance, runtime polymorphism.",,,,
+Inheritance,Exercise,Practice Question,"Q: What is the difference between superclass and subclass?
+A: Superclass (parent/base) is the class being inherited from. Subclass (child/derived) is the class that inherits. Subclass has all non-private members of superclass plus its own.",,,,
+Inheritance,Exercise,Practice Question,"Q: Write the syntax for inheritance in Java.
+A: class Subclass extends Superclass { // subclass members }",,,,
+Inheritance,Exercise,Practice Question,"Q: What is method overriding? State the rules.
+A: Method overriding is when a subclass provides a specific implementation of a superclass method. Rules: same name, same parameters, same/wider return type, same/wider access, not final/static/private. Use @Override.",,,,
+Inheritance,Exercise,Practice Question,"Q: What is the use of the super keyword? Give two uses.
+A: super is used to: (1) call superclass constructor: super(); (2) call superclass method: super.method(). Also to access superclass fields hidden by subclass.",,,,
+Inheritance,Exercise,Practice Question,"Q: Why does Java not support multiple inheritance for classes?
+A: To avoid the diamond problem — ambiguity when two parent classes have methods with the same signature. Java supports multiple inheritance through interfaces instead.",,,,
+Inheritance,Exercise,Practice Question,"Q: What is the Object class? Name three of its methods.
+A: Object is the root of Java's class hierarchy; every class inherits from it. Methods: toString(), equals(), hashCode(), clone(), getClass(), finalize().",,,,
+Inheritance,Exercise,Practice Question,"Q: Differentiate between method overloading and method overriding.
+A: Overloading: same method name, different parameters, same class (compile-time). Overriding: same method in parent and child class (runtime polymorphism).",,,,
+Inheritance,Exercise,Practice Question,"Q: What is a final class? Can it be inherited?
+A: A final class cannot be inherited (no subclass can extend it). Example: String, Integer. Used for security and immutability.",,,,
+Inheritance,Exercise,Practice Question,"Q: What is the output? class X { X() { System.out.print('X'); } } class Y extends X { Y() { super(); System.out.print('Y'); } } new Y();
+A: Output: 'XY'. Superclass constructor runs first (implicit super() or explicit), then subclass constructor.",,,,
+Inheritance,Key Fact,Fact,Java supports single class inheritance but multiple interface inheritance.,,,,
+Inheritance,Key Fact,Fact,Every Java class implicitly extends Object if no other superclass is specified.,,,,
+Inheritance,Key Fact,Fact,The superclass constructor always executes before the subclass constructor.,,,,
+Inheritance,Key Fact,Fact,Private members are inherited but not directly accessible in the subclass.,,,,
+Inheritance,Key Fact,Fact,"Kristen Nygaard and Ole-Johan Dahl created Simula, the first language with inheritance (1967).",,,,
+Inheritance,Key Fact,Fact,The diamond problem is the main reason Java avoids multiple class inheritance.,,,,
+Inheritance,Key Fact,Fact,Method overriding enables runtime polymorphism (dynamic method dispatch).,,,,
+Inheritance,Key Fact,Fact,The @Override annotation helps the compiler check that a method is correctly overriding a superclass method.,,,,
+Polymorphism,Polymorphism,Definition,"The ability of an object to take many forms. In Java, a single method call can behave differently based on the object. Literally 'poly' (many) + 'morph' (forms).",,,,
+Polymorphism,Compile-time polymorphism (static binding),Definition,"Polymorphism resolved at compile time, achieved through method overloading and operator overloading (not in Java).",,,,
+Polymorphism,Runtime polymorphism (dynamic binding),Definition,"Polymorphism resolved at runtime, achieved through method overriding and inheritance.",,,,
+Polymorphism,Method overloading,Definition,"Multiple methods in the same class with the same name but different parameters (type, number, or order).",,,,
+Polymorphism,Method overriding,Definition,A subclass provides a specific implementation of a method defined in its superclass.,,,,
+Polymorphism,Static binding (early binding),Definition,"The method call is bound to the method definition at compile time (for private, static, final, and overloaded methods).",,,,
+Polymorphism,Dynamic binding (late binding),Definition,The method call is bound at runtime based on the actual object (for overridden instance methods).,,,,
+Polymorphism,Signature,Definition,"The combination of method name and parameter list (types, number, order). Return type is NOT part of the signature.",,,,
+Polymorphism,Coercion,Definition,"Implicit type conversion (e.g., int to double) that allows method overloading to resolve calls.",,,,
+Polymorphism,Dynamic method dispatch,Definition,The mechanism by which a call to an overridden method is resolved at runtime based on the object's actual type.,,,,
+Polymorphism,Polymorphism Types,Key Concept,Two types: compile-time (overloading) and runtime (overriding). Compile-time is faster (resolved at compile); runtime is more flexible (resolved at runtime).,,,,
+Polymorphism,Overloading Rules,Key Concept,"Same method name, different parameter list (number, type, or order). Return type can differ but is not enough alone. Example: add(int, int), add(double, double), add(int, double, int).",,,,
+Polymorphism,Overriding Rules,Key Concept,"Same method name, same parameters, same or covariant return type, same or wider access, not final/static/private. Occurs between superclass and subclass.",,,,
+Polymorphism,Static Vs Dynamic Binding,Key Concept,"Static binding: private, static, final, and overloaded methods (compile time). Dynamic binding: overridden instance methods (runtime). Dynamic binding enables polymorphism.",,,,
+Polymorphism,Overloading Examples,Key Concept,"Math operations: add(int,int), add(int,int,int), add(double,double). Constructor overloading: multiple constructors with different params. Print operations: print(int), print(String), print(double).",,,,
+Polymorphism,Overriding Examples,Key Concept,"Shape.draw() → Circle.draw(), Square.draw() (each draws differently). Animal.speak() → Dog.speak() ('Woof'), Cat.speak() ('Meow').",,,,
+Polymorphism,Benefits,Key Concept,"Code readability (same name for similar operations), flexibility (one interface, multiple implementations), extensibility (add new methods/classes without breaking existing code), cleaner code.",,,,
+Polymorphism,Ambiguity In Overloading,Key Concept,"If two overloaded methods can accept the same argument (e.g., add(int) and add(long) called with add(5)), Java chooses the most specific match. If ambiguous, compile error.",,,,
+Polymorphism,Covariant Return Type,Key Concept,"Since Java 5, an overriding method can return a subtype of the original return type. Example: superclass returns Animal, subclass returns Dog (Dog is-a Animal).",,,,
+Polymorphism,Polymorphism In Collections,Key Concept,"Collections store Object references; you can add any object. Iterating and calling overridden methods gives polymorphic behavior (e.g., List<Shape> with Circle, Square — each draw() behaves differently).",,,,
+Polymorphism,Method Overloading,Worked Example,"Q: Create a class Calculator with overloaded add() methods for 2 int, 3 int, and 2 double. Write the code.
+A: class Calculator { int add(int a, int b) { return a+b; } int add(int a, int b, int c) { return a+b+c; } double add(double a, double b) { return a+b; } } In main: Calculator c = new Calculator(); c.add(2,3); c.add(2,3,4); c.add(2.5,3.5); Each calls the appropriate method based on arguments.",,,,
+Polymorphism,Method Overriding,Worked Example,"Q: Create Shape (with draw()) and Circle (extends Shape, overrides draw()). Show runtime polymorphism.
+A: class Shape { void draw() { System.out.println('Drawing shape'); } } class Circle extends Shape { void draw() { System.out.println('Drawing circle'); } } Shape s = new Circle(); s.draw(); // Output: 'Drawing circle' (runtime polymorphism).",,,,
+Polymorphism,Static vs Dynamic Binding,Worked Example,"Q: What is the output? class A { static void show() { System.out.println('A'); } } class B extends A { static void show() { System.out.println('B'); } } A a = new B(); a.show();
+A: Output: 'A'. Static methods are bound at compile time based on the reference type (A), not the object type (B). This is method hiding, not overriding.",,,,
+Polymorphism,Covariant Return,Worked Example,"Q: Can an overriding method return a subclass of the original return type? Give an example.
+A: Yes (since Java 5). Example: class Animal { Animal get() { return this; } } class Dog extends Animal { Dog get() { return this; } } — Dog.get() returns Dog (subtype of Animal), which is valid.",,,,
+Polymorphism,Polymorphism in Collections,Worked Example,"Q: How does polymorphism work with ArrayList<Animal> containing Dog and Cat objects?
+A: ArrayList<Animal> list = new ArrayList<>(); list.add(new Dog()); list.add(new Cat()); for (Animal a : list) a.speak(); — each object's speak() is called based on actual type (Dog: 'Woof', Cat: 'Meow'). This is runtime polymorphism.",,,,
+Polymorphism,Exercise,Practice Question,"Q: What is polymorphism? Name its two types.
+A: Polymorphism is the ability of an object to take many forms. Types: compile-time (method overloading) and runtime (method overriding).",,,,
+Polymorphism,Exercise,Practice Question,"Q: Define method overloading. What makes methods overloaded?
+A: Method overloading is having multiple methods with the same name but different parameter lists (number, type, or order) in the same class.",,,,
+Polymorphism,Exercise,Practice Question,"Q: Define method overriding. How does it differ from overloading?
+A: Overriding is when a subclass redefines a superclass method (same name, params, return type). Overloading is same name, different params in the same class. Overriding is runtime; overloading is compile-time.",,,,
+Polymorphism,Exercise,Practice Question,"Q: What is the difference between static and dynamic binding?
+A: Static binding: method call resolved at compile time (private, static, final, overloaded). Dynamic binding: resolved at runtime (overridden instance methods).",,,,
+Polymorphism,Exercise,Practice Question,"Q: Can methods be overloaded based on return type only? Why?
+A: No. Return type is not part of the method signature. Overloading requires different parameter lists. Same name + same params + different return type causes a compile error.",,,,
+Polymorphism,Exercise,Practice Question,"Q: What is dynamic method dispatch? How does it enable polymorphism?
+A: Dynamic method dispatch resolves overridden method calls at runtime based on the actual object type. It enables polymorphism: a superclass reference to a subclass object calls the subclass's method.",,,,
+Polymorphism,Exercise,Practice Question,"Q: What is method hiding? How is it different from overriding?
+A: Method hiding is when a subclass defines a static method with the same signature as the superclass. It is resolved at compile time (based on reference type), unlike overriding (runtime, based on object type).",,,,
+Polymorphism,Exercise,Practice Question,"Q: Can a private method be overridden? Explain.
+A: No. Private methods are not accessible in the subclass, so they cannot be overridden. A same-named method in the subclass is a new method, not an override.",,,,
+Polymorphism,Exercise,Practice Question,"Q: Write a program to demonstrate method overloading with area() for circle and rectangle.
+A: class Shape { double area(double r) { return 3.14*r*r; } double area(double l, double b) { return l*b; } } Shape s = new Shape(); System.out.println(s.area(5)); System.out.println(s.area(4, 6)); Output: 78.5 and 24.0.",,,,
+Polymorphism,Exercise,Practice Question,"Q: What is a covariant return type? When was it introduced in Java?
+A: A covariant return type allows an overriding method to return a subtype of the original return type. Introduced in Java 5 (1.5).",,,,
+Polymorphism,Key Fact,Fact,"Polymorphism means 'many forms' (Greek: poly = many, morph = form).",,,,
+Polymorphism,Key Fact,Fact,Method overloading is compile-time polymorphism; method overriding is runtime polymorphism.,,,,
+Polymorphism,Key Fact,Fact,The method signature is name + parameter list (not return type).,,,,
+Polymorphism,Key Fact,Fact,Static methods are bound at compile time (method hiding); instance methods at runtime (overriding).,,,,
+Polymorphism,Key Fact,Fact,Barbara Liskov's Substitution Principle: subclass objects must be substitutable for superclass objects.,,,,
+Polymorphism,Key Fact,Fact,Java does not support operator overloading (except + for string concatenation and numeric addition).,,,,
+Polymorphism,Key Fact,Fact,Covariant return types were added in Java 5 to allow more specific return types in overrides.,,,,
+Polymorphism,Key Fact,Fact,"Polymorphism is a core pillar of OOP (along with encapsulation, inheritance, abstraction).",,,,
+Data Abstraction and Encapsulation,Abstraction,Definition,"The process of hiding complex implementation details and showing only the essential features of an object. Users interact with what an object does, not how it does it.",,,,
+Data Abstraction and Encapsulation,Encapsulation,Definition,"The bundling of data (fields) and methods (functions) that operate on the data into a single unit (class), and restricting direct access to some components (data hiding).",,,,
+Data Abstraction and Encapsulation,Data hiding,Definition,Restricting access to internal data of a class using access modifiers (private). Only accessible through public methods (getters/setters).,,,,
+Data Abstraction and Encapsulation,Access modifier,Definition,"Keywords that control the visibility of classes, methods, and fields: private, default (package), protected, public.",,,,
+Data Abstraction and Encapsulation,Getter (accessor),Definition,"A public method that returns the value of a private field (e.g., getName()).",,,,
+Data Abstraction and Encapsulation,Setter (mutator),Definition,"A public method that sets the value of a private field (e.g., setName(String n)).",,,,
+Data Abstraction and Encapsulation,POJO (Plain Old Java Object),Definition,"A simple Java class with private fields, public getters/setters, and a no-arg constructor. Follows encapsulation.",,,,
+Data Abstraction and Encapsulation,Interface,Definition,A reference type with abstract methods (and constants). Achieves pure abstraction. A class implements an interface.,,,,
+Data Abstraction and Encapsulation,Abstract class,Definition,A class that cannot be instantiated and may contain abstract methods (no body). Used for partial abstraction.,,,,
+Data Abstraction and Encapsulation,abstract keyword,Definition,Used to declare abstract classes and abstract methods (methods without a body).,,,,
+Data Abstraction and Encapsulation,information hiding,Definition,The principle of hiding internal details to protect data integrity and reduce complexity.,,,,
+Data Abstraction and Encapsulation,coupling,Definition,The degree of interdependence between classes. Encapsulation reduces coupling (loose coupling is desirable).,,,,
+Data Abstraction and Encapsulation,cohesion,Definition,The degree to which elements of a class belong together. High cohesion is desirable (a class should do one thing well).,,,,
+Data Abstraction and Encapsulation,JavaBean,Definition,"A reusable, serialisable Java component following conventions: private fields, public getters/setters, no-arg constructor, serialisable.",,,,
+Data Abstraction and Encapsulation,Abstraction Vs Encapsulation,Key Concept,Abstraction hides complexity (what); encapsulation hides data (how). Abstraction is a design concept; encapsulation is an implementation mechanism. Abstraction is achieved via abstract classes/interfaces; encapsulation via access modifiers.,,,,
+Data Abstraction and Encapsulation,Encapsulation Benefits,Key Concept,"Data protection (fields are private, accessed via methods), flexibility (can change internal implementation without affecting users), maintainability, reusability, and controlled access (validation in setters).",,,,
+Data Abstraction and Encapsulation,Access Modifiers,Key Concept,"private (only within class), default/package (within package), protected (package + subclasses), public (everywhere). Use private for fields, public for methods (getters/setters).",,,,
+Data Abstraction and Encapsulation,Getter Setter Pattern,Key Concept,Private fields with public getters/setters. Getter: public type getName() { return name; }. Setter: public void setName(type n) { if(valid) name = n; }. Setters allow validation; getters allow read-only access (omit setter).,,,,
+Data Abstraction and Encapsulation,Abstract Class,Key Concept,Declared with 'abstract'. Can have abstract (no body) and concrete (with body) methods. Cannot be instantiated (new AbstractClass() is illegal). Subclass must implement all abstract methods (or be abstract). Used for partial abstraction and shared code.,,,,
+Data Abstraction and Encapsulation,Interface,Key Concept,All methods are abstract (implicitly public abstract) and fields are constants (public static final). A class can implement multiple interfaces (multiple inheritance of type). Used for full abstraction and defining contracts. Java 8+ allows default and static methods.,,,,
+Data Abstraction and Encapsulation,Abstract Vs Interface,Key Concept,"Abstract class: single inheritance, can have state (fields), concrete methods, constructors. Interface: multiple inheritance, no state (only constants), abstract methods (pre-Java 8), no constructors. Use abstract class for 'is-a' with shared code; interface for 'can-do' contracts.",,,,
+Data Abstraction and Encapsulation,Encapsulation Example,Key Concept,class BankAccount { private double balance; public double getBalance() { return balance; } public void deposit(double amount) { if(amount>0) balance += amount; } public void withdraw(double amount) { if(amount>0 && amount<=balance) balance -= amount; } } — balance is protected; deposit/withdraw validate input.,,,,
+Data Abstraction and Encapsulation,Pojo Convention,Key Concept,"POJOs are simple classes with private fields, public getters/setters, and a no-arg constructor. They follow encapsulation and are used throughout Java (e.g., in frameworks like Spring, Hibernate).",,,,
+Data Abstraction and Encapsulation,Loose Coupling,Key Concept,"Encapsulation promotes loose coupling — classes interact through well-defined interfaces (public methods) without knowing internal details. This makes code easier to modify, test, and maintain.",,,,
+Data Abstraction and Encapsulation,Encapsulation,Worked Example,"Q: Create an encapsulated class Student with private fields and public getters/setters.
+A: class Student { private String name; private int age; public String getName() { return name; } public void setName(String n) { name = n; } public int getAge() { return age; } public void setAge(int a) { if(a>0) age = a; } } — fields are private (protected); accessed via public methods. setAge validates input.",,,,
+Data Abstraction and Encapsulation,Abstract Class,Worked Example,"Q: Create an abstract class Shape with an abstract method draw() and a concrete class Circle that extends it.
+A: abstract class Shape { abstract void draw(); } class Circle extends Shape { void draw() { System.out.println('Drawing circle'); } } Shape s = new Circle(); s.draw(); // Output: 'Drawing circle'. Shape cannot be instantiated (abstract).",,,,
+Data Abstraction and Encapsulation,Interface,Worked Example,"Q: Create an interface Drawable with a method draw() and classes Circle and Square that implement it.
+A: interface Drawable { void draw(); } class Circle implements Drawable { public void draw() { System.out.println('Drawing circle'); } } class Square implements Drawable { public void draw() { System.out.println('Drawing square'); } } Drawable d = new Circle(); d.draw(); // 'Drawing circle'.",,,,
+Data Abstraction and Encapsulation,Data Hiding,Worked Example,"Q: Why are fields declared private in a well-encapsulated class? What is the alternative?
+A: Private fields prevent direct access/modification from outside, protecting data integrity. Access is controlled via public getters/setters (with validation). Alternative: public fields (bad — no control, breaks encapsulation).",,,,
+Data Abstraction and Encapsulation,Abstract vs Interface,Worked Example,"Q: When would you use an abstract class vs an interface? Give examples.
+A: Use abstract class for 'is-a' with shared code (Animal → Dog, Cat share eat()). Use interface for 'can-do' contracts (Runnable, Comparable). Abstract: single inheritance, can have state. Interface: multiple inheritance, no state (pre-Java 8).",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: Define abstraction and encapsulation. How do they differ?
+A: Abstraction hides complexity (shows only essential features). Encapsulation bundles data and methods and restricts access. Abstraction is a design concept; encapsulation is an implementation mechanism.",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: What is data hiding? How is it achieved in Java?
+A: Data hiding restricts access to internal data. Achieved using the private access modifier; data is accessed through public getters/setters.",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: What are the four access modifiers in Java? State their scope.
+A: private (within class), default/package (within package), protected (package + subclasses), public (everywhere).",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: What is a getter and setter? Why use them?
+A: Getter returns a private field's value; setter sets it. They provide controlled access, validation, and data protection (encapsulation).",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: What is an abstract class? Can it be instantiated?
+A: An abstract class is declared with 'abstract' and may have abstract methods. It cannot be instantiated (new AbstractClass() is illegal). Subclasses must implement abstract methods.",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: What is an interface? How is it different from an abstract class?
+A: An interface has abstract methods (and constants). A class can implement multiple interfaces (multiple inheritance). Abstract class: single inheritance, can have state/concrete methods. Interface: no state (pre-Java 8), multiple inheritance.",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: Write a program to create an encapsulated class BankAccount with deposit and withdraw (with validation).
+A: class BankAccount { private double balance; public void deposit(double a) { if(a>0) balance+=a; } public void withdraw(double a) { if(a>0 && a<=balance) balance-=a; } public double getBalance() { return balance; } } — balance is private; deposit/withdraw validate.",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: What is the benefit of encapsulation? Give two examples.
+A: Benefits: data protection, flexibility (change internal code without affecting users), validation, maintainability. Examples: BankAccount (balance protected), Student (age validated in setter).",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: Can an interface have a constructor? Why?
+A: No. Interfaces cannot be instantiated, so they don't need constructors. They define contracts (methods), not implementation.",,,,
+Data Abstraction and Encapsulation,Exercise,Practice Question,"Q: What is a POJO? What conventions does it follow?
+A: POJO (Plain Old Java Object) is a simple class with private fields, public getters/setters, and a no-arg constructor. Follows encapsulation; used in frameworks.",,,,
+Data Abstraction and Encapsulation,Key Fact,Fact,Abstraction hides complexity; encapsulation hides data. Both are pillars of OOP.,,,,
+Data Abstraction and Encapsulation,Key Fact,Fact,"David Parnas introduced 'information hiding' in 1972, foundational to encapsulation.",,,,
+Data Abstraction and Encapsulation,Key Fact,Fact,Private fields + public getters/setters is the standard encapsulation pattern.,,,,
+Data Abstraction and Encapsulation,Key Fact,Fact,An abstract class cannot be instantiated but can have concrete methods.,,,,
+Data Abstraction and Encapsulation,Key Fact,Fact,A class can implement multiple interfaces but extend only one class.,,,,
+Data Abstraction and Encapsulation,Key Fact,Fact,Java 8 added default and static methods to interfaces (reducing the need for abstract classes in some cases).,,,,
+Data Abstraction and Encapsulation,Key Fact,Fact,Encapsulation promotes loose coupling and high cohesion (good design).,,,,
+Data Abstraction and Encapsulation,Key Fact,Fact,"POJOs are the building blocks of Java applications (used in Spring, Hibernate, etc.).",,,,
+Static and Final Keywords,static keyword,Definition,"A modifier that belongs to the class rather than to any object instance. Static members (variables, methods, blocks) are shared across all objects of the class.",,,,
+Static and Final Keywords,static variable (class variable),Definition,"A variable declared static. Only one copy exists, shared by all objects. Accessed via ClassName.variable.",,,,
+Static and Final Keywords,static method (class method),Definition,A method declared static. Can be called without creating an object. Cannot access non-static (instance) members directly.,,,,
+Static and Final Keywords,static block,Definition,A block of code that runs once when the class is loaded (before main). Used for static initialisation.,,,,
+Static and Final Keywords,static import,Definition,"Imports static members of a class so they can be used without the class name (e.g., import static java.lang.Math.*; then sqrt(4) instead of Math.sqrt(4)).",,,,
+Static and Final Keywords,final variable,Definition,A variable whose value cannot be changed after initialisation (constant). Must be initialised at declaration or in constructor.,,,,
+Static and Final Keywords,final method,Definition,A method that cannot be overridden by subclasses.,,,,
+Static and Final Keywords,final class,Definition,A class that cannot be inherited (no subclass).,,,,
+Static and Final Keywords,blank final variable,Definition,A final variable not initialised at declaration. Must be initialised in the constructor (for instance) or static block (for static).,,,,
+Static and Final Keywords,static context,Definition,The context of a class (not an object). Static methods/blocks are in static context; they cannot access non-static members.,,,,
+Static and Final Keywords,nested class,Definition,A class defined inside another class. Static nested classes don't have access to outer instance members; non-static (inner) classes do.,,,,
+Static and Final Keywords,Singleton pattern,Definition,A design pattern ensuring only one instance of a class exists (private constructor + static getInstance() method).,,,,
+Static and Final Keywords,utility class,Definition,"A class with only static methods and constants (e.g., Math, Collections). Cannot be instantiated (private constructor).",,,,
+Static and Final Keywords,class variable vs instance variable,Definition,"Class variable (static) — one copy, shared. Instance variable (non-static) — one copy per object.",,,,
+Static and Final Keywords,Static Basics,Key Concept,"static members belong to the class, not objects. Only one copy of a static variable exists (shared). Static methods can be called without an object: ClassName.method(). Static context cannot access non-static members (no 'this').",,,,
+Static and Final Keywords,Static Variable,Key Concept,"One copy shared by all objects. Example: class Counter { static int count; } — all Counter objects share the same count. Useful for tracking total objects, constants, shared data. Accessed: Counter.count.",,,,
+Static and Final Keywords,Static Method,Key Concept,"Can be called without an object. Cannot access instance variables/methods (no 'this'). Can access static members. Example: Math.sqrt(), Arrays.sort(). Main method is static (called by JVM without creating an object).",,,,
+Static and Final Keywords,Static Block,Key Concept,Runs once when the class is loaded (before main). Used to initialise static variables. Example: static { count = 0; }. Multiple static blocks run in order. Cannot access non-static members.,,,,
+Static and Final Keywords,Static Vs Instance,Key Concept,"Static: class-level, one copy, shared, no 'this'. Instance: object-level, one per object, has 'this'. Static methods can't call instance methods directly (need an object reference).",,,,
+Static and Final Keywords,Final Variable,Key Concept,Value cannot change after initialisation. Must be initialised at declaration or in constructor (blank final). Used for constants: final double PI = 3.14159;.,,,,
+Static and Final Keywords,Final Method,Key Concept,Cannot be overridden. Used to prevent subclasses from changing critical behavior. Example: Object.getClass() is final.,,,,
+Static and Final Keywords,Final Class,Key Concept,"Cannot be extended. Used for security and immutability. Example: String, Integer, Math are final.",,,,
+Static and Final Keywords,Blank Final,Key Concept,Final variable not initialised at declaration. For instance: initialised in every constructor. For static: initialised in static block. Ensures all objects have the value set.,,,,
+Static and Final Keywords,Static Context Restriction,Key Concept,"Static methods/blocks are in 'static context' — they don't have access to 'this' or instance members. They can only access static members directly. To access instance members, need an object reference.",,,,
+Static and Final Keywords,Utility Class Pattern,Key Concept,Classes like Math have only static methods/constants. Made non-instantiable with a private constructor: private Math() { throw new UnsupportedOperationException(); }. All members are static.,,,,
+Static and Final Keywords,Singleton Pattern,Key Concept,"Ensures one instance: private constructor, private static instance, public static getInstance() { if(instance==null) instance=new Singleton(); return instance; }. Used for configuration, connection pools, logging.",,,,
+Static and Final Keywords,Static Variable,Worked Example,"Q: Create a class Counter with a static variable count that tracks the number of objects created. Write the code.
+A: class Counter { static int count; Counter() { count++; } } class Test { public static void main(String[] a) { new Counter(); new Counter(); new Counter(); System.out.println(Counter.count); } } Output: 3 (count is shared, incremented per object).",,,,
+Static and Final Keywords,Static Method,Worked Example,"Q: Why can't a static method access instance variables? Give an example.
+A: Static methods belong to the class, not objects. They don't have 'this' or access to instance variables (which belong to objects). Example: class A { int x; static void show() { System.out.println(x); } } — compile error (non-static variable x cannot be referenced from a static context).",,,,
+Static and Final Keywords,Final Variable,Worked Example,"Q: Create a class with a final variable PI and try to change it. What happens?
+A: class Circle { final double PI = 3.14159; } Circle c = new Circle(); // c.PI = 3.14; — compile error (PI is final, cannot be reassigned). Final variables are constants.",,,,
+Static and Final Keywords,Final Class,Worked Example,"Q: What happens if you try to extend a final class? Give an example.
+A: class Math { ... } is final. class MyMath extends Math { ... } — compile error (cannot inherit from final Math). Final classes cannot be subclassed (used for security/immutability).",,,,
+Static and Final Keywords,Static Block,Worked Example,"Q: What is the output? class A { static { System.out.println('Static block'); } public static void main(String[] a) { System.out.println('Main'); } }
+A: Output: 'Static block' then 'Main'. The static block runs when the class is loaded (before main). Static blocks initialise static variables.",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: What is the use of the static keyword? Give two examples.
+A: static belongs to the class, not objects. Used for shared variables (Counter.count), utility methods (Math.sqrt()), and static blocks (initialisation).",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: What is the difference between static and instance variables?
+A: Static variable: one copy, shared by all objects, class-level. Instance variable: one copy per object, object-level.",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: Why can't a static method access instance variables?
+A: Static methods belong to the class (no object). Instance variables belong to objects. Static context has no 'this' or object reference, so it can't access instance members directly.",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: What is a static block? When does it run?
+A: A static block runs once when the class is loaded (before main). Used to initialise static variables.",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: What is a final variable? Can it be changed?
+A: A final variable's value cannot be changed after initialisation (constant). Must be initialised at declaration or in constructor (blank final).",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: What is a final method? Why use it?
+A: A final method cannot be overridden by subclasses. Used to protect critical behavior from being changed.",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: What is a final class? Name two final classes in Java.
+A: A final class cannot be inherited. Examples: String, Integer, Math, Double (all wrapper classes).",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: What is a blank final variable? How is it initialised?
+A: A final variable not initialised at declaration. Instance: initialised in every constructor. Static: initialised in a static block.",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: What is the Singleton pattern? How is it implemented?
+A: Ensures only one instance of a class. Private constructor, private static instance, public static getInstance() { if null, create; return instance; }.",,,,
+Static and Final Keywords,Exercise,Practice Question,"Q: What is a utility class? How is it made non-instantiable?
+A: A class with only static methods/constants (e.g., Math). Made non-instantiable with a private constructor (throw exception if called).",,,,
+Static and Final Keywords,Key Fact,Fact,static members belong to the class; instance members belong to objects.,,,,
+Static and Final Keywords,Key Fact,Fact,"Only one copy of a static variable exists, shared by all objects.",,,,
+Static and Final Keywords,Key Fact,Fact,Static methods cannot access non-static members directly (no 'this').,,,,
+Static and Final Keywords,Key Fact,Fact,Static blocks run once at class loading (before main).,,,,
+Static and Final Keywords,Key Fact,Fact,Final variables are constants (value cannot change).,,,,
+Static and Final Keywords,Key Fact,Fact,"Final classes (String, Integer, Math) cannot be subclassed.",,,,
+Static and Final Keywords,Key Fact,Fact,The main method must be static (JVM calls it without creating an object).,,,,
+Static and Final Keywords,Key Fact,Fact,Static import (Java 5+) allows using static members without the class name.,,,,
+Exception Handling,Exception,Definition,"A runtime event that disrupts normal program flow. An object representing an error condition, thrown when something goes wrong.",,,,
+Exception Handling,Exception handling,Definition,"The mechanism to handle runtime errors gracefully using try, catch, finally, throw, and throws keywords.",,,,
+Exception Handling,try block,Definition,A block of code that may throw an exception. Must be followed by catch and/or finally.,,,,
+Exception Handling,catch block,Definition,A block that handles a specific exception thrown in the try block. Parameters specify the exception type.,,,,
+Exception Handling,finally block,Definition,A block that always executes (whether or not an exception occurs). Used for cleanup (closing resources).,,,,
+Exception Handling,throw keyword,Definition,Used to explicitly throw an exception object.,,,,
+Exception Handling,throws keyword,Definition,Used in method signature to declare that a method may throw specified exceptions.,,,,
+Exception Handling,RuntimeException,Definition,"Unchecked exceptions (e.g., ArithmeticException, NullPointerException, ArrayIndexOutOfBoundsException). No need to declare/handle.",,,,
+Exception Handling,Checked exception,Definition,"Exceptions checked at compile time (e.g., IOException, SQLException). Must be handled or declared with throws.",,,,
+Exception Handling,Throwable,Definition,The root of the exception hierarchy. Has two main subclasses: Error and Exception.,,,,
+Exception Handling,Error,Definition,"Serious problems (e.g., OutOfMemoryError, StackOverflowError) that applications should not try to catch.",,,,
+Exception Handling,Stack trace,Definition,"A report of the call stack at the time an exception was thrown, showing the sequence of method calls.",,,,
+Exception Handling,multicatch,Definition,A single catch block that handles multiple exception types (Java 7+): catch (A e | B e).,,,,
+Exception Handling,try-with-resources,Definition,Automatically closes resources (Java 7+). Syntax: try (Resource r = new Resource()) { ... }.,,,,
+Exception Handling,custom exception,Definition,A user-defined exception class extending Exception (checked) or RuntimeException (unchecked).,,,,
+Exception Handling,exception hierarchy,Definition,"Throwable → Error, Exception → RuntimeException (unchecked) and other checked exceptions.",,,,
+Exception Handling,Try Catch Finally,Key Concept,try contains risky code; catch handles the exception; finally always runs (cleanup). Structure: try { ... } catch (ExceptionType e) { ... } finally { ... }. finally is optional but recommended for resource cleanup.,,,,
+Exception Handling,Exception Hierarchy,Key Concept,"Throwable is the root. Error (serious, unrecoverable — don't catch) and Exception (recoverable). Exception splits into RuntimeException (unchecked: ArithmeticException, NPE, ArrayIndexOutOfBounds) and checked exceptions (IOException, SQLException).",,,,
+Exception Handling,Checked Vs Unchecked,Key Concept,"Checked: compiler forces handling (IOException). Unchecked (RuntimeException): compiler doesn't force handling (NPE, ArithmeticException). Checked = external problems (files, network); unchecked = programming errors.",,,,
+Exception Handling,Catch Order,Key Concept,Catch specific exceptions before general ones. Catching Exception first prevents specific catches from executing. Multicatch (Java 7+) handles multiple types in one block.,,,,
+Exception Handling,Throw Vs Throws,Key Concept,throw: explicitly throw an exception object (inside method). throws: declare exceptions in method signature (method may throw them). throw is a statement; throws is part of the method declaration.,,,,
+Exception Handling,Finally Purpose,Key Concept,"Finally always executes (even if try returns or exception propagates). Used for cleanup: closing files, DB connections, releasing locks. Exception: if JVM crashes or System.exit(), finally may not run.",,,,
+Exception Handling,Custom Exceptions,Key Concept,Extend Exception (checked) or RuntimeException (unchecked). Example: class InvalidAgeException extends Exception { InvalidAgeException(String m) { super(m); } }. Throw when validating input.,,,,
+Exception Handling,Try With Resources,Key Concept,Java 7+ automatically closes resources implementing AutoCloseable. try (FileInputStream f = new FileInputStream(...)) { ... } — f closes automatically. Prevents resource leaks.,,,,
+Exception Handling,Exception Propagation,Key Concept,"If an exception is not caught, it propagates up the call stack. The JVM searches for a matching catch; if none, the program terminates (with stack trace).",,,,
+Exception Handling,Best Practices,Key Concept,"Catch specific exceptions, not generic Exception. Use finally for cleanup (or try-with-resources). Don't ignore exceptions (empty catch). Log exceptions. Use custom exceptions for domain errors. Don't use exceptions for normal flow control.",,,,
+Exception Handling,try-catch,Worked Example,"Q: Write a program that handles ArithmeticException when dividing by zero.
+A: try { int a = 10/0; } catch (ArithmeticException e) { System.out.println('Cannot divide by zero'); } Output: 'Cannot divide by zero'. The exception is caught and handled gracefully.",,,,
+Exception Handling,finally block,Worked Example,"Q: What is the output? try { System.out.println('try'); } finally { System.out.println('finally'); }
+A: Output: 'try' then 'finally'. Finally always executes, even if no exception occurs.",,,,
+Exception Handling,throw keyword,Worked Example,"Q: How do you throw a custom exception? Give an example.
+A: throw new ExceptionType('message'); Example: if(age<18) throw new InvalidAgeException('Age must be 18+'); Creates and throws the exception object.",,,,
+Exception Handling,throws keyword,Worked Example,"Q: What is the difference between throw and throws?
+A: throw: throws an exception object (inside method body). throws: declares exceptions in method signature (may throw them). throw is a statement; throws is part of the method declaration.",,,,
+Exception Handling,Custom Exception,Worked Example,"Q: Create a custom checked exception and use it.
+A: class InvalidAgeException extends Exception { InvalidAgeException(String m) { super(m); } } class Test { static void check(int age) throws InvalidAgeException { if(age<18) throw new InvalidAgeException('Minor'); } }",,,,
+Exception Handling,Exercise,Practice Question,"Q: What is an exception? Why is exception handling important?
+A: An exception is an event that disrupts normal program flow. Exception handling prevents crashes, allows graceful error recovery, and separates error code from normal code.",,,,
+Exception Handling,Exercise,Practice Question,"Q: What are the try, catch, and finally blocks? Explain their roles.
+A: try: contains risky code. catch: handles specific exceptions. finally: always executes (cleanup). finally runs whether or not an exception occurs.",,,,
+Exception Handling,Exercise,Practice Question,"Q: Differentiate between checked and unchecked exceptions. Give examples.
+A: Checked: compiler forces handling (IOException, SQLException). Unchecked (RuntimeException): not forced (ArithmeticException, NullPointerException, ArrayIndexOutOfBoundsException).",,,,
+Exception Handling,Exercise,Practice Question,"Q: What is the difference between throw and throws?
+A: throw: explicitly throws an exception object (statement). throws: declares exceptions in method signature (may throw them).",,,,
+Exception Handling,Exercise,Practice Question,"Q: What is the purpose of the finally block? When does it not execute?
+A: Finally always executes for cleanup (closing resources). It doesn't run if the JVM crashes, System.exit() is called, or the process is killed.",,,,
+Exception Handling,Exercise,Practice Question,"Q: What is the exception hierarchy in Java? Name the root class.
+A: Throwable is the root. Subclasses: Error (serious problems) and Exception (recoverable). Exception splits into RuntimeException (unchecked) and checked exceptions.",,,,
+Exception Handling,Exercise,Practice Question,"Q: What is a custom exception? When would you create one?
+A: A user-defined exception extending Exception (checked) or RuntimeException (unchecked). Created for domain-specific errors (e.g., InvalidAgeException, InsufficientFundsException).",,,,
+Exception Handling,Exercise,Practice Question,"Q: What is try-with-resources? What problem does it solve?
+A: Java 7+ feature that automatically closes resources (AutoCloseable). Prevents resource leaks (unclosed files/connections). Syntax: try (Resource r = ...) { ... }.",,,,
+Exception Handling,Exercise,Practice Question,"Q: Can we have a try block without a catch block? Explain.
+A: Yes, try can be followed by only finally (no catch). The finally still runs. But if an exception occurs and isn't caught, it propagates after finally executes.",,,,
+Exception Handling,Exercise,Practice Question,"Q: What is multicatch? Give an example.
+A: Java 7+ feature to handle multiple exception types in one catch block: catch (ArithmeticException | ArrayIndexOutOfBoundsException e) { ... }. Reduces code duplication.",,,,
+Exception Handling,Key Fact,Fact,Throwable is the root of the exception hierarchy.,,,,
+Exception Handling,Key Fact,Fact,Error represents serious problems (OutOfMemoryError); don't catch Errors.,,,,
+Exception Handling,Key Fact,Fact,RuntimeException is unchecked; checked exceptions must be handled or declared.,,,,
+Exception Handling,Key Fact,Fact,Finally always executes (except on System.exit() or JVM crash).,,,,
+Exception Handling,Key Fact,Fact,Java 7 added try-with-resources and multicatch.,,,,
+Exception Handling,Key Fact,Fact,Custom exceptions extend Exception (checked) or RuntimeException (unchecked).,,,,
+Exception Handling,Key Fact,Fact,The stack trace shows the call sequence when an exception is thrown.,,,,
+Exception Handling,Key Fact,Fact,"Good practice: catch specific exceptions, not generic Exception.",,,,
+File I/O Handling,File,Definition,"A named location on disk that stores data (text, binary). Represented by the java.io.File class.",,,,
+File I/O Handling,File I/O,Definition,Reading from and writing to files using Java's I/O classes.,,,,
+File I/O Handling,Stream,Definition,"A sequence of data (bytes or characters) flowing from a source to a destination. Input stream (read), output stream (write).",,,,
+File I/O Handling,Byte stream,Definition,"Handles raw bytes (8-bit). Classes: InputStream, OutputStream. For binary data (images, audio).",,,,
+File I/O Handling,Character stream,Definition,"Handles characters (16-bit Unicode). Classes: Reader, Writer. For text data.",,,,
+File I/O Handling,InputStream,Definition,"Abstract class for reading byte data. Subclasses: FileInputStream, BufferedInputStream.",,,,
+File I/O Handling,OutputStream,Definition,"Abstract class for writing byte data. Subclasses: FileOutputStream, BufferedOutputStream.",,,,
+File I/O Handling,Reader,Definition,"Abstract class for reading character data. Subclasses: FileReader, BufferedReader.",,,,
+File I/O Handling,Writer,Definition,"Abstract class for writing character data. Subclasses: FileWriter, BufferedWriter.",,,,
+File I/O Handling,FileReader,Definition,Reads characters from a file (convenience class for byte stream + encoding).,,,,
+File I/O Handling,FileWriter,Definition,Writes characters to a file.,,,,
+File I/O Handling,BufferedReader,Definition,Reads text efficiently with a buffer. Has readLine() to read a line of text.,,,,
+File I/O Handling,BufferedWriter,Definition,Writes text efficiently with a buffer. Has newLine() to write a line separator.,,,,
+File I/O Handling,FileInputStream,Definition,Reads bytes from a file.,,,,
+File I/O Handling,FileOutputStream,Definition,Writes bytes to a file.,,,,
+File I/O Handling,Serialization,Definition,Converting an object to a byte stream (to save to file or transmit). Requires implements Serializable.,,,,
+File I/O Handling,Deserialization,Definition,Reconstructing an object from a byte stream.,,,,
+File I/O Handling,Serializable,Definition,A marker interface (no methods) that indicates a class can be serialised.,,,,
+File I/O Handling,Path,Definition,Java NIO (7+) representation of a file path (java.nio.file.Path).,,,,
+File I/O Handling,Files class,Definition,Java NIO utility class (java.nio.file.Files) with static methods for file operations.,,,,
+File I/O Handling,Stream Types,Key Concept,Two types: byte streams (InputStream/OutputStream) for binary data; character streams (Reader/Writer) for text. Byte = 8-bit raw; char = 16-bit Unicode. Use character streams for text files.,,,,
+File I/O Handling,Reading Text,Key Concept,FileReader + BufferedReader: BufferedReader br = new BufferedReader(new FileReader('file.txt')); String line = br.readLine(); // reads one line. Loop until readLine() returns null.,,,,
+File I/O Handling,Writing Text,Key Concept,FileWriter + BufferedWriter: BufferedWriter bw = new BufferedWriter(new FileWriter('file.txt')); bw.write('text'); bw.newLine(); bw.close().,,,,
+File I/O Handling,Reading Bytes,Key Concept,FileInputStream: FileInputStream fis = new FileInputStream('file.bin'); int b = fis.read(); // reads one byte. Loop until read() returns -1.,,,,
+File I/O Handling,Writing Bytes,Key Concept,FileOutputStream: FileOutputStream fos = new FileOutputStream('file.bin'); fos.write(byteArray); fos.close().,,,,
+File I/O Handling,Buffering,Key Concept,"Buffered streams (BufferedReader, BufferedWriter, BufferedInputStream, BufferedOutputStream) use an internal buffer for efficiency (fewer disk accesses). Always wrap file streams in buffered streams for performance.",,,,
+File I/O Handling,Closing Resources,Key Concept,"Always close streams after use (br.close(), bw.close()). Use try-with-resources (Java 7+) to auto-close: try (BufferedReader br = ...) { ... }. Prevents resource leaks.",,,,
+File I/O Handling,File Operations,Key Concept,"File class methods: exists(), createNewFile(), delete(), renameTo(), isFile(), isDirectory(), length(), list(). File object represents a file/directory path.",,,,
+File I/O Handling,Exception Handling,Key Concept,"File I/O throws IOException (checked). Must handle with try-catch or declare with throws. Common: FileNotFoundException (file not found), IOException (read/write error).",,,,
+File I/O Handling,Java Nio,Key Concept,"Java 7+ NIO (New I/O) provides java.nio.file.Files and Paths for simpler file operations: Files.readAllLines(Paths.get('file.txt')), Files.write(Paths.get('file.txt'), lines), Files.copy(), Files.move(), Files.delete(). More concise than old I/O.",,,,
+File I/O Handling,Reading a Text File,Worked Example,"Q: Write a program to read a text file line by line.
+A: try (BufferedReader br = new BufferedReader(new FileReader('input.txt'))) { String line; while((line = br.readLine()) != null) { System.out.println(line); } } catch (IOException e) { e.printStackTrace(); } Reads each line until EOF (null).",,,,
+File I/O Handling,Writing a Text File,Worked Example,"Q: Write a program to write text to a file.
+A: try (BufferedWriter bw = new BufferedWriter(new FileWriter('output.txt'))) { bw.write('Hello, File!'); bw.newLine(); bw.write('Second line'); } catch (IOException e) { e.printStackTrace(); } Writes text with line separators.",,,,
+File I/O Handling,File Class,Worked Example,"Q: How do you check if a file exists and get its size? Use the File class.
+A: File f = new File('data.txt'); if(f.exists()) { System.out.println('Size: ' + f.length() + ' bytes'); } else { System.out.println('File not found'); }",,,,
+File I/O Handling,Byte Stream,Worked Example,"Q: Write a program to copy a binary file (e.g., image).
+A: try (FileInputStream fis = new FileInputStream('src.jpg'); FileOutputStream fos = new FileOutputStream('dest.jpg')) { int b; while((b = fis.read()) != -1) { fos.write(b); } } catch (IOException e) { e.printStackTrace(); } Copies byte by byte.",,,,
+File I/O Handling,Java NIO Files,Worked Example,"Q: How do you read all lines of a file using Java NIO?
+A: List<String> lines = Files.readAllLines(Paths.get('file.txt')); for (String line : lines) System.out.println(line); One-line read. Also: Files.write(Paths.get('file.txt'), lines) to write.",,,,
+File I/O Handling,Exercise,Practice Question,"Q: What is a stream? Differentiate between byte and character streams.
+A: A stream is a sequence of data. Byte stream (InputStream/OutputStream) handles raw 8-bit bytes (binary). Character stream (Reader/Writer) handles 16-bit Unicode characters (text).",,,,
+File I/O Handling,Exercise,Practice Question,"Q: How do you read a text file line by line in Java? Write the code.
+A: try (BufferedReader br = new BufferedReader(new FileReader('file.txt'))) { String line; while((line = br.readLine()) != null) { System.out.println(line); } } catch (IOException e) { e.printStackTrace(); }",,,,
+File I/O Handling,Exercise,Practice Question,"Q: How do you write text to a file? Write the code.
+A: try (BufferedWriter bw = new BufferedWriter(new FileWriter('file.txt'))) { bw.write('text'); bw.newLine(); } catch (IOException e) { e.printStackTrace(); }",,,,
+File I/O Handling,Exercise,Practice Question,"Q: What is the purpose of BufferedReader and BufferedWriter?
+A: They add buffering for efficient I/O (fewer disk accesses). BufferedReader has readLine(); BufferedWriter has newLine(). Always wrap file streams in buffered streams for performance.",,,,
+File I/O Handling,Exercise,Practice Question,"Q: Why should you close streams? How does try-with-resources help?
+A: Closing releases system resources (file handles). Try-with-resources (Java 7+) auto-closes streams at the end of the block, preventing leaks even if an exception occurs.",,,,
+File I/O Handling,Exercise,Practice Question,"Q: What exception is thrown by file I/O operations? How do you handle it?
+A: IOException (checked). Handle with try-catch or declare with throws in the method signature.",,,,
+File I/O Handling,Exercise,Practice Question,"Q: What is the File class? Name four of its methods.
+A: File represents a file/directory path. Methods: exists(), createNewFile(), delete(), length(), isFile(), isDirectory(), renameTo(), list().",,,,
+File I/O Handling,Exercise,Practice Question,"Q: What is serialization? What interface must a class implement?
+A: Serialization converts an object to a byte stream (to save/transmit). The class must implement the Serializable interface (a marker interface).",,,,
+File I/O Handling,Exercise,Practice Question,"Q: How do you read all lines of a file using Java NIO? Write the code.
+A: List<String> lines = Files.readAllLines(Paths.get('file.txt')); Iterate over lines. Also: Files.write(Paths.get('file.txt'), lines) to write all lines.",,,,
+File I/O Handling,Exercise,Practice Question,"Q: What is the difference between FileReader and FileInputStream?
+A: FileReader reads characters (16-bit Unicode, for text). FileInputStream reads bytes (8-bit, for binary). Use FileReader for text files, FileInputStream for binary files.",,,,
+File I/O Handling,Key Fact,Fact,Java has two stream types: byte (InputStream/OutputStream) and character (Reader/Writer).,,,,
+File I/O Handling,Key Fact,Fact,BufferedReader.readLine() reads a line of text; returns null at EOF.,,,,
+File I/O Handling,Key Fact,Fact,BufferedWriter.newLine() writes the platform-specific line separator.,,,,
+File I/O Handling,Key Fact,Fact,Always close streams (or use try-with-resources) to prevent resource leaks.,,,,
+File I/O Handling,Key Fact,Fact,File I/O throws IOException (checked exception).,,,,
+File I/O Handling,Key Fact,Fact,"Java 7 added java.nio.file (Files, Paths) for simpler file operations.",,,,
+File I/O Handling,Key Fact,Fact,Serialization requires the class to implement Serializable (marker interface).,,,,
+File I/O Handling,Key Fact,Fact,FileReader/FileWriter are convenience classes for character-based file I/O.,,,,
+Arrays (1D and 2D),Array,Definition,"A fixed-size collection of elements of the same type, stored in contiguous memory locations. Accessed by index (0-based).",,,,
+Arrays (1D and 2D),1D array,Definition,A linear array with one dimension (a list of elements). Example: int[] arr = new int[5];,,,,
+Arrays (1D and 2D),2D array,Definition,An array of arrays (matrix/table) with rows and columns. Example: int[][] mat = new int[3][4];,,,,
+Arrays (1D and 2D),Index,Definition,The position of an element in an array (0-based). First element is at index 0; last at length-1.,,,,
+Arrays (1D and 2D),Array length,Definition,"The number of elements in an array. Property: arr.length (1D); arr.length for rows, arr[0].length for columns (2D).",,,,
+Arrays (1D and 2D),ArrayIndexOutOfBoundsException,Definition,Thrown when accessing an invalid index (negative or >= length). A RuntimeException.,,,,
+Arrays (1D and 2D),Row,Definition,A horizontal collection in a 2D array. mat[i] is the i-th row.,,,,
+Arrays (1D and 2D),Column,Definition,"A vertical collection in a 2D array. mat[i][j] is element at row i, column j.",,,,
+Arrays (1D and 2D),Jagged array,Definition,"A 2D array where rows have different lengths. Example: int[][] jag = { {1,2}, {3,4,5} }.",,,,
+Arrays (1D and 2D),Array initialization,Definition,"Creating and assigning values to an array. Static: int[] a = {1,2,3}; Dynamic: int[] a = new int[5];",,,,
+Arrays (1D and 2D),Enhanced for loop,Definition,for-each loop to iterate over arrays: for (int x : arr) { ... }. Simpler than indexed for.,,,,
+Arrays (1D and 2D),Arrays class,Definition,"java.util.Arrays utility class with static methods: sort(), binarySearch(), fill(), toString(), equals().",,,,
+Arrays (1D and 2D),Sorting,Definition,Arranging array elements in order (ascending/descending). Arrays.sort() uses dual-pivot quicksort.,,,,
+Arrays (1D and 2D),Searching,Definition,"Finding an element in an array. Linear search (check each) or binary search (divide and conquer, requires sorted array).",,,,
+Arrays (1D and 2D),Contiguous memory,Definition,"Array elements are stored in adjacent memory locations, enabling index-based access (arr[i] = base + i*size).",,,,
+Arrays (1D and 2D),Fixed size,Definition,Array size is fixed at creation; cannot grow or shrink (unlike ArrayList).,,,,
+Arrays (1D and 2D),Array Declaration,Key Concept,"Type[] name = new Type[size]; Example: int[] arr = new int[5]; Creates an array of 5 ints (default 0). Static init: int[] arr = {1,2,3,4,5};",,,,
+Arrays (1D and 2D),Array Indexing,Key Concept,"0-based indexing. arr[0] is first, arr[length-1] is last. Accessing arr[-1] or arr[length] throws ArrayIndexOutOfBoundsException.",,,,
+Arrays (1D and 2D),Array Length,Key Concept,"arr.length gives the number of elements (final field, not a method). For 2D: arr.length = rows; arr[0].length = columns (if rectangular).",,,,
+Arrays (1D and 2D),1D Operations,Key Concept,"Traverse: for(int i=0; i<arr.length; i++) { ... }. Enhanced: for(int x : arr) { ... }. Sum, max, min, search, sort all done by iterating.",,,,
+Arrays (1D and 2D),2D Declaration,Key Concept,"Type[][] name = new Type[rows][cols]; Example: int[][] mat = new int[3][4]; 3 rows, 4 columns. Static: int[][] mat = { {1,2}, {3,4} }.",,,,
+Arrays (1D and 2D),2D Traversal,Key Concept,"Nested loops: for(int i=0; i<mat.length; i++) for(int j=0; j<mat[i].length; j++) { ... }. i = row, j = column. Access: mat[i][j].",,,,
+Arrays (1D and 2D),Array Initialization,Key Concept,"Static (compile-time): int[] a = {1,2,3}; Dynamic (runtime): int[] a = new int[5] (all 0). 2D: int[][] m = new int[3][4] (all 0) or { {1,2}, {3,4,5} } (jagged).",,,,
+Arrays (1D and 2D),Arrays Utility,Key Concept,"java.util.Arrays: sort(arr) — ascending; binarySearch(arr, key) — find index (sorted array); fill(arr, val) — set all; toString(arr) — print; equals(a1, a2) — compare; copyOf(arr, len) — copy/resize.",,,,
+Arrays (1D and 2D),Linear Search,Key Concept,Check each element sequentially. O(n) time. Works on unsorted arrays. Returns index or -1 if not found. Example: for(int i=0; i<arr.length; i++) if(arr[i]==key) return i; return -1;,,,,
+Arrays (1D and 2D),Sorting Arrays,Key Concept,"Arrays.sort(arr) sorts in ascending order (dual-pivot quicksort, O(n log n)). For descending: sort then reverse, or use Integer[] with Collections.reverseOrder(). Custom sort with Comparator.",,,,
+Arrays (1D and 2D),Jagged Arrays,Key Concept,"2D arrays where rows have different lengths. int[][] jag = { {1,2,3}, {4,5}, {6} }; jag[0].length=3, jag[1].length=2. Useful for irregular data (e.g., adjacency lists).",,,,
+Arrays (1D and 2D),Array Limitations,Key Concept,"Fixed size (can't grow/shrink), homogeneous (same type), no bounds checking at creation (only at access). Use ArrayList for dynamic size.",,,,
+Arrays (1D and 2D),1D Array,Worked Example,"Q: Create an int array of size 5, fill it with values, and print the sum.
+A: int[] arr = {10,20,30,40,50}; int sum = 0; for(int x : arr) sum += x; System.out.println('Sum: ' + sum); Output: Sum: 150.",,,,
+Arrays (1D and 2D),2D Array,Worked Example,"Q: Create a 3x3 matrix and print all elements.
+A: int[][] mat = { {1,2,3}, {4,5,6}, {7,8,9} }; for(int i=0; i<mat.length; i++) { for(int j=0; j<mat[i].length; j++) System.out.print(mat[i][j] + ' '); System.out.println(); } Prints the 3x3 matrix.",,,,
+Arrays (1D and 2D),Linear Search,Worked Example,"Q: Write a linear search to find an element in an array.
+A: int linearSearch(int[] arr, int key) { for(int i=0; i<arr.length; i++) if(arr[i]==key) return i; return -1; } Returns index or -1 if not found.",,,,
+Arrays (1D and 2D),Arrays.sort,Worked Example,"Q: How do you sort an array in ascending order? What about descending?
+A: Ascending: Arrays.sort(arr). Descending: Arrays.sort(arr) then reverse, or Integer[] arr = ...; Arrays.sort(arr, Collections.reverseOrder());",,,,
+Arrays (1D and 2D),2D Array Sum,Worked Example,"Q: Write a program to find the sum of all elements in a 2D array.
+A: int sum = 0; for(int[] row : mat) for(int x : row) sum += x; System.out.println('Sum: ' + sum); Iterates all rows and columns.",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: What is an array? What are its characteristics?
+A: An array is a fixed-size collection of same-type elements in contiguous memory. Characteristics: fixed size, 0-based index, homogeneous, fast access by index.",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: How do you declare and initialise a 1D array? Give two ways.
+A: Dynamic: int[] arr = new int[5]; Static: int[] arr = {1,2,3,4,5};",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: What is the index of the first and last element? What happens if you access an invalid index?
+A: First: index 0. Last: index length-1. Invalid index (negative or >= length) throws ArrayIndexOutOfBoundsException.",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: How do you declare a 2D array? How do you access an element?
+A: int[][] mat = new int[3][4]; Element at row i, col j: mat[i][j]. mat.length = rows; mat[0].length = columns.",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: Write a program to find the largest element in an array.
+A: int max = arr[0]; for(int x : arr) if(x > max) max = x; System.out.println('Max: ' + max); Iterates and tracks the maximum.",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: What is the difference between linear search and binary search?
+A: Linear: checks each element (O(n)), works on unsorted. Binary: divides and conquers (O(log n)), requires sorted array.",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: How do you sort an array using java.util.Arrays? How to sort in descending?
+A: Ascending: Arrays.sort(arr). Descending: sort then reverse, or use Integer[] with Collections.reverseOrder().",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: What is a jagged array? Give an example.
+A: A 2D array where rows have different lengths. Example: int[][] jag = { {1,2,3}, {4,5}, {6} }; jag[0].length=3, jag[1].length=2.",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: What is the enhanced for loop? When would you use it?
+A: for (Type x : arr) { ... } iterates over all elements without an index. Use when you don't need the index (simpler, less error-prone).",,,,
+Arrays (1D and 2D),Exercise,Practice Question,"Q: Name four methods of java.util.Arrays. What do they do?
+A: sort(arr) — sort ascending; binarySearch(arr, key) — find index; fill(arr, val) — set all elements; toString(arr) — return string representation; equals(a1, a2) — compare arrays.",,,,
+Arrays (1D and 2D),Key Fact,Fact,Arrays are 0-based indexed (first element at index 0).,,,,
+Arrays (1D and 2D),Key Fact,Fact,Array size is fixed at creation (cannot grow/shrink).,,,,
+Arrays (1D and 2D),Key Fact,Fact,"arr.length gives the number of elements (not a method, a field).",,,,
+Arrays (1D and 2D),Key Fact,Fact,Accessing an invalid index throws ArrayIndexOutOfBoundsException.,,,,
+Arrays (1D and 2D),Key Fact,Fact,2D arrays are arrays of arrays (mat[i] is the i-th row).,,,,
+Arrays (1D and 2D),Key Fact,Fact,Arrays.sort() uses dual-pivot quicksort (O(n log n)).,,,,
+Arrays (1D and 2D),Key Fact,Fact,Binary search requires a sorted array (O(log n)).,,,,
+Arrays (1D and 2D),Key Fact,Fact,"java.util.Arrays provides sort, binarySearch, fill, toString, equals.",,,,
+Binary Search and Linear Search,Searching,Definition,"The process of finding a specific element (key) in a collection of data (array, list).",,,,
+Binary Search and Linear Search,Key,Definition,The value being searched for in the data collection.,,,,
+Binary Search and Linear Search,Linear search (sequential search),Definition,A search algorithm that checks each element sequentially from start to end until the key is found or the end is reached.,,,,
+Binary Search and Linear Search,Binary search,Definition,"A search algorithm that repeatedly divides a sorted array in half, comparing the key with the middle element to eliminate half the search space each step.",,,,
+Binary Search and Linear Search,Time complexity,Definition,A measure of how the running time of an algorithm grows with input size (expressed in Big-O notation).,,,,
+Binary Search and Linear Search,Big-O notation,Definition,"A mathematical notation describing the upper bound of an algorithm's time/space complexity (e.g., O(n), O(log n)).",,,,
+Binary Search and Linear Search,Best case,Definition,"The minimum time an algorithm takes (e.g., key is at the first position in linear search).",,,,
+Binary Search and Linear Search,Worst case,Definition,"The maximum time an algorithm takes (e.g., key is at the end or not present).",,,,
+Binary Search and Linear Search,Average case,Definition,The expected time an algorithm takes over all possible inputs.,,,,
+Binary Search and Linear Search,Sorted array,Definition,An array whose elements are arranged in order (ascending or descending). Required for binary search.,,,,
+Binary Search and Linear Search,Divide and conquer,Definition,"An algorithm design paradigm that divides a problem into smaller subproblems, solves each, and combines (binary search uses this).",,,,
+Binary Search and Linear Search,Search space,Definition,The portion of the array currently being considered (shrinks in binary search).,,,,
+Binary Search and Linear Search,Midpoint (mid),Definition,The middle index of the search space in binary search: mid = (low + high) / 2.,,,,
+Binary Search and Linear Search,Iteration,Definition,A single pass through a loop. Linear search may iterate up to n times; binary search up to log₂n times.,,,,
+Binary Search and Linear Search,Recursion,Definition,A method that calls itself. Binary search can be implemented iteratively or recursively.,,,,
+Binary Search and Linear Search,Return value,Definition,"The index of the found element, or -1 (convention) if not found.",,,,
+Binary Search and Linear Search,Linear Search Algorithm,Key Concept,"Check each element from index 0 to n-1. If arr[i] == key, return i. If loop ends without finding, return -1. Pseudocode: for i=0 to n-1: if arr[i]==key return i; return -1. Simple, works on unsorted arrays.",,,,
+Binary Search and Linear Search,Linear Search Complexity,Key Concept,Best case: O(1) (key at first position). Worst case: O(n) (key at end or absent). Average case: O(n/2) ≈ O(n). Space: O(1). Suitable for small or unsorted arrays.,,,,
+Binary Search and Linear Search,Binary Search Algorithm,Key Concept,"Requires sorted array. Set low=0, high=n-1. While low<=high: mid=(low+high)/2; if arr[mid]==key return mid; if arr[mid]<key low=mid+1; else high=mid-1. Return -1 if not found. Eliminates half the search space each step.",,,,
+Binary Search and Linear Search,Binary Search Complexity,Key Concept,"Best case: O(1) (key at middle). Worst/average: O(log n) (halves search space each step). Space: O(1) iterative, O(log n) recursive (call stack). Much faster than linear for large sorted arrays.",,,,
+Binary Search and Linear Search,Comparison,Key Concept,"Linear: O(n), works on unsorted, simple. Binary: O(log n), requires sorted, faster for large data. For n=1,000,000: linear up to 1,000,000 comparisons; binary ~20. Choose linear for small/unsorted; binary for large/sorted.",,,,
+Binary Search and Linear Search,Binary Search Requirement,Key Concept,"Array MUST be sorted (ascending or descending) before binary search. If unsorted, sort first (O(n log n)) or use linear search. Sorting cost may not be worth it for one-time search on small data.",,,,
+Binary Search and Linear Search,Mid Calculation,Key Concept,"mid = (low + high) / 2 (integer division). For very large arrays, use mid = low + (high - low) / 2 to avoid integer overflow (when low+high exceeds Integer.MAX_VALUE).",,,,
+Binary Search and Linear Search,Iterative Vs Recursive,Key Concept,"Iterative binary search uses a loop (low, high, mid). Recursive binary search calls itself with updated low/high. Both have same time complexity O(log n). Iterative uses O(1) space; recursive uses O(log n) stack space.",,,,
+Binary Search and Linear Search,Return Convention,Key Concept,"Return the index of the found element (0-based). Return -1 if not found (convention, since valid indices are 0 to n-1). Java's Arrays.binarySearch() returns index or (-(insertion point) - 1) if not found.",,,,
+Binary Search and Linear Search,Applications,Key Concept,"Linear: small lists, unsorted data, one-time search. Binary: large sorted databases, dictionaries, phone books, finding elements in sorted arrays, algorithmic problems (finding boundaries, peak elements).",,,,
+Binary Search and Linear Search,Big O Explained,Key Concept,O(n) means time grows linearly with n (double n → double time). O(log n) means time grows logarithmically (double n → add one step). O(1) is constant (independent of n). Binary search's O(log n) is why it's so fast for large data.,,,,
+Binary Search and Linear Search,Edge Cases,Key Concept,Empty array (return -1 immediately). Single element (check it). Key smaller than all / larger than all (binary search terminates quickly). Duplicate elements (binary search may return any matching index). Negative numbers (work if sorted).,,,,
+Binary Search and Linear Search,Linear Search,Worked Example,"Q: Write a linear search function. What is its time complexity?
+A: int linearSearch(int[] arr, int key) { for(int i=0; i<arr.length; i++) if(arr[i]==key) return i; return -1; } Time: O(n) worst case (checks all n elements). Works on unsorted arrays.",,,,
+Binary Search and Linear Search,Binary Search,Worked Example,"Q: Write a binary search for a sorted array. What is its time complexity?
+A: int binarySearch(int[] arr, int key) { int low=0, high=arr.length-1; while(low<=high) { int mid=(low+high)/2; if(arr[mid]==key) return mid; else if(arr[mid]<key) low=mid+1; else high=mid-1; } return -1; } Time: O(log n). Requires sorted array.",,,,
+Binary Search and Linear Search,Trace Binary Search,Worked Example,"Q: Trace binary search for key=7 in sorted array [1,3,5,7,9,11,13].
+A: low=0, high=6, mid=3, arr[3]=7 == key → found at index 3. One comparison! (Best case). For key=11: mid=3 (7<11) → low=4; mid=5 (11==11) → found at index 5. Two comparisons.",,,,
+Binary Search and Linear Search,Complexity Comparison,Worked Example,"Q: For an array of 1,000,000 elements, how many comparisons in worst case for linear vs binary search?
+A: Linear: up to 1,000,000 comparisons (O(n)). Binary: up to ~20 comparisons (log₂1,000,000 ≈ 20, O(log n)). Binary is ~50,000× faster in the worst case.",,,,
+Binary Search and Linear Search,Binary Search Requirement,Worked Example,"Q: Can you use binary search on an unsorted array? What must you do first?
+A: No. Binary search requires a sorted array. You must sort it first (Arrays.sort(), O(n log n)) or use linear search. For one-time search on small data, linear may be better (sorting cost > search savings).",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: What is linear search? Write its algorithm.
+A: Linear search checks each element sequentially. Algorithm: for i=0 to n-1: if arr[i]==key return i; return -1. Time: O(n).",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: What is binary search? What is its main requirement?
+A: Binary search repeatedly divides a sorted array in half. Requirement: the array must be sorted. Time: O(log n).",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: Compare the time complexity of linear and binary search.
+A: Linear: O(n) (worst case checks all n). Binary: O(log n) (halves search space each step). Binary is much faster for large sorted arrays.",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: Trace binary search for key=5 in [1,3,5,7,9].
+A: low=0, high=4, mid=2, arr[2]=5 == key → found at index 2. One comparison (best case).",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: Why can't binary search be used on an unsorted array? What happens if you try?
+A: Binary search assumes the array is sorted to eliminate half the space. On unsorted data, it gives incorrect results (may miss the key or return wrong index). Sort first or use linear search.",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: Write a recursive binary search function.
+A: int binarySearch(int[] arr, int low, int high, int key) { if(low>high) return -1; int mid=(low+high)/2; if(arr[mid]==key) return mid; else if(arr[mid]<key) return binarySearch(arr, mid+1, high, key); else return binarySearch(arr, low, mid-1, key); }",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: What is the best, worst, and average case for linear search?
+A: Best: O(1) (key at first position). Worst: O(n) (key at end or absent). Average: O(n/2) ≈ O(n).",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: What is the best, worst, and average case for binary search?
+A: Best: O(1) (key at middle). Worst/average: O(log n) (halves search space each step).",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: For n=1,048,576 (2²⁰), how many comparisons in worst case for each search?
+A: Linear: 1,048,576 comparisons (O(n)). Binary: 20 comparisons (log₂2²⁰ = 20, O(log n)). Binary is ~52,000× faster.",,,,
+Binary Search and Linear Search,Exercise,Practice Question,"Q: When would you choose linear search over binary search? Explain.
+A: Linear search for: (1) small arrays (overhead of sorting not worth it), (2) unsorted arrays (no sorting needed), (3) one-time search on unsorted data. Binary search for: large sorted arrays, repeated searches on the same sorted data.",,,,
+Binary Search and Linear Search,Key Fact,Fact,Linear search checks each element one by one (O(n)).,,,,
+Binary Search and Linear Search,Key Fact,Fact,Binary search halves the search space each step (O(log n)).,,,,
+Binary Search and Linear Search,Key Fact,Fact,Binary search requires a sorted array.,,,,
+Binary Search and Linear Search,Key Fact,Fact,"For n=1,000,000: linear up to 1,000,000 comparisons; binary ~20.",,,,
+Binary Search and Linear Search,Key Fact,Fact,Big-O: O(n) grows linearly; O(log n) grows logarithmically.,,,,
+Binary Search and Linear Search,Key Fact,Fact,Binary search can be implemented iteratively or recursively.,,,,
+Binary Search and Linear Search,Key Fact,Fact,Java's Arrays.binarySearch() implements binary search (returns index or negative insertion point).,,,,
+Binary Search and Linear Search,Key Fact,Fact,Donald Knuth's 'The Art of Computer Programming' is the definitive reference on search algorithms.,,,,
