@@ -1,0 +1,511 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment,notable_figures,important_events,key_facts
+1,Computer Hardware Components,Definition: Computer Hardware,"The physical, tangible parts of a computer system that can be seen and touched, e.g., monitor, keyboard, CPU, mouse.",Computer Hardware,,,,,,
+1,Computer Hardware Components,Definition: Motherboard,"The main circuit board of a computer that connects all components (CPU, RAM, storage, expansion cards) and allows them to communicate.",Motherboard,,,,,,
+1,Computer Hardware Components,Definition: CPU (Central Processing Unit),"The brain of the computer that performs all calculations and executes instructions; consists of ALU, CU, and registers.",CPU (Central Processing Unit),,,,,,
+1,Computer Hardware Components,Definition: ALU (Arithmetic Logic Unit),"The part of the CPU that performs arithmetic (add, subtract) and logical (AND, OR, NOT) operations.",ALU (Arithmetic Logic Unit),,,,,,
+1,Computer Hardware Components,Definition: CU (Control Unit),"The part of the CPU that directs the operation of the processor, decoding instructions and controlling data flow.",CU (Control Unit),,,,,,
+1,Computer Hardware Components,Definition: RAM (Random Access Memory),Volatile memory that stores data and programs currently in use; loses its content when power is turned off.,RAM (Random Access Memory),,,,,,
+1,Computer Hardware Components,Definition: ROM (Read Only Memory),Non-volatile memory that stores permanent instructions (like BIOS); content cannot be easily modified.,ROM (Read Only Memory),,,,,,
+1,Computer Hardware Components,Definition: Hard Disk Drive (HDD),A non-volatile storage device that uses magnetic platters to store data permanently.,Hard Disk Drive (HDD),,,,,,
+1,Computer Hardware Components,Definition: Solid State Drive (SSD),A non-volatile storage device that uses flash memory; faster and more durable than HDD.,Solid State Drive (SSD),,,,,,
+1,Computer Hardware Components,Definition: Expansion Card,"A circuit board that can be inserted into an expansion slot to add functionality (e.g., graphics card, sound card).",Expansion Card,,,,,,
+1,Computer Hardware Components,Definition: Graphics Card (GPU),"An expansion card that processes and renders images, video, and animations to the display.",Graphics Card (GPU),,,,,,
+1,Computer Hardware Components,Definition: Sound Card,An expansion card that processes audio input and output for the computer.,Sound Card,,,,,,
+1,Computer Hardware Components,Definition: Network Interface Card (NIC),A card that allows a computer to connect to a network (wired or wireless).,Network Interface Card (NIC),,,,,,
+1,Computer Hardware Components,Definition: Ribbon Cable,"A flat, multi-wire cable used to connect devices like hard drives and CD-ROMs to the motherboard.",Ribbon Cable,,,,,,
+1,Computer Hardware Components,Definition: Power Supply Unit (PSU),A component that converts AC power from the outlet to DC power for the computer's internal components.,Power Supply Unit (PSU),,,,,,
+1,Computer Hardware Components,Definition: Input Device,"A hardware device used to send data to a computer (e.g., keyboard, mouse, scanner, microphone).",Input Device,,,,,,
+1,Computer Hardware Components,Definition: Output Device,"A hardware device that receives data from a computer and presents it (e.g., monitor, printer, speakers).",Output Device,,,,,,
+1,Computer Hardware Components,Definition: Storage Device,"A device used to store data permanently (e.g., hard disk, SSD, USB drive, optical disc).",Storage Device,,,,,,
+1,Computer Hardware Components,Key Concept: Internal Vs External,"Internal components are built into the computer (motherboard, CPU, RAM); external components are connected via ports (monitor, keyboard, printer).",internal_vs_external,,,,,,
+1,Computer Hardware Components,Key Concept: Motherboard Role,The motherboard is the main circuit board that connects and allows communication between all computer components.,motherboard_role,,,,,,
+1,Computer Hardware Components,Key Concept: Cpu Components,"CPU consists of ALU (arithmetic/logic), CU (control), and registers (temporary storage).",cpu_components,,,,,,
+1,Computer Hardware Components,Key Concept: Ram Vs Rom,RAM is volatile (loses data on power off) and read/write; ROM is non-volatile and read-only.,ram_vs_rom,,,,,,
+1,Computer Hardware Components,Key Concept: Hdd Vs Ssd,"HDD uses magnetic platters (slower, cheaper, larger); SSD uses flash memory (faster, more durable, expensive).",hdd_vs_ssd,,,,,,
+1,Computer Hardware Components,Key Concept: Expansion Slots,"Expansion slots on the motherboard allow adding cards (graphics, sound, network) to enhance functionality.",expansion_slots,,,,,,
+1,Computer Hardware Components,Key Concept: Input Output Devices,Input devices send data to the computer; output devices present data from the computer.,input_output_devices,,,,,,
+1,Computer Hardware Components,Key Concept: Storage Hierarchy,Storage from fastest to slowest: Registers → Cache → RAM → SSD → HDD → Optical/Backup.,storage_hierarchy,,,,,,
+1,Computer Hardware Components,Worked Example 1,Name the component that acts as the brain of the computer. Answer: CPU (Central Processing Unit).,,,Name the component that acts as the brain of the computer. Answer: CPU (Central Processing Unit).,,,,
+1,Computer Hardware Components,Worked Example 2,What is the difference between RAM and ROM? RAM is volatile and read/write; ROM is non-volatile and read-only.,,,What is the difference between RAM and ROM? RAM is volatile and read/write; ROM is non-volatile and read-only.,,,,
+1,Computer Hardware Components,Worked Example 3,"Name two input devices and two output devices. Answer: Input: keyboard, mouse. Output: monitor, printer.",,,"Name two input devices and two output devices. Answer: Input: keyboard, mouse. Output: monitor, printer.",,,,
+1,Computer Hardware Components,Worked Example 4,What is the role of the motherboard? It connects all components and allows them to communicate.,,,What is the role of the motherboard? It connects all components and allows them to communicate.,,,,
+1,Computer Hardware Components,Exercise 1,"Q: What is computer hardware? Give three examples.
+A: Physical parts of a computer; e.g., monitor, keyboard, CPU, mouse.",,,,,,,
+1,Computer Hardware Components,Exercise 2,"Q: What is the function of the CPU?
+A: It performs all calculations and executes instructions; it is the brain of the computer.",,,,,,,
+1,Computer Hardware Components,Exercise 3,"Q: What is the difference between RAM and ROM?
+A: RAM is volatile (loses data on power off) and read/write; ROM is non-volatile and read-only.",,,,,,,
+1,Computer Hardware Components,Exercise 4,"Q: Name the three main components of the CPU.
+A: ALU (Arithmetic Logic Unit), CU (Control Unit), and registers.",,,,,,,
+1,Computer Hardware Components,Exercise 5,"Q: What is the difference between HDD and SSD?
+A: HDD uses magnetic platters (slower, cheaper); SSD uses flash memory (faster, more durable).",,,,,,,
+1,Computer Hardware Components,Exercise 6,"Q: What is a motherboard? What is its role?
+A: The main circuit board; it connects all components and allows them to communicate.",,,,,,,
+1,Computer Hardware Components,Exercise 7,"Q: Name two input devices and two output devices.
+A: Input: keyboard, mouse. Output: monitor, printer.",,,,,,,
+1,Computer Hardware Components,Exercise 8,"Q: What is an expansion card? Give two examples.
+A: A circuit board inserted into an expansion slot to add functionality; e.g., graphics card, sound card, NIC.",,,,,,,
+1,Computer Hardware Components,Exercise 9,"Q: What is the function of the Power Supply Unit (PSU)?
+A: It converts AC power from the outlet to DC power for the computer's internal components.",,,,,,,
+1,Computer Hardware Components,Exercise 10,"Q: What is a ribbon cable used for?
+A: To connect devices like hard drives and CD-ROMs to the motherboard.",,,,,,,
+1,Computer Hardware Components,Key Fact 1,The CPU is often called the 'brain' of the computer.,,,,,,,The CPU is often called the 'brain' of the computer.
+1,Computer Hardware Components,Key Fact 2,RAM stands for Random Access Memory; it is volatile.,,,,,,,RAM stands for Random Access Memory; it is volatile.
+1,Computer Hardware Components,Key Fact 3,ROM stands for Read Only Memory; it is non-volatile.,,,,,,,ROM stands for Read Only Memory; it is non-volatile.
+1,Computer Hardware Components,Key Fact 4,Moore's Law states that transistor count on a chip doubles approximately every 2 years.,,,,,,,Moore's Law states that transistor count on a chip doubles approximately every 2 years.
+1,Computer Hardware Components,Key Fact 5,"The first microprocessor, Intel 4004, was released in 1971.",,,,,,,"The first microprocessor, Intel 4004, was released in 1971."
+1,Computer Hardware Components,Key Fact 6,SSDs are faster than HDDs because they have no moving parts.,,,,,,,SSDs are faster than HDDs because they have no moving parts.
+1,Computer Hardware Components,Key Fact 7,"The motherboard contains the CPU socket, RAM slots, and expansion slots.",,,,,,,"The motherboard contains the CPU socket, RAM slots, and expansion slots."
+1,Computer Hardware Components,Key Fact 8,A graphics card (GPU) is essential for gaming and video editing.,,,,,,,A graphics card (GPU) is essential for gaming and video editing.
+1,Computer Hardware Components,Notable Figure 1,John von Neumann (1903-1957) - Developed the stored-program computer architecture used in modern computers,,,,,John von Neumann (1903-1957) - Developed the stored-program computer architecture used in modern computers,,
+1,Computer Hardware Components,Notable Figure 2,"Gordon Moore (1929-2023) - Co-founder of Intel, formulated Moore's Law (transistor count doubles every 2 years)",,,,,"Gordon Moore (1929-2023) - Co-founder of Intel, formulated Moore's Law (transistor count doubles every 2 years)",,
+1,Computer Hardware Components,Notable Figure 3,Douglas Engelbart (1925-2013) - Invented the computer mouse,,,,,Douglas Engelbart (1925-2013) - Invented the computer mouse,,
+1,Computer Hardware Components,Notable Figure 4,"Seymour Cray (1915-1996) - Father of supercomputing, designed the first commercial supercomputer",,,,,"Seymour Cray (1915-1996) - Father of supercomputing, designed the first commercial supercomputer",,
+1,Computer Hardware Components,Important Event 1,1945 - John von Neumann describes the stored-program computer architecture,,,,,,1945 - John von Neumann describes the stored-program computer architecture,
+1,Computer Hardware Components,Important Event 2,1958 - Jack Kilby invents the integrated circuit,,,,,,1958 - Jack Kilby invents the integrated circuit,
+1,Computer Hardware Components,Important Event 3,"1971 - Intel 4004, the first microprocessor, released",,,,,,"1971 - Intel 4004, the first microprocessor, released",
+1,Computer Hardware Components,Important Event 4,1981 - IBM PC launched with Intel 8088 processor,,,,,,1981 - IBM PC launched with Intel 8088 processor,
+1,Computer Hardware Components,Important Event 5,1984 - Apple Macintosh popularizes the GUI and mouse,,,,,,1984 - Apple Macintosh popularizes the GUI and mouse,
+1,Computer Hardware Components,Important Event 6,2000s - SSDs begin replacing HDDs in high-end computers,,,,,,2000s - SSDs begin replacing HDDs in high-end computers,
+2,Number System: Introduction,Definition: Number System,A way of representing numbers using a set of digits or symbols; computers use different number systems for data representation.,Number System,,,,,,
+2,Number System: Introduction,Definition: Binary Number System,A base-2 number system using only two digits: 0 and 1; the language of computers.,Binary Number System,,,,,,
+2,Number System: Introduction,Definition: Decimal Number System,A base-10 number system using digits 0-9; the number system humans use daily.,Decimal Number System,,,,,,
+2,Number System: Introduction,Definition: Octal Number System,A base-8 number system using digits 0-7; used as a shorthand for binary.,Octal Number System,,,,,,
+2,Number System: Introduction,Definition: Hexadecimal Number System,A base-16 number system using digits 0-9 and letters A-F; used in computing for compact binary representation.,Hexadecimal Number System,,,,,,
+2,Number System: Introduction,Definition: Base (Radix),"The number of unique digits used in a number system (e.g., binary = 2, decimal = 10, octal = 8, hexadecimal = 16).",Base (Radix),,,,,,
+2,Number System: Introduction,Definition: Bit (Binary Digit),The smallest unit of data in a computer; a single 0 or 1.,Bit (Binary Digit),,,,,,
+2,Number System: Introduction,Definition: Byte,A group of 8 bits; the basic unit of data storage in computers.,Byte,,,,,,
+2,Number System: Introduction,Definition: Nibble,A group of 4 bits; half a byte.,Nibble,,,,,,
+2,Number System: Introduction,Definition: Most Significant Bit (MSB),"The leftmost bit in a binary number, having the highest value.",Most Significant Bit (MSB),,,,,,
+2,Number System: Introduction,Definition: Least Significant Bit (LSB),"The rightmost bit in a binary number, having the lowest value.",Least Significant Bit (LSB),,,,,,
+2,Number System: Introduction,Definition: Binary to Decimal Conversion,Multiplying each binary digit by its place value (power of 2) and summing the results.,Binary to Decimal Conversion,,,,,,
+2,Number System: Introduction,Definition: Decimal to Binary Conversion,Repeatedly dividing the decimal number by 2 and collecting remainders.,Decimal to Binary Conversion,,,,,,
+2,Number System: Introduction,Definition: ASCII (American Standard Code for Information Interchange),A character encoding standard that assigns a unique number (0-127) to each character.,ASCII (American Standard Code for Information Interchange),,,,,,
+2,Number System: Introduction,Key Concept: Four Number Systems,"Binary (base 2), Decimal (base 10), Octal (base 8), and Hexadecimal (base 16).",four_number_systems,,,,,,
+2,Number System: Introduction,Key Concept: Binary Digits,Binary uses only 0 and 1; these represent off and on states in electronic circuits.,binary_digits,,,,,,
+2,Number System: Introduction,Key Concept: Bit Byte Nibble,1 bit = 1 binary digit; 1 nibble = 4 bits; 1 byte = 8 bits.,bit_byte_nibble,,,,,,
+2,Number System: Introduction,Key Concept: Binary To Decimal,"Multiply each bit by its place value (2^n) and sum; e.g., 1011 = 1×8 + 0×4 + 1×2 + 1×1 = 11.",binary_to_decimal,,,,,,
+2,Number System: Introduction,Key Concept: Decimal To Binary,"Repeatedly divide by 2 and collect remainders in reverse order; e.g., 11 = 1011.",decimal_to_binary,,,,,,
+2,Number System: Introduction,Key Concept: Hexadecimal Digits,"Hex uses 0-9 and A-F (A=10, B=11, C=12, D=13, E=14, F=15).",hexadecimal_digits,,,,,,
+2,Number System: Introduction,Key Concept: Binary Hex Relationship,"Every 4 binary digits = 1 hexadecimal digit; e.g., 1111 = F, 1010 = A.",binary_hex_relationship,,,,,,
+2,Number System: Introduction,Key Concept: Data Sizes,"1 Byte = 8 bits, 1 KB = 1024 Bytes, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB.",data_sizes,,,,,,
+2,Number System: Introduction,Worked Example 1,Convert binary 1011 to decimal. Answer: 1×8 + 0×4 + 1×2 + 1×1 = 11.,,,Convert binary 1011 to decimal. Answer: 1×8 + 0×4 + 1×2 + 1×1 = 11.,,,,
+2,Number System: Introduction,Worked Example 2,"Convert decimal 13 to binary. Answer: 13 ÷ 2 = 6 R1, 6 ÷ 2 = 3 R0, 3 ÷ 2 = 1 R1, 1 ÷ 2 = 0 R1 → 1101.",,,"Convert decimal 13 to binary. Answer: 13 ÷ 2 = 6 R1, 6 ÷ 2 = 3 R0, 3 ÷ 2 = 1 R1, 1 ÷ 2 = 0 R1 → 1101.",,,,
+2,Number System: Introduction,Worked Example 3,How many bits are in 2 bytes? Answer: 2 × 8 = 16 bits.,,,How many bits are in 2 bytes? Answer: 2 × 8 = 16 bits.,,,,
+2,Number System: Introduction,Worked Example 4,Convert binary 1111 to hexadecimal. Answer: 1111 = F.,,,Convert binary 1111 to hexadecimal. Answer: 1111 = F.,,,,
+2,Number System: Introduction,Exercise 1,"Q: What is a number system? Name the four types used in computing.
+A: A way of representing numbers; Binary (base 2), Decimal (base 10), Octal (base 8), Hexadecimal (base 16).",,,,,,,
+2,Number System: Introduction,Exercise 2,"Q: What is the base of the binary number system? Name its digits.
+A: Base 2; digits are 0 and 1.",,,,,,,
+2,Number System: Introduction,Exercise 3,"Q: Convert binary 1010 to decimal.
+A: 1×8 + 0×4 + 1×2 + 0×1 = 10.",,,,,,,
+2,Number System: Introduction,Exercise 4,"Q: Convert decimal 15 to binary.
+A: 15 ÷ 2 = 7 R1, 7 ÷ 2 = 3 R1, 3 ÷ 2 = 1 R1, 1 ÷ 2 = 0 R1 → 1111.",,,,,,,
+2,Number System: Introduction,Exercise 5,"Q: How many bits are in 1 byte? How many in 3 bytes?
+A: 1 byte = 8 bits; 3 bytes = 24 bits.",,,,,,,
+2,Number System: Introduction,Exercise 6,"Q: What is a nibble? How many bits does it contain?
+A: A group of 4 bits; half a byte.",,,,,,,
+2,Number System: Introduction,Exercise 7,"Q: What is the hexadecimal equivalent of binary 1111?
+A: F (15 in decimal).",,,,,,,
+2,Number System: Introduction,Exercise 8,"Q: What does ASCII stand for? What is its purpose?
+A: American Standard Code for Information Interchange; assigns unique numbers to characters.",,,,,,,
+2,Number System: Introduction,Exercise 9,"Q: What is the difference between MSB and LSB?
+A: MSB is the leftmost bit (highest value); LSB is the rightmost bit (lowest value).",,,,,,,
+2,Number System: Introduction,Exercise 10,"Q: Convert decimal 8 to binary.
+A: 8 ÷ 2 = 4 R0, 4 ÷ 2 = 2 R0, 2 ÷ 2 = 1 R0, 1 ÷ 2 = 0 R1 → 1000.",,,,,,,
+2,Number System: Introduction,Key Fact 1,Binary is the language of computers; all data is stored as 0s and 1s.,,,,,,,Binary is the language of computers; all data is stored as 0s and 1s.
+2,Number System: Introduction,Key Fact 2,A bit is the smallest unit of data; a byte is 8 bits.,,,,,,,A bit is the smallest unit of data; a byte is 8 bits.
+2,Number System: Introduction,Key Fact 3,Gottfried Leibniz developed the modern binary number system in 1703.,,,,,,,Gottfried Leibniz developed the modern binary number system in 1703.
+2,Number System: Introduction,Key Fact 4,George Boole's Boolean algebra is the foundation of digital logic.,,,,,,,George Boole's Boolean algebra is the foundation of digital logic.
+2,Number System: Introduction,Key Fact 5,Hexadecimal is used because it is a compact way to represent binary.,,,,,,,Hexadecimal is used because it is a compact way to represent binary.
+2,Number System: Introduction,Key Fact 6,1 KB = 1024 bytes (not 1000) because computers use base 2.,,,,,,,1 KB = 1024 bytes (not 1000) because computers use base 2.
+2,Number System: Introduction,Key Fact 7,"ASCII uses 7 bits to represent 128 characters (letters, numbers, symbols).",,,,,,,"ASCII uses 7 bits to represent 128 characters (letters, numbers, symbols)."
+2,Number System: Introduction,Key Fact 8,The MSB has the highest place value; the LSB has the lowest.,,,,,,,The MSB has the highest place value; the LSB has the lowest.
+2,Number System: Introduction,Notable Figure 1,Gottfried Wilhelm Leibniz (1646-1716) - Developed the modern binary number system,,,,,Gottfried Wilhelm Leibniz (1646-1716) - Developed the modern binary number system,,
+2,Number System: Introduction,Notable Figure 2,"George Boole (1815-1864) - Developed Boolean algebra, the basis of digital logic",,,,,"George Boole (1815-1864) - Developed Boolean algebra, the basis of digital logic",,
+2,Number System: Introduction,Notable Figure 3,"Claude Shannon (1916-2001) - Father of information theory, applied Boolean algebra to circuits",,,,,"Claude Shannon (1916-2001) - Father of information theory, applied Boolean algebra to circuits",,
+2,Number System: Introduction,Notable Figure 4,Frances Allen (1932-2020) - Pioneer in compiler optimization and computing,,,,,Frances Allen (1932-2020) - Pioneer in compiler optimization and computing,,
+2,Number System: Introduction,Important Event 1,1703 - Leibniz publishes his work on the binary number system,,,,,,1703 - Leibniz publishes his work on the binary number system,
+2,Number System: Introduction,Important Event 2,"1854 - George Boole publishes 'The Laws of Thought', founding Boolean algebra",,,,,,"1854 - George Boole publishes 'The Laws of Thought', founding Boolean algebra",
+2,Number System: Introduction,Important Event 3,1937 - Claude Shannon's master's thesis applies Boolean algebra to digital circuits,,,,,,1937 - Claude Shannon's master's thesis applies Boolean algebra to digital circuits,
+2,Number System: Introduction,Important Event 4,1963 - ASCII character encoding standard developed,,,,,,1963 - ASCII character encoding standard developed,
+3,Computer Virus and Security,Definition: Computer Virus,A malicious program that replicates itself by modifying other programs or files and spreading to other computers.,Computer Virus,,,,,,
+3,Computer Virus and Security,Definition: Malware (Malicious Software),"Any software intentionally designed to cause damage to a computer, server, or network.",Malware (Malicious Software),,,,,,
+3,Computer Virus and Security,Definition: Worm,A type of malware that replicates itself and spreads across networks without human intervention.,Worm,,,,,,
+3,Computer Virus and Security,Definition: Trojan Horse,Malware disguised as legitimate software; it does not self-replicate but creates backdoors for attackers.,Trojan Horse,,,,,,
+3,Computer Virus and Security,Definition: Spyware,Malware that secretly monitors and collects information about a user's activities.,Spyware,,,,,,
+3,Computer Virus and Security,Definition: Ransomware,Malware that encrypts a victim's files and demands payment (ransom) for decryption.,Ransomware,,,,,,
+3,Computer Virus and Security,Definition: Adware,"Software that displays unwanted advertisements, often bundled with free programs.",Adware,,,,,,
+3,Computer Virus and Security,Definition: Boot Sector Virus,A virus that infects the boot sector of a disk or the Master Boot Record (MBR) of a hard drive.,Boot Sector Virus,,,,,,
+3,Computer Virus and Security,Definition: Firewall,A security system that monitors and controls incoming and outgoing network traffic based on rules.,Firewall,,,,,,
+3,Computer Virus and Security,Definition: Antivirus Software,"A program that detects, prevents, and removes malware from a computer.",Antivirus Software,,,,,,
+3,Computer Virus and Security,Definition: Encryption,The process of converting data into a code to prevent unauthorized access.,Encryption,,,,,,
+3,Computer Virus and Security,Definition: Phishing,A cyber attack that uses fraudulent emails or websites to trick users into revealing sensitive information.,Phishing,,,,,,
+3,Computer Virus and Security,Definition: Backdoor,A hidden method of bypassing normal authentication to access a system.,Backdoor,,,,,,
+3,Computer Virus and Security,Definition: Zero-day Exploit,An attack that targets a previously unknown vulnerability before a patch is available.,Zero-day Exploit,,,,,,
+3,Computer Virus and Security,Key Concept: Virus Types,"File infector, boot sector, macro, polymorphic, metamorphic, and ransomware viruses.",virus_types,,,,,,
+3,Computer Virus and Security,Key Concept: Virus Symptoms,"Slow performance, unexpected pop-ups, file corruption, program crashes, unusual network activity.",virus_symptoms,,,,,,
+3,Computer Virus and Security,Key Concept: Virus Transmission,"Via email attachments, infected downloads, removable drives, network shares, and malicious websites.",virus_transmission,,,,,,
+3,Computer Virus and Security,Key Concept: Prevention Measures,"Use antivirus, keep software updated, avoid suspicious links/attachments, use firewall, backup data regularly.",prevention_measures,,,,,,
+3,Computer Virus and Security,Key Concept: Malware Vs Virus,Malware is the umbrella term; a virus is a type of malware that self-replicates by modifying files.,malware_vs_virus,,,,,,
+3,Computer Virus and Security,Key Concept: Firewall Role,A firewall blocks unauthorized access while permitting legitimate communication.,firewall_role,,,,,,
+3,Computer Virus and Security,Key Concept: Antivirus Function,"Scans files for known virus signatures, quarantines threats, and removes malware.",antivirus_function,,,,,,
+3,Computer Virus and Security,Key Concept: Cyber Security Best Practices,"Strong passwords, two-factor authentication, regular updates, cautious browsing, data backup.",cyber_security_best_practices,,,,,,
+3,Computer Virus and Security,Worked Example 1,What is the difference between a virus and a worm? A virus needs a host file to spread; a worm spreads independently across networks.,,,What is the difference between a virus and a worm? A virus needs a host file to spread; a worm spreads independently across networks.,,,,
+3,Computer Virus and Security,Worked Example 2,"Name two symptoms of a virus infection. Answer: Slow performance, unexpected pop-ups, file corruption.",,,"Name two symptoms of a virus infection. Answer: Slow performance, unexpected pop-ups, file corruption.",,,,
+3,Computer Virus and Security,Worked Example 3,What is ransomware? Answer: Malware that encrypts files and demands payment for decryption.,,,What is ransomware? Answer: Malware that encrypts files and demands payment for decryption.,,,,
+3,Computer Virus and Security,Worked Example 4,"How can you prevent virus infection? Answer: Use antivirus, avoid suspicious links, keep software updated, backup data.",,,"How can you prevent virus infection? Answer: Use antivirus, avoid suspicious links, keep software updated, backup data.",,,,
+3,Computer Virus and Security,Exercise 1,"Q: What is a computer virus? How does it spread?
+A: A malicious program that replicates by modifying files; spreads via email, downloads, removable drives, and networks.",,,,,,,
+3,Computer Virus and Security,Exercise 2,"Q: What is the difference between a virus and a worm?
+A: A virus needs a host file; a worm spreads independently across networks.",,,,,,,
+3,Computer Virus and Security,Exercise 3,"Q: What is a Trojan horse? How is it different from a virus?
+A: Malware disguised as legitimate software; it does not self-replicate but creates backdoors.",,,,,,,
+3,Computer Virus and Security,Exercise 4,"Q: Name three symptoms of a virus infection.
+A: Slow performance, unexpected pop-ups, file corruption, program crashes, unusual network activity.",,,,,,,
+3,Computer Virus and Security,Exercise 5,"Q: What is ransomware? Give one example.
+A: Malware that encrypts files and demands payment; e.g., WannaCry (2017).",,,,,,,
+3,Computer Virus and Security,Exercise 6,"Q: What is a firewall? What is its purpose?
+A: A security system that monitors and controls network traffic based on rules.",,,,,,,
+3,Computer Virus and Security,Exercise 7,"Q: What is phishing? How can you avoid it?
+A: Fraudulent emails/websites tricking users into revealing sensitive info; avoid by verifying senders and not clicking suspicious links.",,,,,,,
+3,Computer Virus and Security,Exercise 8,"Q: Name two prevention measures against viruses.
+A: Use antivirus software, keep software updated, avoid suspicious links, use firewall, backup data.",,,,,,,
+3,Computer Virus and Security,Exercise 9,"Q: What is a boot sector virus?
+A: A virus that infects the boot sector of a disk or the Master Boot Record (MBR) of a hard drive.",,,,,,,
+3,Computer Virus and Security,Exercise 10,"Q: Who coined the term 'computer virus' and when?
+A: Fred Cohen in 1983.",,,,,,,
+3,Computer Virus and Security,Key Fact 1,"The Creeper (1971) was the first computer worm, displayed 'I'm the creeper, catch me if you can!'",,,,,,,"The Creeper (1971) was the first computer worm, displayed 'I'm the creeper, catch me if you can!'"
+3,Computer Virus and Security,Key Fact 2,"The Brain virus (1986) was the first PC virus, created for MS-DOS.",,,,,,,"The Brain virus (1986) was the first PC virus, created for MS-DOS."
+3,Computer Virus and Security,Key Fact 3,ILOVEYOU (2000) caused an estimated $10 billion in damage worldwide.,,,,,,,ILOVEYOU (2000) caused an estimated $10 billion in damage worldwide.
+3,Computer Virus and Security,Key Fact 4,WannaCry (2017) exploited a Windows vulnerability and affected 150+ countries.,,,,,,,WannaCry (2017) exploited a Windows vulnerability and affected 150+ countries.
+3,Computer Virus and Security,Key Fact 5,Antivirus software uses signature-based and heuristic detection methods.,,,,,,,Antivirus software uses signature-based and heuristic detection methods.
+3,Computer Virus and Security,Key Fact 6,"A firewall can be hardware-based, software-based, or both.",,,,,,,"A firewall can be hardware-based, software-based, or both."
+3,Computer Virus and Security,Key Fact 7,Two-factor authentication adds an extra layer of security beyond passwords.,,,,,,,Two-factor authentication adds an extra layer of security beyond passwords.
+3,Computer Virus and Security,Key Fact 8,Regular data backups are the best defense against ransomware.,,,,,,,Regular data backups are the best defense against ransomware.
+3,Computer Virus and Security,Notable Figure 1,Fred Cohen (1966-) - Coined the term 'computer virus' in 1983,,,,,Fred Cohen (1966-) - Coined the term 'computer virus' in 1983,,
+3,Computer Virus and Security,Notable Figure 2,John von Neumann (1903-1957) - Theoretical foundation for self-replicating automata,,,,,John von Neumann (1903-1957) - Theoretical foundation for self-replicating automata,,
+3,Computer Virus and Security,Notable Figure 3,Kevin Mitnick (1963-2023) - Famous hacker turned security consultant,,,,,Kevin Mitnick (1963-2023) - Famous hacker turned security consultant,,
+3,Computer Virus and Security,Notable Figure 4,"Bruce Schneier (1963-) - Cryptographer and security expert, author of 'Applied Cryptography'",,,,,"Bruce Schneier (1963-) - Cryptographer and security expert, author of 'Applied Cryptography'",,
+3,Computer Virus and Security,Important Event 1,"1971 - Creeper, the first computer worm, appeared on ARPANET",,,,,,"1971 - Creeper, the first computer worm, appeared on ARPANET",
+3,Computer Virus and Security,Important Event 2,1983 - Fred Cohen coined the term 'computer virus',,,,,,1983 - Fred Cohen coined the term 'computer virus',
+3,Computer Virus and Security,Important Event 3,"1986 - Brain, the first PC virus, created for MS-DOS",,,,,,"1986 - Brain, the first PC virus, created for MS-DOS",
+3,Computer Virus and Security,Important Event 4,2000 - ILOVEYOU worm infected millions of computers worldwide,,,,,,2000 - ILOVEYOU worm infected millions of computers worldwide,
+3,Computer Virus and Security,Important Event 5,"2017 - WannaCry ransomware attack affected 200,000+ computers in 150 countries",,,,,,"2017 - WannaCry ransomware attack affected 200,000+ computers in 150 countries",
+3,Computer Virus and Security,Important Event 6,2021 - SolarWinds supply chain attack compromised thousands of organizations,,,,,,2021 - SolarWinds supply chain attack compromised thousands of organizations,
+4,Ethics and Safety Measures in Computing,Definition: Computer Ethics,The moral principles and standards that guide the use of computers and the internet.,Computer Ethics,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Cyberbullying,"The use of electronic communication to harass, threaten, or embarrass a person.",Cyberbullying,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Plagiarism,"The act of using someone else's work, ideas, or words without proper attribution.",Plagiarism,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Copyright,A legal right that gives the creator of an original work exclusive rights to its use and distribution.,Copyright,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Intellectual Property (IP),"Creations of the mind, such as inventions, literary works, designs, and symbols, protected by law.",Intellectual Property (IP),,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Privacy,The right of an individual to control their personal information and how it is collected and used.,Privacy,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Data Protection,"The practice of securing digital data from unauthorized access, corruption, or loss.",Data Protection,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Cyber Crime,"Criminal activities carried out using computers or the internet (e.g., hacking, fraud, identity theft).",Cyber Crime,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Identity Theft,The fraudulent acquisition and use of another person's personal information for financial gain.,Identity Theft,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Digital Footprint,"The trail of data you leave behind when using the internet (websites visited, posts, searches).",Digital Footprint,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Safe Browsing,Practices that protect you from online threats while using the internet.,Safe Browsing,,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Acceptable Use Policy (AUP),A set of rules that define how a computer system or network may be used.,Acceptable Use Policy (AUP),,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Two-Factor Authentication (2FA),A security process requiring two forms of identification to access an account.,Two-Factor Authentication (2FA),,,,,,
+4,Ethics and Safety Measures in Computing,Definition: Phishing,A cyber attack using fraudulent emails or websites to steal sensitive information.,Phishing,,,,,,
+4,Ethics and Safety Measures in Computing,Key Concept: Computer Ethics Principles,"Do not use computers to harm others, interfere with computer work, snoop, steal, or copy others' work.",computer_ethics_principles,,,,,,
+4,Ethics and Safety Measures in Computing,Key Concept: Cyberbullying Prevention,"Do not bully online, save evidence, block bullies, report to trusted adults, and never share personal information.",cyberbullying_prevention,,,,,,
+4,Ethics and Safety Measures in Computing,Key Concept: Plagiarism Avoidance,"Always cite sources, use quotes for direct text, paraphrase properly, and use plagiarism checkers.",plagiarism_avoidance,,,,,,
+4,Ethics and Safety Measures in Computing,Key Concept: Copyright Laws,Copyright protects original works; using copyrighted material without permission is illegal (piracy).,copyright_laws,,,,,,
+4,Ethics and Safety Measures in Computing,Key Concept: Privacy Protection,"Protect personal information, use strong passwords, adjust privacy settings, and be cautious about sharing online.",privacy_protection,,,,,,
+4,Ethics and Safety Measures in Computing,Key Concept: Safe Password Practices,"Use long, complex passwords (12+ characters), avoid personal info, use different passwords, and enable 2FA.",safe_password_practices,,,,,,
+4,Ethics and Safety Measures in Computing,Key Concept: Cyber Crime Types,"Hacking, phishing, identity theft, online fraud, cyberbullying, distribution of malware.",cyber_crime_types,,,,,,
+4,Ethics and Safety Measures in Computing,Key Concept: Digital Citizenship,"Responsible, ethical, and safe use of technology; respecting others online and following rules.",digital_citizenship,,,,,,
+4,Ethics and Safety Measures in Computing,Worked Example 1,"What is cyberbullying? Give one example. Answer: Harassment using electronic devices; e.g., sending threatening messages.",,,"What is cyberbullying? Give one example. Answer: Harassment using electronic devices; e.g., sending threatening messages.",,,,
+4,Ethics and Safety Measures in Computing,Worked Example 2,What is plagiarism? How can you avoid it? Answer: Using someone's work without credit; avoid by citing sources.,,,What is plagiarism? How can you avoid it? Answer: Using someone's work without credit; avoid by citing sources.,,,,
+4,Ethics and Safety Measures in Computing,Worked Example 3,"What is a digital footprint? Answer: The trail of data you leave online (websites, posts, searches).",,,"What is a digital footprint? Answer: The trail of data you leave online (websites, posts, searches).",,,,
+4,Ethics and Safety Measures in Computing,Worked Example 4,"Name two safety measures for online shopping. Answer: Use secure websites (https), don't share card details on suspicious sites.",,,"Name two safety measures for online shopping. Answer: Use secure websites (https), don't share card details on suspicious sites.",,,,
+4,Ethics and Safety Measures in Computing,Exercise 1,"Q: What are computer ethics? Give three principles.
+A: Moral principles for computer use; e.g., do not harm others, do not steal, do not plagiarize.",,,,,,,
+4,Ethics and Safety Measures in Computing,Exercise 2,"Q: What is cyberbullying? How can you prevent it?
+A: Harassment using electronic devices; prevent by not bullying, saving evidence, blocking, and reporting.",,,,,,,
+4,Ethics and Safety Measures in Computing,Exercise 3,"Q: What is plagiarism? How can you avoid it?
+A: Using someone's work without credit; avoid by citing sources, quoting, and paraphrasing.",,,,,,,
+4,Ethics and Safety Measures in Computing,Exercise 4,"Q: What is copyright? Why is it important?
+A: Legal right protecting original works; important to protect creators' rights and prevent piracy.",,,,,,,
+4,Ethics and Safety Measures in Computing,Exercise 5,"Q: What is a digital footprint? Why should you care?
+A: The trail of data you leave online; it can affect your reputation and privacy.",,,,,,,
+4,Ethics and Safety Measures in Computing,Exercise 6,"Q: Name three safety measures for creating strong passwords.
+A: Use 12+ characters, mix letters/numbers/symbols, avoid personal info, use different passwords, enable 2FA.",,,,,,,
+4,Ethics and Safety Measures in Computing,Exercise 7,"Q: What is identity theft? How can you prevent it?
+A: Fraudulent use of personal information; prevent by protecting personal data, using strong passwords, and monitoring accounts.",,,,,,,
+4,Ethics and Safety Measures in Computing,Exercise 8,"Q: What is two-factor authentication (2FA)?
+A: A security process requiring two forms of identification to access an account.",,,,,,,
+4,Ethics and Safety Measures in Computing,Exercise 9,"Q: What is the Information Technology (IT) Act?
+A: Indian law (2000, amended 2008) that deals with cyber crime and electronic commerce.",,,,,,,
+4,Ethics and Safety Measures in Computing,Exercise 10,"Q: What is safe browsing? Give two tips.
+A: Practices that protect from online threats; e.g., use https, don't click suspicious links, keep software updated.",,,,,,,
+4,Ethics and Safety Measures in Computing,Key Fact 1,The IT Act 2000 is India's primary law dealing with cyber crime and e-commerce.,,,,,,,The IT Act 2000 is India's primary law dealing with cyber crime and e-commerce.
+4,Ethics and Safety Measures in Computing,Key Fact 2,GDPR (2018) is the EU's strict data protection regulation with heavy fines for violations.,,,,,,,GDPR (2018) is the EU's strict data protection regulation with heavy fines for violations.
+4,Ethics and Safety Measures in Computing,Key Fact 3,Cyberbullying can lead to serious emotional harm and is illegal in many countries.,,,,,,,Cyberbullying can lead to serious emotional harm and is illegal in many countries.
+4,Ethics and Safety Measures in Computing,Key Fact 4,"A strong password should be at least 12 characters with letters, numbers, and symbols.",,,,,,,"A strong password should be at least 12 characters with letters, numbers, and symbols."
+4,Ethics and Safety Measures in Computing,Key Fact 5,Two-factor authentication adds an extra layer of security beyond passwords.,,,,,,,Two-factor authentication adds an extra layer of security beyond passwords.
+4,Ethics and Safety Measures in Computing,Key Fact 6,Plagiarism is both an ethical violation and can have legal consequences (copyright infringement).,,,,,,,Plagiarism is both an ethical violation and can have legal consequences (copyright infringement).
+4,Ethics and Safety Measures in Computing,Key Fact 7,Your digital footprint is permanent; think before you post online.,,,,,,,Your digital footprint is permanent; think before you post online.
+4,Ethics and Safety Measures in Computing,Key Fact 8,Phishing emails often create a sense of urgency to trick you into acting quickly.,,,,,,,Phishing emails often create a sense of urgency to trick you into acting quickly.
+4,Ethics and Safety Measures in Computing,Notable Figure 1,"Tim Berners-Lee (1955-) - Invented the World Wide Web, advocates for internet privacy and openness",,,,,"Tim Berners-Lee (1955-) - Invented the World Wide Web, advocates for internet privacy and openness",,
+4,Ethics and Safety Measures in Computing,Notable Figure 2,"Bruce Schneier (1963-) - Cryptographer and security expert, author of 'Secrets and Lies'",,,,,"Bruce Schneier (1963-) - Cryptographer and security expert, author of 'Secrets and Lies'",,
+4,Ethics and Safety Measures in Computing,Notable Figure 3,"Parisa Tabriz (1980-) - 'Security Princess' at Google, advocate for web security",,,,,"Parisa Tabriz (1980-) - 'Security Princess' at Google, advocate for web security",,
+4,Ethics and Safety Measures in Computing,Notable Figure 4,"Mikko Hyppönen (1969-) - Finnish computer security expert, researcher of cyber crime",,,,,"Mikko Hyppönen (1969-) - Finnish computer security expert, researcher of cyber crime",,
+4,Ethics and Safety Measures in Computing,Important Event 1,1986 - Computer Fraud and Abuse Act (CFAA) passed in the USA,,,,,,1986 - Computer Fraud and Abuse Act (CFAA) passed in the USA,
+4,Ethics and Safety Measures in Computing,Important Event 2,2000 - UN Convention on Transnational Organized Crime includes cyber crime provisions,,,,,,2000 - UN Convention on Transnational Organized Crime includes cyber crime provisions,
+4,Ethics and Safety Measures in Computing,Important Event 3,2013 - Edward Snowden revelations about mass surveillance,,,,,,2013 - Edward Snowden revelations about mass surveillance,
+4,Ethics and Safety Measures in Computing,Important Event 4,2018 - GDPR (General Data Protection Regulation) enforced in the European Union,,,,,,2018 - GDPR (General Data Protection Regulation) enforced in the European Union,
+5,Spreadsheet: Introduction and Basics,Definition: Spreadsheet,"A computer application for organising, analysing, and storing data in tabular form (rows and columns).",Spreadsheet,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Worksheet,"A single page in a spreadsheet file, consisting of rows and columns.",Worksheet,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Workbook,A file that contains one or more worksheets.,Workbook,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Cell,The intersection of a row and a column in a spreadsheet; the basic unit for entering data.,Cell,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Cell Address (Reference),"The unique name of a cell, given by its column letter and row number (e.g., A1, B5).",Cell Address (Reference),,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Row,"A horizontal line of cells in a spreadsheet, identified by a number (1, 2, 3, ...).",Row,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Column,"A vertical line of cells in a spreadsheet, identified by a letter (A, B, C, ...).",Column,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Range,"A group of contiguous cells, referred to by the first and last cell addresses (e.g., A1:C10).",Range,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Data Type,"The kind of data in a cell: text (labels), numbers (values), or formulas.",Data Type,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Formula,"An expression that calculates a value, starting with an equals sign (=), e.g., =A1+B1.",Formula,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Function,"A predefined formula that performs a specific calculation, e.g., SUM, AVERAGE, MAX.",Function,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Cell Pointer (Active Cell),"The currently selected cell, indicated by a highlighted border.",Cell Pointer (Active Cell),,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: AutoSum,A feature that automatically inserts the SUM function for a selected range.,AutoSum,,,,,,
+5,Spreadsheet: Introduction and Basics,Definition: Chart (Graph),"A visual representation of spreadsheet data (e.g., bar chart, pie chart, line graph).",Chart (Graph),,,,,,
+5,Spreadsheet: Introduction and Basics,Key Concept: Spreadsheet Software,"Common spreadsheet programs: Microsoft Excel, Google Sheets, LibreOffice Calc, Apache OpenOffice Calc.",spreadsheet_software,,,,,,
+5,Spreadsheet: Introduction and Basics,Key Concept: Cell Addressing,"Cells are addressed by column letter + row number (e.g., C5 = column C, row 5).",cell_addressing,,,,,,
+5,Spreadsheet: Introduction and Basics,Key Concept: Data Types In Cells,"Text (left-aligned by default), Numbers (right-aligned by default), Formulas (start with =).",data_types_in_cells,,,,,,
+5,Spreadsheet: Introduction and Basics,Key Concept: Formula Syntax,"Formulas start with =, use cell references and operators (+, -, *, /), e.g., =A1+B1*C2.",formula_syntax,,,,,,
+5,Spreadsheet: Introduction and Basics,Key Concept: Common Functions,"SUM (add), AVERAGE (mean), MAX (largest), MIN (smallest), COUNT (count numbers), IF (conditional).",common_functions,,,,,,
+5,Spreadsheet: Introduction and Basics,Key Concept: Relative Vs Absolute,Relative references (A1) change when copied; absolute references ($A$1) stay fixed when copied.,relative_vs_absolute,,,,,,
+5,Spreadsheet: Introduction and Basics,Key Concept: Chart Types,"Bar chart (comparison), Pie chart (parts of whole), Line graph (trends over time), Column chart (comparison).",chart_types,,,,,,
+5,Spreadsheet: Introduction and Basics,Key Concept: Spreadsheet Advantages,"Automatic calculations, data organisation, visual representation, what-if analysis, easy editing.",spreadsheet_advantages,,,,,,
+5,Spreadsheet: Introduction and Basics,Worked Example 1,"What is the cell address for column B, row 10? Answer: B10.",,,"What is the cell address for column B, row 10? Answer: B10.",,,,
+5,Spreadsheet: Introduction and Basics,Worked Example 2,Write a formula to add the values in cells A1 and A2. Answer: =A1+A2.,,,Write a formula to add the values in cells A1 and A2. Answer: =A1+A2.,,,,
+5,Spreadsheet: Introduction and Basics,Worked Example 3,Write a function to find the sum of cells A1 to A10. Answer: =SUM(A1:A10).,,,Write a function to find the sum of cells A1 to A10. Answer: =SUM(A1:A10).,,,,
+5,Spreadsheet: Introduction and Basics,Worked Example 4,What is the difference between a formula and a function? A formula is user-written (=A1+B1); a function is predefined (=SUM(A1:A10)).,,,What is the difference between a formula and a function? A formula is user-written (=A1+B1); a function is predefined (=SUM(A1:A10)).,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 1,"Q: What is a spreadsheet? Name two spreadsheet software.
+A: An application for organising data in rows and columns; e.g., MS Excel, Google Sheets, LibreOffice Calc.",,,,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 2,"Q: What is a cell? How is it addressed?
+A: The intersection of a row and column; addressed by column letter + row number (e.g., A1, B5).",,,,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 3,"Q: What is a range? Give an example.
+A: A group of contiguous cells; e.g., A1:C10 (from A1 to C10).",,,,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 4,"Q: What is a formula? How does it start?
+A: An expression that calculates a value; starts with an equals sign (=), e.g., =A1+B1.",,,,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 5,"Q: Write a formula to find the average of cells A1 to A5.
+A: =AVERAGE(A1:A5).",,,,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 6,"Q: What is the difference between a formula and a function?
+A: A formula is user-written (=A1+B1); a function is a predefined formula (=SUM(A1:A10)).",,,,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 7,"Q: Name four common spreadsheet functions.
+A: SUM, AVERAGE, MAX, MIN, COUNT, IF.",,,,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 8,"Q: What is the difference between relative and absolute cell references?
+A: Relative (A1) changes when copied; absolute ($A$1) stays fixed when copied.",,,,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 9,"Q: What is a chart? Name two types of charts.
+A: A visual representation of data; e.g., bar chart, pie chart, line graph.",,,,,,,
+5,Spreadsheet: Introduction and Basics,Exercise 10,"Q: Write a function to find the largest value in cells B1 to B20.
+A: =MAX(B1:B20).",,,,,,,
+5,Spreadsheet: Introduction and Basics,Key Fact 1,"VisiCalc (1979) was the first spreadsheet program, created for the Apple II.",,,,,,,"VisiCalc (1979) was the first spreadsheet program, created for the Apple II."
+5,Spreadsheet: Introduction and Basics,Key Fact 2,Lotus 1-2-3 (1983) was the killer app that drove IBM PC sales.,,,,,,,Lotus 1-2-3 (1983) was the killer app that drove IBM PC sales.
+5,Spreadsheet: Introduction and Basics,Key Fact 3,Microsoft Excel is the most widely used spreadsheet software in the world.,,,,,,,Microsoft Excel is the most widely used spreadsheet software in the world.
+5,Spreadsheet: Introduction and Basics,Key Fact 4,"A cell address is the combination of column letter and row number (e.g., C5).",,,,,,,"A cell address is the combination of column letter and row number (e.g., C5)."
+5,Spreadsheet: Introduction and Basics,Key Fact 5,Formulas always start with an equals sign (=).,,,,,,,Formulas always start with an equals sign (=).
+5,Spreadsheet: Introduction and Basics,Key Fact 6,The SUM function adds a range of numbers; =SUM(A1:A10) adds A1 through A10.,,,,,,,The SUM function adds a range of numbers; =SUM(A1:A10) adds A1 through A10.
+5,Spreadsheet: Introduction and Basics,Key Fact 7,Charts help visualise data trends and comparisons.,,,,,,,Charts help visualise data trends and comparisons.
+5,Spreadsheet: Introduction and Basics,Key Fact 8,Google Sheets allows real-time collaboration on spreadsheets online.,,,,,,,Google Sheets allows real-time collaboration on spreadsheets online.
+5,Spreadsheet: Introduction and Basics,Notable Figure 1,"Dan Bricklin (1951-) - Co-creator of VisiCalc, the first spreadsheet program (1979)",,,,,"Dan Bricklin (1951-) - Co-creator of VisiCalc, the first spreadsheet program (1979)",,
+5,Spreadsheet: Introduction and Basics,Notable Figure 2,Bob Frankston (1949-) - Co-creator of VisiCalc,,,,,Bob Frankston (1949-) - Co-creator of VisiCalc,,
+5,Spreadsheet: Introduction and Basics,Notable Figure 3,"Mitch Kapor (1950-) - Creator of Lotus 1-2-3, a popular early spreadsheet",,,,,"Mitch Kapor (1950-) - Creator of Lotus 1-2-3, a popular early spreadsheet",,
+5,Spreadsheet: Introduction and Basics,Notable Figure 4,Charles Simonyi (1948-) - Created Multiplan and Excel for Microsoft,,,,,Charles Simonyi (1948-) - Created Multiplan and Excel for Microsoft,,
+5,Spreadsheet: Introduction and Basics,Important Event 1,"1979 - VisiCalc, the first spreadsheet, released for Apple II by Dan Bricklin and Bob Frankston",,,,,,"1979 - VisiCalc, the first spreadsheet, released for Apple II by Dan Bricklin and Bob Frankston",
+5,Spreadsheet: Introduction and Basics,Important Event 2,"1983 - Lotus 1-2-3 released, becoming the killer app for IBM PC",,,,,,"1983 - Lotus 1-2-3 released, becoming the killer app for IBM PC",
+5,Spreadsheet: Introduction and Basics,Important Event 3,1985 - Microsoft Excel first released for Macintosh,,,,,,1985 - Microsoft Excel first released for Macintosh,
+5,Spreadsheet: Introduction and Basics,Important Event 4,1987 - Excel 2.0 for Windows helped establish spreadsheets on PCs,,,,,,1987 - Excel 2.0 for Windows helped establish spreadsheets on PCs,
+5,Spreadsheet: Introduction and Basics,Important Event 5,2006 - Google Sheets launched as a free web-based spreadsheet,,,,,,2006 - Google Sheets launched as a free web-based spreadsheet,
+6,Database and DBMS: Introduction,Definition: Database,"An organised collection of structured data, stored electronically and accessible by a DBMS.",Database,,,,,,
+6,Database and DBMS: Introduction,Definition: DBMS (Database Management System),"Software that creates, manages, and provides access to databases (e.g., MySQL, Oracle, MS Access).",DBMS (Database Management System),,,,,,
+6,Database and DBMS: Introduction,Definition: Table,"A collection of related data in a database, organised in rows (records) and columns (fields).",Table,,,,,,
+6,Database and DBMS: Introduction,Definition: Record (Row/Tuple),"A single entry in a table, containing all the data for one item (e.g., one student's details).",Record (Row/Tuple),,,,,,
+6,Database and DBMS: Introduction,Definition: Field (Column/Attribute),"A single piece of data within a record (e.g., student's name, age, grade).",Field (Column/Attribute),,,,,,
+6,Database and DBMS: Introduction,Definition: Primary Key,A field (or combination of fields) that uniquely identifies each record in a table.,Primary Key,,,,,,
+6,Database and DBMS: Introduction,Definition: Secondary Key,"A field used for searching or sorting but not unique (e.g., city, date of birth).",Secondary Key,,,,,,
+6,Database and DBMS: Introduction,Definition: Query,"A request for data or an action to be performed on a database (e.g., find all students in Class 7).",Query,,,,,,
+6,Database and DBMS: Introduction,Definition: SQL (Structured Query Language),A standard language for managing and manipulating relational databases.,SQL (Structured Query Language),,,,,,
+6,Database and DBMS: Introduction,Definition: Relational Database,"A database that stores data in tables with relationships between them (e.g., MySQL, PostgreSQL).",Relational Database,,,,,,
+6,Database and DBMS: Introduction,Definition: Data Redundancy,"The duplication of data in a database, which can lead to inconsistency.",Data Redundancy,,,,,,
+6,Database and DBMS: Introduction,Definition: Data Integrity,"The accuracy, consistency, and reliability of data in a database.",Data Integrity,,,,,,
+6,Database and DBMS: Introduction,Definition: Data Dictionary,"A description of the structure of a database (field names, types, sizes, constraints).",Data Dictionary,,,,,,
+6,Database and DBMS: Introduction,Definition: Form,A user-friendly interface for entering and viewing data in a database.,Form,,,,,,
+6,Database and DBMS: Introduction,Key Concept: Database Benefits,"Reduced redundancy, improved data integrity, easy sharing, security, efficient querying, centralised management.",database_benefits,,,,,,
+6,Database and DBMS: Introduction,Key Concept: Dbms Functions,"Data definition (create tables), data manipulation (insert, update, delete), data querying (search), security, backup.",dbms_functions,,,,,,
+6,Database and DBMS: Introduction,Key Concept: Table Structure,Tables have rows (records) and columns (fields); each record is a unique entry.,table_structure,,,,,,
+6,Database and DBMS: Introduction,Key Concept: Primary Key Role,"A primary key uniquely identifies each record; it cannot be null or duplicate (e.g., Student ID).",primary_key_role,,,,,,
+6,Database and DBMS: Introduction,Key Concept: Relational Model,"Data is stored in tables with relationships (one-to-one, one-to-many, many-to-many).",relational_model,,,,,,
+6,Database and DBMS: Introduction,Key Concept: Sql Basics,"SQL commands: SELECT (query), INSERT (add), UPDATE (modify), DELETE (remove), CREATE (make table).",sql_basics,,,,,,
+6,Database and DBMS: Introduction,Key Concept: Data Types,"Fields have data types: Text, Number, Date/Time, Boolean (Yes/No), Currency.",data_types,,,,,,
+6,Database and DBMS: Introduction,Key Concept: Database Vs Spreadsheet,"Databases handle large data, multiple users, complex queries; spreadsheets are for smaller datasets.",database_vs_spreadsheet,,,,,,
+6,Database and DBMS: Introduction,Worked Example 1,"What is a primary key? Give an example. Answer: A field that uniquely identifies each record; e.g., Student ID, Employee Number.",,,"What is a primary key? Give an example. Answer: A field that uniquely identifies each record; e.g., Student ID, Employee Number.",,,,
+6,Database and DBMS: Introduction,Worked Example 2,What is the difference between a record and a field? A record is a row (all data for one item); a field is a column (one piece of data).,,,What is the difference between a record and a field? A record is a row (all data for one item); a field is a column (one piece of data).,,,,
+6,Database and DBMS: Introduction,Worked Example 3,"Name two DBMS software. Answer: MySQL, Oracle, MS Access, PostgreSQL.",,,"Name two DBMS software. Answer: MySQL, Oracle, MS Access, PostgreSQL.",,,,
+6,Database and DBMS: Introduction,Worked Example 4,"What is SQL? Answer: Structured Query Language, used to manage and manipulate relational databases.",,,"What is SQL? Answer: Structured Query Language, used to manage and manipulate relational databases.",,,,
+6,Database and DBMS: Introduction,Exercise 1,"Q: What is a database? Give two examples of DBMS.
+A: An organised collection of data; e.g., MySQL, Oracle, MS Access, PostgreSQL.",,,,,,,
+6,Database and DBMS: Introduction,Exercise 2,"Q: What is a table in a database? What does it contain?
+A: A collection of related data in rows (records) and columns (fields).",,,,,,,
+6,Database and DBMS: Introduction,Exercise 3,"Q: What is the difference between a record and a field?
+A: A record is a row (all data for one item); a field is a column (one piece of data).",,,,,,,
+6,Database and DBMS: Introduction,Exercise 4,"Q: What is a primary key? Give an example.
+A: A field that uniquely identifies each record; e.g., Student ID, Employee Number.",,,,,,,
+6,Database and DBMS: Introduction,Exercise 5,"Q: What is SQL? What is it used for?
+A: Structured Query Language; used to manage and manipulate relational databases.",,,,,,,
+6,Database and DBMS: Introduction,Exercise 6,"Q: What is a query? Give an example.
+A: A request for data; e.g., 'Find all students in Class 7'.",,,,,,,
+6,Database and DBMS: Introduction,Exercise 7,"Q: What are the benefits of using a DBMS?
+A: Reduced redundancy, data integrity, easy sharing, security, efficient querying, centralised management.",,,,,,,
+6,Database and DBMS: Introduction,Exercise 8,"Q: What is data redundancy? Why is it a problem?
+A: Duplication of data; leads to inconsistency, wasted storage, and update anomalies.",,,,,,,
+6,Database and DBMS: Introduction,Exercise 9,"Q: What is the difference between a database and a spreadsheet?
+A: Databases handle large data, multiple users, complex queries; spreadsheets are for smaller datasets.",,,,,,,
+6,Database and DBMS: Introduction,Exercise 10,"Q: Name three SQL commands and their purposes.
+A: SELECT (query), INSERT (add), UPDATE (modify), DELETE (remove), CREATE (make table).",,,,,,,
+6,Database and DBMS: Introduction,Key Fact 1,Edgar F. Codd invented the relational database model in 1970.,,,,,,,Edgar F. Codd invented the relational database model in 1970.
+6,Database and DBMS: Introduction,Key Fact 2,SQL was developed at IBM in 1974 by Donald Chamberlin and Raymond Boyce.,,,,,,,SQL was developed at IBM in 1974 by Donald Chamberlin and Raymond Boyce.
+6,Database and DBMS: Introduction,Key Fact 3,Oracle (1979) was the first commercially available relational DBMS.,,,,,,,Oracle (1979) was the first commercially available relational DBMS.
+6,Database and DBMS: Introduction,Key Fact 4,A primary key cannot be null or duplicate; it uniquely identifies each record.,,,,,,,A primary key cannot be null or duplicate; it uniquely identifies each record.
+6,Database and DBMS: Introduction,Key Fact 5,MySQL is the most popular open-source relational database.,,,,,,,MySQL is the most popular open-source relational database.
+6,Database and DBMS: Introduction,Key Fact 6,Data integrity ensures accuracy and consistency of data in a database.,,,,,,,Data integrity ensures accuracy and consistency of data in a database.
+6,Database and DBMS: Introduction,Key Fact 7,Databases support multiple users accessing data simultaneously.,,,,,,,Databases support multiple users accessing data simultaneously.
+6,Database and DBMS: Introduction,Key Fact 8,SQL is the standard language for relational database management.,,,,,,,SQL is the standard language for relational database management.
+6,Database and DBMS: Introduction,Notable Figure 1,Edgar F. Codd (1923-2003) - Invented the relational database model (1970),,,,,Edgar F. Codd (1923-2003) - Invented the relational database model (1970),,
+6,Database and DBMS: Introduction,Notable Figure 2,"Charles Bachman (1924-2017) - Pioneer of database technology, Turing Award winner",,,,,"Charles Bachman (1924-2017) - Pioneer of database technology, Turing Award winner",,
+6,Database and DBMS: Introduction,Notable Figure 3,"James Gray (1944-2007) - Pioneer of database transaction processing, Turing Award winner",,,,,"James Gray (1944-2007) - Pioneer of database transaction processing, Turing Award winner",,
+6,Database and DBMS: Introduction,Notable Figure 4,"Michael Stonebraker (1943-) - Pioneer of relational database systems, Turing Award winner",,,,,"Michael Stonebraker (1943-) - Pioneer of relational database systems, Turing Award winner",,
+6,Database and DBMS: Introduction,Important Event 1,"1970 - Edgar F. Codd publishes 'A Relational Model of Data', founding relational databases",,,,,,"1970 - Edgar F. Codd publishes 'A Relational Model of Data', founding relational databases",
+6,Database and DBMS: Introduction,Important Event 2,1974 - SQL developed at IBM by Donald Chamberlin and Raymond Boyce,,,,,,1974 - SQL developed at IBM by Donald Chamberlin and Raymond Boyce,
+6,Database and DBMS: Introduction,Important Event 3,1979 - Oracle becomes the first commercially available relational DBMS,,,,,,1979 - Oracle becomes the first commercially available relational DBMS,
+6,Database and DBMS: Introduction,Important Event 4,1986 - SQL becomes an ANSI standard,,,,,,1986 - SQL becomes an ANSI standard,
+6,Database and DBMS: Introduction,Important Event 5,1995 - MySQL released as an open-source relational database,,,,,,1995 - MySQL released as an open-source relational database,
+7,HTML: Advanced Features,Definition: HTML (Hypertext Markup Language),"The standard markup language for creating web pages, using tags to structure content.",HTML (Hypertext Markup Language),,,,,,
+7,HTML: Advanced Features,Definition: Tag,"A keyword in HTML enclosed in angle brackets (e.g., <p>, <h1>, <a>) that defines an element.",Tag,,,,,,
+7,HTML: Advanced Features,Definition: Element,"A complete HTML construct consisting of an opening tag, content, and a closing tag (e.g., <p>Text</p>).",Element,,,,,,
+7,HTML: Advanced Features,Definition: Attribute,"Additional information about an HTML element, specified in the opening tag (e.g., src, href, class).",Attribute,,,,,,
+7,HTML: Advanced Features,Definition: Hypertext,"Text that contains links to other texts or resources, the foundation of the World Wide Web.",Hypertext,,,,,,
+7,HTML: Advanced Features,Definition: Hyperlink (Link),"A reference to a web resource, created using the <a> (anchor) tag with the href attribute.",Hyperlink (Link),,,,,,
+7,HTML: Advanced Features,Definition: Anchor Tag,"The <a> tag used to create hyperlinks; e.g., <a href='https://example.com'>Click here</a>.",Anchor Tag,,,,,,
+7,HTML: Advanced Features,Definition: Image Tag,"The <img> tag used to embed images; e.g., <img src='photo.jpg' alt='Description'>.",Image Tag,,,,,,
+7,HTML: Advanced Features,Definition: Alt Attribute,"Alternative text for an image, displayed if the image cannot be loaded (for accessibility).",Alt Attribute,,,,,,
+7,HTML: Advanced Features,Definition: Ordered List,A numbered list created with <ol> and <li> tags.,Ordered List,,,,,,
+7,HTML: Advanced Features,Definition: Unordered List,A bulleted list created with <ul> and <li> tags.,Unordered List,,,,,,
+7,HTML: Advanced Features,Definition: Table,"A grid of rows and columns created with <table>, <tr>, <td>, and <th> tags.",Table,,,,,,
+7,HTML: Advanced Features,Definition: Heading Tags,Tags for headings: <h1> (largest) to <h6> (smallest).,Heading Tags,,,,,,
+7,HTML: Advanced Features,Definition: Paragraph Tag,The <p> tag used to define a paragraph of text.,Paragraph Tag,,,,,,
+7,HTML: Advanced Features,Key Concept: Html Structure,"Basic structure: <!DOCTYPE html>, <html>, <head> (metadata), <body> (visible content).",html_structure,,,,,,
+7,HTML: Advanced Features,Key Concept: Heading Tags,Six levels of headings: <h1> (most important) to <h6> (least important).,heading_tags,,,,,,
+7,HTML: Advanced Features,Key Concept: Paragraph Tag,The <p> tag defines a paragraph; text between <p> and </p> is displayed as a block.,paragraph_tag,,,,,,
+7,HTML: Advanced Features,Key Concept: Hyperlink Creation,Use <a href='URL'>link text</a> to create a hyperlink; href specifies the destination.,hyperlink_creation,,,,,,
+7,HTML: Advanced Features,Key Concept: Image Embedding,Use <img src='image.jpg' alt='description'>; img is a self-closing tag (no closing tag).,image_embedding,,,,,,
+7,HTML: Advanced Features,Key Concept: List Types,"Ordered (<ol>) for numbered lists, Unordered (<ul>) for bulleted lists; both use <li> for items.",list_types,,,,,,
+7,HTML: Advanced Features,Key Concept: Table Structure,"Tables use <table> (container), <tr> (row), <td> (data cell), <th> (header cell).",table_structure,,,,,,
+7,HTML: Advanced Features,Key Concept: Html Attributes,"Attributes provide extra info: href (link), src (image), alt (alt text), class (CSS class), id (unique identifier).",html_attributes,,,,,,
+7,HTML: Advanced Features,Worked Example 1,Write HTML to create a hyperlink to 'https://google.com' with text 'Visit Google'. Answer: <a href='https://google.com'>Visit Google</a>.,,,Write HTML to create a hyperlink to 'https://google.com' with text 'Visit Google'. Answer: <a href='https://google.com'>Visit Google</a>.,,,,
+7,HTML: Advanced Features,Worked Example 2,Write HTML to insert an image 'photo.jpg' with alt text 'My Photo'. Answer: <img src='photo.jpg' alt='My Photo'>.,,,Write HTML to insert an image 'photo.jpg' with alt text 'My Photo'. Answer: <img src='photo.jpg' alt='My Photo'>.,,,,
+7,HTML: Advanced Features,Worked Example 3,Write HTML for an unordered list of three fruits. Answer: <ul><li>Apple</li><li>Banana</li><li>Orange</li></ul>.,,,Write HTML for an unordered list of three fruits. Answer: <ul><li>Apple</li><li>Banana</li><li>Orange</li></ul>.,,,,
+7,HTML: Advanced Features,Worked Example 4,What is the difference between <h1> and <h6>? <h1> is the largest/most important heading; <h6> is the smallest/least important.,,,What is the difference between <h1> and <h6>? <h1> is the largest/most important heading; <h6> is the smallest/least important.,,,,
+7,HTML: Advanced Features,Exercise 1,"Q: What does HTML stand for? Who invented it?
+A: Hypertext Markup Language; invented by Tim Berners-Lee in 1989-1991.",,,,,,,
+7,HTML: Advanced Features,Exercise 2,"Q: What is a tag in HTML? Give two examples.
+A: A keyword in angle brackets; e.g., <p>, <h1>, <a>, <img>.",,,,,,,
+7,HTML: Advanced Features,Exercise 3,"Q: Write HTML to create a heading 'Welcome' (largest size).
+A: <h1>Welcome</h1>.",,,,,,,
+7,HTML: Advanced Features,Exercise 4,"Q: Write HTML to create a hyperlink to 'https://example.com' with text 'Click here'.
+A: <a href='https://example.com'>Click here</a>.",,,,,,,
+7,HTML: Advanced Features,Exercise 5,"Q: Write HTML to insert an image 'logo.png' with alt text 'Company Logo'.
+A: <img src='logo.png' alt='Company Logo'>.",,,,,,,
+7,HTML: Advanced Features,Exercise 6,"Q: What is the difference between an ordered and unordered list?
+A: Ordered (<ol>) is numbered; unordered (<ul>) is bulleted.",,,,,,,
+7,HTML: Advanced Features,Exercise 7,"Q: Write HTML for an ordered list of three colours.
+A: <ol><li>Red</li><li>Green</li><li>Blue</li></ol>.",,,,,,,
+7,HTML: Advanced Features,Exercise 8,"Q: What are the tags used to create a table? Name four.
+A: <table> (container), <tr> (row), <td> (data cell), <th> (header cell).",,,,,,,
+7,HTML: Advanced Features,Exercise 9,"Q: What is the purpose of the alt attribute in an image tag?
+A: It provides alternative text for accessibility and is shown if the image cannot be loaded.",,,,,,,
+7,HTML: Advanced Features,Exercise 10,"Q: What is the basic structure of an HTML document?
+A: <!DOCTYPE html>, <html>, <head> (metadata), <body> (visible content).",,,,,,,
+7,HTML: Advanced Features,Key Fact 1,Tim Berners-Lee invented HTML and the World Wide Web at CERN in 1989-1991.,,,,,,,Tim Berners-Lee invented HTML and the World Wide Web at CERN in 1989-1991.
+7,HTML: Advanced Features,Key Fact 2,"HTML uses tags enclosed in angle brackets (e.g., <p>, <h1>, <a>).",,,,,,,"HTML uses tags enclosed in angle brackets (e.g., <p>, <h1>, <a>)."
+7,HTML: Advanced Features,Key Fact 3,There are 6 heading tags: <h1> (largest) to <h6> (smallest).,,,,,,,There are 6 heading tags: <h1> (largest) to <h6> (smallest).
+7,HTML: Advanced Features,Key Fact 4,The <a> (anchor) tag creates hyperlinks with the href attribute.,,,,,,,The <a> (anchor) tag creates hyperlinks with the href attribute.
+7,HTML: Advanced Features,Key Fact 5,The <img> tag is self-closing (no closing tag needed).,,,,,,,The <img> tag is self-closing (no closing tag needed).
+7,HTML: Advanced Features,Key Fact 6,The alt attribute in images is important for accessibility.,,,,,,,The alt attribute in images is important for accessibility.
+7,HTML: Advanced Features,Key Fact 7,"HTML5 (2014) added multimedia, semantic elements, and better structure.",,,,,,,"HTML5 (2014) added multimedia, semantic elements, and better structure."
+7,HTML: Advanced Features,Key Fact 8,Mosaic (1993) was the first popular graphical web browser.,,,,,,,Mosaic (1993) was the first popular graphical web browser.
+7,HTML: Advanced Features,Notable Figure 1,Tim Berners-Lee (1955-) - Invented HTML and the World Wide Web in 1989-1991,,,,,Tim Berners-Lee (1955-) - Invented HTML and the World Wide Web in 1989-1991,,
+7,HTML: Advanced Features,Notable Figure 2,Robert Cailliau (1952-) - Co-developer of the World Wide Web with Tim Berners-Lee,,,,,Robert Cailliau (1952-) - Co-developer of the World Wide Web with Tim Berners-Lee,,
+7,HTML: Advanced Features,Notable Figure 3,Dan Connolly (1960-) - Co-author of the HTML specification,,,,,Dan Connolly (1960-) - Co-author of the HTML specification,,
+7,HTML: Advanced Features,Notable Figure 4,"Marc Andreessen (1971-) - Created Mosaic, the first popular web browser",,,,,"Marc Andreessen (1971-) - Created Mosaic, the first popular web browser",,
+7,HTML: Advanced Features,Important Event 1,1989 - Tim Berners-Lee proposes the World Wide Web at CERN,,,,,,1989 - Tim Berners-Lee proposes the World Wide Web at CERN,
+7,HTML: Advanced Features,Important Event 2,1991 - HTML first described publicly by Tim Berners-Lee,,,,,,1991 - HTML first described publicly by Tim Berners-Lee,
+7,HTML: Advanced Features,Important Event 3,"1993 - Mosaic, the first graphical web browser, released",,,,,,"1993 - Mosaic, the first graphical web browser, released",
+7,HTML: Advanced Features,Important Event 4,1995 - HTML 2.0 published as the first official HTML standard,,,,,,1995 - HTML 2.0 published as the first official HTML standard,
+7,HTML: Advanced Features,Important Event 5,"1997 - HTML 4.0 published, adding CSS support",,,,,,"1997 - HTML 4.0 published, adding CSS support",
+7,HTML: Advanced Features,Important Event 6,"2014 - HTML5 published, adding multimedia and semantic elements",,,,,,"2014 - HTML5 published, adding multimedia and semantic elements",
+8,Internet and Web Technologies,Definition: Internet,A global network of interconnected computers that communicate using standard protocols (TCP/IP).,Internet,,,,,,
+8,Internet and Web Technologies,Definition: Web (World Wide Web),A system of interlinked hypertext documents accessed via the internet using browsers.,Web (World Wide Web),,,,,,
+8,Internet and Web Technologies,Definition: Browser,"Software used to access and view web pages (e.g., Chrome, Firefox, Safari, Edge).",Browser,,,,,,
+8,Internet and Web Technologies,Definition: URL (Uniform Resource Locator),"The address of a web resource on the internet (e.g., https://www.google.com).",URL (Uniform Resource Locator),,,,,,
+8,Internet and Web Technologies,Definition: HTTP (Hypertext Transfer Protocol),The protocol used for transmitting web pages over the internet.,HTTP (Hypertext Transfer Protocol),,,,,,
+8,Internet and Web Technologies,Definition: HTTPS (HTTP Secure),A secure version of HTTP that encrypts data between the browser and server.,HTTPS (HTTP Secure),,,,,,
+8,Internet and Web Technologies,Definition: IP Address (Internet Protocol Address),"A unique numerical label assigned to each device on a network (e.g., 192.168.1.1).",IP Address (Internet Protocol Address),,,,,,
+8,Internet and Web Technologies,Definition: Domain Name,"A human-readable address for a website (e.g., google.com) that maps to an IP address.",Domain Name,,,,,,
+8,Internet and Web Technologies,Definition: DNS (Domain Name System),The system that translates domain names into IP addresses.,DNS (Domain Name System),,,,,,
+8,Internet and Web Technologies,Definition: Search Engine,"A website that helps find information on the internet (e.g., Google, Bing, Yahoo).",Search Engine,,,,,,
+8,Internet and Web Technologies,Definition: ISP (Internet Service Provider),"A company that provides internet access (e.g., Airtel, Jio, Comcast).",ISP (Internet Service Provider),,,,,,
+8,Internet and Web Technologies,Definition: Wi-Fi (Wireless Fidelity),A technology that allows devices to connect to the internet wirelessly.,Wi-Fi (Wireless Fidelity),,,,,,
+8,Internet and Web Technologies,Definition: Cloud Computing,"Delivery of computing services (storage, processing) over the internet.",Cloud Computing,,,,,,
+8,Internet and Web Technologies,Definition: Download/Upload,Download = transferring data from the internet to your device; Upload = transferring from your device to the internet.,Download/Upload,,,,,,
+8,Internet and Web Technologies,Key Concept: Internet Vs Web,The internet is the global network; the Web is a service on the internet (websites accessed via browsers).,internet_vs_web,,,,,,
+8,Internet and Web Technologies,Key Concept: How Browsers Work,"Browsers send HTTP requests to servers, which respond with web pages (HTML, CSS, JavaScript).",how_browsers_work,,,,,,
+8,Internet and Web Technologies,Key Concept: Url Structure,URL = protocol (https) + domain (www.google.com) + path (/search) + query (?q=term).,url_structure,,,,,,
+8,Internet and Web Technologies,Key Concept: Http Vs Https,"HTTP is unencrypted; HTTPS encrypts data for security (used for banking, shopping).",http_vs_https,,,,,,
+8,Internet and Web Technologies,Key Concept: Ip Vs Domain,IP addresses are numerical (192.168.1.1); domain names are human-readable (google.com). DNS translates between them.,ip_vs_domain,,,,,,
+8,Internet and Web Technologies,Key Concept: Search Engine Function,"Search engines crawl, index, and rank web pages; users search by entering keywords.",search_engine_function,,,,,,
+8,Internet and Web Technologies,Key Concept: Internet Services,"Web browsing, email, file transfer (FTP), instant messaging, video streaming, cloud storage.",internet_services,,,,,,
+8,Internet and Web Technologies,Key Concept: Online Safety,"Use strong passwords, enable 2FA, avoid suspicious links, use HTTPS, keep software updated, be cautious with personal info.",online_safety,,,,,,
+8,Internet and Web Technologies,Worked Example 1,What is the difference between the internet and the Web? Answer: The internet is the global network; the Web is a service (websites) on the internet.,,,What is the difference between the internet and the Web? Answer: The internet is the global network; the Web is a service (websites) on the internet.,,,,
+8,Internet and Web Technologies,Worked Example 2,"What does URL stand for? Give an example. Answer: Uniform Resource Locator; e.g., https://www.google.com.",,,"What does URL stand for? Give an example. Answer: Uniform Resource Locator; e.g., https://www.google.com.",,,,
+8,Internet and Web Technologies,Worked Example 3,What is the difference between HTTP and HTTPS? Answer: HTTP is unencrypted; HTTPS encrypts data for security.,,,What is the difference between HTTP and HTTPS? Answer: HTTP is unencrypted; HTTPS encrypts data for security.,,,,
+8,Internet and Web Technologies,Worked Example 4,What is DNS? What is its purpose? Answer: Domain Name System; translates domain names (google.com) to IP addresses.,,,What is DNS? What is its purpose? Answer: Domain Name System; translates domain names (google.com) to IP addresses.,,,,
+8,Internet and Web Technologies,Exercise 1,"Q: What is the internet? How is it different from the Web?
+A: The internet is a global network of computers; the Web is a service (websites) on the internet.",,,,,,,
+8,Internet and Web Technologies,Exercise 2,"Q: What is a browser? Name three browsers.
+A: Software to access web pages; e.g., Chrome, Firefox, Safari, Edge.",,,,,,,
+8,Internet and Web Technologies,Exercise 3,"Q: What does URL stand for? Give an example.
+A: Uniform Resource Locator; e.g., https://www.google.com.",,,,,,,
+8,Internet and Web Technologies,Exercise 4,"Q: What is the difference between HTTP and HTTPS?
+A: HTTP is unencrypted; HTTPS encrypts data for security (used for banking, shopping).",,,,,,,
+8,Internet and Web Technologies,Exercise 5,"Q: What is an IP address? What is a domain name?
+A: IP address = unique numerical label (192.168.1.1); domain name = human-readable address (google.com).",,,,,,,
+8,Internet and Web Technologies,Exercise 6,"Q: What is DNS? What is its purpose?
+A: Domain Name System; translates domain names to IP addresses.",,,,,,,
+8,Internet and Web Technologies,Exercise 7,"Q: What is a search engine? Name two.
+A: A website that helps find information; e.g., Google, Bing, Yahoo.",,,,,,,
+8,Internet and Web Technologies,Exercise 8,"Q: What is an ISP? Give two examples.
+A: Internet Service Provider; e.g., Airtel, Jio, Comcast.",,,,,,,
+8,Internet and Web Technologies,Exercise 9,"Q: What is the difference between download and upload?
+A: Download = data from internet to your device; Upload = data from your device to the internet.",,,,,,,
+8,Internet and Web Technologies,Exercise 10,"Q: Name three online safety measures.
+A: Use strong passwords, enable 2FA, avoid suspicious links, use HTTPS, keep software updated.",,,,,,,
+8,Internet and Web Technologies,Key Fact 1,ARPANET (1969) was the precursor to the modern internet.,,,,,,,ARPANET (1969) was the precursor to the modern internet.
+8,Internet and Web Technologies,Key Fact 2,TCP/IP (1983) is the fundamental protocol of the internet.,,,,,,,TCP/IP (1983) is the fundamental protocol of the internet.
+8,Internet and Web Technologies,Key Fact 3,Tim Berners-Lee invented the World Wide Web in 1989-1991.,,,,,,,Tim Berners-Lee invented the World Wide Web in 1989-1991.
+8,Internet and Web Technologies,Key Fact 4,Google was founded in 1998 by Larry Page and Sergey Brin.,,,,,,,Google was founded in 1998 by Larry Page and Sergey Brin.
+8,Internet and Web Technologies,Key Fact 5,HTTPS encrypts data using SSL/TLS for secure communication.,,,,,,,HTTPS encrypts data using SSL/TLS for secure communication.
+8,Internet and Web Technologies,Key Fact 6,DNS translates human-readable domain names to numerical IP addresses.,,,,,,,DNS translates human-readable domain names to numerical IP addresses.
+8,Internet and Web Technologies,Key Fact 7,The internet connects billions of devices worldwide.,,,,,,,The internet connects billions of devices worldwide.
+8,Internet and Web Technologies,Key Fact 8,Cloud computing allows accessing data and services over the internet.,,,,,,,Cloud computing allows accessing data and services over the internet.
+8,Internet and Web Technologies,Notable Figure 1,"Vint Cerf (1943-) - Co-designer of TCP/IP, 'Father of the Internet'",,,,,"Vint Cerf (1943-) - Co-designer of TCP/IP, 'Father of the Internet'",,
+8,Internet and Web Technologies,Notable Figure 2,Bob Kahn (1938-) - Co-designer of TCP/IP protocol suite,,,,,Bob Kahn (1938-) - Co-designer of TCP/IP protocol suite,,
+8,Internet and Web Technologies,Notable Figure 3,Tim Berners-Lee (1955-) - Invented the World Wide Web (1989-1991),,,,,Tim Berners-Lee (1955-) - Invented the World Wide Web (1989-1991),,
+8,Internet and Web Technologies,Notable Figure 4,"Marc Andreessen (1971-) - Created Mosaic, the first popular web browser",,,,,"Marc Andreessen (1971-) - Created Mosaic, the first popular web browser",,
+8,Internet and Web Technologies,Important Event 1,"1969 - ARPANET, the precursor to the internet, established",,,,,,"1969 - ARPANET, the precursor to the internet, established",
+8,Internet and Web Technologies,Important Event 2,"1983 - TCP/IP protocol adopted, marking the birth of the modern internet",,,,,,"1983 - TCP/IP protocol adopted, marking the birth of the modern internet",
+8,Internet and Web Technologies,Important Event 3,1989 - Tim Berners-Lee proposes the World Wide Web at CERN,,,,,,1989 - Tim Berners-Lee proposes the World Wide Web at CERN,
+8,Internet and Web Technologies,Important Event 4,1991 - World Wide Web made publicly available,,,,,,1991 - World Wide Web made publicly available,
+8,Internet and Web Technologies,Important Event 5,"1993 - Mosaic, the first graphical web browser, released",,,,,,"1993 - Mosaic, the first graphical web browser, released",
+8,Internet and Web Technologies,Important Event 6,1998 - Google search engine founded by Larry Page and Sergey Brin,,,,,,1998 - Google search engine founded by Larry Page and Sergey Brin,

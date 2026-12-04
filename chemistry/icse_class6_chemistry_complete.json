@@ -1,0 +1,1790 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 6,
+    "subject": "Chemistry",
+    "textbook": "Concise Chemistry - 6 (Selina Publishers)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 5,
+    "description": "Exhaustive chapter-level content with definitions, properties, experiments, formulas, examples, and Q&A for ICSE Class 6 Chemistry RAG system",
+    "enriched_topics_added": 60,
+    "enrichment_date": "2026-12-03",
+    "enrichment_source": "Web research compilation from KnowledgeBoat Selina Solutions, krit.club, edurev"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Introduction to Chemistry",
+      "definitions": {
+        "Chemistry": "The branch of science that deals with the study of matter, its composition, properties, changes it undergoes, and the energy involved in those changes.",
+        "Matter": "Anything that has mass and occupies space. It is made up of tiny particles called atoms and molecules.",
+        "Atom": "The smallest particle of an element that can take part in a chemical reaction. It may or may not exist independently.",
+        "Molecule": "The smallest particle of a substance (element or compound) that can exist independently and retains all the properties of that substance.",
+        "Element": "A pure substance made up of only one kind of atoms. It cannot be broken down into simpler substances by chemical means.",
+        "Compound": "A pure substance made up of two or more elements combined in a fixed ratio by mass. The properties of a compound are different from its constituent elements.",
+        "Physical Change": "A change in which no new substance is formed. The chemical composition remains the same (e.g., melting of ice).",
+        "Chemical Change": "A change in which one or more new substances with new properties are formed (e.g., burning of wood).",
+        "States of Matter": "The forms in which matter exists: solid, liquid, and gas, distinguished by arrangement and movement of particles."
+      },
+      "importance_of_chemistry": {
+        "food": "Chemistry helps in understanding food composition, preservation (preservatives), cooking processes (fermentation, baking), and nutrition.",
+        "clothing": "Chemistry is used to make synthetic fibres (nylon, polyester, rayon), dyes, and to treat fabrics for water-proofing and wrinkle-resistance.",
+        "medicines": "Chemistry helps in discovering and manufacturing medicines (antibiotics, analgesics, antiseptics) to cure diseases.",
+        "cosmetics": "Chemistry is used in making soaps, detergents, perfumes, creams, and other personal care products.",
+        "industries": "Chemistry is the basis of industries like steel, cement, glass, paper, plastics, petroleum refining, and fertilizers.",
+        "agriculture": "Chemistry helps in making fertilizers, pesticides, and herbicides to increase crop yield.",
+        "transport": "Chemistry is used in making fuels (petrol, diesel), batteries, and materials for vehicles."
+      },
+      "famous_chemists": [
+        {
+          "name": "Antoine Lavoisier",
+          "contribution": "Father of Modern Chemistry. Discovered the role of oxygen in combustion, formulated the law of conservation of mass, and helped reform chemical nomenclature.",
+          "lived": "1743–1794"
+        },
+        {
+          "name": "John Dalton",
+          "contribution": "Proposed the Atomic Theory, which states that all matter is made of atoms that are indivisible and combine in fixed ratios.",
+          "lived": "1766–1844"
+        },
+        {
+          "name": "Dmitri Mendeleev",
+          "contribution": "Created the Periodic Table of Elements, arranging elements by atomic mass and predicting properties of undiscovered elements.",
+          "lived": "1834–1907"
+        },
+        {
+          "name": "Marie Curie",
+          "contribution": "Pioneer in radioactivity research. Discovered radium and polonium. First woman to win a Nobel Prize (Physics 1903, Chemistry 1911).",
+          "lived": "1867–1934"
+        }
+      ],
+      "chemistry_in_daily_life": {
+        "kitchen": "Cooking involves chemical changes: baking (yeast produces CO₂), curdling of milk (lactic acid), rusting of utensils (oxidation).",
+        "bathroom": "Soaps and detergents clean by emulsifying grease. Toothpaste contains fluoride to prevent cavities. Shampoo has surfactants.",
+        "garden": "Fertilizers provide nutrients (N, P, K) to plants. Pesticides kill pests. Lime is added to acidic soil.",
+        "health": "Antiseptics (Dettol, Savlon) kill germs. Antibiotics cure bacterial infections. Disinfectants clean surroundings."
+      },
+      "safety_in_chemistry_lab": [
+        "Always wear a lab coat and safety goggles.",
+        "Never taste or touch chemicals unless instructed.",
+        "Waft fumes towards your nose; do not breathe directly.",
+        "Point the mouth of a test tube away from yourself and others when heating.",
+        "Add acid to water, never water to acid (especially sulphuric acid).",
+        "Know the location of fire extinguisher, first aid box, and emergency shower.",
+        "Dispose of chemicals as instructed; do not pour them down the sink."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Branches of Chemistry",
+          "sub_topic": "Main Branches",
+          "detailed_content": "Chemistry is divided into several branches: (1) Inorganic Chemistry—study of compounds of all elements except carbon (minerals, metals, salts); (2) Organic Chemistry—study of carbon compounds (hydrocarbons, plastics, drugs, dyes); (3) Physical Chemistry—study of the physical properties and behaviour of matter (thermodynamics, kinetics); (4) Analytical Chemistry—identification and quantification of substances; (5) Biochemistry—chemistry of living organisms (proteins, carbohydrates, enzymes).",
+          "key_concepts": [
+            "inorganic chemistry",
+            "organic chemistry",
+            "physical chemistry",
+            "analytical chemistry",
+            "biochemistry"
+          ],
+          "formulas": [],
+          "examples": [
+            "Inorganic: Study of sodium chloride, iron oxide",
+            "Organic: Study of methane, glucose, polythene",
+            "Biochemistry: Study of enzymes, DNA"
+          ],
+          "experiment": "Identify examples of each branch of chemistry in daily life: rust (inorganic), cooking oil (organic), blood test (biochemistry)."
+        },
+        {
+          "topic": "Chemical Change vs Physical Change",
+          "sub_topic": "Detailed Comparison",
+          "detailed_content": "Physical change: No new substance formed, reversible, no change in chemical composition, mass remains same, little energy change. Examples: melting ice, dissolving salt, tearing paper. Chemical change: New substance formed, usually irreversible, chemical composition changes, mass may appear to change (gas released), significant energy change (heat/light). Examples: burning wood, rusting iron, cooking food, curdling milk.",
+          "key_concepts": [
+            "physical change",
+            "chemical change",
+            "reversible",
+            "irreversible",
+            "new substance",
+            "energy change"
+          ],
+          "formulas": [],
+          "examples": [
+            "Physical: Ice → water (reversible)",
+            "Chemical: Wood → ash + smoke (irreversible)",
+            "Chemical: Iron + oxygen → rust"
+          ],
+          "experiment": "Melt ice (physical, reversible) vs burn a matchstick (chemical, irreversible) and compare observations."
+        },
+        {
+          "topic": "Laboratory Apparatus",
+          "sub_topic": "Common Glassware and Tools",
+          "detailed_content": "Common chemistry lab apparatus: (1) Test tube—small reactions; (2) Boiling tube—larger reactions, heating; (3) Beaker—holding and mixing liquids; (4) Conical flask—titrations, mixing; (5) Measuring cylinder—measuring liquid volume; (6) Watch glass—evaporating small amounts; (7) Funnel—filtration, transferring liquids; (8) Filter paper—separating solids from liquids; (9) Bunsen burner—heating; (10) Tripod stand and wire gauze—supporting vessels during heating; (11) Test tube holder—holding hot test tubes; (12) Spatula—transferring powders.",
+          "key_concepts": [
+            "test tube",
+            "beaker",
+            "conical flask",
+            "measuring cylinder",
+            "funnel",
+            "Bunsen burner",
+            "filter paper"
+          ],
+          "formulas": [],
+          "examples": [
+            "Test tube for small reactions",
+            "Measuring cylinder for accurate volume",
+            "Bunsen burner for heating"
+          ],
+          "experiment": "Identify each apparatus in the lab and state its use; practice using a test tube holder to heat water in a test tube."
+        },
+        {
+          "topic": "States of Matter - Molecular Arrangement",
+          "sub_topic": "Particle Model",
+          "detailed_content": "In solids, particles are tightly packed in a regular pattern (lattice), vibrate about fixed positions, strong forces hold them. In liquids, particles are close but randomly arranged, can slide past each other, weaker forces. In gases, particles are far apart, move rapidly in all directions, negligible forces. The arrangement explains why solids have fixed shape, liquids flow, and gases fill containers.",
+          "key_concepts": [
+            "particle model",
+            "lattice",
+            "vibration",
+            "random arrangement",
+            "molecular motion"
+          ],
+          "formulas": [],
+          "examples": [
+            "Solid: Particles in fixed lattice (ice)",
+            "Liquid: Particles slide past each other (water)",
+            "Gas: Particles move freely (steam)"
+          ],
+          "experiment": "Use marbles in a tray: shake gently (solid-like), shake more (liquid-like), shake vigorously (gas-like)."
+        },
+        {
+          "topic": "Science and Chemistry Definitions",
+          "sub_topic": "Core Definitions",
+          "detailed_content": "Science is the systematic, ongoing effort by human beings to study, understand and utilise nature for meaningful purposes through careful observations and experiments. Chemistry is the branch of science that deals with the study of the composition and the physical and chemical properties of various forms of matter. A fuel is a substance which on combustion produces a large amount of heat energy used for various purposes (e.g., LPG, petrol, diesel).",
+          "key_concepts": [
+            "science",
+            "chemistry",
+            "fuel",
+            "matter",
+            "composition",
+            "properties"
+          ],
+          "formulas": [],
+          "examples": [
+            "LPG, petrol, diesel are fuels",
+            "Chemistry studies composition of water (H2O)"
+          ],
+          "experiment": "Observe a candle burning: wax (fuel) + oxygen → heat + light + CO2 + water vapour (combustion)."
+        },
+        {
+          "topic": "History of Chemistry - Alchemy",
+          "sub_topic": "Philosopher's Stone and Alchemy",
+          "detailed_content": "Alchemy (from Greek 'Khemeia' meaning 'art of transmuting metals') was a partly experimental and partly spiritual practice. Alchemists sought the Philosopher's Stone, a mythical substance which, on heating with a base metal like iron or copper, would turn it into gold, bringing wealth, health, and immortality. Though alchemy failed to produce gold, it laid the foundation for modern chemistry through discovery of processes like distillation and preparation of acids.",
+          "key_concepts": [
+            "alchemy",
+            "philosopher's stone",
+            "transmutation",
+            "distillation",
+            "history of chemistry"
+          ],
+          "formulas": [],
+          "examples": [
+            "Alchemists discovered distillation",
+            "Preparation of mineral acids by alchemists"
+          ],
+          "experiment": "Read about alchemical processes; understand how they led to modern laboratory techniques."
+        },
+        {
+          "topic": "Famous Chemists and Discoveries",
+          "sub_topic": "Scientists Table",
+          "detailed_content": "John Dalton proposed the Atomic Theory. Joseph Priestley discovered oxygen. Sir Humphry Davy invented the safety lamp for miners. Antoine Lavoisier is the 'Father of Chemistry' - he was the first to use experiments to study chemical reactions, named many elements, and discovered oxygen's role in respiration and combustion. Marie Curie won two Nobel Prizes (Physics 1903, Chemistry 1911) for her work on radioactivity; discovered radium and polonium. William Ramsay discovered helium and other inert (noble) gases.",
+          "key_concepts": [
+            "Dalton",
+            "Priestley",
+            "Davy",
+            "Lavoisier",
+            "Curie",
+            "Ramsay",
+            "atomic theory",
+            "oxygen",
+            "radioactivity",
+            "noble gases"
+          ],
+          "formulas": [],
+          "examples": [
+            "Lavoisier: Father of Chemistry",
+            "Curie: Radium and Polonium",
+            "Ramsay: Helium and inert gases"
+          ],
+          "experiment": "Research each scientist's contribution and present a timeline of chemistry discoveries."
+        },
+        {
+          "topic": "Chemistry in Industry and Daily Life",
+          "sub_topic": "Applications",
+          "detailed_content": "Industry: Chemistry produces dyes, drugs, paints, plastics, synthetic fibres, steel, and alloys. Clothing: Natural fibres (cotton, silk, wool) and synthetic fibres (nylon, spandex, polyester). Medicines: Aspirin, paracetamol, antibiotics (penicillin, tetracyclin), antiseptics. National Defence: Gunpowder, T.N.T. (trinitrotoluene - an explosive), phosgene. Food Production: Fertilisers (urea), pesticides (aldrin, D.D.T.), insecticides, fungicides (Bordeaux mixture, sulphur). Food preservatives: Sodium metabisulphite, ascorbic acid (protect jams, pickles).",
+          "key_concepts": [
+            "industry",
+            "synthetic fibres",
+            "medicines",
+            "antibiotics",
+            "fertilisers",
+            "pesticides",
+            "preservatives",
+            "TNT"
+          ],
+          "formulas": [],
+          "examples": [
+            "Nylon, polyester - synthetic fibres",
+            "Penicillin - antibiotic",
+            "Urea - fertiliser",
+            "TNT - explosive"
+          ],
+          "experiment": "Identify chemical products in your home: soap, detergent, medicine, plastic items, food preservatives."
+        },
+        {
+          "topic": "Exercise - Objective Type Questions",
+          "sub_topic": "MCQs and Fill in the Blanks",
+          "detailed_content": "Objective questions from Chapter 1: (1) Trinitrotoluene (T.N.T.) is an explosive. (2) Aldrin is a pesticide. (3) Mortar is a building material (mixture of cement, sand, water). (4) Urea is a fertiliser. (5) Chemicals for infectious diseases are antibiotics (Penicillin, Tetracyclin). Fill in the blanks: (a) Chemistry deals with study of matter. (b) Fertilisers help increase food production. (c) Jams/pickles are protected by preservatives. (d) L.P.G. is used for cooking. (e) Inert gases were discovered by William Ramsay.",
+          "key_concepts": [
+            "TNT",
+            "aldrin",
+            "mortar",
+            "urea",
+            "antibiotics",
+            "preservatives",
+            "LPG",
+            "inert gases"
+          ],
+          "formulas": [],
+          "examples": [
+            "TNT = explosive",
+            "Aldrin = pesticide",
+            "Urea = fertiliser",
+            "Penicillin = antibiotic"
+          ],
+          "experiment": "Practice these MCQs; create similar questions for self-testing."
+        },
+        {
+          "topic": "Exercise - True/False Corrections",
+          "sub_topic": "Statement Corrections",
+          "detailed_content": "True/False corrections from Chapter 1: Antibiotics are used as medicines (NOT preservatives). D.D.T. is an important insecticide (NOT fertiliser). Gunpowder is an explosive (NOT insecticide). These corrections help distinguish between different chemical applications and avoid common misconceptions.",
+          "key_concepts": [
+            "antibiotics",
+            "D.D.T.",
+            "gunpowder",
+            "insecticide",
+            "fertiliser",
+            "explosive",
+            "medicine"
+          ],
+          "formulas": [],
+          "examples": [
+            "Antibiotics → medicine",
+            "D.D.T. → insecticide",
+            "Gunpowder → explosive"
+          ],
+          "experiment": "Write 5 more true/false statements about chemistry applications and correct the false ones."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Elements, Compounds and Mixtures",
+      "definitions": {
+        "Element": "A pure substance made up of only one kind of atoms. It cannot be broken down into simpler substances by chemical or physical means. Examples: Iron (Fe), Oxygen (O₂), Gold (Au).",
+        "Atom": "The smallest unit of an element that retains the properties of that element.",
+        "Symbol": "A shorthand notation (usually one or two letters) used to represent an element. E.g., H for Hydrogen, O for Oxygen, Fe for Iron.",
+        "Compound": "A pure substance formed when two or more elements combine chemically in a fixed ratio by mass. The constituent elements lose their individual properties. Examples: Water (H₂O), Carbon dioxide (CO₂), Common salt (NaCl).",
+        "Molecule of a Compound": "The smallest particle of a compound that can exist independently. It contains atoms of different elements. E.g., H₂O molecule has 2 hydrogen atoms and 1 oxygen atom.",
+        "Mixture": "A substance made by physically mixing two or more elements or compounds in any proportion. The components retain their individual properties and can be separated by physical means. Examples: Air, Salt water, Soil.",
+        "Homogeneous Mixture": "A mixture in which the components are uniformly distributed and cannot be distinguished. E.g., Salt solution, Sugar solution, Air.",
+        "Heterogeneous Mixture": "A mixture in which the components are not uniformly distributed and can be distinguished. E.g., Sand and water, Oil and water, Mixed fruits."
+      },
+      "first_20_elements": [
+        {
+          "atomic_no": 1,
+          "name": "Hydrogen",
+          "symbol": "H",
+          "type": "Non-metal"
+        },
+        {
+          "atomic_no": 2,
+          "name": "Helium",
+          "symbol": "He",
+          "type": "Noble gas"
+        },
+        {
+          "atomic_no": 3,
+          "name": "Lithium",
+          "symbol": "Li",
+          "type": "Metal"
+        },
+        {
+          "atomic_no": 4,
+          "name": "Beryllium",
+          "symbol": "Be",
+          "type": "Metal"
+        },
+        {
+          "atomic_no": 5,
+          "name": "Boron",
+          "symbol": "B",
+          "type": "Metalloid"
+        },
+        {
+          "atomic_no": 6,
+          "name": "Carbon",
+          "symbol": "C",
+          "type": "Non-metal"
+        },
+        {
+          "atomic_no": 7,
+          "name": "Nitrogen",
+          "symbol": "N",
+          "type": "Non-metal"
+        },
+        {
+          "atomic_no": 8,
+          "name": "Oxygen",
+          "symbol": "O",
+          "type": "Non-metal"
+        },
+        {
+          "atomic_no": 9,
+          "name": "Fluorine",
+          "symbol": "F",
+          "type": "Non-metal"
+        },
+        {
+          "atomic_no": 10,
+          "name": "Neon",
+          "symbol": "Ne",
+          "type": "Noble gas"
+        },
+        {
+          "atomic_no": 11,
+          "name": "Sodium",
+          "symbol": "Na",
+          "type": "Metal"
+        },
+        {
+          "atomic_no": 12,
+          "name": "Magnesium",
+          "symbol": "Mg",
+          "type": "Metal"
+        },
+        {
+          "atomic_no": 13,
+          "name": "Aluminium",
+          "symbol": "Al",
+          "type": "Metal"
+        },
+        {
+          "atomic_no": 14,
+          "name": "Silicon",
+          "symbol": "Si",
+          "type": "Metalloid"
+        },
+        {
+          "atomic_no": 15,
+          "name": "Phosphorus",
+          "symbol": "P",
+          "type": "Non-metal"
+        },
+        {
+          "atomic_no": 16,
+          "name": "Sulphur",
+          "symbol": "S",
+          "type": "Non-metal"
+        },
+        {
+          "atomic_no": 17,
+          "name": "Chlorine",
+          "symbol": "Cl",
+          "type": "Non-metal"
+        },
+        {
+          "atomic_no": 18,
+          "name": "Argon",
+          "symbol": "Ar",
+          "type": "Noble gas"
+        },
+        {
+          "atomic_no": 19,
+          "name": "Potassium",
+          "symbol": "K",
+          "type": "Metal"
+        },
+        {
+          "atomic_no": 20,
+          "name": "Calcium",
+          "symbol": "Ca",
+          "type": "Metal"
+        }
+      ],
+      "origin_of_symbols": {
+        "english_first_letter": "Most elements use the first letter of their English name in capital: Hydrogen (H), Oxygen (O), Carbon (C), Nitrogen (N).",
+        "first_and_third_letter": "When two elements start with the same letter, the first and another letter is used: Calcium (Ca), Chlorine (Cl), Copper (Cu).",
+        "latin_names": "Some symbols come from Latin names: Iron (Fe - Ferrum), Copper (Cu - Cuprum), Gold (Au - Aurum), Silver (Ag - Argentum), Sodium (Na - Natrium), Potassium (K - Kalium), Tin (Sn - Stannum), Lead (Pb - Plumbum), Mercury (Hg - Hydrargyrum), Antimony (Sb - Stibium).",
+        "two_letter_symbols": "All symbols have either one capital letter or one capital followed by a small letter: Co (Cobalt) is different from CO (carbon monoxide)."
+      },
+      "compounds_vs_elements": [
+        "An element is made of one kind of atom; a compound is made of two or more kinds of atoms.",
+        "An element cannot be broken down further; a compound can be broken down into elements by chemical means.",
+        "The properties of an element are characteristic of that element; a compound has properties different from its constituent elements.",
+        "An element has a fixed symbol; a compound has a chemical formula.",
+        "Example: Iron (Fe) is magnetic; Iron sulphide (FeS) is not magnetic in the same way."
+      ],
+      "compounds_vs_mixtures": [
+        "In a compound, elements combine in a fixed ratio; in a mixture, components are in any ratio.",
+        "A compound has properties different from its constituents; a mixture retains properties of its components.",
+        "A compound is a pure substance; a mixture is impure.",
+        "A compound can only be separated by chemical means; a mixture can be separated by physical means.",
+        "Formation of a compound involves energy change (heat/light); formation of a mixture involves no energy change.",
+        "Example: Water (H₂O) is a compound; Salt water is a mixture."
+      ],
+      "separation_techniques": {
+        "sieving": "Used to separate solid particles of different sizes. The mixture is passed through a sieve; smaller particles pass through, larger ones remain. Example: Separating bran from flour, pebbles from sand.",
+        "sedimentation": "The process of settling down of heavier, insoluble particles in a liquid when left undisturbed. Example: Sand settling in water.",
+        "decantation": "Carefully pouring off the clear liquid from the top after sedimentation, leaving the sediment behind. Example: Separating oil from water, pouring off water from washed rice.",
+        "filtration": "Separating an insoluble solid from a liquid using a filter paper or cloth. The liquid that passes through is called filtrate; the solid left behind is residue. Example: Separating sand from water, tea leaves from tea.",
+        "evaporation": "Heating a solution to convert the liquid (solvent) into vapour, leaving the solid (solute) behind. Example: Obtaining common salt from sea water.",
+        "magnetic_separation": "Using a magnet to separate magnetic substances (iron, nickel, cobalt) from non-magnetic ones. Example: Separating iron filings from sulphur, removing iron impurities from ore.",
+        "sublimation": "Heating a mixture where one component changes directly from solid to gas (sublimes) and the other does not. The vapour is then cooled to get the solid back. Example: Separating ammonium chloride from salt, camphor from sand, naphthalene from salt."
+      },
+      "separation_of_common_salt_from_sand": [
+        "Add water to the mixture of salt and sand; salt dissolves, sand does not.",
+        "Filter the mixture; sand is the residue, salt solution is the filtrate.",
+        "Evaporate the salt solution to get common salt crystals.",
+        "This uses dissolution, filtration, and evaporation together."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Chemical Formulae",
+          "sub_topic": "Writing and Interpreting Formulae",
+          "detailed_content": "A chemical formula shows the elements present in a compound and the number of atoms of each element. Subscripts indicate the number of atoms. Examples: H₂O (2 hydrogen, 1 oxygen), CO₂ (1 carbon, 2 oxygen), NH₃ (1 nitrogen, 3 hydrogen), NaCl (1 sodium, 1 chlorine), CaCO₃ (1 calcium, 1 carbon, 3 oxygen), FeCl₃ (1 iron, 3 chlorine). A formula with no subscript means one atom. Brackets indicate groups: Ca(OH)₂ = 1 calcium, 2 oxygen, 2 hydrogen.",
+          "key_concepts": [
+            "chemical formula",
+            "subscript",
+            "atom count",
+            "molecule",
+            "valency"
+          ],
+          "formulas": [
+            "H₂O = 2 H + 1 O",
+            "CO₂ = 1 C + 2 O",
+            "CaCO₃ = 1 Ca + 1 C + 3 O",
+            "Ca(OH)₂ = 1 Ca + 2 O + 2 H"
+          ],
+          "examples": [
+            "H₂O (water): 3 atoms total",
+            "CO₂ (carbon dioxide): 3 atoms total",
+            "CH₄ (methane): 5 atoms total"
+          ],
+          "experiment": "Write chemical formulae for common compounds: salt (NaCl), sugar (C₁₂H₂₂O₁₁), baking soda (NaHCO₃)."
+        },
+        {
+          "topic": "Alloys",
+          "sub_topic": "Metallic Mixtures",
+          "detailed_content": "An alloy is a homogeneous mixture of two or more metals (or a metal and a non-metal). Alloys are made to improve properties like strength, hardness, and resistance to corrosion. Examples: Brass (copper + zinc), Bronze (copper + tin), Steel (iron + carbon), Stainless steel (iron + chromium + nickel), Solder (lead + tin), Amalgam (mercury + another metal). Alloys retain metallic properties but are harder and stronger than pure metals.",
+          "key_concepts": [
+            "alloy",
+            "homogeneous mixture",
+            "brass",
+            "bronze",
+            "steel",
+            "stainless steel",
+            "solder"
+          ],
+          "formulas": [],
+          "examples": [
+            "Brass: Cu + Zn (used in utensils, instruments)",
+            "Steel: Fe + C (used in construction)",
+            "Stainless steel: Fe + Cr + Ni (rust-proof)"
+          ],
+          "experiment": "Compare the hardness of pure copper wire vs brass wire by bending—brass is harder."
+        },
+        {
+          "topic": "Distillation",
+          "sub_topic": "Simple and Fractional",
+          "detailed_content": "Distillation separates a soluble solid from a liquid AND recovers the liquid (unlike evaporation which loses the solvent). Simple distillation: heat the solution, vapour rises, passes through a condenser where it cools and turns back to liquid (distillate), collected separately. Used for salt water → pure water + salt. Fractional distillation separates miscible liquids with different boiling points (e.g., separating alcohol from water, or gases from liquefied air).",
+          "key_concepts": [
+            "distillation",
+            "condenser",
+            "distillate",
+            "boiling point",
+            "fractional distillation"
+          ],
+          "formulas": [],
+          "examples": [
+            "Simple: Salt water → pure water + salt",
+            "Fractional: Alcohol + water separation",
+            "Air separation: N₂, O₂, Ar from liquid air"
+          ],
+          "experiment": "Set up simple distillation: heat salt water in a flask, collect pure water in a condenser, leave salt behind."
+        },
+        {
+          "topic": "Chromatography",
+          "sub_topic": "Separation by Movement Rates",
+          "detailed_content": "Chromatography separates components of a mixture based on their different rates of movement through a medium (paper, gel). The mixture is placed on chromatography paper, which is dipped in a solvent. Different components travel at different speeds and separate into distinct bands (spots). Used to separate pigments in ink, dyes, amino acids. Simplest form is paper chromatography.",
+          "key_concepts": [
+            "chromatography",
+            "paper chromatography",
+            "solvent",
+            "pigments",
+            "separation"
+          ],
+          "formulas": [],
+          "examples": [
+            "Separating ink colours on filter paper",
+            "Separating chlorophyll pigments from leaves",
+            "Testing drug purity"
+          ],
+          "experiment": "Put a spot of ink on filter paper, dip the bottom in water; watch the different colours separate as water rises."
+        },
+        {
+          "topic": "Winnowing and Centrifugation",
+          "sub_topic": "Additional Separation Methods",
+          "detailed_content": "Winnowing separates lighter from heavier particles using wind or air current. Farmers toss grain and chaff; wind blows away lighter chaff, heavier grains fall down. Centrifugation separates fine suspended particles by spinning at high speed; heavier particles settle at the bottom (pellet), lighter remain on top (supernatant). Used in labs (blood separation), dairies (cream from milk), washing machines (water from clothes).",
+          "key_concepts": [
+            "winnowing",
+            "centrifugation",
+            "air current",
+            "sedimentation",
+            "supernatant",
+            "pellet"
+          ],
+          "formulas": [],
+          "examples": [
+            "Winnowing: Separating chaff from wheat",
+            "Centrifugation: Cream from milk, blood components"
+          ],
+          "experiment": "Spin a cloth with wet sand in a bucket (centrifugation demo); winnow rice by dropping it from height in wind."
+        },
+        {
+          "topic": "Pure Substances",
+          "sub_topic": "Elements and Compounds",
+          "detailed_content": "A pure substance has a definite composition and consistent properties throughout. There are two types of pure substances: (1) Elements - made of only one kind of atoms, cannot be broken down further (e.g., Iron, Oxygen, Gold). (2) Compounds - formed by chemical combination of two or more elements in a definite proportion by mass (e.g., Water H2O, Common salt NaCl). An atom is the smallest indivisible unit of an element exhibiting all its properties. A molecule is the smallest unit of an element or compound with independent existence. Atomicity is the number of atoms in a molecule of an element.",
+          "key_concepts": [
+            "pure substance",
+            "element",
+            "compound",
+            "atom",
+            "molecule",
+            "atomicity"
+          ],
+          "formulas": [
+            "Atomicity of O2 = 2",
+            "Atomicity of O3 (ozone) = 3",
+            "Atomicity of He = 1"
+          ],
+          "examples": [
+            "Element: Fe (iron), O2 (oxygen)",
+            "Compound: H2O, NaCl, CO2"
+          ],
+          "experiment": "Classify given substances as element or compound: gold (element), water (compound), oxygen (element), salt (compound)."
+        },
+        {
+          "topic": "Four Types of Elements",
+          "sub_topic": "Metals, Non-metals, Metalloids, Noble Gases",
+          "detailed_content": "Elements are classified into four types: (1) Metals - lustrous, good conductors of heat/electricity, ductile, malleable, high melting points, sonorous. Examples: Zinc, Lead, Copper, Iron, Gold, Silver, Aluminium. Special: Mercury (liquid metal), Sodium/Potassium (soft metals). (2) Non-metals - non-lustrous (except iodine/diamond), poor conductors (except graphite), brittle, low melting points. Examples: Carbon, Hydrogen, Sulphur, Phosphorus, Oxygen. Special: Bromine (liquid non-metal), Diamond (hardest natural substance), Graphite (conducts electricity). (3) Metalloids - have properties of both metals and non-metals. Examples: Boron, Silicon. (4) Noble (Inert) Gases - gaseous, don't react chemically. Examples: Helium, Neon, Argon.",
+          "key_concepts": [
+            "metals",
+            "non-metals",
+            "metalloids",
+            "noble gases",
+            "lustrous",
+            "conductors",
+            "ductile",
+            "malleable"
+          ],
+          "formulas": [],
+          "examples": [
+            "Metal: Iron, Copper, Gold",
+            "Non-metal: Carbon, Sulphur, Oxygen",
+            "Metalloid: Boron, Silicon",
+            "Noble gas: Helium, Neon, Argon"
+          ],
+          "experiment": "Test conductivity: connect a battery, bulb, and wires; test if iron nail (conductor) and sulphur (non-conductor) light the bulb."
+        },
+        {
+          "topic": "Important Element Symbols",
+          "sub_topic": "Symbols from Latin Names",
+          "detailed_content": "Many element symbols come from their Latin names: Sodium (Na - Natrium), Copper (Cu - Cuprum), Iron (Fe - Ferrum), Gold (Au - Aurum), Mercury (Hg - Hydrargyrum), Potassium (K - Kalium), Tin (Sn - Stannum), Lead (Pb - Plumbum), Silver (Ag - Argentum), Antimony (Sb - Stibium), Tungsten (W - Wolfram). Elements with English-derived symbols: Carbon (C), Calcium (Ca), Chlorine (Cl), Cobalt (Co), Argon (Ar), Silicon (Si), Aluminium (Al).",
+          "key_concepts": [
+            "symbols",
+            "Latin names",
+            "Natrium",
+            "Cuprum",
+            "Ferrum",
+            "Aurum",
+            "Kalium"
+          ],
+          "formulas": [],
+          "examples": [
+            "Na = Natrium = Sodium",
+            "Fe = Ferrum = Iron",
+            "Au = Aurum = Gold",
+            "K = Kalium = Potassium"
+          ],
+          "experiment": "Create a flashcard set for element symbols; practice recalling Latin origins."
+        },
+        {
+          "topic": "Chemical Formulae of Compounds",
+          "sub_topic": "Common Compounds Table",
+          "detailed_content": "A formula is a short way of representing the molecule of an element or compound, indicating types and numbers of atoms. Common compounds: Sugar C12H22O11 (Carbon, Hydrogen, Oxygen), Water H2O (Hydrogen, Oxygen), Ammonia NH3 (Nitrogen, Hydrogen), Common Salt NaCl (Sodium, Chlorine), Carbon Dioxide CO2 (Carbon, Oxygen), Calcium Oxide CaO (Calcium, Oxygen), Hydrogen Sulphide H2S (Hydrogen, Sulphur), Lead Sulphide PbS (Lead, Sulphur), Zinc Oxide ZnO (Zinc, Oxygen), Glucose C6H12O6 (Carbon, Hydrogen, Oxygen), Sulphuric Acid H2SO4 (Hydrogen, Sulphur, Oxygen), Nitric Acid HNO3 (Hydrogen, Nitrogen, Oxygen), Calcium Carbonate CaCO3 (Calcium, Carbon, Oxygen), Ozone O3 (Oxygen), Sand/Silica SiO2 (Silicon, Oxygen).",
+          "key_concepts": [
+            "formula",
+            "molecule",
+            "atom count",
+            "compound composition"
+          ],
+          "formulas": [
+            "H2O = 2H + 1O",
+            "CO2 = 1C + 2O",
+            "CaCO3 = 1Ca + 1C + 3O",
+            "H2SO4 = 2H + 1S + 4O",
+            "C6H12O6 = 6C + 12H + 6O"
+          ],
+          "examples": [
+            "Water: H2O (3 atoms)",
+            "Glucose: C6H12O6 (24 atoms)",
+            "Sulphuric acid: H2SO4 (7 atoms)"
+          ],
+          "experiment": "Count total atoms in each formula: H2O (3), CO2 (3), CaCO3 (5), H2SO4 (7), C6H12O6 (24)."
+        },
+        {
+          "topic": "Metals vs Non-metals Comparison",
+          "sub_topic": "Detailed Differences",
+          "detailed_content": "Metals are lustrous (shiny), good conductors of heat and electricity, ductile (can be drawn into wires), malleable (can be beaten into sheets), have high melting and boiling points, high density, and are sonorous (produce sound when struck). Non-metals are generally non-lustrous (except iodine and diamond), poor conductors of heat and electricity (except graphite), brittle (break when beaten), have low melting and boiling points, low density, and are non-sonorous. Exceptions: Mercury is a liquid metal at room temperature; Bromine is a liquid non-metal; Graphite (a non-metal) conducts electricity; Diamond (a non-metal) is the hardest natural substance.",
+          "key_concepts": [
+            "lustrous",
+            "conductors",
+            "ductile",
+            "malleable",
+            "sonorous",
+            "brittle",
+            "exceptions"
+          ],
+          "formulas": [],
+          "examples": [
+            "Ductile: Copper wire",
+            "Malleable: Gold leaf",
+            "Liquid metal: Mercury",
+            "Liquid non-metal: Bromine"
+          ],
+          "experiment": "Test malleability: try to flatten an iron nail (metal, malleable) vs a piece of sulphur (non-metal, brittle)."
+        },
+        {
+          "topic": "Compounds vs Mixtures",
+          "sub_topic": "Detailed Comparison Table",
+          "detailed_content": "Compounds: (1) Elements combine in a fixed ratio by mass. (2) Properties are different from constituent elements. (3) Pure and homogeneous. (4) Cannot be separated by physical methods. (5) Can be broken down by chemical methods only. (6) Energy is absorbed or released during formation. (7) Has a fixed melting/boiling point. Mixtures: (1) Components in any proportion. (2) Parts keep original properties. (3) May be homogeneous or heterogeneous. (4) Can be separated by physical methods. (5) No energy change during formation. (6) No fixed melting/boiling point. Example: Water (H2O, compound) vs Salt water (mixture).",
+          "key_concepts": [
+            "compound",
+            "mixture",
+            "fixed ratio",
+            "physical separation",
+            "chemical separation",
+            "properties"
+          ],
+          "formulas": [],
+          "examples": [
+            "Compound: Water (H2O) - different from H2 and O2",
+            "Mixture: Salt water - retains properties of salt and water"
+          ],
+          "experiment": "Compare iron sulphide (compound, not magnetic) with iron + sulphur mixture (magnetic iron can be separated)."
+        },
+        {
+          "topic": "Separation Techniques - Detailed",
+          "sub_topic": "Methods and Principles",
+          "detailed_content": "Handpicking: Used for large impurities of different appearance (e.g., stones from rice). Sieving: Separates particles of different sizes (e.g., bran from flour, pebbles from sand). Winnowing: Separates heavier and lighter components using wind (e.g., chaff from wheat). Sedimentation and Decantation: Insoluble solids settle and clear liquid is poured off (e.g., sand from water). Filtration: Insoluble solids separated from liquids using filter paper (e.g., tea leaves from tea). Evaporation: Soluble solids recovered from liquids by evaporating solvent (e.g., salt from sea water). Magnetic Separation: Magnetic substances separated from non-magnetic (e.g., iron from sulphur). Sublimation: Substances that sublime (camphor, naphthalene, ammonium chloride, iodine) separated from non-subliming ones. Distillation: Liquids recovered from solutions based on boiling points; also separates miscible liquids with different boiling points.",
+          "key_concepts": [
+            "handpicking",
+            "sieving",
+            "winnowing",
+            "sedimentation",
+            "decantation",
+            "filtration",
+            "evaporation",
+            "sublimation",
+            "distillation"
+          ],
+          "formulas": [],
+          "examples": [
+            "Sieving: Flour mill",
+            "Winnowing: Farmer separating chaff",
+            "Sublimation: Camphor from salt",
+            "Distillation: Pure water from salt water"
+          ],
+          "experiment": "Separate a mixture of salt, sand, and iron filings: use magnet for iron, water to dissolve salt, filter for sand, evaporate for salt."
+        },
+        {
+          "topic": "Separation of Common Salt from Sea Water",
+          "sub_topic": "Multi-step Process",
+          "detailed_content": "Common salt is obtained from sea water by evaporation. Sea water is collected in shallow pits and allowed to evaporate under the sun. As water evaporates, salt crystals are left behind. The crude salt is then purified by dissolving in water, filtering to remove insoluble impurities, and re-crystallising. This process uses dissolution, filtration, and evaporation/crystallisation together.",
+          "key_concepts": [
+            "evaporation",
+            "crystallisation",
+            "sea water",
+            "salt purification",
+            "dissolution",
+            "filtration"
+          ],
+          "formulas": [],
+          "examples": [
+            "Sea water → evaporation → crude salt",
+            "Crude salt → dissolve → filter → crystallise → pure salt"
+          ],
+          "experiment": "Evaporate a small amount of sea water (or salt water) in a watch glass over a flame; observe salt crystals forming."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Matter",
+      "definitions": {
+        "Matter": "Anything that has mass and occupies space. It is composed of tiny particles (atoms and molecules).",
+        "Solid": "A state of matter with definite shape, definite volume, and high density. Particles are closely packed with strong intermolecular forces. Examples: Ice, Iron, Wood.",
+        "Liquid": "A state of matter with no definite shape (takes shape of container) but definite volume. Particles are loosely packed with weaker forces than solids. Examples: Water, Oil, Mercury.",
+        "Gas": "A state of matter with no definite shape and no definite volume (fills entire container). Particles are far apart with negligible forces. Examples: Air, Oxygen, Carbon dioxide.",
+        "Melting (Fusion)": "The change of a solid into a liquid on heating at its melting point. Example: Ice melting at 0°C.",
+        "Freezing (Solidification)": "The change of a liquid into a solid on cooling at its freezing point. Example: Water freezing at 0°C.",
+        "Boiling (Vaporisation)": "The change of a liquid into a gas on heating at its boiling point. Example: Water boiling at 100°C.",
+        "Condensation": "The change of a gas into a liquid on cooling. Example: Water vapour condensing into dew.",
+        "Sublimation": "The change of a solid directly into a gas on heating, and gas directly into solid on cooling, without passing through the liquid state. Example: Camphor, Naphthalene, Dry ice (solid CO₂), Iodine.",
+        "Melting Point": "The fixed temperature at which a solid changes into a liquid.",
+        "Boiling Point": "The fixed temperature at which a liquid changes into a gas.",
+        "Intermolecular Space": "The space between the molecules of matter. Least in solids, more in liquids, maximum in gases.",
+        "Intermolecular Force": "The force of attraction between molecules. Strongest in solids, weaker in liquids, negligible in gases."
+      },
+      "kinetic_theory_of_matter": {
+        "postulate_1": "All matter is made up of tiny particles (atoms and molecules).",
+        "postulate_2": "The particles of matter are in constant random motion.",
+        "postulate_3": "There is space between the particles of matter (intermolecular space).",
+        "postulate_4": "The particles of matter attract each other (intermolecular force).",
+        "postulate_5": "The speed of particles increases with increase in temperature."
+      },
+      "comparison_of_states": [
+        {
+          "property": "Shape",
+          "solid": "Definite",
+          "liquid": "No definite (takes container shape)",
+          "gas": "No definite"
+        },
+        {
+          "property": "Volume",
+          "solid": "Definite",
+          "liquid": "Definite",
+          "gas": "No definite"
+        },
+        {
+          "property": "Density",
+          "solid": "High",
+          "liquid": "Medium",
+          "gas": "Low"
+        },
+        {
+          "property": "Compressibility",
+          "solid": "Negligible",
+          "liquid": "Very low",
+          "gas": "High"
+        },
+        {
+          "property": "Fluidity",
+          "solid": "No (rigid)",
+          "liquid": "Yes (flows)",
+          "gas": "Yes (flows freely)"
+        },
+        {
+          "property": "Intermolecular Space",
+          "solid": "Very small",
+          "liquid": "Moderate",
+          "gas": "Very large"
+        },
+        {
+          "property": "Intermolecular Force",
+          "solid": "Very strong",
+          "liquid": "Moderate",
+          "gas": "Negligible"
+        },
+        {
+          "property": "Expansion on Heating",
+          "solid": "Very little",
+          "liquid": "Moderate",
+          "gas": "Large"
+        },
+        {
+          "property": "Free Surface",
+          "solid": "Many",
+          "liquid": "One",
+          "gas": "None"
+        }
+      ],
+      "change_of_state_details": {
+        "melting": "Heat energy is absorbed to overcome intermolecular forces. Temperature remains constant during melting. Latent heat of fusion is the heat absorbed.",
+        "boiling": "Heat energy is absorbed to separate molecules completely. Temperature remains constant during boiling. Latent heat of vaporisation is the heat absorbed.",
+        "condensation": "Heat energy is released when gas molecules come closer. Temperature remains constant during condensation.",
+        "freezing": "Heat energy is released when liquid molecules arrange in fixed positions. Temperature remains constant during freezing.",
+        "sublimation": "Heat energy is absorbed to change solid directly to gas. Example: Dry ice (solid CO₂) sublimes at -78.5°C."
+      },
+      "thermal_expansion": {
+        "solids": "Solids expand slightly on heating and contract on cooling. Example: Railway tracks have gaps to allow for expansion in summer.",
+        "liquids": "Liquids expand more than solids on heating. Example: Mercury in a thermometer rises when heated.",
+        "gases": "Gases expand the most on heating. Example: A balloon inflates when held over warm air."
+      },
+      "enriched_topics": [
+        {
+          "topic": "Latent Heat",
+          "sub_topic": "Heat Absorbed/Released During State Change",
+          "detailed_content": "Latent heat is the heat energy absorbed or released by a substance during a change of state without a change in temperature. Latent heat of fusion: heat absorbed when 1 kg of solid melts to liquid at its melting point (ice: 334 kJ/kg). Latent heat of vaporisation: heat absorbed when 1 kg of liquid changes to gas at its boiling point (water: 2260 kJ/kg). During state change, temperature stays constant because energy is used to break or form intermolecular bonds.",
+          "key_concepts": [
+            "latent heat",
+            "fusion",
+            "vaporisation",
+            "constant temperature",
+            "intermolecular bonds"
+          ],
+          "formulas": [
+            "Latent heat of fusion (ice) = 334 kJ/kg",
+            "Latent heat of vaporisation (water) = 2260 kJ/kg"
+          ],
+          "examples": [
+            "Ice at 0°C absorbs heat to melt but stays at 0°C",
+            "Steam at 100°C releases heat to condense but stays at 100°C"
+          ],
+          "experiment": "Heat ice and record temperature every 30 seconds; note temperature stays at 0°C during melting and 100°C during boiling."
+        },
+        {
+          "topic": "Diffusion in Different States",
+          "sub_topic": "Rate of Diffusion",
+          "detailed_content": "Diffusion is the mixing of particles of two substances due to their random motion. Rate of diffusion: gases > liquids > solids. Gases diffuse fastest because particles are far apart and move rapidly. Liquids diffuse slower. Solids diffuse very slowly (only at high temperatures). Temperature increases the rate of diffusion because particles move faster when heated.",
+          "key_concepts": [
+            "diffusion",
+            "rate of diffusion",
+            "temperature effect",
+            "random motion"
+          ],
+          "formulas": [],
+          "examples": [
+            "Gas: Perfume smell spreads quickly in a room",
+            "Liquid: Ink spreads in water slowly",
+            "Solid: Gold and lead diffuse into each other over years"
+          ],
+          "experiment": "Drop ink in hot water vs cold water; observe faster diffusion in hot water."
+        },
+        {
+          "topic": "Effects of Temperature on State",
+          "sub_topic": "Heating and Cooling Curves",
+          "detailed_content": "When a solid is heated, its temperature rises until it reaches the melting point, then stays constant during melting (plateau), then rises again as liquid. When liquid is heated, temperature rises to boiling point, stays constant during boiling (plateau), then rises as gas. Cooling curves are the reverse. The plateaus represent state changes where heat energy is used to break/form bonds rather than change temperature.",
+          "key_concepts": [
+            "heating curve",
+            "cooling curve",
+            "melting point plateau",
+            "boiling point plateau",
+            "temperature constant"
+          ],
+          "formulas": [],
+          "examples": [
+            "Ice heated: 0°C plateau (melting), then liquid warms, then 100°C plateau (boiling)",
+            "Steam cooled: 100°C plateau (condensation), then water cools, then 0°C plateau (freezing)"
+          ],
+          "experiment": "Plot a heating curve for ice: record temperature every 30 seconds while heating; mark the plateaus."
+        },
+        {
+          "topic": "Definitions - Matter, Mass, Volume",
+          "sub_topic": "Core Concepts",
+          "detailed_content": "Matter is anything that has mass and occupies space. Mass is the quantity or amount of matter in an object. Volume is the space occupied by matter. Matter is made up of tiny particles called atoms and molecules. An atom is the smallest particle from which matter is made. A molecule is the smallest unit of matter which exhibits all the properties of that kind of matter and is capable of independent existence. Fluids are all substances that can flow (both gases and liquids).",
+          "key_concepts": [
+            "matter",
+            "mass",
+            "volume",
+            "atom",
+            "molecule",
+            "fluids"
+          ],
+          "formulas": [],
+          "examples": [
+            "Matter: Wood, water, air",
+            "Not matter: Love, thoughts, heat (no mass/volume)"
+          ],
+          "experiment": "Weigh an empty balloon, then inflate it and weigh again; the increase shows air (matter) has mass."
+        },
+        {
+          "topic": "Classification of Matter",
+          "sub_topic": "Living/Non-living and Natural/Man-made",
+          "detailed_content": "Matter can be classified as: Living Matter - shows characteristics of life (growth, reproduction, response to stimuli). Examples: Humans, trees, animals. Non-living Matter - does not show characteristics of life. Examples: Plastics, cotton, stones. Natural Matter - occurs in nature. Examples: Wood, silk, coal, water, cotton, fruits. Man-made Matter - prepared by humans. Examples: Plastic, medicines, detergent, ceramic, glass, nylon.",
+          "key_concepts": [
+            "living matter",
+            "non-living matter",
+            "natural matter",
+            "man-made matter"
+          ],
+          "formulas": [],
+          "examples": [
+            "Living: Human, tree",
+            "Non-living: Plastic, stone",
+            "Natural: Water, wood",
+            "Man-made: Glass, nylon"
+          ],
+          "experiment": "Classify objects around you: book (non-living, man-made), tree (living, natural), river (non-living, natural)."
+        },
+        {
+          "topic": "Three States of Matter - Comparison",
+          "sub_topic": "Detailed Properties Table",
+          "detailed_content": "Solid: Definite shape, definite volume, very small intermolecular space, cannot be compressed, closely packed molecules, strong force of attraction, cannot flow. Liquid: No definite shape (takes container shape), definite volume, moderate intermolecular space, cannot be compressed easily, less closely packed, definite volume but flows. Gas: No definite shape, no definite volume (fills available space), very large intermolecular space, can be compressed, molecules far apart, move freely.",
+          "key_concepts": [
+            "solid",
+            "liquid",
+            "gas",
+            "shape",
+            "volume",
+            "compressibility",
+            "intermolecular space"
+          ],
+          "formulas": [],
+          "examples": [
+            "Solid: Ice, iron",
+            "Liquid: Water, oil",
+            "Gas: Air, oxygen"
+          ],
+          "experiment": "Transfer water between containers of different shapes; observe it takes the shape but keeps the same volume."
+        },
+        {
+          "topic": "Terms Related to Particles",
+          "sub_topic": "Intermolecular Concepts",
+          "detailed_content": "Intermolecular Force of Attraction: The force that holds particles of matter together. Strongest in solids, weaker in liquids, negligible in gases. Intermolecular Space: The space between particles of matter. Very small in solids, moderate in liquids, very large in gases. Cohesive Force: The force of attraction between like particles or molecules (e.g., water molecules attracting each other). Diffusion: The intermixing of particles of one kind with another kind. Occurs fastest in gases, slower in liquids, negligible in solids. Brownian Movement: The zig-zag motion of particles suspended in a medium, caused by collision with fast-moving molecules.",
+          "key_concepts": [
+            "intermolecular force",
+            "intermolecular space",
+            "cohesive force",
+            "diffusion",
+            "Brownian movement"
+          ],
+          "formulas": [],
+          "examples": [
+            "Diffusion: Perfume spreading in air",
+            "Brownian movement: Pollen grains in water under microscope"
+          ],
+          "experiment": "Drop ink in water; observe diffusion. Observe lycopodium powder in water under microscope for Brownian movement."
+        },
+        {
+          "topic": "Change of State - Interconversion",
+          "sub_topic": "All Transitions",
+          "detailed_content": "Melting/Fusion: Solid → Liquid (on heating). Vaporisation/Boiling: Liquid → Gas (on heating). Condensation/Liquefaction: Gas → Liquid (on cooling). Sublimation: Solid → Gas directly (without liquid state). Evaporation: Liquid → Vapour below boiling point (occurs at surface). Freezing/Solidification: Liquid → Solid (on cooling). Conditions for interconversion: Change in temperature and/or change in pressure. Substances that sublime: Iodine, camphor, dry ice (solid CO2), naphthalene, ammonium chloride. Water boils at 100°C, freezes at 0°C.",
+          "key_concepts": [
+            "melting",
+            "fusion",
+            "vaporisation",
+            "boiling",
+            "condensation",
+            "sublimation",
+            "evaporation",
+            "freezing"
+          ],
+          "formulas": [
+            "Ice →(0°C)→ Water →(100°C)→ Steam"
+          ],
+          "examples": [
+            "Melting: Ice to water",
+            "Sublimation: Camphor, dry ice",
+            "Condensation: Steam to water"
+          ],
+          "experiment": "Heat ice and observe melting; heat water and observe boiling; heat camphor and observe sublimation."
+        },
+        {
+          "topic": "Atom vs Molecule",
+          "sub_topic": "Key Differences",
+          "detailed_content": "Atom: The smallest unit of an element, usually does not have independent existence (except noble gases), represented by a symbol (e.g., Fe, O, Na). Molecule: Two or more atoms combined, capable of independent existence, represented by a formula (e.g., O2, H2O, CO2). Gas vs Vapour: Gas stays in gaseous form under normal conditions (oxygen, nitrogen); Vapour is the gaseous form of a substance that is usually liquid or solid at room temperature (water vapour, mercury vapour).",
+          "key_concepts": [
+            "atom",
+            "molecule",
+            "independent existence",
+            "gas",
+            "vapour",
+            "symbol",
+            "formula"
+          ],
+          "formulas": [
+            "Atom: Fe, O, Na",
+            "Molecule: O2, H2O, CO2"
+          ],
+          "examples": [
+            "Atom: Iron (Fe), Oxygen atom (O)",
+            "Molecule: Oxygen gas (O2), Water (H2O)"
+          ],
+          "experiment": "Draw diagrams showing atoms (single circles) vs molecules (two or more circles bonded together)."
+        },
+        {
+          "topic": "Effects of Heat on Matter",
+          "sub_topic": "Three Main Effects",
+          "detailed_content": "Heat has three main effects on matter: (1) Change in states of matter (interconversion) - solid to liquid to gas on heating, reverse on cooling. (2) Thermal expansion - all states of matter expand on heating and contract on cooling. Solids expand slightly, liquids more, gases most. (3) Chemical change - heat can cause new substances to form (e.g., heating sugar produces carbon and water; heating limestone produces quicklime and CO2).",
+          "key_concepts": [
+            "heat effects",
+            "state change",
+            "thermal expansion",
+            "chemical change"
+          ],
+          "formulas": [],
+          "examples": [
+            "State change: Ice → water → steam",
+            "Expansion: Railway track gaps for summer expansion",
+            "Chemical change: Sugar → carbon + water on strong heating"
+          ],
+          "experiment": "Heat a metal ball; observe it no longer passes through a ring (thermal expansion). Cool it; it passes again."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Water",
+      "definitions": {
+        "Water": "A colourless, odourless, tasteless compound of hydrogen and oxygen (H₂O). It is essential for all forms of life.",
+        "Solution": "A homogeneous mixture of two or more substances. It consists of a solute dissolved in a solvent.",
+        "Solute": "The substance that is dissolved in a solution. Usually present in smaller amount. Example: Salt in salt water.",
+        "Solvent": "The substance in which the solute is dissolved. Usually present in larger amount. Example: Water in salt water.",
+        "Aqueous Solution": "A solution in which water is the solvent. Example: Salt solution, Sugar solution.",
+        "Solubility": "The maximum amount of a solute that can dissolve in a given amount of solvent at a specific temperature. Measured in g/100g of water.",
+        "Saturated Solution": "A solution that cannot dissolve any more solute at a given temperature.",
+        "Unsaturated Solution": "A solution that can still dissolve more solute at a given temperature.",
+        "Crystallisation": "The process of obtaining pure crystals of a solid from its saturated solution by cooling or evaporation.",
+        "Water Cycle": "The continuous circulation of water between the Earth's surface and the atmosphere through evaporation, condensation, and precipitation."
+      },
+      "properties_of_water": {
+        "universal_solvent": "Water is called the universal solvent because it can dissolve more substances than any other liquid. This is due to its polar nature.",
+        "high_specific_heat": "Water has a high specific heat capacity, meaning it can absorb a lot of heat without a large rise in temperature. This moderates Earth's climate.",
+        "density_anomaly": "Water is unique in that it is densest at 4°C. Ice (solid) is less dense than liquid water, which is why ice floats.",
+        "high_surface_tension": "Water has high surface tension due to hydrogen bonding, allowing small insects to walk on it.",
+        "boiling_point": "Water boils at 100°C at standard atmospheric pressure (1 atm).",
+        "freezing_point": "Water freezes at 0°C at standard atmospheric pressure."
+      },
+      "water_resources": [
+        "Oceans: Contain about 97% of Earth's water (saline, not fit for drinking).",
+        "Glaciers and Ice Caps: About 2% of Earth's water (frozen freshwater).",
+        "Groundwater: Water found underground in aquifers; accessed through wells and tube wells.",
+        "Rivers and Lakes: Surface freshwater used for drinking, irrigation, and industry.",
+        "Rainwater: The primary source that replenishes all other water resources.",
+        "Atmospheric Water: Water vapour in the air; source of rain and humidity."
+      ],
+      "water_pollution": {
+        "causes": [
+          "Industrial waste: Chemicals, heavy metals, and toxic substances discharged into water bodies.",
+          "Sewage: Domestic waste and human excreta polluting rivers and lakes.",
+          "Agricultural runoff: Pesticides, fertilizers, and animal waste washing into water bodies.",
+          "Oil spills: Oil from ships and offshore drilling contaminating oceans.",
+          "Plastic waste: Non-biodegradable plastics accumulating in water bodies.",
+          "Thermal pollution: Hot water from industries raising the temperature of water bodies."
+        ],
+        "effects": [
+          "Kills aquatic life (fish, plants, microorganisms).",
+          "Spreads water-borne diseases (cholera, typhoid, dysentery).",
+          "Contaminates drinking water supply.",
+          "Disrupts the food chain and ecosystem.",
+          "Causes eutrophication (excessive algae growth depleting oxygen)."
+        ],
+        "prevention": [
+          "Treat industrial and sewage waste before discharge.",
+          "Reduce use of pesticides and fertilizers.",
+          "Do not throw garbage, plastics, or chemicals into water bodies.",
+          "Promote rainwater harvesting.",
+          "Enforce strict environmental laws.",
+          "Spread awareness about water conservation."
+        ]
+      },
+      "water_conservation": [
+        "Fix leaking taps and pipes to prevent wastage.",
+        "Use water-saving devices (low-flow showerheads, dual-flush toilets).",
+        "Collect rainwater for gardening and cleaning (rainwater harvesting).",
+        "Reuse water (e.g., water from washing vegetables for plants).",
+        "Take shorter showers and turn off tap while brushing.",
+        "Water plants in the early morning or evening to reduce evaporation.",
+        "Use drip irrigation in agriculture.",
+        "Do not waste water while washing vehicles or cleaning streets."
+      ],
+      "water_purification": {
+        "sedimentation_and_decantation": "Allowing impurities to settle and pouring off clean water.",
+        "filtration": "Passing water through filter paper or sand to remove suspended impurities.",
+        "chlorination": "Adding chlorine or bleaching powder to kill germs and bacteria.",
+        "boiling": "Boiling water for 5-10 minutes to kill most pathogens.",
+        "distillation": "Boiling water and condensing the vapour to get pure distilled water.",
+        "uv_treatment": "Using ultraviolet light to kill microorganisms without adding chemicals."
+      },
+      "enriched_topics": [
+        {
+          "topic": "Hard and Soft Water",
+          "sub_topic": "Difference and Causes",
+          "detailed_content": "Soft water lathers easily with soap (rain water, distilled water). Hard water does not lather easily with soap; it forms scum (white precipitate) because it contains dissolved calcium and magnesium salts. Temporary hardness is caused by calcium/magnesium bicarbonates—removed by boiling. Permanent hardness is caused by calcium/magnesium sulphates/chlorides—removed by washing soda (Na₂CO₃) or ion-exchange resins. Hard water wastes soap and forms scale in boilers.",
+          "key_concepts": [
+            "hard water",
+            "soft water",
+            "temporary hardness",
+            "permanent hardness",
+            "scum",
+            "lather",
+            "calcium",
+            "magnesium"
+          ],
+          "formulas": [
+            "Temporary hardness: Ca(HCO₃)₂, Mg(HCO₃)₂",
+            "Permanent hardness: CaSO₄, MgCl₂",
+            "Removal by washing soda: Na₂CO₃"
+          ],
+          "examples": [
+            "Soft: Rain water, distilled water (lathers easily)",
+            "Hard: Well water, sea water (forms scum with soap)"
+          ],
+          "experiment": "Add soap solution to two beakers—one with rain water, one with well water; shake. Rain water lathers, well water forms scum."
+        },
+        {
+          "topic": "Water of Crystallisation",
+          "sub_topic": "Hydrated and Anhydrous Salts",
+          "detailed_content": "Water of crystallisation is the fixed number of water molecules chemically combined with a salt when it crystallises from a hot saturated solution. Salts containing water of crystallisation are hydrated (e.g., CuSO₄·5H₂O—blue vitriol, washing soda Na₂CO₃·10H₂O). When heated, hydrated salts lose water and become anhydrous (white powder). Anhydrous CuSO₄ is white; adding water turns it blue again—used as a test for water.",
+          "key_concepts": [
+            "water of crystallisation",
+            "hydrated salt",
+            "anhydrous salt",
+            "blue vitriol",
+            "efflorescence"
+          ],
+          "formulas": [
+            "CuSO₄·5H₂O (blue) → CuSO₄ (white) + 5H₂O",
+            "Na₂CO₃·10H₂O (washing soda)"
+          ],
+          "examples": [
+            "Blue vitriol: CuSO₄·5H₂O (blue crystals)",
+            "Washing soda: Na₂CO₃·10H₂O",
+            "Gypsum: CaSO₄·2H₂O"
+          ],
+          "experiment": "Heat blue copper sulphate crystals; they turn white (anhydrous). Add water; they turn blue again."
+        },
+        {
+          "topic": "Deliquescence, Efflorescence, Hygroscopy",
+          "sub_topic": "Water Absorption Phenomena",
+          "detailed_content": "Deliquescence: A substance absorbs moisture from air and dissolves in it to form a solution (e.g., NaOH pellets, CaCl₂, FeCl₃). Efflorescence: A hydrated salt loses water of crystallisation to air and becomes a white powder (e.g., washing soda Na₂CO₃·10H₂O). Hygroscopy: A substance absorbs moisture from air without dissolving (e.g., concentrated H₂SO₄, silica gel). Deliquescent and hygroscopic substances are used as drying agents (desiccants).",
+          "key_concepts": [
+            "deliquescence",
+            "efflorescence",
+            "hygroscopy",
+            "desiccant",
+            "drying agent"
+          ],
+          "formulas": [],
+          "examples": [
+            "Deliquescent: NaOH, CaCl₂ (absorb water and dissolve)",
+            "Efflorescent: Washing soda (loses water, turns powdery)",
+            "Hygroscopic: Conc. H₂SO₄, silica gel (absorb water)"
+          ],
+          "experiment": "Leave NaOH pellets exposed; they absorb water and become wet (deliquescence). Leave washing soda crystals; they turn to powder (efflorescence)."
+        },
+        {
+          "topic": "Solubility and Temperature",
+          "sub_topic": "Effect of Temperature on Solubility",
+          "detailed_content": "For most solids, solubility in water increases with temperature (e.g., KNO₃, NH₄Cl solubility increases sharply). Some solids have little change (NaCl). A few decrease (CaSO₄, Ca(OH)₂). For gases, solubility in water decreases with increase in temperature and increases with increase in pressure. This is why boiled water tastes flat (dissolved gases escape) and soda water fizzes when opened (CO₂ escapes as pressure drops).",
+          "key_concepts": [
+            "solubility",
+            "temperature effect",
+            "pressure effect",
+            "gas solubility",
+            "solid solubility"
+          ],
+          "formulas": [
+            "Solubility = (mass of solute / mass of solvent) × 100"
+          ],
+          "examples": [
+            "KNO₃: solubility increases sharply with temperature",
+            "NaCl: solubility changes little",
+            "CO₂ in soda: escapes when bottle opened (pressure drop)"
+          ],
+          "experiment": "Dissolve sugar in cold vs hot water; more sugar dissolves in hot water. Open a soda bottle; gas escapes (fizz)."
+        },
+        {
+          "topic": "Water Cycle",
+          "sub_topic": "Stages and Importance",
+          "detailed_content": "The water cycle (hydrological cycle) is the continuous movement of water between Earth's surface and atmosphere. Stages: (1) Evaporation—sun heats water in oceans, rivers, lakes; water changes to vapour. (2) Transpiration—plants release water vapour. (3) Condensation—vapour rises, cools, forms clouds. (4) Precipitation—water falls as rain, snow, hail. (5) Collection—water collects in oceans, rivers, lakes, and groundwater. The cycle replenishes freshwater and regulates climate.",
+          "key_concepts": [
+            "water cycle",
+            "evaporation",
+            "condensation",
+            "precipitation",
+            "transpiration",
+            "runoff",
+            "groundwater"
+          ],
+          "formulas": [],
+          "examples": [
+            "Evaporation: Puddles dry up in sun",
+            "Condensation: Dew on grass in morning",
+            "Precipitation: Rain, snow, hail"
+          ],
+          "experiment": "Boil water in a kettle; observe steam (evaporation) condensing on a cold surface above (condensation) and dripping (precipitation)."
+        },
+        {
+          "topic": "Dissolved Gases in Water",
+          "sub_topic": "Importance for Aquatic Life",
+          "detailed_content": "Water contains dissolved gases—oxygen, carbon dioxide, and nitrogen. Aquatic animals (fish, frogs) use dissolved oxygen for respiration. Aquatic plants use dissolved CO₂ for photosynthesis. The amount of dissolved oxygen depends on temperature (cold water holds more oxygen) and pressure. Thermal pollution (hot water from factories) reduces dissolved oxygen, harming fish. Aeration (stirring, waterfalls) increases dissolved oxygen.",
+          "key_concepts": [
+            "dissolved oxygen",
+            "dissolved CO₂",
+            "aquatic respiration",
+            "aeration",
+            "thermal pollution"
+          ],
+          "formulas": [],
+          "examples": [
+            "Fish breathe dissolved oxygen through gills",
+            "Cold mountain streams have more oxygen than warm ponds",
+            "Waterfalls increase oxygen in water"
+          ],
+          "experiment": "Heat water in a beaker; observe air bubbles forming on the walls before boiling (dissolved air escaping)."
+        },
+        {
+          "topic": "Water Definitions",
+          "sub_topic": "Core Concepts",
+          "detailed_content": "Water is a compound composed of two hydrogen atoms and one oxygen atom in a fixed 2:1 ratio by volume (H2O). Universal Solvent: Water is called universal solvent because it can dissolve most solid, liquid, and gaseous substances. Solute: A substance that dissolves in a solvent (present in smaller quantity). Solvent: A medium in which a substance is dissolved (present in larger quantity). Solution: A uniform homogeneous mixture formed by dissolving a solute in a solvent. Saturated Solution: Cannot dissolve any more solute at a given temperature. Unsaturated Solution: Can dissolve more solute at a given temperature. Solubility: The amount of solute that dissolves in a given quantity of solvent at a given temperature to form a saturated solution.",
+          "key_concepts": [
+            "water",
+            "universal solvent",
+            "solute",
+            "solvent",
+            "solution",
+            "saturated",
+            "unsaturated",
+            "solubility"
+          ],
+          "formulas": [
+            "H2O = 2 hydrogen : 1 oxygen (by volume)"
+          ],
+          "examples": [
+            "Solute: Salt in salt water",
+            "Solvent: Water in salt water",
+            "Solution: Salt water"
+          ],
+          "experiment": "Dissolve salt in water until no more dissolves; the solution is now saturated."
+        },
+        {
+          "topic": "Potable Water and Purification",
+          "sub_topic": "City Water Supply Process",
+          "detailed_content": "Potable water is water fit for drinking purposes. The purest form of natural water is rain water (contains only dust and dissolved non-poisonous gases as impurities). City water purification steps: (1) Loading and Sedimentation - adding potash alum to settle suspended matter. (2) Filtration - passing through sand and gravel beds. (3) Aeration - blowing air under pressure to kill harmful micro-organisms. (4) Chlorination - adding chlorine to kill all germs. (5) Storage - storing in tanks for distribution. Methods to remove germs: Boiling (germs cannot survive at boiling temperature), Exposure to air and sunlight (ozone and sunlight kill germs), Chemical treatment (chlorine and ozone/ozonisation).",
+          "key_concepts": [
+            "potable water",
+            "loading",
+            "sedimentation",
+            "filtration",
+            "aeration",
+            "chlorination",
+            "sterilisation"
+          ],
+          "formulas": [],
+          "examples": [
+            "Potash alum for loading",
+            "Chlorine for killing germs",
+            "Boiling for home purification"
+          ],
+          "experiment": "Boil water for 5-10 minutes; this kills most germs making it safe to drink (after cooling)."
+        },
+        {
+          "topic": "Water Cycle and Atmospheric Phenomena",
+          "sub_topic": "Continuous Circulation",
+          "detailed_content": "The water cycle is the continuous circulation of water from Earth's surface to atmosphere and back. Two important roles: (1) Restores lost water and maintains underground water balance. (2) Essential for agricultural production. Atmospheric phenomena: Fog - water vapour changes to tiny droplets near ground. Mist - tiny water droplets suspended in air. Dew - water vapour condenses on cold objects. Frost - dew freezes. Water exists in three states: Solid (ice), Liquid (water), Gas (water vapour/steam). Water content in human body: 70%.",
+          "key_concepts": [
+            "water cycle",
+            "evaporation",
+            "condensation",
+            "precipitation",
+            "fog",
+            "mist",
+            "dew",
+            "frost"
+          ],
+          "formulas": [],
+          "examples": [
+            "Fog: Low visibility in winter mornings",
+            "Dew: Water drops on grass in morning",
+            "Frost: Ice crystals on cold surfaces"
+          ],
+          "experiment": "Place a cold glass of water; observe dew forming on the outside (condensation of water vapour)."
+        },
+        {
+          "topic": "Water Sources",
+          "sub_topic": "Surface and Underground",
+          "detailed_content": "Water occurs in the free state and combined state. Free state: Solid - ice, snow, frost. Liquid - rivers, lakes, seas, oceans, spring water, well water, moisture in soil. Gaseous - water vapour, clouds, mist, fog. Combined state: Water is present in all living matter (plants and animals), in hydrated salts (e.g., MgCl2·6H2O), and in certain minerals. Earth's surface covers nearly 75% with water. Human body is nearly 70% water. Food products: Green vegetables (80-90%), Milk (80-85%), Dry cereals (3-5%). Sources: Surface water (rivers, lakes, ponds, oceans) and Underground water (wells, springs, tube wells, hand pumps).",
+          "key_concepts": [
+            "surface water",
+            "underground water",
+            "free state",
+            "combined state",
+            "rivers",
+            "lakes",
+            "wells"
+          ],
+          "formulas": [],
+          "examples": [
+            "Surface: Rivers, lakes, oceans",
+            "Underground: Wells, tube wells, springs",
+            "Combined: In plants, animals, salts"
+          ],
+          "experiment": "List all water sources in your locality; classify as surface or underground."
+        },
+        {
+          "topic": "Factors Affecting Solubility",
+          "sub_topic": "Temperature, Stirring, Particle Size",
+          "detailed_content": "Three factors increase the rate of dissolution/solubility: (1) Heating - increases the solvent's capacity to dissolve solute (most solids dissolve better in hot water). (2) Stirring - helps quick dissolution by bringing fresh solvent in contact with solute. (3) Particle size - smaller particles dissolve faster than larger ones (greater surface area). For gases: Solubility in water decreases with increase in temperature and increases with increase in pressure. This is why boiled water tastes flat (dissolved gases escape) and soda water fizzes when opened (CO2 escapes as pressure drops).",
+          "key_concepts": [
+            "solubility",
+            "temperature",
+            "stirring",
+            "particle size",
+            "gas solubility",
+            "pressure"
+          ],
+          "formulas": [
+            "Solubility = (mass of solute / mass of solvent) × 100"
+          ],
+          "examples": [
+            "Sugar dissolves faster in hot water",
+            "Powdered salt dissolves faster than crystals",
+            "Soda fizzes when opened (pressure drop)"
+          ],
+          "experiment": "Dissolve sugar in cold vs hot water; compare rates. Crush a sugar cube and compare dissolution with a whole cube."
+        },
+        {
+          "topic": "Water Pollution and Conservation",
+          "sub_topic": "Causes, Effects, Prevention",
+          "detailed_content": "Water pollution is caused by: Domestic sewage (contains micro-organisms causing diseases), Agricultural waste (pesticides, insecticides, fertilizers), Industrial effluents (waste chemicals that are toxic), Oil spills, Plastic waste. Effects: Kills aquatic life, spreads water-borne diseases (cholera, typhoid, dysentery), contaminates drinking water. Prevention/Conservation: Rainwater harvesting (collecting rainwater from building roofs and storing in underground tanks), Fixing leaking taps, Using water-saving devices, Treating industrial and sewage waste before discharge, Not throwing garbage into water bodies, Using drip irrigation in agriculture.",
+          "key_concepts": [
+            "water pollution",
+            "sewage",
+            "effluents",
+            "pesticides",
+            "rainwater harvesting",
+            "conservation",
+            "disease"
+          ],
+          "formulas": [],
+          "examples": [
+            "Pollution: Industrial waste in rivers",
+            "Conservation: Rainwater harvesting",
+            "Disease: Cholera from contaminated water"
+          ],
+          "experiment": "Set up a small rainwater harvesting model: collect roof runoff in a container with a filter."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Air and Atmosphere",
+      "definitions": {
+        "Air": "A colourless, odourless mixture of gases that surrounds the Earth. It is essential for life and combustion.",
+        "Atmosphere": "The layer of air that surrounds the Earth, held by Earth's gravity. It extends up to about 1000 km above the surface.",
+        "Combustion": "The process of burning a substance in the presence of oxygen, producing heat and light. Oxygen supports combustion.",
+        "Respiration": "The process by which living organisms take in oxygen and release carbon dioxide to obtain energy from food.",
+        "Photosynthesis": "The process by which green plants use carbon dioxide, water, and sunlight to make food (glucose) and release oxygen.",
+        "Pollution of Air": "The presence of harmful substances (gases, dust, smoke) in the air that are harmful to living beings and the environment."
+      },
+      "composition_of_air": [
+        {
+          "gas": "Nitrogen (N₂)",
+          "percentage": "78%",
+          "role": "Dilutes oxygen, prevents rapid combustion, essential for plant growth (via nitrogen fixation)."
+        },
+        {
+          "gas": "Oxygen (O₂)",
+          "percentage": "21%",
+          "role": "Essential for respiration and combustion. Supports life."
+        },
+        {
+          "gas": "Argon (Ar)",
+          "percentage": "0.93%",
+          "role": "Inert gas, used in light bulbs and welding."
+        },
+        {
+          "gas": "Carbon Dioxide (CO₂)",
+          "percentage": "0.04%",
+          "role": "Used by plants in photosynthesis. Causes global warming (greenhouse gas)."
+        },
+        {
+          "gas": "Water Vapour",
+          "percentage": "Variable (0-4%)",
+          "role": "Responsible for weather, humidity, and rain."
+        },
+        {
+          "gas": "Trace Gases",
+          "percentage": "<0.01%",
+          "role": "Neon, Helium, Methane, Ozone, Hydrogen, Xenon, Krypton."
+        }
+      ],
+      "uses_of_air_components": {
+        "oxygen": "Respiration by living beings, combustion (burning of fuels), medical use (oxygen cylinders for patients), welding and cutting metals (oxy-acetylene flame), rocket fuel (liquid oxygen).",
+        "nitrogen": "Used to make ammonia (Haber process) for fertilizers, inert atmosphere for preserving food, liquid nitrogen for freezing (cryogenics), fills light bulbs to prevent filament oxidation.",
+        "carbon_dioxide": "Used by plants in photosynthesis, carbonated drinks (aerated water), fire extinguishers (CO₂ smothers fire), dry ice for refrigeration, greenhouse cultivation.",
+        "argon": "Fills incandescent light bulbs, used in welding (inert shield), double-glazed windows for insulation.",
+        "neon": "Neon signs and advertising boards (glows red-orange), used in high-voltage indicators.",
+        "helium": "Fills weather balloons and airships (lighter than air, non-flammable), used in deep-sea diving (mixed with oxygen to prevent bends).",
+        "ozone": "Ozone layer (O₃) in the stratosphere absorbs harmful ultraviolet (UV) radiation from the Sun."
+      },
+      "proof_of_air_in_water": "When water is heated in a beaker, tiny air bubbles appear on the inner walls before boiling. This shows that air is dissolved in water. Fish and other aquatic organisms use this dissolved oxygen for respiration.",
+      "proof_of_air_in_solids": "When a lump of sugar or a piece of chalk is dropped in water, air bubbles escape from it. This shows that air is present in the tiny spaces (pores) of solids.",
+      "atmospheric_layers": [
+        "Troposphere (0-12 km): Lowest layer, where weather occurs, contains most of the air and water vapour.",
+        "Stratosphere (12-50 km): Contains the ozone layer that absorbs UV radiation. Used by aircraft for smooth flight.",
+        "Mesosphere (50-80 km): Meteors burn up in this layer.",
+        "Thermosphere (80-700 km): Contains ionosphere; auroras occur here. Space shuttle orbits here.",
+        "Exosphere (700-10000 km): Outermost layer, air is extremely thin, merges with outer space."
+      ],
+      "air_pollution": {
+        "causes": [
+          "Burning of fossil fuels (coal, petrol, diesel) releases CO₂, SO₂, NOₓ, and particulate matter.",
+          "Industrial emissions: Factories release harmful gases and smoke.",
+          "Vehicular emissions: Cars, buses, and trucks release carbon monoxide, lead, and other pollutants.",
+          "Burning of garbage and crop residue: Releases toxic fumes and particulates.",
+          "Agricultural activities: Pesticides and ammonia from fertilizers.",
+          "Natural causes: Volcanic eruptions, forest fires, dust storms."
+        ],
+        "effects": [
+          "Respiratory diseases (asthma, bronchitis, lung cancer) in humans and animals.",
+          "Acid rain: SO₂ and NOₓ react with rain water to form acids, damaging buildings, soils, and aquatic life.",
+          "Global warming: CO₂ and methane trap heat, raising Earth's temperature.",
+          "Ozone layer depletion: CFCs (chlorofluorocarbons) destroy the ozone layer, increasing UV exposure.",
+          "Smog: Mixture of smoke and fog, reduces visibility and causes health problems.",
+          "Damage to plants: Pollutants reduce crop yield and damage leaves."
+        ],
+        "prevention": [
+          "Use clean fuels (CNG, electricity, hydrogen) instead of coal and petrol.",
+          "Install pollution control devices (catalytic converters, scrubbers) in vehicles and factories.",
+          "Plant more trees (they absorb CO₂ and release O₂).",
+          "Reduce, reuse, and recycle to minimize waste burning.",
+          "Use public transport, carpool, or cycle instead of private vehicles.",
+          "Ban CFCs and phase out ozone-depleting substances.",
+          "Enforce strict air quality standards and monitoring."
+        ]
+      },
+      "greenhouse_effect": "Certain gases in the atmosphere (CO₂, methane, water vapour, CFCs) trap heat from the Sun, keeping the Earth warm enough to support life. This natural process is called the greenhouse effect. However, excess greenhouse gases from human activities are causing global warming (enhanced greenhouse effect).",
+      "ozone_layer": "The ozone layer is a region in the stratosphere (20-30 km above Earth) containing a high concentration of ozone (O₃) molecules. It absorbs 97-99% of the Sun's harmful ultraviolet (UV-B and UV-C) radiation, protecting life on Earth. Depletion of the ozone layer is caused mainly by CFCs (used in refrigerators, air conditioners, aerosol sprays). The Montreal Protocol (1987) was an international agreement to phase out CFCs.",
+      "enriched_topics": [
+        {
+          "topic": "Proof of Air Components",
+          "sub_topic": "Experimental Evidence",
+          "detailed_content": "Proof that air contains oxygen: Burn a candle under an inverted jar over water; the flame goes out and water rises ~1/5 of the jar (oxygen used up). Proof that air contains CO₂: Bubble air through lime water; it turns milky (CaCO₃ formed). Proof that air contains water vapour: Cool a glass of ice water; droplets form on the outside (condensation). Proof that air is present in soil: Add water to soil; bubbles escape (air from soil pores).",
+          "key_concepts": [
+            "oxygen test",
+            "CO₂ test",
+            "lime water",
+            "water vapour test",
+            "air in soil"
+          ],
+          "formulas": [
+            "CO₂ + Ca(OH)₂ → CaCO₃ (milky) + H₂O"
+          ],
+          "examples": [
+            "Oxygen: Candle burns ~1/5 of air volume",
+            "CO₂: Lime water turns milky",
+            "Water vapour: Dew on cold glass"
+          ],
+          "experiment": "Burn a candle in a jar over water; water rises ~20% as oxygen is consumed. Bubble air through lime water; it turns milky."
+        },
+        {
+          "topic": "Combustion and Oxygen",
+          "sub_topic": "Role of Oxygen in Burning",
+          "detailed_content": "Combustion (burning) requires three things: fuel, oxygen (air), and heat (fire triangle). Oxygen supports combustion but is not itself combustible. Materials burn brighter in pure oxygen than in air. Removing any one of the three (fuel, oxygen, heat) extinguishes fire. Fire extinguishers work by cutting off oxygen (CO₂, foam), removing heat (water), or removing fuel. Nitrogen does not support combustion and is used to smother fires.",
+          "key_concepts": [
+            "combustion",
+            "fire triangle",
+            "fuel",
+            "oxygen",
+            "heat",
+            "fire extinguisher"
+          ],
+          "formulas": [],
+          "examples": [
+            "Candle burns brighter in pure O₂",
+            "Fire extinguisher: CO₂ cuts off oxygen",
+            "Nitrogen: does not support burning"
+          ],
+          "experiment": "Cover a burning candle with a jar; it goes out (oxygen depleted). Try burning in pure oxygen vs air."
+        },
+        {
+          "topic": "Photosynthesis and Respiration",
+          "sub_topic": "Gas Exchange Balance",
+          "detailed_content": "Photosynthesis: Green plants use CO₂ + water + sunlight → glucose + oxygen. Occurs in chloroplasts (chlorophyll). Respiration: Living organisms use oxygen + glucose → CO₂ + water + energy. Occurs in all living cells. These processes maintain the balance of O₂ and CO₂ in air. Plants take in CO₂ and release O₂ during the day (photosynthesis dominates); both plants and animals release CO₂ at all times (respiration).",
+          "key_concepts": [
+            "photosynthesis",
+            "respiration",
+            "chlorophyll",
+            "glucose",
+            "gas balance",
+            "CO₂",
+            "O₂"
+          ],
+          "formulas": [
+            "Photosynthesis: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂",
+            "Respiration: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy"
+          ],
+          "examples": [
+            "Plants release O₂ during day (photosynthesis)",
+            "Animals release CO₂ (respiration)",
+            "Balance maintains air composition"
+          ],
+          "experiment": "Place a plant in water under sunlight; observe oxygen bubbles released (photosynthesis). Place an animal in water; observe CO₂ production."
+        },
+        {
+          "topic": "Acid Rain",
+          "sub_topic": "Formation and Effects",
+          "detailed_content": "Acid rain is rain with pH less than 5.6, caused by sulphur dioxide (SO₂) and nitrogen oxides (NOₓ) reacting with water vapour in the atmosphere to form sulphuric acid (H₂SO₄) and nitric acid (HNO₃). Sources: burning fossil fuels (coal, petrol), factory emissions, vehicle exhaust. Effects: damages buildings (limestone, marble), acidifies lakes (kills fish), harms plants and soil, irritates human lungs. Prevention: use clean fuels, install scrubbers in factories, reduce vehicle emissions.",
+          "key_concepts": [
+            "acid rain",
+            "SO₂",
+            "NOₓ",
+            "sulphuric acid",
+            "nitric acid",
+            "pH",
+            "pollution"
+          ],
+          "formulas": [
+            "SO₂ + H₂O → H₂SO₃ (sulphurous acid)",
+            "2SO₂ + O₂ + 2H₂O → 2H₂SO₄ (sulphuric acid)"
+          ],
+          "examples": [
+            "Taj Mahal damaged by acid rain (yellowing)",
+            "Lakes in Scandinavia acidified, fish died",
+            "Statues of limestone corroded"
+          ],
+          "experiment": "Pass SO₂ gas through water and test with pH paper; the water becomes acidic (pH < 7)."
+        },
+        {
+          "topic": "Greenhouse Effect and Global Warming",
+          "sub_topic": "Mechanism and Consequences",
+          "detailed_content": "The greenhouse effect is the natural process where greenhouse gases (CO₂, methane, water vapour, CFCs) trap heat from the Sun, keeping Earth warm (average 15°C instead of -18°C). Enhanced greenhouse effect (global warming) is caused by excess greenhouse gases from human activities (burning fossil fuels, deforestation, agriculture). Consequences: rising temperatures, melting ice caps, rising sea levels, extreme weather, coral bleaching. Mitigation: reduce CO₂ emissions, plant trees, use renewable energy.",
+          "key_concepts": [
+            "greenhouse effect",
+            "greenhouse gases",
+            "global warming",
+            "CO₂",
+            "methane",
+            "sea level rise"
+          ],
+          "formulas": [],
+          "examples": [
+            "CO₂ from cars and factories",
+            "Methane from cattle and rice fields",
+            "CFCs from refrigerators"
+          ],
+          "experiment": "Compare temperature in two jars—one open, one sealed with plastic (greenhouse effect demo); sealed jar gets hotter."
+        },
+        {
+          "topic": "Ozone Layer Depletion",
+          "sub_topic": "CFCs and the Montreal Protocol",
+          "detailed_content": "The ozone layer (O₃) in the stratosphere (20-30 km up) absorbs 97-99% of harmful UV-B and UV-C radiation. CFCs (chlorofluorocarbons, used in refrigerators, ACs, aerosol sprays) rise to the stratosphere and release chlorine atoms that destroy ozone molecules. This causes ozone holes (especially over Antarctica). Effects of depletion: increased skin cancer, cataracts, weakened immune system, damage to crops and marine life. The Montreal Protocol (1987) phased out CFCs. Alternatives: HFCs (hydrofluorocarbons).",
+          "key_concepts": [
+            "ozone layer",
+            "CFCs",
+            "UV radiation",
+            "ozone hole",
+            "Montreal Protocol",
+            "skin cancer"
+          ],
+          "formulas": [
+            "CFC → Cl (chlorine atom) + O₃ → O₂ + ClO (ozone destroyed)"
+          ],
+          "examples": [
+            "CFCs in old refrigerators and aerosol sprays",
+            "Ozone hole over Antarctica",
+            "Increased UV causes skin cancer"
+          ],
+          "experiment": "Use UV beads: they change colour in UV light; compare with and without UV-blocking sunglasses (ozone protection analogy)."
+        },
+        {
+          "topic": "Uses of Noble Gases",
+          "sub_topic": "Inert Gases Applications",
+          "detailed_content": "Noble gases (Group 18: Helium, Neon, Argon, Krypton, Xenon, Radon) are chemically inert (unreactive) due to full outer electron shells. Uses: Helium—filling balloons and airships (lighter than air, non-flammable), cooling in MRI machines, deep-sea diving mix. Neon—advertising signs (glows red-orange). Argon—filling light bulbs (prevents filament oxidation), welding shield gas. Krypton and Xenon—high-intensity lamps, camera flashes. Radon—medical (radioactive, used in cancer treatment).",
+          "key_concepts": [
+            "noble gases",
+            "inert",
+            "helium",
+            "neon",
+            "argon",
+            "unreactive"
+          ],
+          "formulas": [],
+          "examples": [
+            "Helium: Weather balloons, MRI cooling",
+            "Neon: 'Open' signs glow red",
+            "Argon: Light bulb filling"
+          ],
+          "experiment": "Observe neon sign glow; compare with argon-filled bulb. Discuss why helium balloons float (less dense than air)."
+        },
+        {
+          "topic": "Atmosphere and Air Definitions",
+          "sub_topic": "Core Concepts",
+          "detailed_content": "Atmosphere is the thick blanket of air surrounding Earth, extending up to ~320 km above the surface. It protects us from harmful solar rays and regulates temperature. Air is a colorless, odorless, tasteless, transparent gaseous mixture that we can feel but not see. Wind is fast-moving air. Air is a mixture (not a compound) because: Components retain individual properties, composition varies by place and time, no energy change during mixing, no fixed chemical formula, components separable by physical methods (fractional distillation).",
+          "key_concepts": [
+            "atmosphere",
+            "air",
+            "mixture",
+            "wind",
+            "protective blanket",
+            "components"
+          ],
+          "formulas": [],
+          "examples": [
+            "Atmosphere: Protects from UV rays",
+            "Air: Mixture of N2, O2, CO2, Ar",
+            "Wind: Fast-moving air"
+          ],
+          "experiment": "Wave a book to feel air (wind); observe dust particles dancing in a sunbeam (air present)."
+        },
+        {
+          "topic": "Composition of Air",
+          "sub_topic": "Percentage by Volume",
+          "detailed_content": "Composition of air by volume: Nitrogen 78%, Oxygen 21% (1/5 part - the active part), Carbon Dioxide 0.03-0.04%, Argon ~0.93%, Others: Water vapour, dust, smoke, inert gases (Helium, Neon, Krypton, Xenon). Oxygen is the active part of air that supports combustion and respiration. Nitrogen is the inactive part that dilutes oxygen. The composition is fairly constant in clean air but varies with pollution and location.",
+          "key_concepts": [
+            "nitrogen",
+            "oxygen",
+            "carbon dioxide",
+            "argon",
+            "composition",
+            "active part",
+            "inactive part"
+          ],
+          "formulas": [
+            "N2 = 78%, O2 = 21%, CO2 = 0.03-0.04%, Ar = 0.93%"
+          ],
+          "examples": [
+            "Oxygen: 21% (supports burning)",
+            "Nitrogen: 78% (dilutes oxygen)",
+            "CO2: 0.03% (for photosynthesis)"
+          ],
+          "experiment": "Burn a candle under an inverted jar over water; water rises ~1/5 showing oxygen content."
+        },
+        {
+          "topic": "Respiration, Photosynthesis, Combustion",
+          "sub_topic": "Key Chemical Processes",
+          "detailed_content": "Respiration: A slow, natural, continuous chemical process in living beings where oxygen reacts with digested food to release energy, CO2, and water. Occurs at body temperature. Photosynthesis: Green plants use CO2 + water + sunlight (via chlorophyll) → glucose + oxygen. Balances O2 and CO2 in air. Combustion (Burning): A substance reacts with oxygen, releasing heat and light. Oxygen is the 'active part' of air supporting combustion. Rusting: Slow oxidation of iron in moist air forming reddish-brown hydrated iron oxide (Fe2O3·xH2O). Requires both air (oxygen) and moisture.",
+          "key_concepts": [
+            "respiration",
+            "photosynthesis",
+            "combustion",
+            "rusting",
+            "oxidation",
+            "chlorophyll",
+            "glucose"
+          ],
+          "formulas": [
+            "Respiration: Glucose + O2 → CO2 + H2O + energy",
+            "Photosynthesis: CO2 + H2O + light → Glucose + O2",
+            "Rusting: Fe + O2 + H2O → Fe2O3·xH2O"
+          ],
+          "examples": [
+            "Respiration: Humans breathe O2, release CO2",
+            "Photosynthesis: Plants release O2",
+            "Rusting: Iron nail turns reddish-brown in moist air"
+          ],
+          "experiment": "Place an iron nail in moist air; observe rust forming after a few days (requires O2 + moisture)."
+        },
+        {
+          "topic": "Uses of Air Components",
+          "sub_topic": "Practical Applications",
+          "detailed_content": "Oxygen: Respiration, combustion, medical use (cylinders for mountaineers, divers, patients), welding (oxy-acetylene flame), rocket fuel (liquid oxygen). Nitrogen: Protein synthesis in plants, food packaging (inert atmosphere to prevent spoilage), fertilizer production (Haber process), liquid nitrogen for freezing. Carbon Dioxide: Fizzy drinks (aerated water), dry ice refrigerant, photosynthesis, fire extinguishers. Water Vapour: Controls climate, provides moisture, aids rain formation. Inert Gases: Helium (weather balloons, non-flammable), Neon (traffic lights, advertising signs - glows red-orange), Argon (electric bulbs - prevents filament oxidation). Dust Particles: Act as condensation nuclei for rain.",
+          "key_concepts": [
+            "oxygen uses",
+            "nitrogen uses",
+            "CO2 uses",
+            "inert gases",
+            "helium",
+            "neon",
+            "argon"
+          ],
+          "formulas": [],
+          "examples": [
+            "O2: Medical cylinders, welding",
+            "N2: Food packaging, fertilizers",
+            "He: Weather balloons",
+            "Ne: Advertising signs"
+          ],
+          "experiment": "Observe a neon sign (red-orange glow); discuss why helium balloons float (less dense than air, non-flammable)."
+        },
+        {
+          "topic": "Air Pollution",
+          "sub_topic": "Causes, Pollutants, Control",
+          "detailed_content": "Air pollution is the presence of harmful substances in air affecting health, animals, plants, and environment. Causes: Deforestation, burning fossil fuels, vehicle emissions, industrial smoke, population growth. Pollutants and effects: Acid Rain (SO2, NO2 - damages buildings, acidifies lakes), Greenhouse Gases (CO2, Methane, Nitrous Oxide - cause global warming), Ozone Depletion (CFCs - chlorofluorocarbons destroy ozone layer), Respiratory Issues (dust, smoke - cause asthma, bronchitis). Control Measures: Plant more trees, tall factory chimneys, use unleaded petrol/CNG, adopt solar/electric energy, locate industries away from residential areas, ban CFCs.",
+          "key_concepts": [
+            "air pollution",
+            "acid rain",
+            "greenhouse gases",
+            "CFCs",
+            "global warming",
+            "control measures"
+          ],
+          "formulas": [
+            "Acid rain: SO2 + H2O → H2SO3",
+            "Greenhouse: CO2, CH4, N2O"
+          ],
+          "examples": [
+            "Acid rain: Damages Taj Mahal",
+            "CFCs: Ozone hole over Antarctica",
+            "Control: CNG vehicles, solar energy"
+          ],
+          "experiment": "Pass SO2 gas through water; test with pH paper (becomes acidic). Discuss acid rain effects."
+        },
+        {
+          "topic": "Candle in Inverted Jar Experiment",
+          "sub_topic": "Proof of Oxygen Content",
+          "detailed_content": "This classic experiment proves air contains oxygen (active part, ~1/5 of air). A candle is placed in a trough of water and covered with an inverted jar. The candle burns using oxygen from the air inside the jar. When oxygen is depleted, the candle extinguishes. Water rises ~1/5 of the jar's volume to replace the consumed oxygen. This proves air has an active part (oxygen, supports burning) and an inactive part (nitrogen, does not support burning). The remaining ~4/5 is mostly nitrogen.",
+          "key_concepts": [
+            "oxygen test",
+            "active air",
+            "inactive air",
+            "nitrogen",
+            "combustion",
+            "water rise"
+          ],
+          "formulas": [],
+          "examples": [
+            "Water rises ~20% (oxygen consumed)",
+            "Remaining 80% is mostly nitrogen",
+            "Candle goes out when O2 depleted"
+          ],
+          "experiment": "Perform the experiment: candle in water trough, cover with jar; observe water rise ~1/5 and candle extinguish."
+        },
+        {
+          "topic": "Greenhouse Effect and Global Warming",
+          "sub_topic": "Mechanism and Control",
+          "detailed_content": "The greenhouse effect is a natural process where certain gases (CO2, methane, water vapour, CFCs) in the atmosphere trap heat from the Sun, keeping Earth warm enough for life (average 15°C instead of -18°C). However, excess greenhouse gases from human activities (burning fossil fuels, deforestation, agriculture) cause the enhanced greenhouse effect (global warming). Consequences: Rising temperatures, melting ice caps, rising sea levels, extreme weather, coral bleaching. Control: Reduce CO2 emissions, plant trees, use renewable energy (solar, wind), use CNG/electric vehicles, reduce, reuse, recycle.",
+          "key_concepts": [
+            "greenhouse effect",
+            "greenhouse gases",
+            "global warming",
+            "CO2",
+            "methane",
+            "sea level rise"
+          ],
+          "formulas": [
+            "Greenhouse gases: CO2, CH4, N2O, CFCs, H2O vapour"
+          ],
+          "examples": [
+            "CO2 from cars and factories",
+            "Methane from cattle and rice fields",
+            "CFCs from refrigerators"
+          ],
+          "experiment": "Compare temperature in two jars - one open, one sealed with plastic (greenhouse effect demo); sealed jar gets hotter."
+        },
+        {
+          "topic": "Ozone Layer and Depletion",
+          "sub_topic": "CFCs and Montreal Protocol",
+          "detailed_content": "The ozone layer (O3) is in the stratosphere (20-30 km up) and absorbs 97-99% of harmful UV-B and UV-C radiation from the Sun, protecting life on Earth. CFCs (chlorofluorocarbons, used in refrigerators, ACs, aerosol sprays) rise to the stratosphere and release chlorine atoms that destroy ozone molecules, causing ozone holes (especially over Antarctica). Effects of depletion: Increased skin cancer, cataracts, weakened immune system, damage to crops and marine life. The Montreal Protocol (1987) was an international agreement to phase out CFCs. Alternatives: HFCs (hydrofluorocarbons).",
+          "key_concepts": [
+            "ozone layer",
+            "CFCs",
+            "UV radiation",
+            "ozone hole",
+            "Montreal Protocol",
+            "skin cancer"
+          ],
+          "formulas": [
+            "CFC → Cl + O3 → O2 + ClO (ozone destroyed)"
+          ],
+          "examples": [
+            "CFCs: Old refrigerators, aerosol sprays",
+            "Ozone hole: Over Antarctica",
+            "Montreal Protocol: 1987, phased out CFCs"
+          ],
+          "experiment": "Use UV beads; they change colour in UV light. Compare with and without UV-blocking sunglasses (ozone protection analogy)."
+        }
+      ]
+    }
+  ]
+}

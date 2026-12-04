@@ -1,0 +1,595 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment,notable_figures,important_events,key_facts
+1,Parts of Speech: A Comprehensive Review,Definition: Parts of Speech,"The eight classes into which words are divided according to their function in a sentence: Noun, Pronoun, Verb, Adjective, Adverb, Preposition, Conjunction, and Interjection.",Parts of Speech,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Noun,"A word used as the name of a person, place, animal, thing, or idea (e.g., Ram, Delhi, dog, book, happiness).",Noun,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Pronoun,"A word used in place of a noun (e.g., he, she, it, they, we, you, I).",Pronoun,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Verb,"A word used to express an action, state, or occurrence (e.g., run, is, become, think).",Verb,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Adjective,"A word used to describe or modify a noun or pronoun (e.g., good, beautiful, tall, red).",Adjective,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Adverb,"A word used to modify a verb, adjective, or another adverb (e.g., quickly, very, well, here).",Adverb,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Preposition,"A word placed before a noun or pronoun to show its relation to another word (e.g., in, on, at, by, for).",Preposition,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Conjunction,"A word used to connect words, phrases, or clauses (e.g., and, but, or, because, although).",Conjunction,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Interjection,"A word or phrase used to express sudden emotion or feeling (e.g., oh, alas, hurrah, wow).",Interjection,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Auxiliary Verb,"A helping verb used with a main verb to form tenses, voices, or moods (e.g., is, has, will, can, may).",Auxiliary Verb,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Main Verb,The principal verb in a sentence that expresses the main action or state.,Main Verb,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Transitive Verb,"A verb that requires a direct object to complete its meaning (e.g., 'She reads a book').",Transitive Verb,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Intransitive Verb,"A verb that does not require a direct object (e.g., 'He sleeps', 'The sun rises').",Intransitive Verb,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Linking Verb,"A verb that connects the subject to a subject complement (e.g., is, seem, become, appear).",Linking Verb,,,,,,
+1,Parts of Speech: A Comprehensive Review,Definition: Degree of Adjective,"The different forms of an adjective to express comparison: positive, comparative, superlative.",Degree of Adjective,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Concept: Eight Parts Of Speech,"Noun, Pronoun, Verb, Adjective, Adverb, Preposition, Conjunction, Interjection.",eight_parts_of_speech,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Concept: Noun Functions,"Nouns can be subjects, objects, or complements in a sentence.",noun_functions,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Concept: Pronoun Types,"Personal (I, you), Possessive (my, your), Reflexive (myself), Demonstrative (this, that), Relative (who, which), Interrogative (who, what).",pronoun_types,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Concept: Verb Forms,"Every verb has three principal parts: base form (go), past simple (went), past participle (gone).",verb_forms,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Concept: Adjective Positions,Adjectives usually come before nouns (a red car) or after linking verbs (the car is red).,adjective_positions,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Concept: Adverb Types,"Adverbs of manner (quickly), place (here), time (now), frequency (always), degree (very).",adverb_types,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Concept: Preposition Usage,"Prepositions show time (at 5 pm), place (in the room), direction (to school), and relationship.",preposition_usage,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Concept: Conjunction Types,"Coordinating (and, but, or), Subordinating (because, although, if), Correlative (either...or, neither...nor).",conjunction_types,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Concept: Interjection Examples,"Oh! (surprise), Alas! (sorrow), Hurrah! (joy), Ouch! (pain), Bravo! (praise).",interjection_examples,,,,,,
+1,Parts of Speech: A Comprehensive Review,Worked Example 1,"Identify the part of speech: 'She quickly ran to the store.' Answer: 'She' (pronoun), 'quickly' (adverb), 'ran' (verb), 'to' (preposition), 'the' (article/adjective), 'store' (noun).",,,"Identify the part of speech: 'She quickly ran to the store.' Answer: 'She' (pronoun), 'quickly' (adverb), 'ran' (verb), 'to' (preposition), 'the' (article/adjective), 'store' (noun).",,,,
+1,Parts of Speech: A Comprehensive Review,Worked Example 2,Identify the interjection: 'Alas! I have failed.' Answer: 'Alas' is an interjection expressing sorrow.,,,Identify the interjection: 'Alas! I have failed.' Answer: 'Alas' is an interjection expressing sorrow.,,,,
+1,Parts of Speech: A Comprehensive Review,Worked Example 3,"Identify the conjunction: 'I wanted to go, but I was too busy.' Answer: 'but' is a coordinating conjunction.",,,"Identify the conjunction: 'I wanted to go, but I was too busy.' Answer: 'but' is a coordinating conjunction.",,,,
+1,Parts of Speech: A Comprehensive Review,Worked Example 4,Identify the auxiliary verb: 'She has finished her work.' Answer: 'has' is the auxiliary verb.,,,Identify the auxiliary verb: 'She has finished her work.' Answer: 'has' is the auxiliary verb.,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 1,"Q: Name the eight parts of speech.
+A: Noun, Pronoun, Verb, Adjective, Adverb, Preposition, Conjunction, Interjection.",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 2,"Q: What is a pronoun? Give three examples.
+A: A word used in place of a noun; e.g., he, she, it, they.",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 3,"Q: What is the difference between a transitive and intransitive verb?
+A: A transitive verb requires a direct object (reads a book); an intransitive verb does not (sleeps).",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 4,"Q: Identify the adverb: 'He speaks softly.'
+A: Softly (adverb of manner).",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 5,"Q: What is an interjection? Give two examples.
+A: A word expressing sudden emotion; e.g., Oh! (surprise), Alas! (sorrow).",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 6,"Q: Identify the preposition: 'The book is on the table.'
+A: On.",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 7,"Q: What are the three principal parts of the verb 'write'?
+A: Write (base), wrote (past), written (past participle).",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 8,"Q: Identify the conjunction: 'Either you come, or I go.'
+A: Either...or (correlative conjunction).",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 9,"Q: What is an auxiliary verb? Give two examples.
+A: A helping verb; e.g., is, has, will, can, may.",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Exercise 10,"Q: Identify the part of speech: 'The beautiful flower bloomed.'
+A: The (article), beautiful (adjective), flower (noun), bloomed (verb).",,,,,,,
+1,Parts of Speech: A Comprehensive Review,Key Fact 1,"The word 'grammar' comes from the Greek 'grammatike', meaning 'the art of letters'.",,,,,,,"The word 'grammar' comes from the Greek 'grammatike', meaning 'the art of letters'."
+1,Parts of Speech: A Comprehensive Review,Key Fact 2,"Some words can function as different parts of speech depending on context (e.g., 'book' can be a noun or verb).",,,,,,,"Some words can function as different parts of speech depending on context (e.g., 'book' can be a noun or verb)."
+1,Parts of Speech: A Comprehensive Review,Key Fact 3,"Articles (a, an, the) are sometimes considered a type of adjective.",,,,,,,"Articles (a, an, the) are sometimes considered a type of adjective."
+1,Parts of Speech: A Comprehensive Review,Key Fact 4,Interjections are the only part of speech that is not grammatically connected to the rest of the sentence.,,,,,,,Interjections are the only part of speech that is not grammatically connected to the rest of the sentence.
+1,Parts of Speech: A Comprehensive Review,Key Fact 5,"The verb 'to be' (am, is, are, was, were) is the most commonly used verb in English.",,,,,,,"The verb 'to be' (am, is, are, was, were) is the most commonly used verb in English."
+1,Parts of Speech: A Comprehensive Review,Key Fact 6,"Adverbs often end in '-ly' (quickly, happily), but not always (fast, hard, very).",,,,,,,"Adverbs often end in '-ly' (quickly, happily), but not always (fast, hard, very)."
+1,Parts of Speech: A Comprehensive Review,Key Fact 7,Prepositions are always followed by a noun or pronoun (the object of the preposition).,,,,,,,Prepositions are always followed by a noun or pronoun (the object of the preposition).
+1,Parts of Speech: A Comprehensive Review,Key Fact 8,"Conjunctions can connect words, phrases, or entire clauses.",,,,,,,"Conjunctions can connect words, phrases, or entire clauses."
+1,Parts of Speech: A Comprehensive Review,Notable Figure 1,"P. C. Wren and H. Martin - Authors of 'High School English Grammar and Composition', a standard grammar reference",,,,,"P. C. Wren and H. Martin - Authors of 'High School English Grammar and Composition', a standard grammar reference",,
+1,Parts of Speech: A Comprehensive Review,Notable Figure 2,Noam Chomsky (1928-) - Linguist who revolutionized the study of grammar and syntax,,,,,Noam Chomsky (1928-) - Linguist who revolutionized the study of grammar and syntax,,
+1,Parts of Speech: A Comprehensive Review,Notable Figure 3,Ferdinand de Saussure (1857-1913) - Father of modern linguistics,,,,,Ferdinand de Saussure (1857-1913) - Father of modern linguistics,,
+1,Parts of Speech: A Comprehensive Review,Notable Figure 4,"L. G. Alexander (1907-1994) - Author of 'Longman English Grammar', widely used in schools",,,,,"L. G. Alexander (1907-1994) - Author of 'Longman English Grammar', widely used in schools",,
+1,Parts of Speech: A Comprehensive Review,Important Event 1,1932 - Wren and Martin's 'High School English Grammar and Composition' first published,,,,,,1932 - Wren and Martin's 'High School English Grammar and Composition' first published,
+1,Parts of Speech: A Comprehensive Review,Important Event 2,"1916 - Ferdinand de Saussure's 'Course in General Linguistics' published, founding structural linguistics",,,,,,"1916 - Ferdinand de Saussure's 'Course in General Linguistics' published, founding structural linguistics",
+1,Parts of Speech: A Comprehensive Review,Important Event 3,1957 - Noam Chomsky's 'Syntactic Structures' transformed the study of grammar,,,,,,1957 - Noam Chomsky's 'Syntactic Structures' transformed the study of grammar,
+1,Parts of Speech: A Comprehensive Review,Important Event 4,1988 - L. G. Alexander's 'Longman English Grammar' published,,,,,,1988 - L. G. Alexander's 'Longman English Grammar' published,
+2,"Tenses: Present, Past, and Future",Definition: Tense,"The form of a verb that shows the time of an action or state (past, present, or future).",Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Present Simple Tense,"Used for habitual actions, general truths, and fixed arrangements (e.g., 'She reads every day', 'The sun rises in the east').",Present Simple Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Present Continuous Tense,"Used for actions happening now or around now (e.g., 'She is reading a book').",Present Continuous Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Present Perfect Tense,"Used for actions completed recently or with present relevance (e.g., 'I have finished my homework').",Present Perfect Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Present Perfect Continuous Tense,"Used for actions that started in the past and continue to the present (e.g., 'I have been studying for two hours').",Present Perfect Continuous Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Past Simple Tense,"Used for actions completed in the past (e.g., 'She visited Delhi last year').",Past Simple Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Past Continuous Tense,"Used for actions that were in progress at a specific time in the past (e.g., 'I was sleeping when he called').",Past Continuous Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Past Perfect Tense,"Used for actions completed before another past action (e.g., 'She had left before I arrived').",Past Perfect Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Past Perfect Continuous Tense,"Used for actions that were ongoing up to a point in the past (e.g., 'He had been working for hours').",Past Perfect Continuous Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Future Simple Tense,"Used for actions that will happen in the future (e.g., 'I will go to school tomorrow').",Future Simple Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Future Continuous Tense,"Used for actions that will be in progress at a specific time in the future (e.g., 'I will be studying at 8 pm').",Future Continuous Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Future Perfect Tense,"Used for actions that will be completed before a specific time in the future (e.g., 'I will have finished by noon').",Future Perfect Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Future Perfect Continuous Tense,"Used for actions that will have been ongoing up to a point in the future (e.g., 'By 2025, I will have been living here for 10 years').",Future Perfect Continuous Tense,,,,,,
+2,"Tenses: Present, Past, and Future",Definition: Auxiliary Verbs for Tenses,"Helper verbs used to form tenses: be (am, is, are, was, were, being, been), have (have, has, had), do (do, does, did), will, shall.",Auxiliary Verbs for Tenses,,,,,,
+2,"Tenses: Present, Past, and Future",Key Concept: Twelve Tenses,"4 tenses × 3 times = 12 tenses: Present Simple, Present Continuous, Present Perfect, Present Perfect Continuous, Past Simple, Past Continuous, Past Perfect, Past Perfect Continuous, Future Simple, Future Continuous, Future Perfect, Future Perfect Continuous.",twelve_tenses,,,,,,
+2,"Tenses: Present, Past, and Future",Key Concept: Present Simple Usage,"Habitual actions (I play cricket), general truths (Water boils at 100°C), fixed schedules (The train leaves at 6 pm).",present_simple_usage,,,,,,
+2,"Tenses: Present, Past, and Future",Key Concept: Present Continuous Usage,"Actions happening now (I am eating), temporary actions (I am staying with my friend), future arrangements (I am meeting him tomorrow).",present_continuous_usage,,,,,,
+2,"Tenses: Present, Past, and Future",Key Concept: Present Perfect Usage,"Recent completion (I have eaten), life experience (I have been to Paris), actions with present result (I have lost my keys).",present_perfect_usage,,,,,,
+2,"Tenses: Present, Past, and Future",Key Concept: Past Simple Usage,"Completed past actions (I visited Delhi), past habits (I played cricket every day), past facts (He lived here in 2010).",past_simple_usage,,,,,,
+2,"Tenses: Present, Past, and Future",Key Concept: Past Perfect Usage,"Earlier past action (She had left before I came), used with 'before', 'after', 'when'.",past_perfect_usage,,,,,,
+2,"Tenses: Present, Past, and Future",Key Concept: Future With Will,"Predictions (It will rain), promises (I will help you), spontaneous decisions (I will answer the phone).",future_with_will,,,,,,
+2,"Tenses: Present, Past, and Future",Key Concept: Future With Going To,"Plans (I am going to study), predictions with evidence (Look at the clouds - it is going to rain).",future_with_going_to,,,,,,
+2,"Tenses: Present, Past, and Future",Key Concept: Signal Words,"Present: always, usually, now, today. Past: yesterday, last week, ago, in 2010. Future: tomorrow, next week, soon, in the future.",signal_words,,,,,,
+2,"Tenses: Present, Past, and Future",Worked Example 1,Change to Present Continuous: 'She reads a book.' Answer: 'She is reading a book.',,,Change to Present Continuous: 'She reads a book.' Answer: 'She is reading a book.',,,,
+2,"Tenses: Present, Past, and Future",Worked Example 2,Change to Past Perfect: 'She left. I arrived.' Answer: 'She had left before I arrived.',,,Change to Past Perfect: 'She left. I arrived.' Answer: 'She had left before I arrived.',,,,
+2,"Tenses: Present, Past, and Future",Worked Example 3,Change to Future Simple: 'I go to school tomorrow.' Answer: 'I will go to school tomorrow.',,,Change to Future Simple: 'I go to school tomorrow.' Answer: 'I will go to school tomorrow.',,,,
+2,"Tenses: Present, Past, and Future",Worked Example 4,Identify the tense: 'I have been waiting for two hours.' Answer: Present Perfect Continuous.,,,Identify the tense: 'I have been waiting for two hours.' Answer: Present Perfect Continuous.,,,,
+2,"Tenses: Present, Past, and Future",Exercise 1,"Q: What is the Present Simple tense used for? Give two examples.
+A: Habitual actions and general truths; e.g., 'I play cricket', 'The sun rises in the east'.",,,,,,,
+2,"Tenses: Present, Past, and Future",Exercise 2,"Q: Change to Present Continuous: 'He writes a letter.'
+A: He is writing a letter.",,,,,,,
+2,"Tenses: Present, Past, and Future",Exercise 3,"Q: What is the difference between Present Perfect and Past Simple?
+A: Present Perfect connects past to present (I have eaten); Past Simple is for completed past actions (I ate yesterday).",,,,,,,
+2,"Tenses: Present, Past, and Future",Exercise 4,"Q: Change to Past Perfect: 'She finished her work. Then she went home.'
+A: She had finished her work before she went home.",,,,,,,
+2,"Tenses: Present, Past, and Future",Exercise 5,"Q: What is the Future Continuous tense? Give an example.
+A: Actions in progress at a future time; e.g., 'I will be studying at 8 pm'.",,,,,,,
+2,"Tenses: Present, Past, and Future",Exercise 6,"Q: Identify the tense: 'They have been playing cricket for two hours.'
+A: Present Perfect Continuous.",,,,,,,
+2,"Tenses: Present, Past, and Future",Exercise 7,"Q: Change to Future Simple: 'I am going to the market tomorrow.'
+A: I will go to the market tomorrow.",,,,,,,
+2,"Tenses: Present, Past, and Future",Exercise 8,"Q: What are the signal words for Past Simple tense?
+A: Yesterday, last week, ago, in 2010, the other day.",,,,,,,
+2,"Tenses: Present, Past, and Future",Exercise 9,"Q: Change to Past Continuous: 'I sleep when he calls.'
+A: I was sleeping when he called.",,,,,,,
+2,"Tenses: Present, Past, and Future",Exercise 10,"Q: What is the Future Perfect tense? Give an example.
+A: Actions completed before a future time; e.g., 'I will have finished by noon'.",,,,,,,
+2,"Tenses: Present, Past, and Future",Key Fact 1,English has 12 tenses in total (4 aspects × 3 times).,,,,,,,English has 12 tenses in total (4 aspects × 3 times).
+2,"Tenses: Present, Past, and Future",Key Fact 2,The Present Simple is the most commonly used tense in English.,,,,,,,The Present Simple is the most commonly used tense in English.
+2,"Tenses: Present, Past, and Future",Key Fact 3,The Past Perfect is often called the 'past of the past'.,,,,,,,The Past Perfect is often called the 'past of the past'.
+2,"Tenses: Present, Past, and Future",Key Fact 4,The Future Simple uses 'will' or 'shall' (shall is less common in modern English).,,,,,,,The Future Simple uses 'will' or 'shall' (shall is less common in modern English).
+2,"Tenses: Present, Past, and Future",Key Fact 5,The Present Perfect Continuous emphasizes the duration of an action.,,,,,,,The Present Perfect Continuous emphasizes the duration of an action.
+2,"Tenses: Present, Past, and Future",Key Fact 6,"Signal words help identify the correct tense (yesterday → Past Simple, now → Present Continuous).",,,,,,,"Signal words help identify the correct tense (yesterday → Past Simple, now → Present Continuous)."
+2,"Tenses: Present, Past, and Future",Key Fact 7,"Some verbs (stative verbs) are rarely used in continuous tenses (know, love, believe, understand).",,,,,,,"Some verbs (stative verbs) are rarely used in continuous tenses (know, love, believe, understand)."
+2,"Tenses: Present, Past, and Future",Key Fact 8,The Present Continuous can express future arrangements (I am meeting him tomorrow).,,,,,,,The Present Continuous can express future arrangements (I am meeting him tomorrow).
+2,"Tenses: Present, Past, and Future",Notable Figure 1,"L. G. Alexander (1907-1994) - Author of 'Longman English Grammar', influential in teaching tenses",,,,,"L. G. Alexander (1907-1994) - Author of 'Longman English Grammar', influential in teaching tenses",,
+2,"Tenses: Present, Past, and Future",Notable Figure 2,"Raymond Murphy (1936-) - Author of 'English Grammar in Use', the world's most popular grammar book",,,,,"Raymond Murphy (1936-) - Author of 'English Grammar in Use', the world's most popular grammar book",,
+2,"Tenses: Present, Past, and Future",Notable Figure 3,"Quirk, Greenbaum, Leech, and Svartvik - Authors of 'A Comprehensive Grammar of the English Language'",,,,,"Quirk, Greenbaum, Leech, and Svartvik - Authors of 'A Comprehensive Grammar of the English Language'",,
+2,"Tenses: Present, Past, and Future",Important Event 1,1960 - L. G. Alexander's 'Longman English Grammar' published,,,,,,1960 - L. G. Alexander's 'Longman English Grammar' published,
+2,"Tenses: Present, Past, and Future",Important Event 2,1980 - Raymond Murphy's 'English Grammar in Use' first published,,,,,,1980 - Raymond Murphy's 'English Grammar in Use' first published,
+2,"Tenses: Present, Past, and Future",Important Event 3,1985 - 'A Comprehensive Grammar of the English Language' by Quirk et al. published,,,,,,1985 - 'A Comprehensive Grammar of the English Language' by Quirk et al. published,
+3,Articles and Prepositions,Definition: Article,"A word (a, an, the) used before a noun to indicate whether it is specific or general.",Article,,,,,,
+3,Articles and Prepositions,Definition: Definite Article,"The word 'the' used to refer to a specific or particular noun (e.g., 'the book on the table').",Definite Article,,,,,,
+3,Articles and Prepositions,Definition: Indefinite Article,"The words 'a' and 'an' used to refer to a non-specific noun (e.g., 'a book', 'an apple').",Indefinite Article,,,,,,
+3,Articles and Prepositions,Definition: Zero Article,"The absence of an article, used with plural and uncountable nouns in general sense (e.g., 'Cats are cute', 'Water is essential').",Zero Article,,,,,,
+3,Articles and Prepositions,Definition: Preposition,A word placed before a noun or pronoun to show its relation to another word in the sentence.,Preposition,,,,,,
+3,Articles and Prepositions,Definition: Preposition of Time,"Prepositions used with time: at (at 5 pm), on (on Monday), in (in July, in 2024).",Preposition of Time,,,,,,
+3,Articles and Prepositions,Definition: Preposition of Place,"Prepositions used with place: at (at the station), on (on the table), in (in the room).",Preposition of Place,,,,,,
+3,Articles and Prepositions,Definition: Preposition of Direction,"Prepositions used with movement: to (go to school), into (jump into the pool), onto (climb onto the roof).",Preposition of Direction,,,,,,
+3,Articles and Prepositions,Definition: Prepositional Phrase,"A phrase consisting of a preposition and its object (e.g., 'in the morning', 'on the table').",Prepositional Phrase,,,,,,
+3,Articles and Prepositions,Definition: Idiomatic Preposition,"A preposition that is part of a fixed expression or idiom (e.g., 'afraid of', 'good at', 'interested in').",Idiomatic Preposition,,,,,,
+3,Articles and Prepositions,Key Concept: A Vs An,"Use 'a' before consonant sounds (a book, a university); use 'an' before vowel sounds (an apple, an hour).",a_vs_an,,,,,,
+3,Articles and Prepositions,Key Concept: The Usage,"Use 'the' for specific nouns, unique things (the sun), superlatives (the best), and previously mentioned items.",the_usage,,,,,,
+3,Articles and Prepositions,Key Concept: No Article Rules,"No article with: proper nouns (Rahul), abstract nouns (honesty), plural general (dogs are loyal), uncountable general (water is life), meals, languages, sports.",no_article_rules,,,,,,
+3,Articles and Prepositions,Key Concept: In On At Time,"In = months/years/seasons (in July, in 2024, in summer); On = days/dates (on Monday, on 5th December); At = specific times (at 5 pm, at noon).",in_on_at_time,,,,,,
+3,Articles and Prepositions,Key Concept: In On At Place,"In = enclosed spaces (in the room, in India); On = surfaces (on the table, on the wall); At = specific points (at the door, at the station).",in_on_at_place,,,,,,
+3,Articles and Prepositions,Key Concept: Common Prepositions,"in, on, at, by, for, with, about, from, to, into, between, among, during, since, until, through, across, around.",common_prepositions,,,,,,
+3,Articles and Prepositions,Key Concept: Idiomatic Prepositions,"afraid of, good at, interested in, dependent on, responsible for, capable of, famous for, married to.",idiomatic_prepositions,,,,,,
+3,Articles and Prepositions,Key Concept: Preposition End Of Sentence,"In informal English, prepositions can end a sentence (What are you talking about?).",preposition_end_of_sentence,,,,,,
+3,Articles and Prepositions,Worked Example 1,Fill in the article: '___ sun rises in ___ east.' Answer: 'The sun rises in the east.',,,Fill in the article: '___ sun rises in ___ east.' Answer: 'The sun rises in the east.',,,,
+3,Articles and Prepositions,Worked Example 2,Fill in the preposition: 'She is good ___ mathematics.' Answer: 'She is good at mathematics.',,,Fill in the preposition: 'She is good ___ mathematics.' Answer: 'She is good at mathematics.',,,,
+3,Articles and Prepositions,Worked Example 3,Fill in the article: 'I saw ___ elephant at ___ zoo.' Answer: 'I saw an elephant at the zoo.',,,Fill in the article: 'I saw ___ elephant at ___ zoo.' Answer: 'I saw an elephant at the zoo.',,,,
+3,Articles and Prepositions,Worked Example 4,Fill in the preposition: 'The meeting is ___ 3 pm ___ Monday.' Answer: 'The meeting is at 3 pm on Monday.',,,Fill in the preposition: 'The meeting is ___ 3 pm ___ Monday.' Answer: 'The meeting is at 3 pm on Monday.',,,,
+3,Articles and Prepositions,Exercise 1,"Q: When do we use 'a' and when do we use 'an'?
+A: Use 'a' before consonant sounds (a book); use 'an' before vowel sounds (an apple, an hour).",,,,,,,
+3,Articles and Prepositions,Exercise 2,"Q: Fill in the article: '___ Ganga is a holy river.'
+A: The Ganga is a holy river.",,,,,,,
+3,Articles and Prepositions,Exercise 3,"Q: Fill in the preposition: 'The book is ___ the table.'
+A: On the table.",,,,,,,
+3,Articles and Prepositions,Exercise 4,"Q: Fill in the preposition: 'She is afraid ___ dogs.'
+A: Afraid of dogs.",,,,,,,
+3,Articles and Prepositions,Exercise 5,"Q: When do we not use any article?
+A: With proper nouns, abstract nouns, plural general nouns, uncountable general nouns, meals, languages, and sports.",,,,,,,
+3,Articles and Prepositions,Exercise 6,"Q: Fill in the preposition: 'The meeting is ___ Monday ___ 5 pm.'
+A: On Monday at 5 pm.",,,,,,,
+3,Articles and Prepositions,Exercise 7,"Q: Fill in the article: 'He is ___ honest man.'
+A: He is an honest man (h is silent).",,,,,,,
+3,Articles and Prepositions,Exercise 8,"Q: Fill in the preposition: 'I have been waiting ___ two hours.'
+A: For two hours.",,,,,,,
+3,Articles and Prepositions,Exercise 9,"Q: What is the difference between 'in' and 'at' for place?
+A: In = enclosed spaces (in the room); At = specific points (at the door).",,,,,,,
+3,Articles and Prepositions,Exercise 10,"Q: Fill in the article: '___ rich should help ___ poor.'
+A: The rich should help the poor (adjectives used as nouns).",,,,,,,
+3,Articles and Prepositions,Key Fact 1,The word 'the' is the most commonly used word in English.,,,,,,,The word 'the' is the most commonly used word in English.
+3,Articles and Prepositions,Key Fact 2,'A' and 'an' are called indefinite articles; 'the' is the definite article.,,,,,,,'A' and 'an' are called indefinite articles; 'the' is the definite article.
+3,Articles and Prepositions,Key Fact 3,"Some words start with a silent 'h' (hour, honest, heir) and take 'an'.",,,,,,,"Some words start with a silent 'h' (hour, honest, heir) and take 'an'."
+3,Articles and Prepositions,Key Fact 4,"Some words start with a 'u' that sounds like 'you' (university, union) and take 'a'.",,,,,,,"Some words start with a 'u' that sounds like 'you' (university, union) and take 'a'."
+3,Articles and Prepositions,Key Fact 5,"Prepositions of time: in (long periods), on (days/dates), at (specific times).",,,,,,,"Prepositions of time: in (long periods), on (days/dates), at (specific times)."
+3,Articles and Prepositions,Key Fact 6,"Prepositions of place: in (enclosed), on (surfaces), at (points).",,,,,,,"Prepositions of place: in (enclosed), on (surfaces), at (points)."
+3,Articles and Prepositions,Key Fact 7,"Some prepositions are idiomatic and must be memorized (good at, interested in).",,,,,,,"Some prepositions are idiomatic and must be memorized (good at, interested in)."
+3,Articles and Prepositions,Key Fact 8,The zero article is used when speaking in general terms (Dogs are loyal).,,,,,,,The zero article is used when speaking in general terms (Dogs are loyal).
+3,Articles and Prepositions,Notable Figure 1,"L. G. Alexander (1907-1994) - Author of 'Longman English Grammar', influential in teaching articles and prepositions",,,,,"L. G. Alexander (1907-1994) - Author of 'Longman English Grammar', influential in teaching articles and prepositions",,
+3,Articles and Prepositions,Notable Figure 2,Raymond Murphy (1936-) - Author of 'English Grammar in Use',,,,,Raymond Murphy (1936-) - Author of 'English Grammar in Use',,
+3,Articles and Prepositions,Notable Figure 3,Henry Watson Fowler (1858-1933) - Author of 'A Dictionary of Modern English Usage',,,,,Henry Watson Fowler (1858-1933) - Author of 'A Dictionary of Modern English Usage',,
+3,Articles and Prepositions,Important Event 1,1960 - L. G. Alexander's 'Longman English Grammar' published,,,,,,1960 - L. G. Alexander's 'Longman English Grammar' published,
+3,Articles and Prepositions,Important Event 2,1980 - Raymond Murphy's 'English Grammar in Use' first published,,,,,,1980 - Raymond Murphy's 'English Grammar in Use' first published,
+3,Articles and Prepositions,Important Event 3,1926 - H. W. Fowler's 'A Dictionary of Modern English Usage' first published,,,,,,1926 - H. W. Fowler's 'A Dictionary of Modern English Usage' first published,
+4,Conjunctions and Subject-Verb Agreement,Definition: Conjunction,"A word used to connect words, phrases, or clauses (e.g., and, but, or, because, although).",Conjunction,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Definition: Coordinating Conjunction,"A conjunction that connects words, phrases, or independent clauses of equal importance (e.g., and, but, or, so, yet, for, nor).",Coordinating Conjunction,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Definition: Subordinating Conjunction,"A conjunction that connects a dependent clause to an independent clause (e.g., because, although, if, when, while, since, unless).",Subordinating Conjunction,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Definition: Correlative Conjunction,"A pair of conjunctions that work together (e.g., either...or, neither...nor, both...and, not only...but also).",Correlative Conjunction,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Definition: Subject-Verb Agreement,"The rule that a subject and verb must agree in number (singular subject → singular verb, plural subject → plural verb).",Subject-Verb Agreement,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Definition: Singular Verb,"A verb form used with a singular subject (e.g., 'He goes', 'She reads').",Singular Verb,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Definition: Plural Verb,"A verb form used with a plural subject (e.g., 'They go', 'We read').",Plural Verb,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Definition: Collective Noun,"A noun that names a group (e.g., team, army, family, class) - can take singular or plural verb depending on context.",Collective Noun,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Definition: Compound Subject,"Two or more subjects connected by a conjunction (e.g., 'Ram and Shyam', 'Bread and butter').",Compound Subject,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Definition: Indefinite Pronoun,"A pronoun that does not refer to a specific person or thing (e.g., everyone, somebody, nothing, each, all).",Indefinite Pronoun,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Key Concept: Fanboys,"Coordinating conjunctions: For, And, Nor, But, Or, Yet, So (FANBOYS).",fanboys,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Key Concept: Subordinating Conjunctions,"Common ones: because, although, though, if, unless, when, while, since, until, as, after, before, whereas, even though.",subordinating_conjunctions,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Key Concept: Either Or Agreement,"With either...or and neither...nor, the verb agrees with the subject closer to it (Either Ram or his friends are coming).",either_or_agreement,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Key Concept: Subject Verb Agreement Basic,Singular subject → singular verb (He goes); Plural subject → plural verb (They go).,subject_verb_agreement_basic,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Key Concept: Collective Noun Agreement,Singular verb when the group acts as one (The team is winning); Plural verb when members act individually (The team are arguing).,collective_noun_agreement,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Key Concept: Indefinite Pronoun Agreement,"Everyone, everybody, someone, somebody, no one, nobody, each, either, neither → singular verb (Everyone is here).",indefinite_pronoun_agreement,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Key Concept: Compound Subject With And,Usually takes plural verb (Ram and Shyam are friends); exception: when it refers to one thing (Bread and butter is my breakfast).,compound_subject_with_and,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Key Concept: Distance And Number,"Phrases like 'along with', 'as well as', 'together with' do not change the subject's number (The teacher, along with students, is going).",distance_and_number,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Worked Example 1,Choose the correct verb: 'The team (is/are) winning.' Answer: 'The team is winning' (acting as one).,,,Choose the correct verb: 'The team (is/are) winning.' Answer: 'The team is winning' (acting as one).,,,,
+4,Conjunctions and Subject-Verb Agreement,Worked Example 2,"Fill in the conjunction: 'I wanted to go, ___ I was too busy.' Answer: 'but'",,,"Fill in the conjunction: 'I wanted to go, ___ I was too busy.' Answer: 'but'",,,,
+4,Conjunctions and Subject-Verb Agreement,Worked Example 3,Choose the correct verb: 'Everyone (is/are) here.' Answer: 'Everyone is here' (indefinite pronoun = singular).,,,Choose the correct verb: 'Everyone (is/are) here.' Answer: 'Everyone is here' (indefinite pronoun = singular).,,,,
+4,Conjunctions and Subject-Verb Agreement,Worked Example 4,Fill in the correlative conjunction: '___ Ram ___ Shyam is coming.' Answer: 'Either Ram or Shyam is coming' (verb agrees with closer subject).,,,Fill in the correlative conjunction: '___ Ram ___ Shyam is coming.' Answer: 'Either Ram or Shyam is coming' (verb agrees with closer subject).,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 1,"Q: What is a coordinating conjunction? Name them.
+A: Connects equal clauses; FANBOYS: For, And, Nor, But, Or, Yet, So.",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 2,"Q: Fill in the conjunction: 'I will call you ___ I reach home.'
+A: When I reach home.",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 3,"Q: Choose the correct verb: 'The committee (has/have) decided.'
+A: The committee has decided (acting as one).",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 4,"Q: Fill in the correlative conjunction: '___ you ___ I am wrong.'
+A: Either you or I am wrong.",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 5,"Q: What is subject-verb agreement?
+A: A singular subject takes a singular verb; a plural subject takes a plural verb.",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 6,"Q: Choose the correct verb: 'Everyone (is/are) present.'
+A: Everyone is present.",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 7,"Q: Fill in the conjunction: 'He is rich ___ unhappy.'
+A: But unhappy.",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 8,"Q: Choose the correct verb: 'Bread and butter (is/are) my breakfast.'
+A: Bread and butter is my breakfast (one item).",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 9,"Q: What is a subordinating conjunction? Give three examples.
+A: Connects a dependent clause to an independent clause; e.g., because, although, if, when, since.",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Exercise 10,"Q: Choose the correct verb: 'The news (is/are) shocking.'
+A: The news is shocking (uncountable noun = singular).",,,,,,,
+4,Conjunctions and Subject-Verb Agreement,Key Fact 1,The acronym FANBOYS helps remember the 7 coordinating conjunctions.,,,,,,,The acronym FANBOYS helps remember the 7 coordinating conjunctions.
+4,Conjunctions and Subject-Verb Agreement,Key Fact 2,"With 'either...or' and 'neither...nor', the verb agrees with the closer subject.",,,,,,,"With 'either...or' and 'neither...nor', the verb agrees with the closer subject."
+4,Conjunctions and Subject-Verb Agreement,Key Fact 3,Collective nouns can take singular or plural verbs depending on whether the group acts as one or as individuals.,,,,,,,Collective nouns can take singular or plural verbs depending on whether the group acts as one or as individuals.
+4,Conjunctions and Subject-Verb Agreement,Key Fact 4,"Indefinite pronouns (everyone, somebody, each, either, neither) always take singular verbs.",,,,,,,"Indefinite pronouns (everyone, somebody, each, either, neither) always take singular verbs."
+4,Conjunctions and Subject-Verb Agreement,Key Fact 5,"Phrases like 'along with', 'as well as', 'together with' do not change the subject's number.",,,,,,,"Phrases like 'along with', 'as well as', 'together with' do not change the subject's number."
+4,Conjunctions and Subject-Verb Agreement,Key Fact 6,"Some nouns are always plural (scissors, trousers, glasses) and take plural verbs.",,,,,,,"Some nouns are always plural (scissors, trousers, glasses) and take plural verbs."
+4,Conjunctions and Subject-Verb Agreement,Key Fact 7,The word 'news' is uncountable and takes a singular verb.,,,,,,,The word 'news' is uncountable and takes a singular verb.
+4,Conjunctions and Subject-Verb Agreement,Key Fact 8,"Correlative conjunctions always come in pairs (both...and, either...or, neither...nor).",,,,,,,"Correlative conjunctions always come in pairs (both...and, either...or, neither...nor)."
+4,Conjunctions and Subject-Verb Agreement,Notable Figure 1,L. G. Alexander (1907-1994) - Author of 'Longman English Grammar',,,,,L. G. Alexander (1907-1994) - Author of 'Longman English Grammar',,
+4,Conjunctions and Subject-Verb Agreement,Notable Figure 2,Raymond Murphy (1936-) - Author of 'English Grammar in Use',,,,,Raymond Murphy (1936-) - Author of 'English Grammar in Use',,
+4,Conjunctions and Subject-Verb Agreement,Notable Figure 3,H. W. Fowler (1858-1933) - Author of 'A Dictionary of Modern English Usage',,,,,H. W. Fowler (1858-1933) - Author of 'A Dictionary of Modern English Usage',,
+4,Conjunctions and Subject-Verb Agreement,Important Event 1,1960 - L. G. Alexander's 'Longman English Grammar' published,,,,,,1960 - L. G. Alexander's 'Longman English Grammar' published,
+4,Conjunctions and Subject-Verb Agreement,Important Event 2,1980 - Raymond Murphy's 'English Grammar in Use' first published,,,,,,1980 - Raymond Murphy's 'English Grammar in Use' first published,
+4,Conjunctions and Subject-Verb Agreement,Important Event 3,1926 - H. W. Fowler's 'A Dictionary of Modern English Usage' first published,,,,,,1926 - H. W. Fowler's 'A Dictionary of Modern English Usage' first published,
+5,Active and Passive Voice,Definition: Voice,The form of a verb that shows whether the subject performs the action (active) or receives the action (passive).,Voice,,,,,,
+5,Active and Passive Voice,Definition: Active Voice,"The voice in which the subject performs the action (e.g., 'Ram eats an apple').",Active Voice,,,,,,
+5,Active and Passive Voice,Definition: Passive Voice,"The voice in which the subject receives the action (e.g., 'An apple is eaten by Ram').",Passive Voice,,,,,,
+5,Active and Passive Voice,Definition: Agent,"The doer of the action in a passive sentence, usually introduced by 'by' (e.g., 'by Ram').",Agent,,,,,,
+5,Active and Passive Voice,Definition: Auxiliary Verb 'Be',"The verb (am, is, are, was, were, be, being, been) used to form the passive voice.",Auxiliary Verb 'Be',,,,,,
+5,Active and Passive Voice,Definition: Past Participle,"The third form of a verb (V3) used in passive voice (e.g., eaten, written, gone).",Past Participle,,,,,,
+5,Active and Passive Voice,Definition: Transitive Verb,A verb that takes a direct object and can be changed to passive voice.,Transitive Verb,,,,,,
+5,Active and Passive Voice,Definition: Intransitive Verb,A verb that does not take a direct object and cannot be changed to passive voice.,Intransitive Verb,,,,,,
+5,Active and Passive Voice,Definition: Modal Passive,"Passive voice with modal verbs (can, could, should, must, may, might) + be + V3.",Modal Passive,,,,,,
+5,Active and Passive Voice,Definition: Double Object,"Verbs that take two objects (give, send, show) - either object can become the subject in passive.",Double Object,,,,,,
+5,Active and Passive Voice,Key Concept: Active To Passive Rule,Object of active → Subject of passive; Add 'be' + V3; Subject of active → Agent (by + object).,active_to_passive_rule,,,,,,
+5,Active and Passive Voice,Key Concept: Present Simple Passive,Active: 'She writes a letter.' Passive: 'A letter is written by her.',present_simple_passive,,,,,,
+5,Active and Passive Voice,Key Concept: Past Simple Passive,Active: 'She wrote a letter.' Passive: 'A letter was written by her.',past_simple_passive,,,,,,
+5,Active and Passive Voice,Key Concept: Present Continuous Passive,Active: 'She is writing a letter.' Passive: 'A letter is being written by her.',present_continuous_passive,,,,,,
+5,Active and Passive Voice,Key Concept: Past Continuous Passive,Active: 'She was writing a letter.' Passive: 'A letter was being written by her.',past_continuous_passive,,,,,,
+5,Active and Passive Voice,Key Concept: Present Perfect Passive,Active: 'She has written a letter.' Passive: 'A letter has been written by her.',present_perfect_passive,,,,,,
+5,Active and Passive Voice,Key Concept: Past Perfect Passive,Active: 'She had written a letter.' Passive: 'A letter had been written by her.',past_perfect_passive,,,,,,
+5,Active and Passive Voice,Key Concept: Future Simple Passive,Active: 'She will write a letter.' Passive: 'A letter will be written by her.',future_simple_passive,,,,,,
+5,Active and Passive Voice,Key Concept: Modal Passive,Active: 'She can write a letter.' Passive: 'A letter can be written by her.',modal_passive,,,,,,
+5,Active and Passive Voice,Key Concept: When To Use Passive,"When the doer is unknown, unimportant, or obvious; to emphasize the action or receiver.",when_to_use_passive,,,,,,
+5,Active and Passive Voice,Worked Example 1,Change to passive: 'Ram eats an apple.' Answer: 'An apple is eaten by Ram.',,,Change to passive: 'Ram eats an apple.' Answer: 'An apple is eaten by Ram.',,,,
+5,Active and Passive Voice,Worked Example 2,Change to passive: 'She wrote a letter.' Answer: 'A letter was written by her.',,,Change to passive: 'She wrote a letter.' Answer: 'A letter was written by her.',,,,
+5,Active and Passive Voice,Worked Example 3,Change to passive: 'They are building a house.' Answer: 'A house is being built by them.',,,Change to passive: 'They are building a house.' Answer: 'A house is being built by them.',,,,
+5,Active and Passive Voice,Worked Example 4,Change to passive: 'She has finished the work.' Answer: 'The work has been finished by her.',,,Change to passive: 'She has finished the work.' Answer: 'The work has been finished by her.',,,,
+5,Active and Passive Voice,Exercise 1,"Q: What is the difference between active and passive voice?
+A: Active: subject performs the action (Ram eats). Passive: subject receives the action (An apple is eaten by Ram).",,,,,,,
+5,Active and Passive Voice,Exercise 2,"Q: Change to passive: 'She writes a letter.'
+A: A letter is written by her.",,,,,,,
+5,Active and Passive Voice,Exercise 3,"Q: Change to passive: 'They built a house.'
+A: A house was built by them.",,,,,,,
+5,Active and Passive Voice,Exercise 4,"Q: Change to passive: 'He is cooking food.'
+A: Food is being cooked by him.",,,,,,,
+5,Active and Passive Voice,Exercise 5,"Q: Change to passive: 'She has completed the work.'
+A: The work has been completed by her.",,,,,,,
+5,Active and Passive Voice,Exercise 6,"Q: Change to passive: 'You must do this.'
+A: This must be done by you.",,,,,,,
+5,Active and Passive Voice,Exercise 7,"Q: Why can't intransitive verbs be changed to passive?
+A: Because they do not have a direct object to become the subject.",,,,,,,
+5,Active and Passive Voice,Exercise 8,"Q: Change to passive: 'They will finish the project.'
+A: The project will be finished by them.",,,,,,,
+5,Active and Passive Voice,Exercise 9,"Q: Change to passive: 'Someone stole my bike.'
+A: My bike was stolen (by someone).",,,,,,,
+5,Active and Passive Voice,Exercise 10,"Q: When is passive voice preferred?
+A: When the doer is unknown, unimportant, or obvious; to emphasize the action or receiver.",,,,,,,
+5,Active and Passive Voice,Key Fact 1,Only transitive verbs (verbs with objects) can be changed to passive voice.,,,,,,,Only transitive verbs (verbs with objects) can be changed to passive voice.
+5,Active and Passive Voice,Key Fact 2,The passive voice always uses a form of 'be' + past participle (V3).,,,,,,,The passive voice always uses a form of 'be' + past participle (V3).
+5,Active and Passive Voice,Key Fact 3,"In passive voice, the agent (by + doer) can be omitted if it is unknown or unimportant.",,,,,,,"In passive voice, the agent (by + doer) can be omitted if it is unknown or unimportant."
+5,Active and Passive Voice,Key Fact 4,The present continuous passive uses 'is/are being' + V3.,,,,,,,The present continuous passive uses 'is/are being' + V3.
+5,Active and Passive Voice,Key Fact 5,The past continuous passive uses 'was/were being' + V3.,,,,,,,The past continuous passive uses 'was/were being' + V3.
+5,Active and Passive Voice,Key Fact 6,"Modal verbs in passive: modal + be + V3 (can be done, should be followed).",,,,,,,"Modal verbs in passive: modal + be + V3 (can be done, should be followed)."
+5,Active and Passive Voice,Key Fact 7,"Verbs with double objects (give, send, show) can form two passive sentences.",,,,,,,"Verbs with double objects (give, send, show) can form two passive sentences."
+5,Active and Passive Voice,Key Fact 8,Passive voice is common in formal and scientific writing.,,,,,,,Passive voice is common in formal and scientific writing.
+5,Active and Passive Voice,Notable Figure 1,L. G. Alexander (1907-1994) - Author of 'Longman English Grammar',,,,,L. G. Alexander (1907-1994) - Author of 'Longman English Grammar',,
+5,Active and Passive Voice,Notable Figure 2,Raymond Murphy (1936-) - Author of 'English Grammar in Use',,,,,Raymond Murphy (1936-) - Author of 'English Grammar in Use',,
+5,Active and Passive Voice,Notable Figure 3,"Quirk, Greenbaum, Leech, and Svartvik - Authors of 'A Comprehensive Grammar of the English Language'",,,,,"Quirk, Greenbaum, Leech, and Svartvik - Authors of 'A Comprehensive Grammar of the English Language'",,
+5,Active and Passive Voice,Important Event 1,1960 - L. G. Alexander's 'Longman English Grammar' published,,,,,,1960 - L. G. Alexander's 'Longman English Grammar' published,
+5,Active and Passive Voice,Important Event 2,1980 - Raymond Murphy's 'English Grammar in Use' first published,,,,,,1980 - Raymond Murphy's 'English Grammar in Use' first published,
+5,Active and Passive Voice,Important Event 3,1985 - 'A Comprehensive Grammar of the English Language' by Quirk et al. published,,,,,,1985 - 'A Comprehensive Grammar of the English Language' by Quirk et al. published,
+6,Direct and Indirect Speech (Narration),Definition: Direct Speech,"The exact words spoken by a person, enclosed in quotation marks (e.g., 'I am happy,' she said).",Direct Speech,,,,,,
+6,Direct and Indirect Speech (Narration),Definition: Indirect Speech,"The reported or turned speech of a person without quotation marks (e.g., She said that she was happy).",Indirect Speech,,,,,,
+6,Direct and Indirect Speech (Narration),Definition: Reporting Verb,"The verb that introduces the reported speech (e.g., said, told, asked, exclaimed).",Reporting Verb,,,,,,
+6,Direct and Indirect Speech (Narration),Definition: Reported Clause,"The clause that contains the reported speech (e.g., 'that he was tired').",Reported Clause,,,,,,
+6,Direct and Indirect Speech (Narration),Definition: Quotation Marks,"The marks (' ' or "" "") used to enclose direct speech.",Quotation Marks,,,,,,
+6,Direct and Indirect Speech (Narration),Definition: Tense Change Rule,"In indirect speech, the tense of the reported clause usually shifts back (present → past, past → past perfect).",Tense Change Rule,,,,,,
+6,Direct and Indirect Speech (Narration),Definition: Pronoun Change Rule,"Pronouns in the reported clause change according to the subject, verb, and object of the reporting verb.",Pronoun Change Rule,,,,,,
+6,Direct and Indirect Speech (Narration),Definition: Time Expression Change,"Time words change in indirect speech (now → then, today → that day, tomorrow → the next day).",Time Expression Change,,,,,,
+6,Direct and Indirect Speech (Narration),Definition: Interrogative Sentence,"A question sentence; in indirect speech, 'said' changes to 'asked' and 'that' is not used.",Interrogative Sentence,,,,,,
+6,Direct and Indirect Speech (Narration),Definition: Imperative Sentence,"A command or request; in indirect speech, 'said' changes to 'ordered', 'requested', 'advised', etc.",Imperative Sentence,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: Direct To Indirect Basic,"Remove quotation marks, add 'that' (for statements), change tense and pronouns.",direct_to_indirect_basic,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: Tense Shift,Present Simple → Past Simple; Present Continuous → Past Continuous; Present Perfect → Past Perfect; Past Simple → Past Perfect.,tense_shift,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: Pronoun Changes,"I → he/she, we → they, my → his/her, our → their, me → him/her, us → them.",pronoun_changes,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: Time Changes,"now → then, today → that day, tomorrow → the next day, yesterday → the previous day, here → there, this → that.",time_changes,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: Question To Indirect,"Use 'asked', remove '?', use 'if/whether' for yes-no questions, use question word for wh-questions, change to statement order.",question_to_indirect,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: Command To Indirect,"Use 'ordered/requested/advised/told', change verb to 'to + infinitive' (or 'not to + infinitive' for negative).",command_to_indirect,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: Exclamation To Indirect,"Remove '!', use 'exclaimed with joy/sorrow/wonder', change to statement.",exclamation_to_indirect,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: No Tense Change,"If the reporting verb is in present or future tense, or if the reported speech is a universal truth, tense does not change.",no_tense_change,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: Universal Truth Rule,Universal truths and habitual facts keep their original tense (He said that the sun rises in the east).,universal_truth_rule,,,,,,
+6,Direct and Indirect Speech (Narration),Key Concept: Common Reporting Verbs,"said, told, asked, exclaimed, ordered, requested, advised, warned, offered, promised.",common_reporting_verbs,,,,,,
+6,Direct and Indirect Speech (Narration),Worked Example 1,"Change to indirect: He said, 'I am happy.' Answer: He said that he was happy.",,,"Change to indirect: He said, 'I am happy.' Answer: He said that he was happy.",,,,
+6,Direct and Indirect Speech (Narration),Worked Example 2,"Change to indirect: She said, 'I will come tomorrow.' Answer: She said that she would come the next day.",,,"Change to indirect: She said, 'I will come tomorrow.' Answer: She said that she would come the next day.",,,,
+6,Direct and Indirect Speech (Narration),Worked Example 3,"Change to indirect: He said, 'Do not touch the wire.' Answer: He ordered me not to touch the wire.",,,"Change to indirect: He said, 'Do not touch the wire.' Answer: He ordered me not to touch the wire.",,,,
+6,Direct and Indirect Speech (Narration),Worked Example 4,"Change to indirect: She asked, 'Are you coming?' Answer: She asked if I was coming.",,,"Change to indirect: She asked, 'Are you coming?' Answer: She asked if I was coming.",,,,
+6,Direct and Indirect Speech (Narration),Exercise 1,"Q: What is the difference between direct and indirect speech?
+A: Direct speech quotes exact words with quotation marks; indirect speech reports the meaning without quotation marks.",,,,,,,
+6,Direct and Indirect Speech (Narration),Exercise 2,"Q: Change to indirect: He said, 'I am a student.'
+A: He said that he was a student.",,,,,,,
+6,Direct and Indirect Speech (Narration),Exercise 3,"Q: Change to indirect: She said, 'I will call you tomorrow.'
+A: She said that she would call me the next day.",,,,,,,
+6,Direct and Indirect Speech (Narration),Exercise 4,"Q: Change to indirect: He said, 'Do not make noise.'
+A: He ordered me not to make noise.",,,,,,,
+6,Direct and Indirect Speech (Narration),Exercise 5,"Q: Change to indirect: She asked, 'Where do you live?'
+A: She asked where I lived.",,,,,,,
+6,Direct and Indirect Speech (Narration),Exercise 6,"Q: Change to indirect: He said, 'The sun rises in the east.'
+A: He said that the sun rises in the east (universal truth, no tense change).",,,,,,,
+6,Direct and Indirect Speech (Narration),Exercise 7,"Q: Change to indirect: They said, 'We are playing cricket.'
+A: They said that they were playing cricket.",,,,,,,
+6,Direct and Indirect Speech (Narration),Exercise 8,"Q: Change to indirect: The teacher said, 'Read your lessons.'
+A: The teacher told us to read our lessons.",,,,,,,
+6,Direct and Indirect Speech (Narration),Exercise 9,"Q: Change to indirect: He said, 'Hurrah! We have won the match.'
+A: He exclaimed with joy that they had won the match.",,,,,,,
+6,Direct and Indirect Speech (Narration),Exercise 10,"Q: When does the tense not change in indirect speech?
+A: When the reporting verb is in present/future tense, or when the reported speech is a universal truth.",,,,,,,
+6,Direct and Indirect Speech (Narration),Key Fact 1,Direct speech uses quotation marks; indirect speech does not.,,,,,,,Direct speech uses quotation marks; indirect speech does not.
+6,Direct and Indirect Speech (Narration),Key Fact 2,"In indirect speech, the reporting verb 'said' often changes to 'told' when there is an object.",,,,,,,"In indirect speech, the reporting verb 'said' often changes to 'told' when there is an object."
+6,Direct and Indirect Speech (Narration),Key Fact 3,The conjunction 'that' is used for statements but not for questions or commands.,,,,,,,The conjunction 'that' is used for statements but not for questions or commands.
+6,Direct and Indirect Speech (Narration),Key Fact 4,Yes-no questions use 'if' or 'whether' in indirect speech.,,,,,,,Yes-no questions use 'if' or 'whether' in indirect speech.
+6,Direct and Indirect Speech (Narration),Key Fact 5,"Wh-questions keep the question word (what, where, when, why, how) in indirect speech.",,,,,,,"Wh-questions keep the question word (what, where, when, why, how) in indirect speech."
+6,Direct and Indirect Speech (Narration),Key Fact 6,Commands and requests use 'to + infinitive' in indirect speech.,,,,,,,Commands and requests use 'to + infinitive' in indirect speech.
+6,Direct and Indirect Speech (Narration),Key Fact 7,"Time words change: now → then, today → that day, tomorrow → the next day.",,,,,,,"Time words change: now → then, today → that day, tomorrow → the next day."
+6,Direct and Indirect Speech (Narration),Key Fact 8,"If the reporting verb is in past tense, the reported clause tense shifts back one step.",,,,,,,"If the reporting verb is in past tense, the reported clause tense shifts back one step."
+6,Direct and Indirect Speech (Narration),Notable Figure 1,L. G. Alexander (1907-1994) - Author of 'Longman English Grammar',,,,,L. G. Alexander (1907-1994) - Author of 'Longman English Grammar',,
+6,Direct and Indirect Speech (Narration),Notable Figure 2,Raymond Murphy (1936-) - Author of 'English Grammar in Use',,,,,Raymond Murphy (1936-) - Author of 'English Grammar in Use',,
+6,Direct and Indirect Speech (Narration),Notable Figure 3,"Quirk, Greenbaum, Leech, and Svartvik - Authors of 'A Comprehensive Grammar of the English Language'",,,,,"Quirk, Greenbaum, Leech, and Svartvik - Authors of 'A Comprehensive Grammar of the English Language'",,
+6,Direct and Indirect Speech (Narration),Important Event 1,1960 - L. G. Alexander's 'Longman English Grammar' published,,,,,,1960 - L. G. Alexander's 'Longman English Grammar' published,
+6,Direct and Indirect Speech (Narration),Important Event 2,1980 - Raymond Murphy's 'English Grammar in Use' first published,,,,,,1980 - Raymond Murphy's 'English Grammar in Use' first published,
+6,Direct and Indirect Speech (Narration),Important Event 3,1985 - 'A Comprehensive Grammar of the English Language' by Quirk et al. published,,,,,,1985 - 'A Comprehensive Grammar of the English Language' by Quirk et al. published,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Sentence,"A group of words that expresses a complete thought, containing a subject and a predicate.",Sentence,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Subject,The part of a sentence that tells us who or what the sentence is about.,Subject,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Predicate,The part of a sentence that tells us something about the subject (contains the verb).,Predicate,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Declarative Sentence,"A statement that declares or asserts something (e.g., 'The sun is hot.').",Declarative Sentence,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Interrogative Sentence,"A sentence that asks a question (e.g., 'Is the sun hot?').",Interrogative Sentence,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Imperative Sentence,"A sentence that gives a command, request, or instruction (e.g., 'Close the door.').",Imperative Sentence,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Exclamatory Sentence,"A sentence that expresses strong emotion (e.g., 'What a beautiful flower!').",Exclamatory Sentence,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Phrase,"A group of words that does not contain a subject and a verb (e.g., 'in the morning', 'the tall boy').",Phrase,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Clause,"A group of words that contains a subject and a verb (e.g., 'because he was late').",Clause,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Independent Clause,A clause that can stand alone as a complete sentence.,Independent Clause,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Dependent Clause,A clause that cannot stand alone and depends on an independent clause.,Dependent Clause,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Noun Clause,"A dependent clause that functions as a noun (e.g., 'What he said is true.').",Noun Clause,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Adjective Clause,"A dependent clause that functions as an adjective (e.g., 'The boy who won is my friend.').",Adjective Clause,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Definition: Adverb Clause,"A dependent clause that functions as an adverb (e.g., 'I will go when I finish.').",Adverb Clause,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Four Types Of Sentences,"Declarative (statement), Interrogative (question), Imperative (command), Exclamatory (emotion).",four_types_of_sentences,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Simple Sentence,"A sentence with one independent clause (e.g., 'I go to school.').",simple_sentence,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Compound Sentence,"A sentence with two or more independent clauses joined by a coordinating conjunction (e.g., 'I went to school and she went to market.').",compound_sentence,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Complex Sentence,"A sentence with one independent clause and one or more dependent clauses (e.g., 'I went to school because I had to study.').",complex_sentence,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Phrase Types,"Noun phrase (the tall boy), Verb phrase (has been studying), Adjective phrase (very happy), Adverb phrase (quite quickly), Prepositional phrase (in the room).",phrase_types,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Clause Types,"Noun clause (functions as noun), Adjective clause (functions as adjective), Adverb clause (functions as adverb).",clause_types,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Coordinating Conjunctions,"For, And, Nor, But, Or, Yet, So (FANBOYS) - join independent clauses.",coordinating_conjunctions,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Subordinating Conjunctions,"Because, although, if, when, while, since, until, as, after, before - introduce dependent clauses.",subordinating_conjunctions,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Subject Predicate,Every sentence has a subject (who/what) and a predicate (what is said about the subject).,subject_predicate,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Concept: Sentence Elements,"Subject, verb, object, complement, and adverbial are the main elements of a sentence.",sentence_elements,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Worked Example 1,Identify the type: 'What a beautiful day!' Answer: Exclamatory sentence.,,,Identify the type: 'What a beautiful day!' Answer: Exclamatory sentence.,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Worked Example 2,Identify the clause: 'The boy who won the prize is my friend.' Answer: 'who won the prize' is an adjective clause.,,,Identify the clause: 'The boy who won the prize is my friend.' Answer: 'who won the prize' is an adjective clause.,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Worked Example 3,"Combine into compound: 'He worked hard. He passed.' Answer: 'He worked hard, so he passed.'",,,"Combine into compound: 'He worked hard. He passed.' Answer: 'He worked hard, so he passed.'",,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Worked Example 4,Identify the phrase: 'The girl in the red dress is my sister.' Answer: 'in the red dress' is a prepositional phrase.,,,Identify the phrase: 'The girl in the red dress is my sister.' Answer: 'in the red dress' is a prepositional phrase.,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 1,"Q: Name the four types of sentences.
+A: Declarative (statement), Interrogative (question), Imperative (command), Exclamatory (emotion).",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 2,"Q: What is the difference between a phrase and a clause?
+A: A phrase has no subject-verb; a clause has a subject and a verb.",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 3,"Q: Identify the type: 'Close the window.'
+A: Imperative sentence.",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 4,"Q: What is a simple sentence? Give an example.
+A: A sentence with one independent clause; e.g., 'I go to school.'",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 5,"Q: What is a compound sentence? Give an example.
+A: A sentence with two or more independent clauses; e.g., 'I went to school and she went to market.'",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 6,"Q: What is a complex sentence? Give an example.
+A: A sentence with one independent and one or more dependent clauses; e.g., 'I went because I had to study.'",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 7,"Q: Identify the clause: 'I know what he wants.'
+A: What he wants (noun clause).",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 8,"Q: Identify the phrase: 'The book on the table is mine.'
+A: On the table (prepositional phrase).",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 9,"Q: What is an adjective clause? Give an example.
+A: A dependent clause that functions as an adjective; e.g., 'The boy who won is my friend.'",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Exercise 10,"Q: Combine: 'It was raining. We went out.' (Use 'although')
+A: Although it was raining, we went out.",,,,,,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Fact 1,Every complete sentence has a subject and a predicate.,,,,,,,Every complete sentence has a subject and a predicate.
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Fact 2,A simple sentence has one independent clause.,,,,,,,A simple sentence has one independent clause.
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Fact 3,A compound sentence has two or more independent clauses joined by FANBOYS.,,,,,,,A compound sentence has two or more independent clauses joined by FANBOYS.
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Fact 4,A complex sentence has one independent and at least one dependent clause.,,,,,,,A complex sentence has one independent and at least one dependent clause.
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Fact 5,A phrase is a group of words without a subject-verb pair.,,,,,,,A phrase is a group of words without a subject-verb pair.
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Fact 6,A clause always has a subject and a verb.,,,,,,,A clause always has a subject and a verb.
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Fact 7,"Noun clauses can function as subjects, objects, or complements.",,,,,,,"Noun clauses can function as subjects, objects, or complements."
+7,"Sentence Structure: Types, Clauses, and Phrases",Key Fact 8,"Adverb clauses can show time, place, reason, condition, purpose, or contrast.",,,,,,,"Adverb clauses can show time, place, reason, condition, purpose, or contrast."
+7,"Sentence Structure: Types, Clauses, and Phrases",Notable Figure 1,Noam Chomsky (1928-) - Developed transformational-generative grammar and sentence structure theory,,,,,Noam Chomsky (1928-) - Developed transformational-generative grammar and sentence structure theory,,
+7,"Sentence Structure: Types, Clauses, and Phrases",Notable Figure 2,L. G. Alexander (1907-1994) - Author of 'Longman English Grammar',,,,,L. G. Alexander (1907-1994) - Author of 'Longman English Grammar',,
+7,"Sentence Structure: Types, Clauses, and Phrases",Notable Figure 3,"Quirk, Greenbaum, Leech, and Svartvik - Authors of 'A Comprehensive Grammar of the English Language'",,,,,"Quirk, Greenbaum, Leech, and Svartvik - Authors of 'A Comprehensive Grammar of the English Language'",,
+7,"Sentence Structure: Types, Clauses, and Phrases",Important Event 1,1957 - Noam Chomsky's 'Syntactic Structures' revolutionized sentence structure analysis,,,,,,1957 - Noam Chomsky's 'Syntactic Structures' revolutionized sentence structure analysis,
+7,"Sentence Structure: Types, Clauses, and Phrases",Important Event 2,1960 - L. G. Alexander's 'Longman English Grammar' published,,,,,,1960 - L. G. Alexander's 'Longman English Grammar' published,
+7,"Sentence Structure: Types, Clauses, and Phrases",Important Event 3,1985 - 'A Comprehensive Grammar of the English Language' by Quirk et al. published,,,,,,1985 - 'A Comprehensive Grammar of the English Language' by Quirk et al. published,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Composition,"A piece of writing on a particular topic, organized into paragraphs with an introduction, body, and conclusion.",Composition,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Paragraph,"A distinct section of a piece of writing, usually dealing with a single theme and indicated by a new line or indentation.",Paragraph,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Topic Sentence,The main sentence of a paragraph that states its central idea.,Topic Sentence,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Formal Letter,"A letter written to an authority, official, or organization in a formal tone (e.g., to a principal, editor, or manager).",Formal Letter,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Informal Letter,"A letter written to friends or family in a casual, personal tone.",Informal Letter,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Notice,"A short written announcement displayed publicly to inform people about an event, meeting, or important information.",Notice,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Email,"An electronic message sent over the internet, with a subject line, salutation, body, and closing.",Email,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Invitation Card,"A formal or informal card inviting someone to an event (party, wedding, function).",Invitation Card,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Report,"A written account of an event, investigation, or study, presenting facts and findings.",Report,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Definition: Narrative Writing,"Writing that tells a story, with characters, setting, plot, and a sequence of events.",Narrative Writing,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Paragraph Structure,"Topic sentence (main idea), supporting sentences (details, examples), concluding sentence (summary).",paragraph_structure,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Composition Structure,"Introduction (hook, background), body (main points with examples), conclusion (summary, final thought).",composition_structure,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Formal Letter Format,"Sender's address, date, recipient's address, subject, salutation (Dear Sir/Madam), body, closing (Yours faithfully), signature.",formal_letter_format,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Informal Letter Format,"Sender's address, date, salutation (Dear friend), body (casual), closing (Yours lovingly), signature.",informal_letter_format,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Notice Format,"Name of organization, 'NOTICE' heading, date, heading (topic), body (what, when, where, who), signature (name, designation).",notice_format,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Email Format,"To, From, Subject, Salutation, Body, Closing, Signature. Keep it concise and professional.",email_format,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Invitation Format,"Host's name, request the pleasure of your company, event details (date, time, venue), RSVP details.",invitation_format,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Report Format,"Title, date, introduction (purpose), body (findings, details), conclusion (summary, recommendations).",report_format,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Writing Tips,"Use clear language, correct grammar, proper punctuation, and organize ideas logically. Proofread before submitting.",writing_tips,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Concept: Narrative Elements,"Characters, setting, plot (beginning, middle, end), conflict, resolution, theme.",narrative_elements,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Worked Example 1,Write a topic sentence: 'Pollution is a serious problem.' Answer: A good topic sentence states the main idea clearly.,,,Write a topic sentence: 'Pollution is a serious problem.' Answer: A good topic sentence states the main idea clearly.,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Worked Example 2,"Write a formal letter opening: 'Respected Sir, I am writing to inform you that...' Answer: Formal, respectful tone.",,,"Write a formal letter opening: 'Respected Sir, I am writing to inform you that...' Answer: Formal, respectful tone.",,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Worked Example 3,"Write a notice heading: 'NOTICE - Annual Sports Day' Answer: Clear, concise heading with the event name.",,,"Write a notice heading: 'NOTICE - Annual Sports Day' Answer: Clear, concise heading with the event name.",,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Worked Example 4,"Write an email subject: 'Request for Leave - 5th December 2024' Answer: Specific, informative subject line.",,,"Write an email subject: 'Request for Leave - 5th December 2024' Answer: Specific, informative subject line.",,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 1,"Q: What are the three parts of a paragraph?
+A: Topic sentence (main idea), supporting sentences (details), concluding sentence (summary).",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 2,"Q: What is the difference between a formal and informal letter?
+A: Formal: to authorities, formal tone, 'Dear Sir/Madam', 'Yours faithfully'. Informal: to friends/family, casual tone, 'Dear friend', 'Yours lovingly'.",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 3,"Q: What are the essential elements of a notice?
+A: Name of organization, 'NOTICE' heading, date, heading, body (what, when, where, who), signature (name, designation).",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 4,"Q: What should be included in an email subject line?
+A: A clear, concise summary of the email's purpose (e.g., 'Request for Leave - 5th December').",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 5,"Q: What are the three parts of a composition?
+A: Introduction (hook, background), body (main points), conclusion (summary, final thought).",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 6,"Q: Write the format of a formal letter.
+A: Sender's address, date, recipient's address, subject, salutation, body, closing, signature.",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 7,"Q: What are the elements of a narrative?
+A: Characters, setting, plot (beginning, middle, end), conflict, resolution, theme.",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 8,"Q: What is a topic sentence? Give an example.
+A: The main sentence of a paragraph; e.g., 'Pollution is a serious problem.'",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 9,"Q: What is the difference between a report and a composition?
+A: A report presents facts and findings of an investigation; a composition expresses ideas on a topic.",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Exercise 10,"Q: Give three tips for good writing.
+A: Use clear language, correct grammar and punctuation, organize ideas logically, and proofread before submitting.",,,,,,,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Fact 1,A paragraph should focus on one main idea (topic sentence).,,,,,,,A paragraph should focus on one main idea (topic sentence).
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Fact 2,Formal letters use 'Yours faithfully' (when you don't know the name) or 'Yours sincerely' (when you know the name).,,,,,,,Formal letters use 'Yours faithfully' (when you don't know the name) or 'Yours sincerely' (when you know the name).
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Fact 3,"Notices should be concise, clear, and include all essential information (what, when, where, who).",,,,,,,"Notices should be concise, clear, and include all essential information (what, when, where, who)."
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Fact 4,Emails should have a clear subject line and be concise and professional.,,,,,,,Emails should have a clear subject line and be concise and professional.
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Fact 5,The Elements of Style (Strunk & White) is one of the most widely used writing guides.,,,,,,,The Elements of Style (Strunk & White) is one of the most widely used writing guides.
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Fact 6,"A good composition has a clear introduction, well-organized body, and strong conclusion.",,,,,,,"A good composition has a clear introduction, well-organized body, and strong conclusion."
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Fact 7,"Narrative writing tells a story with characters, setting, and plot.",,,,,,,"Narrative writing tells a story with characters, setting, and plot."
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Key Fact 8,"Always proofread your writing for spelling, grammar, and punctuation errors.",,,,,,,"Always proofread your writing for spelling, grammar, and punctuation errors."
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Notable Figure 1,"George Orwell (1903-1950) - Essayist known for clear, powerful writing ('Politics and the English Language')",,,,,"George Orwell (1903-1950) - Essayist known for clear, powerful writing ('Politics and the English Language')",,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Notable Figure 2,"William Strunk Jr. (1869-1946) - Co-author of 'The Elements of Style', a classic writing guide",,,,,"William Strunk Jr. (1869-1946) - Co-author of 'The Elements of Style', a classic writing guide",,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Notable Figure 3,"E. B. White (1899-1985) - Revised 'The Elements of Style', renowned essayist and author",,,,,"E. B. White (1899-1985) - Revised 'The Elements of Style', renowned essayist and author",,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Important Event 1,1918 - 'The Elements of Style' by William Strunk Jr. first published,,,,,,1918 - 'The Elements of Style' by William Strunk Jr. first published,
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Important Event 2,1959 - E. B. White revised and expanded 'The Elements of Style' (the 'Little Book'),,,,,,1959 - E. B. White revised and expanded 'The Elements of Style' (the 'Little Book'),
+8,"Writing Skills: Compositions, Letters, Notices, and Emails",Important Event 3,1946 - George Orwell's essay 'Politics and the English Language' published,,,,,,1946 - George Orwell's essay 'Politics and the English Language' published,
+9,Literature: Poetry and Prose Comprehension,Definition: Poetry,A form of literature that uses aesthetic and rhythmic qualities of language to evoke meaning and emotion.,Poetry,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Prose,"Ordinary written or spoken language, without a structured metrical pattern (e.g., stories, essays, articles).",Prose,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Stanza,"A grouped set of lines within a poem, separated by a blank line (like a paragraph in prose).",Stanza,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Rhyme,"The repetition of similar sounding words, usually at the end of lines in a poem.",Rhyme,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Rhyme Scheme,"The pattern of rhymes at the end of each line of a poem (e.g., ABAB, AABB).",Rhyme Scheme,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Meter,"The rhythmic structure of a verse, determined by the number and type of feet per line.",Meter,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Imagery,"Descriptive language that appeals to the senses (sight, sound, touch, taste, smell).",Imagery,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Theme,The central idea or message of a literary work.,Theme,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Mood,The atmosphere or feeling created by a literary work.,Mood,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Tone,The author's attitude toward the subject or audience.,Tone,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Prose Comprehension,"The ability to understand, interpret, and analyse a passage of prose.",Prose Comprehension,,,,,,
+9,Literature: Poetry and Prose Comprehension,Definition: Inference,"A conclusion reached on the basis of evidence and reasoning, not explicitly stated in the text.",Inference,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Poetry Types,"Narrative (tells a story), Lyrical (expresses emotion), Haiku (3 lines, 5-7-5 syllables), Free verse (no fixed rhyme or meter).",poetry_types,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Poetic Devices,"Simile (like/as), Metaphor (direct comparison), Personification (giving human qualities), Alliteration (repeated consonant sounds), Onomatopoeia (sound words).",poetic_devices,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Simile,"A comparison using 'like' or 'as' (e.g., 'as brave as a lion').",simile,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Metaphor,"A direct comparison without 'like' or 'as' (e.g., 'The world is a stage').",metaphor,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Personification,"Giving human qualities to non-human things (e.g., 'The wind whispered').",personification,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Alliteration,"Repetition of initial consonant sounds (e.g., 'Peter Piper picked a peck').",alliteration,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Prose Comprehension Steps,"Read carefully, identify main idea, note key details, make inferences, answer questions, summarise.",prose_comprehension_steps,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Literary Analysis,"Identify theme, characters, setting, plot, conflict, resolution, and the author's message.",literary_analysis,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Reading Strategies,"Predict, question, visualise, connect, summarise, infer, evaluate.",reading_strategies,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Concept: Context Clues,Using surrounding words to understand the meaning of an unfamiliar word.,context_clues,,,,,,
+9,Literature: Poetry and Prose Comprehension,Worked Example 1,Identify the figure of speech: 'The wind whispered through the trees.' Answer: Personification (wind given human quality of whispering).,,,Identify the figure of speech: 'The wind whispered through the trees.' Answer: Personification (wind given human quality of whispering).,,,,
+9,Literature: Poetry and Prose Comprehension,Worked Example 2,Identify the figure of speech: 'Her smile is like sunshine.' Answer: Simile (comparison using 'like').,,,Identify the figure of speech: 'Her smile is like sunshine.' Answer: Simile (comparison using 'like').,,,,
+9,Literature: Poetry and Prose Comprehension,Worked Example 3,Identify the figure of speech: 'The world is a stage.' Answer: Metaphor (direct comparison).,,,Identify the figure of speech: 'The world is a stage.' Answer: Metaphor (direct comparison).,,,,
+9,Literature: Poetry and Prose Comprehension,Worked Example 4,What is the theme of a poem about nature? Answer: The beauty and importance of the natural world.,,,What is the theme of a poem about nature? Answer: The beauty and importance of the natural world.,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 1,"Q: What is the difference between poetry and prose?
+A: Poetry has structured rhythm, rhyme, and meter; prose is ordinary written language without metrical structure.",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 2,"Q: What is a stanza?
+A: A grouped set of lines within a poem, separated by a blank line (like a paragraph).",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 3,"Q: Identify the figure of speech: 'He is as strong as an ox.'
+A: Simile (comparison using 'as').",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 4,"Q: Identify the figure of speech: 'The flowers danced in the breeze.'
+A: Personification (flowers given human quality of dancing).",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 5,"Q: Identify the figure of speech: 'Her eyes are diamonds.'
+A: Metaphor (direct comparison without 'like' or 'as').",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 6,"Q: What is alliteration? Give an example.
+A: Repetition of initial consonant sounds; e.g., 'She sells seashells by the seashore.'",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 7,"Q: What is the theme of a literary work?
+A: The central idea or message of the work.",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 8,"Q: What are the steps for prose comprehension?
+A: Read carefully, identify main idea, note key details, make inferences, answer questions, summarise.",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 9,"Q: What is inference in reading?
+A: A conclusion reached based on evidence and reasoning, not explicitly stated in the text.",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Exercise 10,"Q: Name two types of poetry.
+A: Narrative (tells a story) and Lyrical (expresses emotion). Also: Haiku, Free verse.",,,,,,,
+9,Literature: Poetry and Prose Comprehension,Key Fact 1,"Poetry uses rhythm, rhyme, and meter to create aesthetic effects.",,,,,,,"Poetry uses rhythm, rhyme, and meter to create aesthetic effects."
+9,Literature: Poetry and Prose Comprehension,Key Fact 2,A stanza is like a paragraph in a poem.,,,,,,,A stanza is like a paragraph in a poem.
+9,Literature: Poetry and Prose Comprehension,Key Fact 3,Simile uses 'like' or 'as'; metaphor makes a direct comparison.,,,,,,,Simile uses 'like' or 'as'; metaphor makes a direct comparison.
+9,Literature: Poetry and Prose Comprehension,Key Fact 4,Personification gives human qualities to non-human things.,,,,,,,Personification gives human qualities to non-human things.
+9,Literature: Poetry and Prose Comprehension,Key Fact 5,Alliteration is the repetition of initial consonant sounds.,,,,,,,Alliteration is the repetition of initial consonant sounds.
+9,Literature: Poetry and Prose Comprehension,Key Fact 6,The theme is the central message or idea of a literary work.,,,,,,,The theme is the central message or idea of a literary work.
+9,Literature: Poetry and Prose Comprehension,Key Fact 7,Rabindranath Tagore was the first non-European to win the Nobel Prize in Literature (1913).,,,,,,,Rabindranath Tagore was the first non-European to win the Nobel Prize in Literature (1913).
+9,Literature: Poetry and Prose Comprehension,Key Fact 8,"Prose comprehension requires careful reading, inference, and analysis.",,,,,,,"Prose comprehension requires careful reading, inference, and analysis."
+9,Literature: Poetry and Prose Comprehension,Notable Figure 1,William Shakespeare (1564-1616) - Greatest English playwright and poet,,,,,William Shakespeare (1564-1616) - Greatest English playwright and poet,,
+9,Literature: Poetry and Prose Comprehension,Notable Figure 2,Robert Frost (1874-1963) - American poet known for realistic depictions of rural life,,,,,Robert Frost (1874-1963) - American poet known for realistic depictions of rural life,,
+9,Literature: Poetry and Prose Comprehension,Notable Figure 3,Rabindranath Tagore (1861-1941) - First non-European Nobel laureate in Literature (1913),,,,,Rabindranath Tagore (1861-1941) - First non-European Nobel laureate in Literature (1913),,
+9,Literature: Poetry and Prose Comprehension,Notable Figure 4,"Rudyard Kipling (1865-1936) - British-Indian author, Nobel laureate (1907)",,,,,"Rudyard Kipling (1865-1936) - British-Indian author, Nobel laureate (1907)",,
+9,Literature: Poetry and Prose Comprehension,Important Event 1,1913 - Rabindranath Tagore won the Nobel Prize in Literature for 'Gitanjali',,,,,,1913 - Rabindranath Tagore won the Nobel Prize in Literature for 'Gitanjali',
+9,Literature: Poetry and Prose Comprehension,Important Event 2,1907 - Rudyard Kipling won the Nobel Prize in Literature,,,,,,1907 - Rudyard Kipling won the Nobel Prize in Literature,
+9,Literature: Poetry and Prose Comprehension,Important Event 3,1961 - Robert Frost read 'The Gift Outright' at President Kennedy's inauguration,,,,,,1961 - Robert Frost read 'The Gift Outright' at President Kennedy's inauguration,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Vocabulary,The body of words known and used by a person or in a particular language.,Vocabulary,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Synonym,"A word that has the same or nearly the same meaning as another word (e.g., happy/glad, big/large).",Synonym,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Antonym,"A word that has the opposite meaning of another word (e.g., hot/cold, happy/sad).",Antonym,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Homonym,"Words that sound alike but have different meanings (e.g., sea/see, flour/flower).",Homonym,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Homophone,"Words that sound the same but have different spellings and meanings (e.g., to/too/two, there/their/they're).",Homophone,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Homograph,"Words that are spelled the same but have different meanings (e.g., bat (animal)/(sports), tear (drop)/(rip)).",Homograph,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Prefix,"A group of letters added to the beginning of a word to change its meaning (e.g., un- in unhappy, re- in redo).",Prefix,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Suffix,"A group of letters added to the end of a word to change its meaning or part of speech (e.g., -ful in beautiful, -less in hopeless).",Suffix,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Root Word,The base form of a word to which prefixes and suffixes are added.,Root Word,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Figure of Speech,A word or phrase used in a non-literal way to create a special effect or meaning.,Figure of Speech,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: Idiom,"A phrase whose meaning cannot be understood from the literal meanings of its words (e.g., 'break a leg', 'piece of cake').",Idiom,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Definition: One-word Substitution,"A single word that expresses the meaning of a phrase or group of words (e.g., 'bibliophile' = lover of books).",One-word Substitution,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: Synonym Usage,"Using synonyms avoids repetition and enriches writing (happy → joyful, delighted, content).",synonym_usage,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: Antonym Usage,"Antonyms help understand word meanings by contrast (hot ↔ cold, light ↔ dark).",antonym_usage,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: Common Prefixes,"un- (not), re- (again), pre- (before), dis- (not/opposite), im- (not), in- (not), non- (not), over- (excessive).",common_prefixes,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: Common Suffixes,"-ful (full of), -less (without), -ness (state of), -ly (in a manner), -able (capable of), -tion (action/state).",common_suffixes,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: Homophone Examples,"to/too/two, there/their/they're, sea/see, flour/flower, bare/bear, write/right, peace/piece.",homophone_examples,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: Common Idioms,"Break a leg (good luck), Piece of cake (easy), Hit the nail on the head (exactly right), Under the weather (feeling ill).",common_idioms,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: One Word Substitutions,"Bibliophile (book lover), Philanthropist (lover of humanity), Insomniac (unable to sleep), Vegetarian (eats no meat).",one_word_substitutions,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: Spelling Rules,"i before e except after c (receive, believe); change y to i before adding suffix (happy → happiness); double consonant after short vowel (run → running).",spelling_rules,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: Word Building,Combine root + prefix + suffix to create new words (un + happy + ness = unhappiness).,word_building,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Concept: Context Meaning,Use context clues to determine the meaning of unfamiliar words.,context_meaning,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Worked Example 1,"Give a synonym for 'happy': Answer: Glad, delighted, joyful, content.",,,"Give a synonym for 'happy': Answer: Glad, delighted, joyful, content.",,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Worked Example 2,"Give an antonym for 'brave': Answer: Cowardly, fearful, timid.",,,"Give an antonym for 'brave': Answer: Cowardly, fearful, timid.",,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Worked Example 3,Add a prefix to 'do' to mean 'do again': Answer: Redo (re- + do).,,,Add a prefix to 'do' to mean 'do again': Answer: Redo (re- + do).,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Worked Example 4,"Identify the homophone: 'I will see the sea.' Answer: See/sea (sound alike, different meanings).",,,"Identify the homophone: 'I will see the sea.' Answer: See/sea (sound alike, different meanings).",,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 1,"Q: What is a synonym? Give two examples.
+A: A word with the same meaning; e.g., happy/glad, big/large, fast/quick.",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 2,"Q: What is an antonym? Give two examples.
+A: A word with the opposite meaning; e.g., hot/cold, happy/sad, up/down.",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 3,"Q: What is the difference between a homophone and a homograph?
+A: Homophone: sounds the same, different spelling/meaning (sea/see). Homograph: spelled the same, different meaning (bat-animal/bat-sport).",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 4,"Q: Add a prefix to 'appear' to mean 'not appear'.
+A: Disappear (dis- + appear).",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 5,"Q: Add a suffix to 'care' to mean 'full of care'.
+A: Careful (care + -ful).",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 6,"Q: What is an idiom? Give two examples.
+A: A phrase with a non-literal meaning; e.g., 'break a leg' (good luck), 'piece of cake' (easy).",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 7,"Q: Give a one-word substitution for 'a person who loves books'.
+A: Bibliophile.",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 8,"Q: What is the spelling rule for 'i before e'?
+A: I before e, except after c (e.g., receive, believe; but weigh, neighbor).",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 9,"Q: Give synonyms for 'beautiful'.
+A: Pretty, lovely, attractive, gorgeous, handsome.",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Exercise 10,"Q: Give antonyms for 'generous'.
+A: Selfish, stingy, mean, greedy.",,,,,,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Fact 1,"English has over 170,000 words in current use.",,,,,,,"English has over 170,000 words in current use."
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Fact 2,Synonyms help avoid repetition and make writing more interesting.,,,,,,,Synonyms help avoid repetition and make writing more interesting.
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Fact 3,Antonyms help understand word meanings by contrast.,,,,,,,Antonyms help understand word meanings by contrast.
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Fact 4,Homophones sound the same but have different spellings and meanings.,,,,,,,Homophones sound the same but have different spellings and meanings.
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Fact 5,"Prefixes change the meaning of a word (un- = not, re- = again).",,,,,,,"Prefixes change the meaning of a word (un- = not, re- = again)."
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Fact 6,"Suffixes change the meaning or part of speech (-ful = full of, -less = without).",,,,,,,"Suffixes change the meaning or part of speech (-ful = full of, -less = without)."
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Fact 7,Samuel Johnson published the first comprehensive English dictionary in 1755.,,,,,,,Samuel Johnson published the first comprehensive English dictionary in 1755.
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Key Fact 8,Idioms are phrases whose meaning cannot be understood literally.,,,,,,,Idioms are phrases whose meaning cannot be understood literally.
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Notable Figure 1,Samuel Johnson (1709-1784) - Compiled the first comprehensive English dictionary (1755),,,,,Samuel Johnson (1709-1784) - Compiled the first comprehensive English dictionary (1755),,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Notable Figure 2,"Noah Webster (1758-1843) - American lexicographer, created 'Webster's Dictionary'",,,,,"Noah Webster (1758-1843) - American lexicographer, created 'Webster's Dictionary'",,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Notable Figure 3,James Murray (1837-1915) - Primary editor of the Oxford English Dictionary,,,,,James Murray (1837-1915) - Primary editor of the Oxford English Dictionary,,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Important Event 1,1755 - Samuel Johnson's 'A Dictionary of the English Language' published,,,,,,1755 - Samuel Johnson's 'A Dictionary of the English Language' published,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Important Event 2,1828 - Noah Webster's 'An American Dictionary of the English Language' published,,,,,,1828 - Noah Webster's 'An American Dictionary of the English Language' published,
+10,"Vocabulary, Spelling, Synonyms, Antonyms, and Figures of Speech",Important Event 3,1884 - First fascicle of the Oxford English Dictionary published,,,,,,1884 - First fascicle of the Oxford English Dictionary published,

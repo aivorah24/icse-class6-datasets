@@ -1,0 +1,478 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment,notable_figures,important_events,key_facts
+1,Matter and Its Composition,Definition: Matter,Anything that has mass and occupies space. It is made up of tiny particles called atoms and molecules.,Matter,,,,,,
+1,Matter and Its Composition,Definition: Substance,A pure form of matter with a definite composition and set of properties.,Substance,,,,,,
+1,Matter and Its Composition,Definition: Atom,The smallest particle of an element that can take part in a chemical reaction. It may or may not exist independently.,Atom,,,,,,
+1,Matter and Its Composition,Definition: Molecule,The smallest particle of a substance (element or compound) that can exist independently and retains all its properties.,Molecule,,,,,,
+1,Matter and Its Composition,Definition: Element,A pure substance made up of only one kind of atoms. It cannot be broken down into simpler substances by chemical means.,Element,,,,,,
+1,Matter and Its Composition,Definition: Compound,A pure substance made up of two or more elements combined in a fixed ratio by mass.,Compound,,,,,,
+1,Matter and Its Composition,Definition: Solid,A state of matter with definite shape and volume; particles are tightly packed.,Solid,,,,,,
+1,Matter and Its Composition,Definition: Liquid,A state of matter with definite volume but no definite shape; particles are close but can move.,Liquid,,,,,,
+1,Matter and Its Composition,Definition: Gas,A state of matter with no definite shape or volume; particles are far apart and move freely.,Gas,,,,,,
+1,Matter and Its Composition,Definition: Mass,"The amount of matter in an object, measured in grams or kilograms.",Mass,,,,,,
+1,Matter and Its Composition,Definition: Volume,"The amount of space occupied by an object, measured in cubic centimetres or litres.",Volume,,,,,,
+1,Matter and Its Composition,Definition: Density,The mass per unit volume of a substance (Density = Mass/Volume).,Density,,,,,,
+1,Matter and Its Composition,Definition: Intermolecular Space,The space between the molecules of a substance.,Intermolecular Space,,,,,,
+1,Matter and Its Composition,Definition: Intermolecular Force,The force of attraction between molecules of a substance.,Intermolecular Force,,,,,,
+1,Matter and Its Composition,Definition: Kinetic Energy,The energy possessed by particles due to their motion.,Kinetic Energy,,,,,,
+1,Matter and Its Composition,Definition: Diffusion,The mixing of particles of two substances on their own due to random motion.,Diffusion,,,,,,
+1,Matter and Its Composition,Definition: Sublimation,The change of a solid directly into a gas without passing through the liquid state.,Sublimation,,,,,,
+1,Matter and Its Composition,Definition: State of Matter,"The physical form of matter: solid, liquid, or gas.",State of Matter,,,,,,
+1,Matter and Its Composition,Key Concept: Three States Of Matter,"Solid (fixed shape and volume), Liquid (fixed volume, takes shape of container), Gas (no fixed shape or volume).",three_states_of_matter,,,,,,
+1,Matter and Its Composition,Key Concept: Particle Theory,All matter is made of tiny particles (atoms and molecules) that are in constant motion and have spaces between them.,particle_theory,,,,,,
+1,Matter and Its Composition,Key Concept: Solid Characteristics,"Definite shape and volume, particles tightly packed, strong intermolecular forces, negligible intermolecular space, low kinetic energy.",solid_characteristics,,,,,,
+1,Matter and Its Composition,Key Concept: Liquid Characteristics,"Definite volume but no definite shape, particles close but can slide, moderate intermolecular forces, moderate intermolecular space.",liquid_characteristics,,,,,,
+1,Matter and Its Composition,Key Concept: Gas Characteristics,"No definite shape or volume, particles far apart, weak intermolecular forces, large intermolecular space, high kinetic energy.",gas_characteristics,,,,,,
+1,Matter and Its Composition,Key Concept: Density Formula,"Density = Mass / Volume. Units: g/cm³ for solids, g/mL for liquids.",density_formula,,,,,,
+1,Matter and Its Composition,Key Concept: Diffusion Example,"When a drop of ink is added to water, it spreads on its own due to diffusion of ink particles.",diffusion_example,,,,,,
+1,Matter and Its Composition,Key Concept: Change Of State,"Matter can change from one state to another by heating or cooling (melting, freezing, boiling, condensation, sublimation).",change_of_state,,,,,,
+1,Matter and Its Composition,Key Concept: Compressibility,Gases are highly compressible; liquids and solids are nearly incompressible.,compressibility,,,,,,
+1,Matter and Its Composition,Key Concept: Buoyancy,Objects float or sink in a liquid based on their density relative to the liquid.,buoyancy,,,,,,
+1,Matter and Its Composition,Worked Example 1,"Why do gases have no fixed shape? Answer: Gas particles are far apart with weak forces, so they move freely and fill the container.",,,"Why do gases have no fixed shape? Answer: Gas particles are far apart with weak forces, so they move freely and fill the container.",,,,
+1,Matter and Its Composition,Worked Example 2,Calculate the density of an object with mass 50 g and volume 25 cm³. Answer: Density = 50/25 = 2 g/cm³.,,,Calculate the density of an object with mass 50 g and volume 25 cm³. Answer: Density = 50/25 = 2 g/cm³.,,,,
+1,Matter and Its Composition,Worked Example 3,Why does a solid have a fixed shape? Answer: Particles are tightly packed with strong intermolecular forces.,,,Why does a solid have a fixed shape? Answer: Particles are tightly packed with strong intermolecular forces.,,,,
+1,Matter and Its Composition,Worked Example 4,What happens when ice is heated? Answer: Ice (solid) melts to water (liquid) at 0°C.,,,What happens when ice is heated? Answer: Ice (solid) melts to water (liquid) at 0°C.,,,,
+1,Matter and Its Composition,Exercise 1,"Q: What is matter? Give three examples.
+A: Anything that has mass and occupies space; e.g., water, iron, air.",,,,,,,
+1,Matter and Its Composition,Exercise 2,"Q: Name the three states of matter.
+A: Solid, liquid, and gas.",,,,,,,
+1,Matter and Its Composition,Exercise 3,"Q: What is the difference between a solid and a gas?
+A: Solid has fixed shape and volume; gas has no fixed shape or volume.",,,,,,,
+1,Matter and Its Composition,Exercise 4,"Q: Define density. What is its formula?
+A: Mass per unit volume; Density = Mass/Volume.",,,,,,,
+1,Matter and Its Composition,Exercise 5,"Q: What is diffusion? Give an example.
+A: Mixing of particles on their own; e.g., ink spreading in water.",,,,,,,
+1,Matter and Its Composition,Exercise 6,"Q: Why are gases compressible but solids are not?
+A: Gases have large intermolecular space; solids have particles tightly packed.",,,,,,,
+1,Matter and Its Composition,Exercise 7,"Q: What is sublimation? Give an example.
+A: Change of solid directly to gas; e.g., camphor, naphthalene, dry ice.",,,,,,,
+1,Matter and Its Composition,Exercise 8,"Q: What is an atom? How is it different from a molecule?
+A: Atom is the smallest particle of an element; molecule is the smallest particle of a substance that can exist independently.",,,,,,,
+1,Matter and Its Composition,Exercise 9,"Q: Calculate the density of an object with mass 100 g and volume 50 cm³.
+A: Density = 100/50 = 2 g/cm³.",,,,,,,
+1,Matter and Its Composition,Exercise 10,"Q: Why do liquids take the shape of their container?
+A: Liquid particles can slide past each other, so they flow and take the container's shape.",,,,,,,
+1,Matter and Its Composition,Key Fact 1,"The word 'matter' comes from the Latin 'materia', meaning substance.",,,,,,,"The word 'matter' comes from the Latin 'materia', meaning substance."
+1,Matter and Its Composition,Key Fact 2,All matter is made of tiny particles called atoms and molecules.,,,,,,,All matter is made of tiny particles called atoms and molecules.
+1,Matter and Its Composition,Key Fact 3,Solids have the highest density; gases have the lowest density.,,,,,,,Solids have the highest density; gases have the lowest density.
+1,Matter and Its Composition,Key Fact 4,Diffusion occurs fastest in gases and slowest in solids.,,,,,,,Diffusion occurs fastest in gases and slowest in solids.
+1,Matter and Its Composition,Key Fact 5,The density of water is 1 g/cm³ (or 1 g/mL).,,,,,,,The density of water is 1 g/cm³ (or 1 g/mL).
+1,Matter and Its Composition,Key Fact 6,Gases are highly compressible due to large intermolecular space.,,,,,,,Gases are highly compressible due to large intermolecular space.
+1,Matter and Its Composition,Key Fact 7,"Ice is less dense than water, which is why it floats.",,,,,,,"Ice is less dense than water, which is why it floats."
+1,Matter and Its Composition,Key Fact 8,Brownian motion proves that particles of matter are in constant motion.,,,,,,,Brownian motion proves that particles of matter are in constant motion.
+1,Matter and Its Composition,Notable Figure 1,John Dalton (1766-1844) - Proposed the Atomic Theory,,,,,John Dalton (1766-1844) - Proposed the Atomic Theory,,
+1,Matter and Its Composition,Notable Figure 2,Democritus (c. 460-370 BCE) - Ancient Greek philosopher who first proposed the idea of atoms,,,,,Democritus (c. 460-370 BCE) - Ancient Greek philosopher who first proposed the idea of atoms,,
+1,Matter and Its Composition,Notable Figure 3,"Antoine Lavoisier (1743-1794) - Father of Modern Chemistry, formulated the law of conservation of mass",,,,,"Antoine Lavoisier (1743-1794) - Father of Modern Chemistry, formulated the law of conservation of mass",,
+1,Matter and Its Composition,Notable Figure 4,Robert Brown (1773-1858) - Discovered Brownian motion (random motion of particles),,,,,Robert Brown (1773-1858) - Discovered Brownian motion (random motion of particles),,
+1,Matter and Its Composition,Important Event 1,c. 460 BCE - Democritus proposes the concept of atoms,,,,,,c. 460 BCE - Democritus proposes the concept of atoms,
+1,Matter and Its Composition,Important Event 2,1803 - John Dalton publishes his Atomic Theory,,,,,,1803 - John Dalton publishes his Atomic Theory,
+1,Matter and Its Composition,Important Event 3,1789 - Antoine Lavoisier formulates the law of conservation of mass,,,,,,1789 - Antoine Lavoisier formulates the law of conservation of mass,
+1,Matter and Its Composition,Important Event 4,1827 - Robert Brown discovers Brownian motion,,,,,,1827 - Robert Brown discovers Brownian motion,
+2,Physical and Chemical Changes,Definition: Physical Change,"A change in which no new substance is formed. The chemical composition remains the same (e.g., melting of ice).",Physical Change,,,,,,
+2,Physical and Chemical Changes,Definition: Chemical Change,"A change in which one or more new substances with new properties are formed (e.g., burning of wood).",Chemical Change,,,,,,
+2,Physical and Chemical Changes,Definition: Melting (Fusion),The change of a solid into a liquid on heating at a specific temperature (melting point).,Melting (Fusion),,,,,,
+2,Physical and Chemical Changes,Definition: Freezing (Solidification),The change of a liquid into a solid on cooling at a specific temperature (freezing point).,Freezing (Solidification),,,,,,
+2,Physical and Chemical Changes,Definition: Boiling,The change of a liquid into a gas at a specific temperature (boiling point) throughout the liquid.,Boiling,,,,,,
+2,Physical and Chemical Changes,Definition: Condensation,The change of a gas into a liquid on cooling.,Condensation,,,,,,
+2,Physical and Chemical Changes,Definition: Evaporation,"The change of a liquid into a gas at any temperature, only from the surface of the liquid.",Evaporation,,,,,,
+2,Physical and Chemical Changes,Definition: Vaporisation,The general term for the change of a liquid into a gas (includes boiling and evaporation).,Vaporisation,,,,,,
+2,Physical and Chemical Changes,Definition: Melting Point,The temperature at which a solid changes into a liquid.,Melting Point,,,,,,
+2,Physical and Chemical Changes,Definition: Boiling Point,The temperature at which a liquid changes into a gas.,Boiling Point,,,,,,
+2,Physical and Chemical Changes,Definition: Latent Heat of Fusion,The heat energy required to change 1 kg of a solid into a liquid at its melting point without change in temperature.,Latent Heat of Fusion,,,,,,
+2,Physical and Chemical Changes,Definition: Latent Heat of Vaporisation,The heat energy required to change 1 kg of a liquid into a gas at its boiling point without change in temperature.,Latent Heat of Vaporisation,,,,,,
+2,Physical and Chemical Changes,Definition: Reversible Change,"A change that can be undone (e.g., melting of ice).",Reversible Change,,,,,,
+2,Physical and Chemical Changes,Definition: Irreversible Change,"A change that cannot be undone (e.g., burning of wood).",Irreversible Change,,,,,,
+2,Physical and Chemical Changes,Definition: Periodic Change,"A change that repeats at regular intervals (e.g., day and night).",Periodic Change,,,,,,
+2,Physical and Chemical Changes,Definition: Non-Periodic Change,"A change that does not repeat at regular intervals (e.g., earthquake).",Non-Periodic Change,,,,,,
+2,Physical and Chemical Changes,Definition: Slow Change,"A change that takes a long time (e.g., rusting of iron).",Slow Change,,,,,,
+2,Physical and Chemical Changes,Definition: Fast Change,"A change that occurs quickly (e.g., burning of paper).",Fast Change,,,,,,
+2,Physical and Chemical Changes,Key Concept: Physical Vs Chemical,"Physical change: no new substance, reversible, no change in composition. Chemical change: new substance formed, usually irreversible, composition changes.",physical_vs_chemical,,,,,,
+2,Physical and Chemical Changes,Key Concept: Melting Process,"On heating, solid particles gain energy, vibrate more, and break free from fixed positions to become liquid.",melting_process,,,,,,
+2,Physical and Chemical Changes,Key Concept: Evaporation Cooling,"Evaporation causes cooling because particles with higher energy escape, leaving lower-energy particles behind.",evaporation_cooling,,,,,,
+2,Physical and Chemical Changes,Key Concept: Factors Affecting Evaporation,"Temperature (higher = faster), surface area (larger = faster), humidity (lower = faster), wind speed (higher = faster).",factors_affecting_evaporation,,,,,,
+2,Physical and Chemical Changes,Key Concept: Boiling Vs Evaporation,Boiling occurs at a specific temperature throughout the liquid; evaporation occurs at any temperature from the surface only.,boiling_vs_evaporation,,,,,,
+2,Physical and Chemical Changes,Key Concept: Chemical Change Indicators,"Change in colour, formation of gas (bubbles), formation of precipitate, change in temperature, change in smell.",chemical_change_indicators,,,,,,
+2,Physical and Chemical Changes,Key Concept: Classification Of Changes,"Slow/Fast, Natural/Man-made, Periodic/Non-periodic, Desirable/Undesirable, Reversible/Irreversible, Physical/Chemical.",classification_of_changes,,,,,,
+2,Physical and Chemical Changes,Key Concept: Latent Heat,Heat absorbed or released during a change of state without change in temperature.,latent_heat,,,,,,
+2,Physical and Chemical Changes,Key Concept: Rusting,A chemical change where iron reacts with oxygen and water to form rust (iron oxide).,rusting,,,,,,
+2,Physical and Chemical Changes,Key Concept: Burning,"A chemical change (combustion) where a substance reacts with oxygen, releasing heat and light.",burning,,,,,,
+2,Physical and Chemical Changes,Worked Example 1,"Classify: Melting of ice. Answer: Physical change (reversible, no new substance).",,,"Classify: Melting of ice. Answer: Physical change (reversible, no new substance).",,,,
+2,Physical and Chemical Changes,Worked Example 2,Classify: Burning of wood. Answer: Chemical change (new substance - ash and smoke formed).,,,Classify: Burning of wood. Answer: Chemical change (new substance - ash and smoke formed).,,,,
+2,Physical and Chemical Changes,Worked Example 3,"Why does evaporation cause cooling? Answer: High-energy particles escape, leaving lower-energy particles, reducing temperature.",,,"Why does evaporation cause cooling? Answer: High-energy particles escape, leaving lower-energy particles, reducing temperature.",,,,
+2,Physical and Chemical Changes,Worked Example 4,What is the boiling point of water? Answer: 100°C at standard atmospheric pressure.,,,What is the boiling point of water? Answer: 100°C at standard atmospheric pressure.,,,,
+2,Physical and Chemical Changes,Exercise 1,"Q: What is the difference between a physical and chemical change? Give one example of each.
+A: Physical: no new substance (melting ice). Chemical: new substance formed (burning wood).",,,,,,,
+2,Physical and Chemical Changes,Exercise 2,"Q: Define melting point and boiling point.
+A: Melting point: temperature at which solid becomes liquid. Boiling point: temperature at which liquid becomes gas.",,,,,,,
+2,Physical and Chemical Changes,Exercise 3,"Q: Why does evaporation cause cooling?
+A: High-energy particles escape from the surface, leaving lower-energy particles, reducing temperature.",,,,,,,
+2,Physical and Chemical Changes,Exercise 4,"Q: What are the factors affecting evaporation?
+A: Temperature, surface area, humidity, and wind speed.",,,,,,,
+2,Physical and Chemical Changes,Exercise 5,"Q: Classify: Rusting of iron. Is it physical or chemical?
+A: Chemical change (new substance - iron oxide is formed).",,,,,,,
+2,Physical and Chemical Changes,Exercise 6,"Q: What is the difference between boiling and evaporation?
+A: Boiling occurs at a specific temperature throughout the liquid; evaporation occurs at any temperature from the surface.",,,,,,,
+2,Physical and Chemical Changes,Exercise 7,"Q: Name the indicators of a chemical change.
+A: Change in colour, formation of gas, formation of precipitate, change in temperature, change in smell.",,,,,,,
+2,Physical and Chemical Changes,Exercise 8,"Q: What is latent heat? Name two types.
+A: Heat absorbed/released during change of state without temperature change. Types: latent heat of fusion, latent heat of vaporisation.",,,,,,,
+2,Physical and Chemical Changes,Exercise 9,"Q: Classify: Day and night. Is it periodic or non-periodic?
+A: Periodic change (repeats at regular intervals).",,,,,,,
+2,Physical and Chemical Changes,Exercise 10,"Q: Is dissolving salt in water a physical or chemical change? Why?
+A: Physical change (no new substance; salt can be recovered by evaporation).",,,,,,,
+2,Physical and Chemical Changes,Key Fact 1,The melting point of ice is 0°C; the boiling point of water is 100°C.,,,,,,,The melting point of ice is 0°C; the boiling point of water is 100°C.
+2,Physical and Chemical Changes,Key Fact 2,"Evaporation causes cooling (used in earthen pots, sweat).",,,,,,,"Evaporation causes cooling (used in earthen pots, sweat)."
+2,Physical and Chemical Changes,Key Fact 3,Rusting of iron is a slow chemical change.,,,,,,,Rusting of iron is a slow chemical change.
+2,Physical and Chemical Changes,Key Fact 4,Burning is a fast chemical change (combustion).,,,,,,,Burning is a fast chemical change (combustion).
+2,Physical and Chemical Changes,Key Fact 5,Latent heat of fusion of ice is 334 J/g.,,,,,,,Latent heat of fusion of ice is 334 J/g.
+2,Physical and Chemical Changes,Key Fact 6,Latent heat of vaporisation of water is 2260 J/g.,,,,,,,Latent heat of vaporisation of water is 2260 J/g.
+2,Physical and Chemical Changes,Key Fact 7,Physical changes are usually reversible; chemical changes are usually irreversible.,,,,,,,Physical changes are usually reversible; chemical changes are usually irreversible.
+2,Physical and Chemical Changes,Key Fact 8,The temperature remains constant during a change of state.,,,,,,,The temperature remains constant during a change of state.
+2,Physical and Chemical Changes,Notable Figure 1,Joseph Black (1728-1799) - Discovered latent heat,,,,,Joseph Black (1728-1799) - Discovered latent heat,,
+2,Physical and Chemical Changes,Notable Figure 2,James Prescott Joule (1818-1889) - Established the mechanical equivalent of heat,,,,,James Prescott Joule (1818-1889) - Established the mechanical equivalent of heat,,
+2,Physical and Chemical Changes,Notable Figure 3,Antoine Lavoisier (1743-1794) - Formulated the law of conservation of mass in chemical reactions,,,,,Antoine Lavoisier (1743-1794) - Formulated the law of conservation of mass in chemical reactions,,
+2,Physical and Chemical Changes,Notable Figure 4,Michael Faraday (1791-1867) - Studied phase changes and discovered benzene,,,,,Michael Faraday (1791-1867) - Studied phase changes and discovered benzene,,
+2,Physical and Chemical Changes,Important Event 1,1761 - Joseph Black discovers latent heat,,,,,,1761 - Joseph Black discovers latent heat,
+2,Physical and Chemical Changes,Important Event 2,1789 - Lavoisier formulates the law of conservation of mass,,,,,,1789 - Lavoisier formulates the law of conservation of mass,
+2,Physical and Chemical Changes,Important Event 3,1840 - James Joule establishes the mechanical equivalent of heat,,,,,,1840 - James Joule establishes the mechanical equivalent of heat,
+2,Physical and Chemical Changes,Important Event 4,1825 - Michael Faraday discovers benzene,,,,,,1825 - Michael Faraday discovers benzene,
+3,"Elements, Compounds and Mixtures",Definition: Element,A pure substance made up of only one kind of atoms. It cannot be broken down into simpler substances by chemical means.,Element,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Compound,A pure substance made up of two or more elements combined in a fixed ratio by mass. The properties are different from its constituents.,Compound,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Mixture,A substance made by mixing two or more elements or compounds in any ratio. The constituents retain their individual properties.,Mixture,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Metal,"An element that is typically hard, shiny, malleable, ductile, and a good conductor of heat and electricity (e.g., iron, copper, gold).",Metal,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Non-Metal,"An element that is typically soft, dull, brittle, and a poor conductor of heat and electricity (e.g., carbon, sulphur, oxygen).",Non-Metal,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Metalloid,"An element with properties intermediate between metals and non-metals (e.g., silicon, germanium, arsenic).",Metalloid,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Noble Gas (Inert Gas),"An element in Group 18 of the periodic table that is chemically unreactive (e.g., helium, neon, argon).",Noble Gas (Inert Gas),,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Symbol,"A one- or two-letter abbreviation used to represent an element (e.g., H for hydrogen, O for oxygen, Fe for iron).",Symbol,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Formula,"A representation of a compound using symbols of its constituent elements (e.g., H₂O for water, CO₂ for carbon dioxide).",Formula,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Homogeneous Mixture,"A mixture with uniform composition throughout (e.g., salt water, air).",Homogeneous Mixture,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Heterogeneous Mixture,"A mixture with non-uniform composition (e.g., sand and water, oil and water).",Heterogeneous Mixture,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Solution,A homogeneous mixture of two or more substances (solute dissolved in solvent).,Solution,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Solute,"The substance that is dissolved in a solution (e.g., salt in salt water).",Solute,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Solvent,"The substance that dissolves the solute (e.g., water in salt water).",Solvent,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Handpicking,A separation method where larger particles are picked out by hand.,Handpicking,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Winnowing,A separation method that uses wind or air to separate lighter particles from heavier ones.,Winnowing,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Filtration,A separation method using a filter to separate insoluble solids from liquids.,Filtration,,,,,,
+3,"Elements, Compounds and Mixtures",Definition: Distillation,A separation method that uses differences in boiling points to separate liquids.,Distillation,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Element Symbols,"Many symbols come from Latin names: Fe (Ferrum/iron), Cu (Cuprum/copper), Au (Aurum/gold), Ag (Argentum/silver), Na (Natrium/sodium), K (Kalium/potassium).",element_symbols,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Compound Properties,"Compounds have fixed composition, properties different from constituents, can only be separated by chemical means.",compound_properties,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Mixture Properties,"Mixtures have variable composition, constituents retain properties, can be separated by physical means.",mixture_properties,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Metal Properties,"Hard, shiny, malleable, ductile, good conductors of heat and electricity, high melting points.",metal_properties,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Nonmetal Properties,"Soft, dull, brittle, poor conductors, low melting points (many are gases at room temperature).",nonmetal_properties,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Separation Methods,"Handpicking, winnowing, magnetic separation, filtration, evaporation, distillation, chromatography, sublimation, centrifugation.",separation_methods,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Homogeneous Vs Heterogeneous,Homogeneous: uniform composition (salt water). Heterogeneous: non-uniform (sand and water).,homogeneous_vs_heterogeneous,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Solution Concentration,"Concentration = amount of solute / amount of solution. Can be expressed as percentage, molarity, etc.",solution_concentration,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Solubility,The maximum amount of solute that can dissolve in a given amount of solvent at a specific temperature.,solubility,,,,,,
+3,"Elements, Compounds and Mixtures",Key Concept: Crystallisation,A separation method where a solid is obtained from a solution by evaporating the solvent and allowing crystals to form.,crystallisation,,,,,,
+3,"Elements, Compounds and Mixtures",Worked Example 1,Classify: Water (H₂O). Answer: Compound (made of hydrogen and oxygen in 1:8 ratio by mass).,,,Classify: Water (H₂O). Answer: Compound (made of hydrogen and oxygen in 1:8 ratio by mass).,,,,
+3,"Elements, Compounds and Mixtures",Worked Example 2,"Classify: Air. Answer: Mixture (of nitrogen, oxygen, and other gases).",,,"Classify: Air. Answer: Mixture (of nitrogen, oxygen, and other gases).",,,,
+3,"Elements, Compounds and Mixtures",Worked Example 3,How would you separate sand from water? Answer: Filtration (sand is insoluble in water).,,,How would you separate sand from water? Answer: Filtration (sand is insoluble in water).,,,,
+3,"Elements, Compounds and Mixtures",Worked Example 4,How would you separate salt from water? Answer: Evaporation or distillation.,,,How would you separate salt from water? Answer: Evaporation or distillation.,,,,
+3,"Elements, Compounds and Mixtures",Exercise 1,"Q: What is the difference between an element and a compound? Give one example of each.
+A: Element: one kind of atom (oxygen). Compound: two or more elements combined (water).",,,,,,,
+3,"Elements, Compounds and Mixtures",Exercise 2,"Q: What is a mixture? How is it different from a compound?
+A: Mixture: substances mixed physically, variable composition, separable by physical means. Compound: chemically combined, fixed composition, separable by chemical means.",,,,,,,
+3,"Elements, Compounds and Mixtures",Exercise 3,"Q: Name three metals and three non-metals.
+A: Metals: iron, copper, gold. Non-metals: carbon, sulphur, oxygen.",,,,,,,
+3,"Elements, Compounds and Mixtures",Exercise 4,"Q: What is the symbol for iron, copper, gold, and sodium?
+A: Fe (iron), Cu (copper), Au (gold), Na (sodium).",,,,,,,
+3,"Elements, Compounds and Mixtures",Exercise 5,"Q: How would you separate a mixture of sand and salt?
+A: Add water (salt dissolves), filter (sand is trapped), evaporate the filtrate (salt is recovered).",,,,,,,
+3,"Elements, Compounds and Mixtures",Exercise 6,"Q: What is the difference between a homogeneous and heterogeneous mixture?
+A: Homogeneous: uniform composition (salt water). Heterogeneous: non-uniform (sand and water).",,,,,,,
+3,"Elements, Compounds and Mixtures",Exercise 7,"Q: Name two metalloids.
+A: Silicon and germanium.",,,,,,,
+3,"Elements, Compounds and Mixtures",Exercise 8,"Q: What is filtration? When is it used?
+A: Separation of insoluble solids from liquids using a filter; e.g., separating sand from water.",,,,,,,
+3,"Elements, Compounds and Mixtures",Exercise 9,"Q: What is distillation? When is it used?
+A: Separation of liquids based on boiling points; e.g., separating water from salt water.",,,,,,,
+3,"Elements, Compounds and Mixtures",Exercise 10,"Q: Why can mixtures be separated by physical means but compounds cannot?
+A: In mixtures, constituents are physically mixed and retain their properties; in compounds, elements are chemically combined.",,,,,,,
+3,"Elements, Compounds and Mixtures",Key Fact 1,There are 118 known elements (94 occur naturally).,,,,,,,There are 118 known elements (94 occur naturally).
+3,"Elements, Compounds and Mixtures",Key Fact 2,The symbol for iron (Fe) comes from its Latin name 'Ferrum'.,,,,,,,The symbol for iron (Fe) comes from its Latin name 'Ferrum'.
+3,"Elements, Compounds and Mixtures",Key Fact 3,Water (H₂O) is a compound of hydrogen and oxygen in a 1:8 ratio by mass.,,,,,,,Water (H₂O) is a compound of hydrogen and oxygen in a 1:8 ratio by mass.
+3,"Elements, Compounds and Mixtures",Key Fact 4,"Air is a mixture of about 78% nitrogen, 21% oxygen, and 1% other gases.",,,,,,,"Air is a mixture of about 78% nitrogen, 21% oxygen, and 1% other gases."
+3,"Elements, Compounds and Mixtures",Key Fact 5,Metals are malleable (can be hammered into sheets) and ductile (can be drawn into wires).,,,,,,,Metals are malleable (can be hammered into sheets) and ductile (can be drawn into wires).
+3,"Elements, Compounds and Mixtures",Key Fact 6,Non-metals are poor conductors of heat and electricity (except graphite).,,,,,,,Non-metals are poor conductors of heat and electricity (except graphite).
+3,"Elements, Compounds and Mixtures",Key Fact 7,Silicon is a metalloid used in making computer chips.,,,,,,,Silicon is a metalloid used in making computer chips.
+3,"Elements, Compounds and Mixtures",Key Fact 8,"Noble gases (helium, neon, argon) are chemically unreactive.",,,,,,,"Noble gases (helium, neon, argon) are chemically unreactive."
+3,"Elements, Compounds and Mixtures",Notable Figure 1,Antoine Lavoisier (1743-1794) - Compiled the first list of elements,,,,,Antoine Lavoisier (1743-1794) - Compiled the first list of elements,,
+3,"Elements, Compounds and Mixtures",Notable Figure 2,Jöns Jacob Berzelius (1779-1848) - Introduced the modern system of chemical symbols,,,,,Jöns Jacob Berzelius (1779-1848) - Introduced the modern system of chemical symbols,,
+3,"Elements, Compounds and Mixtures",Notable Figure 3,Dmitri Mendeleev (1834-1907) - Created the Periodic Table of Elements,,,,,Dmitri Mendeleev (1834-1907) - Created the Periodic Table of Elements,,
+3,"Elements, Compounds and Mixtures",Notable Figure 4,Robert Boyle (1627-1691) - Defined the modern concept of an element,,,,,Robert Boyle (1627-1691) - Defined the modern concept of an element,,
+3,"Elements, Compounds and Mixtures",Important Event 1,1661 - Robert Boyle defines the modern concept of an element,,,,,,1661 - Robert Boyle defines the modern concept of an element,
+3,"Elements, Compounds and Mixtures",Important Event 2,1789 - Lavoisier publishes the first list of 33 elements,,,,,,1789 - Lavoisier publishes the first list of 33 elements,
+3,"Elements, Compounds and Mixtures",Important Event 3,1808 - Berzelius introduces the modern system of chemical symbols,,,,,,1808 - Berzelius introduces the modern system of chemical symbols,
+3,"Elements, Compounds and Mixtures",Important Event 4,1869 - Mendeleev publishes the Periodic Table of Elements,,,,,,1869 - Mendeleev publishes the Periodic Table of Elements,
+4,Atomic Structure and Chemical Bonding,Definition: Atomic Structure,"The arrangement of sub-atomic particles (protons, neutrons, electrons) in an atom.",Atomic Structure,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Proton,"A positively charged sub-atomic particle found in the nucleus of an atom. Charge = +1, Mass = 1 amu.",Proton,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Neutron,A neutral (no charge) sub-atomic particle found in the nucleus. Mass = 1 amu.,Neutron,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Electron,"A negatively charged sub-atomic particle that orbits the nucleus. Charge = -1, Mass = 1/1836 amu.",Electron,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Nucleus,The dense central region of an atom containing protons and neutrons.,Nucleus,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Atomic Number (Z),The number of protons in the nucleus of an atom. It defines the element.,Atomic Number (Z),,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Mass Number (A),The total number of protons and neutrons in the nucleus (A = Z + N).,Mass Number (A),,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Isotope,Atoms of the same element with the same atomic number but different mass numbers (different number of neutrons).,Isotope,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Valence Shell,The outermost shell of an atom that contains valence electrons.,Valence Shell,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Valence Electron,An electron in the outermost shell of an atom; determines chemical properties.,Valence Electron,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Valency,"The combining capacity of an element, determined by the number of valence electrons.",Valency,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Ion,A charged particle formed when an atom gains or loses electrons. Cation (+) or Anion (-).,Ion,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Cation,"A positively charged ion formed by losing electrons (e.g., Na⁺, Ca²⁺).",Cation,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Anion,"A negatively charged ion formed by gaining electrons (e.g., Cl⁻, O²⁻).",Anion,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Chemical Bond,The force of attraction that holds atoms together in a molecule or compound.,Chemical Bond,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Ionic Bond,"A bond formed by the transfer of electrons from one atom to another (e.g., NaCl).",Ionic Bond,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Covalent Bond,"A bond formed by the sharing of electrons between atoms (e.g., H₂O, CH₄).",Covalent Bond,,,,,,
+4,Atomic Structure and Chemical Bonding,Definition: Molecular Formula,"A formula that shows the actual number of atoms of each element in a molecule (e.g., H₂O, CO₂).",Molecular Formula,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Atomic Model,"An atom has a central nucleus (protons + neutrons) surrounded by electrons in shells (K, L, M, N...).",atomic_model,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Subatomic Particles,"Proton (+1, 1 amu), Neutron (0, 1 amu), Electron (-1, ~0 amu). Protons and neutrons are in the nucleus; electrons orbit.",subatomic_particles,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Atomic Number,"Atomic number (Z) = number of protons. It defines the element. In a neutral atom, protons = electrons.",atomic_number,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Mass Number,Mass number (A) = protons + neutrons. Number of neutrons = A - Z.,mass_number,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Isotopes,"Same element, different neutrons. E.g., Carbon-12 and Carbon-14. Same chemical properties, different physical properties.",isotopes,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Electron Configuration,"Electrons fill shells in order: K (2), L (8), M (18), N (32). The outermost shell determines valency.",electron_configuration,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Valency Rules,"Valency = number of valence electrons (if ≤ 4) or 8 - valence electrons (if > 4). E.g., Na (1 valence) → valency 1; O (6 valence) → valency 2.",valency_rules,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Ionic Vs Covalent,"Ionic: electron transfer (metal + non-metal), forms ions, high melting point. Covalent: electron sharing (non-metal + non-metal), forms molecules, lower melting point.",ionic_vs_covalent,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Octet Rule,"Atoms tend to gain, lose, or share electrons to achieve 8 electrons in their outermost shell (stable configuration).",octet_rule,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Concept: Chemical Formula Rules,"Cross-over method: write valencies, cross them to get subscripts. E.g., Na (1) + Cl (1) → NaCl; Mg (2) + O (2) → MgO.",chemical_formula_rules,,,,,,
+4,Atomic Structure and Chemical Bonding,Worked Example 1,"An atom has 11 protons and 12 neutrons. What is its atomic number and mass number? Answer: Z = 11, A = 23 (sodium).",,,"An atom has 11 protons and 12 neutrons. What is its atomic number and mass number? Answer: Z = 11, A = 23 (sodium).",,,,
+4,Atomic Structure and Chemical Bonding,Worked Example 2,Write the formula for a compound of magnesium (valency 2) and chlorine (valency 1). Answer: MgCl₂ (cross-over method).,,,Write the formula for a compound of magnesium (valency 2) and chlorine (valency 1). Answer: MgCl₂ (cross-over method).,,,,
+4,Atomic Structure and Chemical Bonding,Worked Example 3,"How many electrons are in the K and L shells? Answer: K = 2, L = 8 (maximum capacity).",,,"How many electrons are in the K and L shells? Answer: K = 2, L = 8 (maximum capacity).",,,,
+4,Atomic Structure and Chemical Bonding,Worked Example 4,"What is the valency of oxygen (atomic number 8)? Answer: Electron config 2, 6. Valency = 8 - 6 = 2.",,,"What is the valency of oxygen (atomic number 8)? Answer: Electron config 2, 6. Valency = 8 - 6 = 2.",,,,
+4,Atomic Structure and Chemical Bonding,Exercise 1,"Q: Name the three sub-atomic particles and their charges.
+A: Proton (+1), Neutron (0), Electron (-1).",,,,,,,
+4,Atomic Structure and Chemical Bonding,Exercise 2,"Q: What is the difference between atomic number and mass number?
+A: Atomic number = number of protons. Mass number = protons + neutrons.",,,,,,,
+4,Atomic Structure and Chemical Bonding,Exercise 3,"Q: What is an isotope? Give an example.
+A: Atoms of the same element with different mass numbers; e.g., Carbon-12 and Carbon-14.",,,,,,,
+4,Atomic Structure and Chemical Bonding,Exercise 4,"Q: What is a valence electron? How does it determine valency?
+A: Electron in the outermost shell; valency = number of valence electrons (if ≤ 4) or 8 - valence electrons (if > 4).",,,,,,,
+4,Atomic Structure and Chemical Bonding,Exercise 5,"Q: Write the formula for sodium chloride (Na valency 1, Cl valency 1).
+A: NaCl.",,,,,,,
+4,Atomic Structure and Chemical Bonding,Exercise 6,"Q: What is the difference between an ionic and covalent bond?
+A: Ionic: electron transfer (metal + non-metal). Covalent: electron sharing (non-metal + non-metal).",,,,,,,
+4,Atomic Structure and Chemical Bonding,Exercise 7,"Q: What is an ion? Name the two types.
+A: A charged particle; cation (+) and anion (-).",,,,,,,
+4,Atomic Structure and Chemical Bonding,Exercise 8,"Q: An atom has 6 protons and 6 neutrons. What is its atomic number and mass number? Name the element.
+A: Z = 6, A = 12; Carbon.",,,,,,,
+4,Atomic Structure and Chemical Bonding,Exercise 9,"Q: Write the electron configuration of oxygen (atomic number 8).
+A: K = 2, L = 6 (2, 6).",,,,,,,
+4,Atomic Structure and Chemical Bonding,Exercise 10,"Q: What is the octet rule? Why is it important?
+A: Atoms tend to achieve 8 electrons in the outermost shell for stability; it explains chemical bonding.",,,,,,,
+4,Atomic Structure and Chemical Bonding,Key Fact 1,The electron was discovered by J.J. Thomson in 1897.,,,,,,,The electron was discovered by J.J. Thomson in 1897.
+4,Atomic Structure and Chemical Bonding,Key Fact 2,Rutherford's gold foil experiment (1911) led to the discovery of the nucleus.,,,,,,,Rutherford's gold foil experiment (1911) led to the discovery of the nucleus.
+4,Atomic Structure and Chemical Bonding,Key Fact 3,The neutron was discovered by James Chadwick in 1932.,,,,,,,The neutron was discovered by James Chadwick in 1932.
+4,Atomic Structure and Chemical Bonding,Key Fact 4,The atomic number defines the element; all atoms of an element have the same number of protons.,,,,,,,The atomic number defines the element; all atoms of an element have the same number of protons.
+4,Atomic Structure and Chemical Bonding,Key Fact 5,Isotopes have the same chemical properties but different physical properties.,,,,,,,Isotopes have the same chemical properties but different physical properties.
+4,Atomic Structure and Chemical Bonding,Key Fact 6,The K shell can hold a maximum of 2 electrons; L shell holds 8.,,,,,,,The K shell can hold a maximum of 2 electrons; L shell holds 8.
+4,Atomic Structure and Chemical Bonding,Key Fact 7,Ionic compounds have high melting and boiling points.,,,,,,,Ionic compounds have high melting and boiling points.
+4,Atomic Structure and Chemical Bonding,Key Fact 8,Covalent compounds are usually poor conductors of electricity.,,,,,,,Covalent compounds are usually poor conductors of electricity.
+4,Atomic Structure and Chemical Bonding,Notable Figure 1,"J.J. Thomson (1856-1940) - Discovered the electron, proposed the 'plum pudding' model",,,,,"J.J. Thomson (1856-1940) - Discovered the electron, proposed the 'plum pudding' model",,
+4,Atomic Structure and Chemical Bonding,Notable Figure 2,Ernest Rutherford (1871-1937) - Discovered the nucleus through the gold foil experiment,,,,,Ernest Rutherford (1871-1937) - Discovered the nucleus through the gold foil experiment,,
+4,Atomic Structure and Chemical Bonding,Notable Figure 3,Niels Bohr (1885-1962) - Proposed the Bohr model of the atom with electron shells,,,,,Niels Bohr (1885-1962) - Proposed the Bohr model of the atom with electron shells,,
+4,Atomic Structure and Chemical Bonding,Notable Figure 4,James Chadwick (1891-1974) - Discovered the neutron,,,,,James Chadwick (1891-1974) - Discovered the neutron,,
+4,Atomic Structure and Chemical Bonding,Important Event 1,1897 - J.J. Thomson discovers the electron,,,,,,1897 - J.J. Thomson discovers the electron,
+4,Atomic Structure and Chemical Bonding,Important Event 2,1911 - Rutherford's gold foil experiment discovers the nucleus,,,,,,1911 - Rutherford's gold foil experiment discovers the nucleus,
+4,Atomic Structure and Chemical Bonding,Important Event 3,1913 - Niels Bohr proposes the Bohr model of the atom,,,,,,1913 - Niels Bohr proposes the Bohr model of the atom,
+4,Atomic Structure and Chemical Bonding,Important Event 4,1932 - James Chadwick discovers the neutron,,,,,,1932 - James Chadwick discovers the neutron,
+5,Language of Chemistry: Chemical Equations,Definition: Chemical Equation,A symbolic representation of a chemical reaction using formulas of reactants and products.,Chemical Equation,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Reactant,A substance that takes part in and undergoes change during a chemical reaction (written on the left).,Reactant,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Product,A substance that is formed as a result of a chemical reaction (written on the right).,Product,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Word Equation,"An equation that uses the names of reactants and products (e.g., Hydrogen + Oxygen → Water).",Word Equation,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Skeletal Equation,"An unbalanced chemical equation (e.g., H₂ + O₂ → H₂O).",Skeletal Equation,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Balanced Equation,A chemical equation where the number of atoms of each element is equal on both sides.,Balanced Equation,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Coefficient,"A number placed before a formula to balance a chemical equation (e.g., 2H₂O).",Coefficient,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Symbol (→),An arrow indicating the direction of the reaction (reactants → products).,Symbol (→),,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: State Symbols,"Symbols indicating the physical state: (s) solid, (l) liquid, (g) gas, (aq) aqueous solution.",State Symbols,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Catalyst,A substance that speeds up a reaction without being consumed (written above the arrow).,Catalyst,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Endothermic Reaction,A reaction that absorbs heat from the surroundings.,Endothermic Reaction,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Exothermic Reaction,A reaction that releases heat to the surroundings.,Exothermic Reaction,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Combination Reaction,A reaction where two or more substances combine to form a single product (A + B → AB).,Combination Reaction,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Decomposition Reaction,A reaction where a single compound breaks down into two or more simpler substances (AB → A + B).,Decomposition Reaction,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Displacement Reaction,A reaction where a more reactive element displaces a less reactive element from its compound (A + BC → AC + B).,Displacement Reaction,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Double Displacement Reaction,A reaction where ions exchange between two compounds (AB + CD → AD + CB).,Double Displacement Reaction,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Precipitation Reaction,A reaction that produces an insoluble solid (precipitate).,Precipitation Reaction,,,,,,
+5,Language of Chemistry: Chemical Equations,Definition: Neutralisation Reaction,A reaction between an acid and a base to form salt and water.,Neutralisation Reaction,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: Law Of Conservation Of Mass,Matter is neither created nor destroyed in a chemical reaction; atoms are rearranged. This is why equations must be balanced.,law_of_conservation_of_mass,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: Balancing Equations,Adjust coefficients (not subscripts) to make the number of atoms of each element equal on both sides.,balancing_equations,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: Steps To Balance,1. Write the skeletal equation. 2. Count atoms of each element. 3. Add coefficients to balance. 4. Check all elements are balanced.,steps_to_balance,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: Reaction Types,"Combination, Decomposition, Displacement, Double Displacement, Precipitation, Neutralisation, Combustion, Oxidation-Reduction.",reaction_types,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: Endothermic Vs Exothermic,"Endothermic: absorbs heat (photosynthesis, melting ice). Exothermic: releases heat (burning, respiration).",endothermic_vs_exothermic,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: State Symbols,"(s) solid, (l) liquid, (g) gas, (aq) dissolved in water. They provide additional information about the reaction.",state_symbols,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: Catalyst Role,A catalyst speeds up a reaction without being consumed. It lowers the activation energy.,catalyst_role,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: Combination Example,2H₂ + O₂ → 2H₂O (hydrogen and oxygen combine to form water).,combination_example,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: Decomposition Example,2H₂O → 2H₂ + O₂ (water decomposes into hydrogen and oxygen by electrolysis).,decomposition_example,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Concept: Displacement Example,Fe + CuSO₄ → FeSO₄ + Cu (iron displaces copper from copper sulphate).,displacement_example,,,,,,
+5,Language of Chemistry: Chemical Equations,Worked Example 1,Balance: H₂ + O₂ → H₂O. Answer: 2H₂ + O₂ → 2H₂O.,,,Balance: H₂ + O₂ → H₂O. Answer: 2H₂ + O₂ → 2H₂O.,,,,
+5,Language of Chemistry: Chemical Equations,Worked Example 2,Balance: Fe + O₂ → Fe₂O₃. Answer: 4Fe + 3O₂ → 2Fe₂O₃.,,,Balance: Fe + O₂ → Fe₂O₃. Answer: 4Fe + 3O₂ → 2Fe₂O₃.,,,,
+5,Language of Chemistry: Chemical Equations,Worked Example 3,Write a word equation for: Mg + O₂ → MgO. Answer: Magnesium + Oxygen → Magnesium oxide.,,,Write a word equation for: Mg + O₂ → MgO. Answer: Magnesium + Oxygen → Magnesium oxide.,,,,
+5,Language of Chemistry: Chemical Equations,Worked Example 4,Classify: 2H₂O → 2H₂ + O₂. Answer: Decomposition reaction.,,,Classify: 2H₂O → 2H₂ + O₂. Answer: Decomposition reaction.,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 1,"Q: What is a chemical equation? What are reactants and products?
+A: A symbolic representation of a reaction. Reactants are on the left; products are on the right.",,,,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 2,"Q: Why must chemical equations be balanced?
+A: To satisfy the law of conservation of mass (atoms are neither created nor destroyed).",,,,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 3,"Q: Balance: H₂ + O₂ → H₂O.
+A: 2H₂ + O₂ → 2H₂O.",,,,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 4,"Q: Balance: N₂ + H₂ → NH₃.
+A: N₂ + 3H₂ → 2NH₃.",,,,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 5,"Q: What is the difference between a skeletal and balanced equation?
+A: Skeletal is unbalanced; balanced has equal atoms of each element on both sides.",,,,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 6,"Q: Name the four main types of chemical reactions.
+A: Combination, Decomposition, Displacement, Double Displacement.",,,,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 7,"Q: What is an exothermic reaction? Give an example.
+A: A reaction that releases heat; e.g., burning of fuel, respiration.",,,,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 8,"Q: What is a catalyst? What is its role?
+A: A substance that speeds up a reaction without being consumed; lowers activation energy.",,,,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 9,"Q: Classify: CaO + H₂O → Ca(OH)₂. What type of reaction is this?
+A: Combination reaction (two substances combine to form one product).",,,,,,,
+5,Language of Chemistry: Chemical Equations,Exercise 10,"Q: What do the state symbols (s), (l), (g), (aq) mean?
+A: Solid, liquid, gas, and aqueous (dissolved in water) respectively.",,,,,,,
+5,Language of Chemistry: Chemical Equations,Key Fact 1,The law of conservation of mass states that matter is neither created nor destroyed in a chemical reaction.,,,,,,,The law of conservation of mass states that matter is neither created nor destroyed in a chemical reaction.
+5,Language of Chemistry: Chemical Equations,Key Fact 2,Chemical equations use formulas and symbols to represent reactions concisely.,,,,,,,Chemical equations use formulas and symbols to represent reactions concisely.
+5,Language of Chemistry: Chemical Equations,Key Fact 3,Coefficients are used to balance equations; subscripts are never changed.,,,,,,,Coefficients are used to balance equations; subscripts are never changed.
+5,Language of Chemistry: Chemical Equations,Key Fact 4,Combustion is a type of exothermic reaction that produces heat and light.,,,,,,,Combustion is a type of exothermic reaction that produces heat and light.
+5,Language of Chemistry: Chemical Equations,Key Fact 5,Neutralisation reactions produce salt and water (acid + base → salt + water).,,,,,,,Neutralisation reactions produce salt and water (acid + base → salt + water).
+5,Language of Chemistry: Chemical Equations,Key Fact 6,A catalyst speeds up a reaction without being consumed.,,,,,,,A catalyst speeds up a reaction without being consumed.
+5,Language of Chemistry: Chemical Equations,Key Fact 7,Photosynthesis is an endothermic reaction (absorbs light energy).,,,,,,,Photosynthesis is an endothermic reaction (absorbs light energy).
+5,Language of Chemistry: Chemical Equations,Key Fact 8,Respiration is an exothermic reaction (releases energy).,,,,,,,Respiration is an exothermic reaction (releases energy).
+5,Language of Chemistry: Chemical Equations,Notable Figure 1,Antoine Lavoisier (1743-1794) - Formulated the law of conservation of mass,,,,,Antoine Lavoisier (1743-1794) - Formulated the law of conservation of mass,,
+5,Language of Chemistry: Chemical Equations,Notable Figure 2,Joseph Proust (1754-1826) - Formulated the law of definite proportions,,,,,Joseph Proust (1754-1826) - Formulated the law of definite proportions,,
+5,Language of Chemistry: Chemical Equations,Notable Figure 3,John Dalton (1766-1844) - Proposed the atomic theory and law of multiple proportions,,,,,John Dalton (1766-1844) - Proposed the atomic theory and law of multiple proportions,,
+5,Language of Chemistry: Chemical Equations,Notable Figure 4,Gerardus Johannes Mulder (1802-1880) - Contributed to the development of chemical notation,,,,,Gerardus Johannes Mulder (1802-1880) - Contributed to the development of chemical notation,,
+5,Language of Chemistry: Chemical Equations,Important Event 1,1789 - Lavoisier formulates the law of conservation of mass,,,,,,1789 - Lavoisier formulates the law of conservation of mass,
+5,Language of Chemistry: Chemical Equations,Important Event 2,1799 - Proust formulates the law of definite proportions,,,,,,1799 - Proust formulates the law of definite proportions,
+5,Language of Chemistry: Chemical Equations,Important Event 3,1803 - Dalton proposes the atomic theory,,,,,,1803 - Dalton proposes the atomic theory,
+5,Language of Chemistry: Chemical Equations,Important Event 4,1811 - Avogadro proposes his hypothesis about gases,,,,,,1811 - Avogadro proposes his hypothesis about gases,
+6,Metals and Non-Metals,Definition: Metal,"An element that is typically hard, shiny, malleable, ductile, and a good conductor of heat and electricity.",Metal,,,,,,
+6,Metals and Non-Metals,Definition: Non-Metal,"An element that is typically soft, dull, brittle, and a poor conductor of heat and electricity.",Non-Metal,,,,,,
+6,Metals and Non-Metals,Definition: Metalloid,"An element with properties intermediate between metals and non-metals (e.g., silicon, germanium).",Metalloid,,,,,,
+6,Metals and Non-Metals,Definition: Malleability,The property of metals that allows them to be hammered into thin sheets.,Malleability,,,,,,
+6,Metals and Non-Metals,Definition: Ductility,The property of metals that allows them to be drawn into thin wires.,Ductility,,,,,,
+6,Metals and Non-Metals,Definition: Conductivity,The ability to conduct heat and electricity; metals are good conductors.,Conductivity,,,,,,
+6,Metals and Non-Metals,Definition: Lustre,The shiny appearance of metals when freshly cut or polished.,Lustre,,,,,,
+6,Metals and Non-Metals,Definition: Sonorous,The property of metals to produce a ringing sound when struck.,Sonorous,,,,,,
+6,Metals and Non-Metals,Definition: Corrosion,"The gradual destruction of metals by chemical reaction with the environment (e.g., rusting of iron).",Corrosion,,,,,,
+6,Metals and Non-Metals,Definition: Rusting,"The corrosion of iron, forming hydrated iron(III) oxide (rust) when iron reacts with oxygen and water.",Rusting,,,,,,
+6,Metals and Non-Metals,Definition: Alloy,"A mixture of two or more metals, or a metal and a non-metal, with metallic properties (e.g., steel, brass).",Alloy,,,,,,
+6,Metals and Non-Metals,Definition: Reactivity Series,A list of metals arranged in order of decreasing reactivity.,Reactivity Series,,,,,,
+6,Metals and Non-Metals,Definition: Oxide,"A compound of an element with oxygen (e.g., metal oxides are basic, non-metal oxides are acidic).",Oxide,,,,,,
+6,Metals and Non-Metals,Definition: Brittleness,The property of non-metals to break easily when struck (opposite of malleability).,Brittleness,,,,,,
+6,Metals and Non-Metals,Definition: Density,Mass per unit volume; metals generally have high density.,Density,,,,,,
+6,Metals and Non-Metals,Definition: Melting Point,The temperature at which a solid becomes a liquid; metals generally have high melting points.,Melting Point,,,,,,
+6,Metals and Non-Metals,Definition: Displacement Reaction,A reaction where a more reactive metal displaces a less reactive metal from its compound.,Displacement Reaction,,,,,,
+6,Metals and Non-Metals,Key Concept: Metal Properties,"Shiny (lustre), hard, malleable, ductile, good conductors of heat and electricity, high melting points, sonorous, high density.",metal_properties,,,,,,
+6,Metals and Non-Metals,Key Concept: Nonmetal Properties,"Dull, soft (except diamond), brittle, poor conductors (except graphite), low melting points, non-sonorous, low density.",nonmetal_properties,,,,,,
+6,Metals and Non-Metals,Key Concept: Metal Oxides,"Metal oxides are basic (turn red litmus blue); e.g., sodium oxide, calcium oxide.",metal_oxides,,,,,,
+6,Metals and Non-Metals,Key Concept: Nonmetal Oxides,"Non-metal oxides are acidic (turn blue litmus red); e.g., carbon dioxide, sulphur dioxide.",nonmetal_oxides,,,,,,
+6,Metals and Non-Metals,Key Concept: Reactivity Series,K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au. More reactive metals displace less reactive ones.,reactivity_series,,,,,,
+6,Metals and Non-Metals,Key Concept: Rusting Conditions,Iron rusts in the presence of both oxygen (air) and water. Dry air or water without air does not cause rusting.,rusting_conditions,,,,,,
+6,Metals and Non-Metals,Key Concept: Rust Prevention,"Painting, greasing, galvanising (coating with zinc), alloying (stainless steel), electroplating.",rust_prevention,,,,,,
+6,Metals and Non-Metals,Key Concept: Alloys Examples,"Steel (iron + carbon), Brass (copper + zinc), Bronze (copper + tin), Stainless steel (iron + chromium + nickel).",alloys_examples,,,,,,
+6,Metals and Non-Metals,Key Concept: Displacement Example,Zn + CuSO₄ → ZnSO₄ + Cu (zinc displaces copper because zinc is more reactive).,displacement_example,,,,,,
+6,Metals and Non-Metals,Key Concept: Special Cases,Sodium and potassium are soft metals (cut with a knife). Mercury is a liquid metal. Iodine is a lustrous non-metal. Graphite is a conducting non-metal.,special_cases,,,,,,
+6,Metals and Non-Metals,Worked Example 1,"Why is iron used for bridges and buildings? Answer: Iron is strong, malleable, and ductile (when alloyed as steel).",,,"Why is iron used for bridges and buildings? Answer: Iron is strong, malleable, and ductile (when alloyed as steel).",,,,
+6,Metals and Non-Metals,Worked Example 2,Why is copper used for electrical wires? Answer: Copper is a good conductor of electricity and is ductile.,,,Why is copper used for electrical wires? Answer: Copper is a good conductor of electricity and is ductile.,,,,
+6,Metals and Non-Metals,Worked Example 3,What happens when zinc is added to copper sulphate solution? Answer: Zinc displaces copper (Zn + CuSO₄ → ZnSO₄ + Cu).,,,What happens when zinc is added to copper sulphate solution? Answer: Zinc displaces copper (Zn + CuSO₄ → ZnSO₄ + Cu).,,,,
+6,Metals and Non-Metals,Worked Example 4,"How can you prevent rusting of iron? Answer: Painting, greasing, galvanising, or alloying (stainless steel).",,,"How can you prevent rusting of iron? Answer: Painting, greasing, galvanising, or alloying (stainless steel).",,,,
+6,Metals and Non-Metals,Exercise 1,"Q: Name four physical properties of metals.
+A: Shiny (lustre), malleable, ductile, good conductors of heat and electricity.",,,,,,,
+6,Metals and Non-Metals,Exercise 2,"Q: Name four physical properties of non-metals.
+A: Dull, soft, brittle, poor conductors of heat and electricity.",,,,,,,
+6,Metals and Non-Metals,Exercise 3,"Q: What is malleability? Which elements show this property?
+A: The ability to be hammered into thin sheets; shown by metals.",,,,,,,
+6,Metals and Non-Metals,Exercise 4,"Q: What is the reactivity series? Arrange: Na, Fe, Cu, Au in decreasing reactivity.
+A: Na > Fe > Cu > Au.",,,,,,,
+6,Metals and Non-Metals,Exercise 5,"Q: What conditions are necessary for iron to rust?
+A: Both oxygen (air) and water must be present.",,,,,,,
+6,Metals and Non-Metals,Exercise 6,"Q: Name three methods to prevent rusting of iron.
+A: Painting, greasing, galvanising, alloying (stainless steel), electroplating.",,,,,,,
+6,Metals and Non-Metals,Exercise 7,"Q: What is an alloy? Give two examples.
+A: A mixture of metals (or metal + non-metal); e.g., steel, brass, bronze.",,,,,,,
+6,Metals and Non-Metals,Exercise 8,"Q: What happens when a more reactive metal is added to a solution of a less reactive metal's compound?
+A: The more reactive metal displaces the less reactive one (displacement reaction).",,,,,,,
+6,Metals and Non-Metals,Exercise 9,"Q: Are metal oxides acidic or basic? What about non-metal oxides?
+A: Metal oxides are basic; non-metal oxides are acidic.",,,,,,,
+6,Metals and Non-Metals,Exercise 10,"Q: Name a metal that is liquid at room temperature and a non-metal that is lustrous.
+A: Mercury (liquid metal); Iodine (lustrous non-metal).",,,,,,,
+6,Metals and Non-Metals,Key Fact 1,Sodium and potassium are soft enough to be cut with a knife.,,,,,,,Sodium and potassium are soft enough to be cut with a knife.
+6,Metals and Non-Metals,Key Fact 2,Mercury is the only metal that is liquid at room temperature.,,,,,,,Mercury is the only metal that is liquid at room temperature.
+6,Metals and Non-Metals,Key Fact 3,Graphite (a form of carbon) is a non-metal that conducts electricity.,,,,,,,Graphite (a form of carbon) is a non-metal that conducts electricity.
+6,Metals and Non-Metals,Key Fact 4,Iodine is a lustrous non-metal.,,,,,,,Iodine is a lustrous non-metal.
+6,Metals and Non-Metals,Key Fact 5,Rusting of iron is a slow chemical change (corrosion).,,,,,,,Rusting of iron is a slow chemical change (corrosion).
+6,Metals and Non-Metals,Key Fact 6,Galvanising (coating with zinc) is a common method to prevent rusting.,,,,,,,Galvanising (coating with zinc) is a common method to prevent rusting.
+6,Metals and Non-Metals,Key Fact 7,"Stainless steel is an alloy of iron, chromium, and nickel.",,,,,,,"Stainless steel is an alloy of iron, chromium, and nickel."
+6,Metals and Non-Metals,Key Fact 8,Gold and platinum are the least reactive metals (found in native form).,,,,,,,Gold and platinum are the least reactive metals (found in native form).
+6,Metals and Non-Metals,Notable Figure 1,Jöns Jacob Berzelius (1779-1848) - Classified elements as metals and non-metals,,,,,Jöns Jacob Berzelius (1779-1848) - Classified elements as metals and non-metals,,
+6,Metals and Non-Metals,Notable Figure 2,Dmitri Mendeleev (1834-1907) - Created the Periodic Table showing metal/non-metal trends,,,,,Dmitri Mendeleev (1834-1907) - Created the Periodic Table showing metal/non-metal trends,,
+6,Metals and Non-Metals,Notable Figure 3,Michael Faraday (1791-1867) - Studied electrochemistry and corrosion,,,,,Michael Faraday (1791-1867) - Studied electrochemistry and corrosion,,
+6,Metals and Non-Metals,Notable Figure 4,"Humphry Davy (1778-1829) - Discovered several metals (sodium, potassium, calcium)",,,,,"Humphry Davy (1778-1829) - Discovered several metals (sodium, potassium, calcium)",,
+6,Metals and Non-Metals,Important Event 1,1807 - Humphry Davy isolates sodium and potassium by electrolysis,,,,,,1807 - Humphry Davy isolates sodium and potassium by electrolysis,
+6,Metals and Non-Metals,Important Event 2,1869 - Mendeleev publishes the Periodic Table,,,,,,1869 - Mendeleev publishes the Periodic Table,
+6,Metals and Non-Metals,Important Event 3,1913 - Henry Moseley arranges the periodic table by atomic number,,,,,,1913 - Henry Moseley arranges the periodic table by atomic number,
+6,Metals and Non-Metals,Important Event 4,1856 - Alexander Parkes develops Parkes process for desilverising lead,,,,,,1856 - Alexander Parkes develops Parkes process for desilverising lead,
+7,Air and Atmosphere,Definition: Atmosphere,"The layer of gases that surrounds the Earth, held by gravity. It protects life and regulates temperature.",Atmosphere,,,,,,
+7,Air and Atmosphere,Definition: Air,A mixture of gases (mainly nitrogen and oxygen) that makes up the atmosphere.,Air,,,,,,
+7,Air and Atmosphere,Definition: Nitrogen (N₂),The most abundant gas in the atmosphere (78%). Essential for plant growth.,Nitrogen (N₂),,,,,,
+7,Air and Atmosphere,Definition: Oxygen (O₂),The second most abundant gas (21%). Essential for respiration and combustion.,Oxygen (O₂),,,,,,
+7,Air and Atmosphere,Definition: Argon (Ar),An inert gas present in the atmosphere (0.93%).,Argon (Ar),,,,,,
+7,Air and Atmosphere,Definition: Carbon Dioxide (CO₂),A greenhouse gas (0.04%) that traps heat and is essential for photosynthesis.,Carbon Dioxide (CO₂),,,,,,
+7,Air and Atmosphere,Definition: Noble Gases,"Inert gases (helium, neon, argon, krypton, xenon) present in small amounts in the atmosphere.",Noble Gases,,,,,,
+7,Air and Atmosphere,Definition: Water Vapour,Gaseous water present in the atmosphere; varies from 0-4% depending on location and weather.,Water Vapour,,,,,,
+7,Air and Atmosphere,Definition: Dust Particles,"Tiny solid particles suspended in the air (pollen, smoke, soil, salt).",Dust Particles,,,,,,
+7,Air and Atmosphere,Definition: Combustion,"A chemical reaction in which a substance reacts with oxygen, producing heat and light (burning).",Combustion,,,,,,
+7,Air and Atmosphere,Definition: Respiration,The process by which living organisms take in oxygen and release carbon dioxide to produce energy.,Respiration,,,,,,
+7,Air and Atmosphere,Definition: Photosynthesis,"The process by which plants use sunlight, water, and CO₂ to produce food (glucose) and oxygen.",Photosynthesis,,,,,,
+7,Air and Atmosphere,Definition: Rusting,The slow reaction of iron with oxygen and water to form rust (iron oxide).,Rusting,,,,,,
+7,Air and Atmosphere,Definition: Air Pollution,The presence of harmful substances in the air that endanger health and the environment.,Air Pollution,,,,,,
+7,Air and Atmosphere,Definition: Greenhouse Effect,"The process by which greenhouse gases trap heat in the atmosphere, keeping Earth warm.",Greenhouse Effect,,,,,,
+7,Air and Atmosphere,Definition: Acid Rain,"Rain made acidic by atmospheric pollutants (sulphur dioxide, nitrogen oxides) mixing with water.",Acid Rain,,,,,,
+7,Air and Atmosphere,Definition: Ozone Layer,A layer in the stratosphere containing ozone (O₃) that absorbs harmful UV radiation.,Ozone Layer,,,,,,
+7,Air and Atmosphere,Definition: Global Warming,The increase in Earth's average temperature due to increased greenhouse gases.,Global Warming,,,,,,
+7,Air and Atmosphere,Key Concept: Air Composition,"Nitrogen 78%, Oxygen 21%, Argon 0.93%, Carbon Dioxide 0.04%, trace gases (neon, helium, etc.), water vapour (0-4%), dust particles.",air_composition,,,,,,
+7,Air and Atmosphere,Key Concept: Oxygen Uses,"Respiration (living organisms), combustion (burning), rusting (iron), medical use (oxygen cylinders).",oxygen_uses,,,,,,
+7,Air and Atmosphere,Key Concept: Nitrogen Uses,"Plant growth (via nitrogen fixation), making ammonia (Haber process), preserving food, inert atmosphere.",nitrogen_uses,,,,,,
+7,Air and Atmosphere,Key Concept: Carbon Dioxide Uses,"Photosynthesis (plants), fire extinguishers, carbonated drinks, refrigerant (dry ice).",carbon_dioxide_uses,,,,,,
+7,Air and Atmosphere,Key Concept: Combustion Conditions,"Three things needed: fuel, oxygen (air), and heat (ignition temperature). Remove any one to stop fire.",combustion_conditions,,,,,,
+7,Air and Atmosphere,Key Concept: Respiration Equation,Glucose + Oxygen → Carbon dioxide + Water + Energy (C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy).,respiration_equation,,,,,,
+7,Air and Atmosphere,Key Concept: Photosynthesis Equation,"Carbon dioxide + Water → Glucose + Oxygen (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, in presence of sunlight and chlorophyll).",photosynthesis_equation,,,,,,
+7,Air and Atmosphere,Key Concept: Air Pollution Causes,"Burning fossil fuels, vehicle emissions, industrial smoke, deforestation, volcanic eruptions.",air_pollution_causes,,,,,,
+7,Air and Atmosphere,Key Concept: Pollution Effects,"Respiratory diseases, acid rain, global warming, ozone depletion, smog, harm to plants and animals.",pollution_effects,,,,,,
+7,Air and Atmosphere,Key Concept: Pollution Control,"Use clean fuels, plant trees, use public transport, install pollution control devices, reduce industrial emissions.",pollution_control,,,,,,
+7,Air and Atmosphere,Worked Example 1,What percentage of air is oxygen? Answer: 21%.,,,What percentage of air is oxygen? Answer: 21%.,,,,
+7,Air and Atmosphere,Worked Example 2,What is the role of carbon dioxide in the atmosphere? Answer: Essential for photosynthesis; traps heat (greenhouse effect).,,,What is the role of carbon dioxide in the atmosphere? Answer: Essential for photosynthesis; traps heat (greenhouse effect).,,,,
+7,Air and Atmosphere,Worked Example 3,Write the equation for photosynthesis. Answer: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in sunlight and chlorophyll).,,,Write the equation for photosynthesis. Answer: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in sunlight and chlorophyll).,,,,
+7,Air and Atmosphere,Worked Example 4,"What are the three conditions needed for combustion? Answer: Fuel, oxygen (air), and heat.",,,"What are the three conditions needed for combustion? Answer: Fuel, oxygen (air), and heat.",,,,
+7,Air and Atmosphere,Exercise 1,"Q: What is the composition of air? Name the two main gases.
+A: Nitrogen 78%, Oxygen 21%, Argon 0.93%, CO₂ 0.04%, trace gases, water vapour. Main gases: nitrogen and oxygen.",,,,,,,
+7,Air and Atmosphere,Exercise 2,"Q: What is the role of oxygen in the atmosphere?
+A: Essential for respiration (living organisms) and combustion (burning).",,,,,,,
+7,Air and Atmosphere,Exercise 3,"Q: What is the role of carbon dioxide in the atmosphere?
+A: Essential for photosynthesis; traps heat (greenhouse effect).",,,,,,,
+7,Air and Atmosphere,Exercise 4,"Q: Write the equation for photosynthesis.
+A: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in sunlight and chlorophyll).",,,,,,,
+7,Air and Atmosphere,Exercise 5,"Q: What are the three conditions needed for combustion?
+A: Fuel, oxygen (air), and heat (ignition temperature).",,,,,,,
+7,Air and Atmosphere,Exercise 6,"Q: What is air pollution? Name two causes.
+A: Harmful substances in the air; causes: burning fossil fuels, vehicle emissions, industrial smoke.",,,,,,,
+7,Air and Atmosphere,Exercise 7,"Q: What is the greenhouse effect? Is it harmful?
+A: Greenhouse gases trap heat, keeping Earth warm. Enhanced greenhouse effect causes global warming (harmful).",,,,,,,
+7,Air and Atmosphere,Exercise 8,"Q: What is acid rain? What causes it?
+A: Acidic rain caused by sulphur dioxide and nitrogen oxides mixing with water in the atmosphere.",,,,,,,
+7,Air and Atmosphere,Exercise 9,"Q: What is the ozone layer? Why is it important?
+A: A layer in the stratosphere containing ozone (O₃) that absorbs harmful UV radiation from the Sun.",,,,,,,
+7,Air and Atmosphere,Exercise 10,"Q: Name two methods to control air pollution.
+A: Use clean fuels, plant trees, use public transport, install pollution control devices, reduce industrial emissions.",,,,,,,
+7,Air and Atmosphere,Key Fact 1,"Air is a mixture, not a compound (its components can be separated physically).",,,,,,,"Air is a mixture, not a compound (its components can be separated physically)."
+7,Air and Atmosphere,Key Fact 2,Nitrogen is the most abundant gas in the atmosphere (78%).,,,,,,,Nitrogen is the most abundant gas in the atmosphere (78%).
+7,Air and Atmosphere,Key Fact 3,Oxygen is essential for respiration and combustion (21% of air).,,,,,,,Oxygen is essential for respiration and combustion (21% of air).
+7,Air and Atmosphere,Key Fact 4,Carbon dioxide is essential for photosynthesis (0.04% of air).,,,,,,,Carbon dioxide is essential for photosynthesis (0.04% of air).
+7,Air and Atmosphere,Key Fact 5,The ozone layer absorbs harmful UV radiation from the Sun.,,,,,,,The ozone layer absorbs harmful UV radiation from the Sun.
+7,Air and Atmosphere,Key Fact 6,"Air pollution causes respiratory diseases, acid rain, and global warming.",,,,,,,"Air pollution causes respiratory diseases, acid rain, and global warming."
+7,Air and Atmosphere,Key Fact 7,"The greenhouse effect keeps Earth warm enough for life, but enhanced greenhouse effect causes global warming.",,,,,,,"The greenhouse effect keeps Earth warm enough for life, but enhanced greenhouse effect causes global warming."
+7,Air and Atmosphere,Key Fact 8,Joseph Priestley discovered oxygen in 1774.,,,,,,,Joseph Priestley discovered oxygen in 1774.
+7,Air and Atmosphere,Notable Figure 1,"Antoine Lavoisier (1743-1794) - Named oxygen and nitrogen, explained combustion",,,,,"Antoine Lavoisier (1743-1794) - Named oxygen and nitrogen, explained combustion",,
+7,Air and Atmosphere,Notable Figure 2,Joseph Priestley (1733-1804) - Discovered oxygen (1774),,,,,Joseph Priestley (1733-1804) - Discovered oxygen (1774),,
+7,Air and Atmosphere,Notable Figure 3,Carl Scheele (1742-1786) - Independently discovered oxygen,,,,,Carl Scheele (1742-1786) - Independently discovered oxygen,,
+7,Air and Atmosphere,Notable Figure 4,Henry Cavendish (1731-1810) - Discovered hydrogen and determined air composition,,,,,Henry Cavendish (1731-1810) - Discovered hydrogen and determined air composition,,
+7,Air and Atmosphere,Important Event 1,1772 - Joseph Priestley discovers oxygen (called 'dephlogisticated air'),,,,,,1772 - Joseph Priestley discovers oxygen (called 'dephlogisticated air'),
+7,Air and Atmosphere,Important Event 2,1774 - Carl Scheele independently discovers oxygen,,,,,,1774 - Carl Scheele independently discovers oxygen,
+7,Air and Atmosphere,Important Event 3,1776 - Lavoisier names oxygen and explains combustion,,,,,,1776 - Lavoisier names oxygen and explains combustion,
+7,Air and Atmosphere,Important Event 4,1785 - Henry Cavendish determines the composition of air,,,,,,1785 - Henry Cavendish determines the composition of air,
+7,Air and Atmosphere,Important Event 5,1985 - Discovery of the ozone hole over Antarctica,,,,,,1985 - Discovery of the ozone hole over Antarctica,
+7,Air and Atmosphere,Important Event 6,1997 - Kyoto Protocol to reduce greenhouse gas emissions,,,,,,1997 - Kyoto Protocol to reduce greenhouse gas emissions,

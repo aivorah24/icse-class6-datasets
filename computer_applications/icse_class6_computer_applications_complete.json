@@ -1,0 +1,1204 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 6,
+    "subject": "Computer Applications",
+    "textbook": "ICSE Computer Applications - 6 (Voyage / Selina)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "Exhaustive chapter-level content with definitions, key concepts, examples, exercises, and enriched topics for ICSE Class 6 Computer Applications RAG system",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-03"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Categories of Computers and Computer Languages",
+      "definitions": {
+        "Computer": "An electronic device that accepts data (input), processes it according to a set of instructions (program), produces results (output), and stores them for future use.",
+        "Input": "Data or instructions given to a computer for processing, e.g., typing on a keyboard or clicking a mouse.",
+        "Output": "The processed result produced by a computer, e.g., text on a screen or a printed document.",
+        "Storage": "The ability of a computer to save data and programs for later use, e.g., on a hard disk or USB drive.",
+        "Algorithm": "A step-by-step procedure or set of rules to solve a problem or complete a task.",
+        "Program": "A set of instructions written in a programming language that tells the computer what to do.",
+        "Machine Language": "The lowest-level programming language consisting of binary digits (0s and 1s) that the computer's CPU directly understands.",
+        "Assembly Language": "A low-level language that uses short mnemonic codes (like ADD, SUB, MOV) instead of binary, making it easier to write than machine language.",
+        "High-Level Language": "A programming language that uses English-like words and mathematical symbols, making it easy to learn and write (e.g., BASIC, C, Python, Java).",
+        "Compiler": "A program that translates an entire high-level language program into machine language at once, producing an executable file.",
+        "Interpreter": "A program that translates and executes a high-level language program line by line, one statement at a time.",
+        "Assembler": "A program that translates assembly language code into machine language.",
+        "Supercomputer": "The fastest and most powerful type of computer, used for complex scientific calculations like weather forecasting and nuclear simulations.",
+        "Mainframe": "A large, powerful computer that can support hundreds or thousands of users simultaneously, used by big organizations for bulk data processing.",
+        "Microcomputer": "A small, inexpensive computer with a single user, e.g., desktop, laptop, tablet, or smartphone.",
+        "Analog Computer": "A computer that processes continuous physical data (like temperature or pressure) rather than discrete numbers.",
+        "Digital Computer": "A computer that processes data in discrete binary form (0s and 1s); most modern computers are digital.",
+        "Hybrid Computer": "A computer that combines features of both analog and digital computers."
+      },
+      "key_concepts": {
+        "computer_generations": "Computers are classified into 5 generations based on the technology used: 1st (Vacuum tubes), 2nd (Transistors), 3rd (Integrated Circuits), 4th (Microprocessors), 5th (AI/ULSI).",
+        "size_classification": "By size: Supercomputer > Mainframe > Minicomputer > Microcomputer (desktop, laptop, tablet, smartphone).",
+        "language_levels": "Programming languages are classified as Low-level (Machine, Assembly) and High-level (BASIC, C, Python, Java).",
+        "machine_vs_assembly": "Machine language uses 0s and 1s directly; assembly language uses mnemonics (ADD, SUB) that are converted to machine code by an assembler.",
+        "compiler_vs_interpreter": "A compiler translates the whole program at once and creates an executable; an interpreter translates line by line and shows errors immediately.",
+        "high_level_advantages": "High-level languages are portable (run on different computers), easy to debug, and closer to human language.",
+        "analog_vs_digital": "Analog computers handle continuous data (speedometers, thermometers); digital computers handle discrete binary data (most PCs).",
+        "ipso_cycle": "The basic computer cycle is Input → Process → Store → Output (IPSO)."
+      },
+      "notable_figures": [
+        "Charles Babbage (1791-1871) - Designed the Analytical Engine, considered the father of the computer",
+        "Ada Lovelace (1815-1852) - Wrote the first algorithm for Babbage's machine, considered the first programmer",
+        "John von Neumann (1903-1957) - Developed the stored-program computer architecture used in modern computers",
+        "Grace Hopper (1906-1992) - Developed the first compiler and popularized the term 'debugging'",
+        "Tim Berners-Lee (1955-) - Invented the World Wide Web and HTML"
+      ],
+      "important_events": [
+        "1837 - Charles Babbage designs the Analytical Engine",
+        "1843 - Ada Lovelace writes the first computer algorithm",
+        "1940s - First generation computers using vacuum tubes (ENIAC, 1945)",
+        "1950s - Second generation using transistors",
+        "1960s - Third generation using Integrated Circuits",
+        "1970s - Fourth generation using microprocessors (Intel 4004, 1971)",
+        "1980s - Personal computers become widespread",
+        "1990s - Fifth generation (AI) and the World Wide Web"
+      ],
+      "worked_examples": [
+        "Classify the following: (a) IBM System z (b) Intel Core i7 laptop (c) Weather forecasting machine. Answer: (a) Mainframe, (b) Microcomputer, (c) Supercomputer.",
+        "What is the difference between a compiler and an interpreter? A compiler translates the entire program at once and produces an executable file; an interpreter translates and executes line by line.",
+        "Name the three types of programming languages. Machine language, Assembly language, and High-level language.",
+        "Why is machine language called machine-dependent? Because it uses binary code (0s and 1s) specific to a particular CPU architecture."
+      ],
+      "exercises": [
+        {
+          "question": "What is a computer?",
+          "answer": "An electronic device that accepts input, processes data, produces output, and stores results."
+        },
+        {
+          "question": "Define machine language.",
+          "answer": "A low-level language consisting of binary digits (0s and 1s) that the CPU directly understands."
+        },
+        {
+          "question": "What is the difference between a compiler and an interpreter?",
+          "answer": "A compiler translates the whole program at once; an interpreter translates line by line."
+        },
+        {
+          "question": "Name any three high-level languages.",
+          "answer": "BASIC, C, Python, Java (any three)."
+        },
+        {
+          "question": "What is an algorithm?",
+          "answer": "A step-by-step procedure to solve a problem or complete a task."
+        },
+        {
+          "question": "Differentiate between analog and digital computers.",
+          "answer": "Analog computers process continuous data; digital computers process discrete binary data (0s and 1s)."
+        },
+        {
+          "question": "What is a supercomputer? Give one use.",
+          "answer": "The fastest, most powerful computer; used for weather forecasting, nuclear simulations, etc."
+        },
+        {
+          "question": "Who is known as the father of the computer?",
+          "answer": "Charles Babbage."
+        },
+        {
+          "question": "What are the five generations of computers based on?",
+          "answer": "The technology used: vacuum tubes, transistors, ICs, microprocessors, and AI/ULSI."
+        },
+        {
+          "question": "What is the role of an assembler?",
+          "answer": "It translates assembly language code into machine language."
+        },
+        {
+          "question": "Why are high-level languages easier to learn?",
+          "answer": "They use English-like words and mathematical symbols instead of binary codes."
+        },
+        {
+          "question": "What is a microcomputer? Give two examples.",
+          "answer": "A small, single-user computer; examples: desktop, laptop, tablet, smartphone."
+        },
+        {
+          "question": "What does IPSO stand for in computing?",
+          "answer": "Input, Process, Store, Output."
+        },
+        {
+          "question": "Name the first programmer in history.",
+          "answer": "Ada Lovelace."
+        },
+        {
+          "question": "What is a program?",
+          "answer": "A set of instructions written in a programming language that tells the computer what to do."
+        }
+      ],
+      "key_facts": [
+        "The word 'computer' comes from 'compute', meaning to calculate.",
+        "ENIAC (1945) was the first general-purpose electronic digital computer, weighing 30 tons.",
+        "Machine language is the only language a computer can understand directly.",
+        "Assembly language uses mnemonics like ADD, SUB, MOV, JMP instead of binary.",
+        "Grace Hopper invented the first compiler in the 1950s.",
+        "The Intel 4004 (1971) was the first microprocessor.",
+        "Supercomputers are measured in FLOPS (Floating Point Operations Per Second); the fastest exceed 1 ExaFLOP.",
+        "Ada Lovelace's notes on Babbage's Analytical Engine contained the first algorithm.",
+        "High-level languages are portable across different types of computers.",
+        "A hybrid computer combines analog and digital features, used in hospitals (ECG machines)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Evolution of Computers Through Generations",
+          "sub_topic": "From Vacuum Tubes to Artificial Intelligence",
+          "detailed_content": "Computers have evolved through 5 generations: (1) 1st Gen (1940-56) used vacuum tubes — huge, slow, generated heat (ENIAC, UNIVAC); (2) 2nd Gen (1956-63) used transistors — smaller, faster, more reliable; (3) 3rd Gen (1964-71) used Integrated Circuits (ICs) — even smaller, keyboards and monitors introduced; (4) 4th Gen (1971-present) used microprocessors — personal computers, GUI, internet; (5) 5th Gen (present-future) uses AI, ULSI chips, parallel processing, and quantum computing. Each generation brought dramatic improvements in size, speed, cost, and reliability.",
+          "key_concepts": [
+            "vacuum tube",
+            "transistor",
+            "integrated circuit",
+            "microprocessor",
+            "artificial intelligence",
+            "generation"
+          ],
+          "formulas": [],
+          "examples": [
+            "ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons.",
+            "Modern smartphones use 5th generation technology with AI capabilities."
+          ],
+          "experiment": "Create a timeline chart showing the 5 generations of computers with their key technology, example machines, and years."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "File Management: Organisation of Data",
+      "definitions": {
+        "Data": "Raw, unorganized facts and figures (numbers, text, images) that a computer processes to produce information.",
+        "File": "A collection of related data or information stored under a single name on a storage device.",
+        "Folder (Directory)": "A container used to organize and store files and other folders (sub-folders) on a computer.",
+        "File Name": "The name given to a file, usually consisting of a base name and an extension (e.g., report.docx).",
+        "File Extension": "The suffix after the dot in a file name that indicates the file type (e.g., .txt, .jpg, .mp3).",
+        "Path": "The location of a file or folder, e.g., C:\\Users\\Student\\Documents\\report.docx.",
+        "File Operation": "Any action performed on a file: create, open, read, write, copy, move, delete, rename.",
+        "Copy": "Creating a duplicate of a file in another location; the original remains unchanged.",
+        "Move": "Transferring a file from one location to another; the original is removed from the source.",
+        "Delete": "Removing a file from the storage; it goes to the Recycle Bin (Windows) or Trash (Mac) before permanent removal.",
+        "Rename": "Changing the name of an file or folder without changing its content or location.",
+        "Search": "Finding a file or folder by name, type, date, or other criteria.",
+        "Sort": "Arranging files in a specific order: by name, size, type, or date modified.",
+        "Recycle Bin": "A temporary storage area where deleted files are kept until permanently erased or restored.",
+        "File Attributes": "Properties of a file such as Read-only, Hidden, Archive, and System.",
+        "Drive": "A storage device or partition, e.g., C: (hard disk), D: (second partition), E: (USB drive).",
+        "Root Directory": "The top-level folder of a drive, e.g., C:\\.",
+        "Subfolder": "A folder contained within another folder."
+      },
+      "key_concepts": {
+        "file_naming_rules": "File names can contain letters, numbers, spaces, and some symbols, but not \\/:*?\"<>|. Maximum length is usually 255 characters.",
+        "common_extensions": ".txt (text), .docx (Word), .xlsx (Excel), .pptx (PowerPoint), .jpg/.png (image), .mp3 (audio), .mp4 (video), .pdf (document), .zip (compressed).",
+        "file_operations": "Basic operations: Create, Open, Save, Close, Copy, Cut, Paste, Delete, Rename, Search, Sort.",
+        "copy_vs_move": "Copy duplicates a file (original stays); Move transfers it (original is removed from source).",
+        "sorting_options": "Files can be sorted by Name (A-Z), Size (small to large), Type (by extension), or Date Modified (oldest to newest).",
+        "folder_hierarchy": "Folders are organized in a tree structure: Drive → Root → Folders → Subfolders → Files.",
+        "file_attributes": "Read-only (cannot be modified), Hidden (not shown normally), Archive (backup flag), System (OS files).",
+        "delete_vs_permanent_delete": "Deleting sends a file to the Recycle Bin (recoverable); emptying the Recycle Bin permanently deletes it."
+      },
+      "notable_figures": [
+        "Douglas Engelbart (1925-2013) - Invented the computer mouse and pioneered GUI concepts",
+        "Bill Gates (1955-) - Co-founded Microsoft, developed MS-DOS and Windows operating systems",
+        "Grace Hopper - Popularized the concept of machine-independent programming languages"
+      ],
+      "important_events": [
+        "1964 - The term 'file' and hierarchical file systems introduced with OS/360",
+        "1974 - Xerox Alto introduced the first GUI with folders and icons",
+        "1985 - Microsoft Windows 1.0 introduced graphical file management",
+        "1995 - Windows 95 introduced the Recycle Bin and Start menu",
+        "2001 - macOS introduced Finder with modern file management"
+      ],
+      "worked_examples": [
+        "Identify the file extension and type: (a) notes.txt (b) photo.jpg (c) song.mp3. Answer: (a) .txt = text file, (b) .jpg = image, (c) .mp3 = audio.",
+        "What is the difference between Copy and Move? Copy creates a duplicate and keeps the original; Move transfers the file and removes it from the source.",
+        "How do you permanently delete a file? First delete it (goes to Recycle Bin), then empty the Recycle Bin.",
+        "Name three ways to sort files in a folder. By name, by size, by type, or by date modified."
+      ],
+      "exercises": [
+        {
+          "question": "What is a file?",
+          "answer": "A collection of related data or information stored under a single name."
+        },
+        {
+          "question": "What is a folder?",
+          "answer": "A container used to organize and store files and other folders."
+        },
+        {
+          "question": "What is a file extension? Give three examples.",
+          "answer": "The suffix after the dot indicating file type; e.g., .txt, .jpg, .mp3."
+        },
+        {
+          "question": "Differentiate between Copy and Move.",
+          "answer": "Copy duplicates a file (original stays); Move transfers it (original removed)."
+        },
+        {
+          "question": "What is the Recycle Bin?",
+          "answer": "A temporary storage for deleted files before permanent removal."
+        },
+        {
+          "question": "How do you rename a file?",
+          "answer": "Right-click the file, select Rename, type the new name, and press Enter."
+        },
+        {
+          "question": "Name four ways to sort files.",
+          "answer": "By name, size, type, or date modified."
+        },
+        {
+          "question": "What are the rules for naming a file?",
+          "answer": "Can use letters, numbers, spaces; cannot use \\/:*?\"<>|; max 255 characters."
+        },
+        {
+          "question": "What is a path?",
+          "answer": "The location of a file or folder, e.g., C:\\Users\\Student\\doc.txt."
+        },
+        {
+          "question": "What is the difference between Delete and Permanent Delete?",
+          "answer": "Delete sends to Recycle Bin (recoverable); permanent delete removes it completely."
+        },
+        {
+          "question": "What is a subfolder?",
+          "answer": "A folder contained within another folder."
+        },
+        {
+          "question": "What is a root directory?",
+          "answer": "The top-level folder of a drive, e.g., C:\\"
+        },
+        {
+          "question": "Name three file attributes.",
+          "answer": "Read-only, Hidden, Archive."
+        },
+        {
+          "question": "What does the .pdf extension indicate?",
+          "answer": "A PDF (Portable Document Format) file."
+        },
+        {
+          "question": "How do you search for a file?",
+          "answer": "Use the Search box in File Explorer and type the file name or part of it."
+        }
+      ],
+      "key_facts": [
+        "The concept of hierarchical file systems was introduced in the 1960s.",
+        "Windows uses backslash (\\) in paths; Linux/Mac use forward slash (/).",
+        "The Recycle Bin was introduced in Windows 95.",
+        "File extensions help the operating system know which program to open a file with.",
+        "Hidden files are not shown by default in File Explorer.",
+        "The maximum file name length in Windows is 255 characters (including the path).",
+        "USB drives are plug-and-play devices recognized automatically by the OS.",
+        "Cloud storage (Google Drive, OneDrive) allows file access from any device with internet.",
+        "Read-only files can be opened but not modified or deleted without changing the attribute.",
+        "Drag-and-drop is a quick way to move or copy files in a graphical interface."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Effective File Organization Strategies",
+          "sub_topic": "Keeping Your Digital Workspace Tidy",
+          "detailed_content": "Good file organization saves time and prevents data loss. Strategies include: (1) Create a logical folder hierarchy (e.g., Documents → School → Class 6 → Subjects); (2) Use descriptive file names with dates (e.g., 'Essay_Draft_2026-12-01.docx'); (3) Group related files in the same folder; (4) Regularly delete or archive old files; (5) Use cloud backup for important files; (6) Sort files by type or date for quick access; (7) Avoid using special characters in file names; (8) Keep desktop clean by moving files to appropriate folders. A well-organized file system makes retrieval fast and reduces the risk of losing important documents.",
+          "key_concepts": [
+            "folder hierarchy",
+            "descriptive naming",
+            "backup",
+            "organization",
+            "cloud storage"
+          ],
+          "formulas": [],
+          "examples": [
+            "A student's folder structure: Documents → School → Class6 → [Math, Science, English folders]",
+            "Naming convention: ProjectName_Version_Date (e.g., Report_v2_2026-12-01.docx)"
+          ],
+          "experiment": "Create a folder hierarchy for your school work: Main folder 'My School Work' with subfolders for each subject, and place sample files in them."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Word Processor: Tabular Presentation",
+      "definitions": {
+        "Word Processor": "Application software used to create, edit, format, and print text documents (e.g., Microsoft Word, Google Docs, LibreOffice Writer).",
+        "Table": "A grid of rows and columns used to organize and display data in a structured format.",
+        "Row": "A horizontal line of cells in a table, running from left to right.",
+        "Column": "A vertical line of cells in a table, running from top to bottom.",
+        "Cell": "The intersection of a row and a column in a table; the basic unit where data is entered.",
+        "Cell Address": "The location of a cell, identified by its column letter and row number (e.g., A1, B3).",
+        "Merge Cells": "Combining two or more adjacent cells into a single larger cell.",
+        "Split Cells": "Dividing a single cell into multiple smaller cells.",
+        "Table Border": "The lines that outline cells, rows, columns, or the entire table.",
+        "Cell Shading": "Applying a background color to a cell or group of cells.",
+        "AutoFormat": "A feature that applies a pre-designed style (borders, colors, fonts) to a table automatically.",
+        "Sort in Table": "Arranging the data in a table in ascending or descending order based on a column.",
+        "Formula in Table": "A calculation (like SUM, AVERAGE) performed on cell values within a table.",
+        "Header Row": "The top row of a table that contains column titles or labels.",
+        "Tabulator (Tab Key)": "A key used to move the cursor to the next cell in a table or to indent text."
+      },
+      "key_concepts": {
+        "table_structure": "A table consists of rows (horizontal) and columns (vertical); their intersection forms cells where data is entered.",
+        "creating_tables": "Tables can be created by: (1) Insert → Table (drag to select rows/cols), (2) Insert Table dialog (specify exact numbers), (3) Draw Table (freehand), (4) Convert text to table.",
+        "selecting_in_table": "Select a cell (click), row (click left border), column (click top border), or entire table (click the table move handle).",
+        "inserting_deleting": "Insert or delete rows/columns by right-clicking and choosing Insert/Delete, or using the Table Layout tab.",
+        "merging_splitting": "Merge cells to combine them; split a cell to divide it into rows or columns.",
+        "formatting_tables": "Format with borders, shading, fonts, alignment; use AutoFormat for quick professional styles.",
+        "sorting_data": "Tables can be sorted by any column in ascending (A-Z, 0-9) or descending (Z-A, 9-0) order.",
+        "table_formulas": "Word tables support simple formulas: =SUM(ABOVE), =AVERAGE(LEFT), =PRODUCT(RIGHT), etc."
+      },
+      "notable_figures": [
+        "Charles Simonyi (1948-) - Led development of Microsoft Word and the WYSIWYG concept",
+        "Butler Lampson (1943-) - Pioneered WYSIWYG editing at Xerox PARC",
+        "Ivan Sutherland (1938-) - Created Sketchpad, an early graphical editing program"
+      ],
+      "important_events": [
+        "1969 - Bravo, the first WYSIWYG word processor, developed at Xerox PARC",
+        "1983 - Microsoft Word 1.0 released for MS-DOS",
+        "1989 - Microsoft Word for Windows introduced graphical table editing",
+        "1995 - Word 95 introduced improved table AutoFormat",
+        "2007 - Word 2007 introduced the Ribbon interface and enhanced table styles"
+      ],
+      "worked_examples": [
+        "How do you insert a 3×4 table? Go to Insert → Table, drag to select 3 columns and 4 rows, then click.",
+        "What is the difference between merging and splitting cells? Merging combines multiple cells into one; splitting divides one cell into several.",
+        "How do you add a row at the bottom of a table? Click in the last cell, press Tab, and a new row is added automatically.",
+        "How do you sort a table by name in ascending order? Select the table, go to Layout → Sort, choose the Name column, and select Ascending."
+      ],
+      "exercises": [
+        {
+          "question": "What is a word processor?",
+          "answer": "Application software for creating, editing, formatting, and printing text documents."
+        },
+        {
+          "question": "What is a table in a word processor?",
+          "answer": "A grid of rows and columns used to organize and display data."
+        },
+        {
+          "question": "What is a cell?",
+          "answer": "The intersection of a row and a column in a table."
+        },
+        {
+          "question": "How do you insert a table?",
+          "answer": "Go to Insert → Table, then select the number of rows and columns."
+        },
+        {
+          "question": "What is merging cells?",
+          "answer": "Combining two or more adjacent cells into a single larger cell."
+        },
+        {
+          "question": "How do you add a new row at the end of a table?",
+          "answer": "Click in the last cell and press the Tab key."
+        },
+        {
+          "question": "What is cell shading?",
+          "answer": "Applying a background color to a cell or group of cells."
+        },
+        {
+          "question": "How do you delete a column from a table?",
+          "answer": "Right-click the column, select Delete → Column."
+        },
+        {
+          "question": "What is AutoFormat?",
+          "answer": "A feature that applies a pre-designed style to a table automatically."
+        },
+        {
+          "question": "How do you sort data in a table?",
+          "answer": "Select the table, go to Layout → Sort, choose the column and order."
+        },
+        {
+          "question": "What is the Tab key used for in a table?",
+          "answer": "To move to the next cell; pressing Tab in the last cell adds a new row."
+        },
+        {
+          "question": "Name two word processing software.",
+          "answer": "Microsoft Word, Google Docs, LibreOffice Writer (any two)."
+        },
+        {
+          "question": "What is a header row?",
+          "answer": "The top row of a table containing column titles or labels."
+        },
+        {
+          "question": "How do you split a cell?",
+          "answer": "Right-click the cell, select Split Cells, and specify the number of rows/columns."
+        },
+        {
+          "question": "What formula would you use to add all numbers in a column?",
+          "answer": "=SUM(ABOVE)"
+        }
+      ],
+      "key_facts": [
+        "WYSIWYG stands for 'What You See Is What You Get' — the document on screen looks like the printed version.",
+        "Microsoft Word is the most widely used word processor worldwide.",
+        "The Tab key moves the cursor to the next cell; Shift+Tab moves to the previous cell.",
+        "Tables can have up to 63 columns and 32,767 rows in Microsoft Word.",
+        "AutoFormat provides ready-made professional table styles with borders and shading.",
+        "You can convert text separated by tabs or commas into a table.",
+        "Diagonal cell borders can be added to create split header cells.",
+        "Tables can be nested (a table inside a table cell).",
+        "Word supports formulas like SUM, AVERAGE, MAX, MIN, COUNT in tables.",
+        "Gridlines are the faint lines showing cell boundaries; they don't print unless borders are applied."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Designing Professional Tables",
+          "sub_topic": "Best Practices for Readable and Attractive Tables",
+          "detailed_content": "Well-designed tables improve readability and communication. Best practices: (1) Use a clear, descriptive title above the table; (2) Include a header row with bold text and shading; (3) Keep column widths proportional to content; (4) Use consistent alignment (numbers right-aligned, text left-aligned); (5) Apply alternating row shading (zebra striping) for easier reading; (6) Use borders sparingly — only where needed; (7) Avoid overcrowding — leave white space; (8) Use AutoFormat for quick professional styles; (9) Repeat header rows on printed pages that span multiple pages; (10) Sort data logically. A good table presents information clearly and professionally.",
+          "key_concepts": [
+            "header row",
+            "alignment",
+            "shading",
+            "borders",
+            "readability",
+            "AutoFormat"
+          ],
+          "formulas": [],
+          "examples": [
+            "A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors",
+            "A timetable table with days as columns and periods as rows"
+          ],
+          "experiment": "Create a table showing your weekly timetable with days as columns and periods as rows. Apply a professional style with a shaded header row."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Word Processor: Mail Merge",
+      "definitions": {
+        "Mail Merge": "A feature that combines a main document with a data source to produce multiple personalized documents (letters, labels, emails) efficiently.",
+        "Main Document": "The template document containing fixed text and merge fields (e.g., a letter with placeholders for name and address).",
+        "Data Source": "A file (Excel, Access, CSV) containing variable information like names, addresses, and other details for each recipient.",
+        "Merge Field": "A placeholder in the main document where data from the data source is inserted (e.g., «Name», «Address»).",
+        "Recipient": "Each individual entry (row) in the data source for whom a personalized document is generated.",
+        "Data Field (Column)": "A category of information in the data source, e.g., Name, Address, City, Email.",
+        "Record (Row)": "A complete set of information for one recipient in the data source (one row).",
+        "Preview Results": "A mail merge feature that shows how the merged document will look before finalizing.",
+        "Finish & Merge": "The final step in mail merge that generates the individual documents or prints them.",
+        "Directory Merge": "A type of mail merge that creates a single document listing all recipients (like a directory or catalog).",
+        "Labels Merge": "A mail merge type that creates address labels for envelopes or packages.",
+        "Email Merge": "A mail merge type that sends personalized emails to each recipient.",
+        "Filtering": "Selecting only specific recipients from the data source based on criteria (e.g., only students with marks > 80).",
+        "Sorting in Data Source": "Arranging recipients in a specific order before merging.",
+        "Greeting Line": "A personalized greeting inserted at the start of a mail merge letter (e.g., 'Dear John,').",
+        "Address Block": "A merge field that inserts a formatted address from the data source."
+      },
+      "key_concepts": {
+        "mail_merge_steps": "Steps: (1) Create main document, (2) Connect data source, (3) Insert merge fields, (4) Preview results, (5) Finish & Merge.",
+        "main_vs_data": "The main document has fixed text + merge fields; the data source has variable data (one row per recipient).",
+        "data_source_formats": "Data sources can be Excel spreadsheets, Access databases, CSV files, or Outlook contacts.",
+        "merge_fields_types": "Common fields: Name, Address, City, State, ZIP, Email, Phone, Greeting Line, Address Block.",
+        "merge_types": "Four types: Letters, Emails, Envelopes, Labels, and Directory (single document with all records).",
+        "filtering_recipients": "You can exclude certain recipients by filtering (e.g., only merge with students in Class 6A).",
+        "preview_before_merge": "Always preview results to check that fields are placed correctly before generating final documents.",
+        "efficiency": "Mail merge saves time by creating hundreds of personalized documents from one template and a data list."
+      },
+      "notable_figures": [
+        "Charles Simonyi - Developed mail merge as part of Microsoft Word",
+        "Butler Lampson - Contributed to early document processing concepts at Xerox PARC"
+      ],
+      "important_events": [
+        "1970s - Mail merge concepts developed with early word processors (Vyx, MailMerge)",
+        "1983 - Microsoft Word introduced mail merge functionality",
+        "1990s - Mail merge became standard in Word with wizard-based interfaces",
+        "2000s - Email merge added for bulk personalized email campaigns"
+      ],
+      "worked_examples": [
+        "You need to send 100 personalized invitation letters. How does mail merge help? Create one letter template with «Name» and «Address» fields, connect an Excel list of 100 recipients, and merge to generate 100 unique letters.",
+        "What is the difference between a main document and a data source? The main document is the template with fixed text and merge fields; the data source contains the variable data (names, addresses) for each recipient.",
+        "How do you insert a merge field? Place the cursor where you want the data, go to Mailings → Insert Merge Field, and select the field (e.g., Name).",
+        "What are the steps of mail merge? (1) Create main document, (2) Connect data source, (3) Insert merge fields, (4) Preview results, (5) Finish & Merge."
+      ],
+      "exercises": [
+        {
+          "question": "What is mail merge?",
+          "answer": "A feature that combines a main document with a data source to create multiple personalized documents."
+        },
+        {
+          "question": "What is a main document?",
+          "answer": "The template containing fixed text and merge fields."
+        },
+        {
+          "question": "What is a data source?",
+          "answer": "A file containing variable information (names, addresses) for each recipient."
+        },
+        {
+          "question": "What is a merge field?",
+          "answer": "A placeholder in the main document where data from the data source is inserted."
+        },
+        {
+          "question": "Name three types of mail merge.",
+          "answer": "Letters, Emails, Envelopes, Labels, Directory (any three)."
+        },
+        {
+          "question": "What is the purpose of Preview Results?",
+          "answer": "To check how the merged document will look before finalizing."
+        },
+        {
+          "question": "What file formats can be used as a data source?",
+          "answer": "Excel, Access, CSV, Outlook contacts."
+        },
+        {
+          "question": "What is filtering in mail merge?",
+          "answer": "Selecting only specific recipients based on criteria."
+        },
+        {
+          "question": "How do you insert a Greeting Line?",
+          "answer": "Go to Mailings → Greeting Line and choose the format (e.g., 'Dear Name,')."
+        },
+        {
+          "question": "What is an Address Block?",
+          "answer": "A merge field that inserts a formatted address from the data source."
+        },
+        {
+          "question": "What is a Directory merge?",
+          "answer": "A merge that creates a single document listing all recipients."
+        },
+        {
+          "question": "Name the five steps of mail merge.",
+          "answer": "Create main document, connect data source, insert merge fields, preview, finish & merge."
+        },
+        {
+          "question": "Why is mail merge useful?",
+          "answer": "It saves time by creating many personalized documents from one template and a data list."
+        },
+        {
+          "question": "What is a record in a data source?",
+          "answer": "A complete set of information for one recipient (one row)."
+        },
+        {
+          "question": "What is a field in a data source?",
+          "answer": "A category of information (column), e.g., Name, Address, City."
+        }
+      ],
+      "key_facts": [
+        "Mail merge can create hundreds or thousands of personalized documents in minutes.",
+        "Merge fields appear as «FieldName» in the main document.",
+        "The data source must have a header row with field names.",
+        "You can use rules in mail merge (e.g., If-Then-Else) for conditional content.",
+        "Email merge sends individual emails to each recipient's address from the data source.",
+        "Labels merge is commonly used for address labels on envelopes and packages.",
+        "Mail merge was one of the first 'batch processing' features in word processors.",
+        "You can exclude recipients by right-clicking Preview Results and choosing 'Exclude Recipient'.",
+        "The merged documents can be saved as a new file, printed, or sent as emails.",
+        "Microsoft Word's Mailings tab contains all mail merge tools."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Real-World Applications of Mail Merge",
+          "sub_topic": "Using Mail Merge for Efficiency in Daily Tasks",
+          "detailed_content": "Mail merge is widely used in business and education: (1) Schools send personalized report cards or invitation letters to parents; (2) Businesses send bulk invoices, salary slips, or marketing letters; (3) Organizations send event invitations with personalized greetings; (4) Government offices issue certificates or notices to many citizens; (5) Email merge sends personalized newsletters or promotional emails. The key advantage is efficiency — instead of typing 500 letters manually, you create one template and let the computer generate all 500 with correct names and addresses. Advanced uses include conditional content (e.g., 'Dear Mr./Ms.' based on gender) and merging with images (e.g., personalized certificates with photos).",
+          "key_concepts": [
+            "personalization",
+            "efficiency",
+            "bulk mailing",
+            "conditional content",
+            "business use"
+          ],
+          "formulas": [],
+          "examples": [
+            "A school sends 200 personalized holiday greeting letters to parents using mail merge",
+            "A company generates 500 salary slips from an Excel payroll sheet"
+          ],
+          "experiment": "Create a mail merge: Make a main document (invitation letter) and an Excel data source with 5 students' names and addresses. Merge to generate 5 personalized letters."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Presentation Software: Visual Effects",
+      "definitions": {
+        "Presentation Software": "Application used to create slide shows for presentations (e.g., Microsoft PowerPoint, Google Slides, LibreOffice Impress).",
+        "Slide": "A single page or frame in a presentation, similar to a page in a document.",
+        "Slide Show": "The full-screen display of slides, shown one after another, used for presentations.",
+        "Slide Layout": "A pre-designed arrangement of placeholders for text, images, charts, and other content on a slide.",
+        "Template": "A pre-designed presentation with a theme, colors, fonts, and layouts that can be used as a starting point.",
+        "Theme": "A set of design elements (colors, fonts, effects) that give a presentation a consistent look.",
+        "Transition": "A visual effect applied between slides when moving from one slide to the next during a slide show.",
+        "Animation": "A visual effect applied to individual elements (text, images) within a slide to make them appear, move, or disappear.",
+        "Custom Animation": "User-defined animation settings for specific objects on a slide.",
+        "Slide Sorter View": "A view showing all slides as thumbnails, useful for reordering, deleting, or duplicating slides.",
+        "Normal View": "The default editing view showing the current slide, slide thumbnails, and notes pane.",
+        "Slide Show View": "The full-screen presentation mode where the audience sees the slides.",
+        "Master Slide": "A template slide that controls the overall design, fonts, and layout of all slides in a presentation.",
+        "Action Button": "A clickable button on a slide that performs an action (e.g., go to next slide, play sound, open a file).",
+        "Hyperlink": "A clickable link that jumps to another slide, file, or web page.",
+        "Media Clip": "Audio, video, or animation embedded in a slide.",
+        "Speaker Notes": "Notes added by the presenter to help during the presentation; not shown on the projected slide.",
+        "Placeholder": "A boxed area on a slide layout that holds content like text, images, or charts."
+      },
+      "key_concepts": {
+        "presentation_views": "Four main views: Normal (edit), Slide Sorter (reorder), Slide Show (present), Master (design).",
+        "transition_vs_animation": "Transitions affect the whole slide (between slides); animations affect individual objects within a slide.",
+        "transition_types": "Examples: Fade, Push, Wipe, Split, Zoom, Morph, Dissolve. Each can have speed and sound settings.",
+        "animation_types": "Four categories: Entrance (appear), Emphasis (highlight), Exit (disappear), Motion Paths (move along a path).",
+        "creating_slides": "Add a new slide with New Slide button or Ctrl+M; choose a layout (Title, Title and Content, Blank, etc.).",
+        "adding_media": "Insert images, audio, and video from the Insert tab; media can be played during the slide show.",
+        "hyperlinks_actions": "Hyperlinks connect to other slides, files, or web pages; action buttons provide clickable navigation.",
+        "slide_master": "Editing the Slide Master changes the design of all slides at once (fonts, colors, logos, backgrounds).",
+        "presenter_view": "During a slide show, the presenter sees notes and upcoming slides while the audience sees only the current slide."
+      },
+      "notable_figures": [
+        "Robert Gaskins (1947-) - Created PowerPoint (originally 'Presenter') at Forethought Inc.",
+        "Dennis Austin - Co-developed PowerPoint with Robert Gaskins",
+        "Bing Gordon - Early contributor to presentation software design"
+      ],
+      "important_events": [
+        "1987 - PowerPoint 1.0 released for Macintosh (originally 'Presenter')",
+        "1990 - PowerPoint included in Microsoft Office suite",
+        "1999 - PowerPoint 2000 introduced improved transitions and animations",
+        "2010 - PowerPoint 2010 added the Morph transition and improved media support",
+        "2016 - PowerPoint introduced Designer (AI-powered slide design suggestions)"
+      ],
+      "worked_examples": [
+        "What is the difference between a transition and an animation? A transition is the effect between two slides; an animation is the effect on an object within a slide.",
+        "How do you apply a transition to all slides? Select a transition, then click 'Apply to All' in the Transitions tab.",
+        "How do you add a new slide? Click New Slide on the Home tab or press Ctrl+M, then choose a layout.",
+        "What are the four types of animations? Entrance, Emphasis, Exit, and Motion Paths."
+      ],
+      "exercises": [
+        {
+          "question": "What is presentation software? Give two examples.",
+          "answer": "Software for creating slide shows; e.g., Microsoft PowerPoint, Google Slides, LibreOffice Impress."
+        },
+        {
+          "question": "What is a slide?",
+          "answer": "A single page or frame in a presentation."
+        },
+        {
+          "question": "What is the difference between a transition and an animation?",
+          "answer": "Transition is the effect between slides; animation is the effect on objects within a slide."
+        },
+        {
+          "question": "Name the four types of animations.",
+          "answer": "Entrance, Emphasis, Exit, Motion Paths."
+        },
+        {
+          "question": "What is Slide Sorter View used for?",
+          "answer": "To see all slides as thumbnails for reordering, deleting, or duplicating."
+        },
+        {
+          "question": "How do you add a new slide?",
+          "answer": "Click New Slide on the Home tab or press Ctrl+M."
+        },
+        {
+          "question": "What is a Slide Master?",
+          "answer": "A template slide that controls the design of all slides in a presentation."
+        },
+        {
+          "question": "What is an action button?",
+          "answer": "A clickable button that performs an action like going to the next slide or playing a sound."
+        },
+        {
+          "question": "What is a hyperlink in a presentation?",
+          "answer": "A clickable link that jumps to another slide, file, or web page."
+        },
+        {
+          "question": "How do you apply a transition to all slides?",
+          "answer": "Select a transition and click 'Apply to All' in the Transitions tab."
+        },
+        {
+          "question": "What is Speaker Notes?",
+          "answer": "Notes added by the presenter to help during the presentation; not shown on the projected slide."
+        },
+        {
+          "question": "What is a template?",
+          "answer": "A pre-designed presentation with a theme, colors, fonts, and layouts."
+        },
+        {
+          "question": "How do you insert an image into a slide?",
+          "answer": "Go to Insert → Pictures, select the image file, and click Insert."
+        },
+        {
+          "question": "What is a placeholder?",
+          "answer": "A boxed area on a slide layout that holds content like text or images."
+        },
+        {
+          "question": "What is the Slide Show View?",
+          "answer": "The full-screen presentation mode where the audience sees the slides."
+        }
+      ],
+      "key_facts": [
+        "PowerPoint was originally called 'Presenter' and was developed at Forethought Inc.",
+        "PowerPoint was acquired by Microsoft in 1987 for $14 million.",
+        "The first PowerPoint ran on Macintosh and used black-and-white graphics.",
+        "Transitions can have sound effects and timing (automatic or on click).",
+        "Animations can be sequenced to appear one after another or simultaneously.",
+        "The Morph transition smoothly animates objects between slides (introduced in 2016).",
+        "Slide Masters ensure consistent design across all slides.",
+        "You can embed video and audio directly into slides.",
+        "Presenter View shows notes and the next slide to the presenter while the audience sees only the current slide.",
+        "Google Slides allows real-time collaboration with multiple users editing simultaneously."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Creating Effective Presentations",
+          "sub_topic": "Design Principles for Engaging Slide Shows",
+          "detailed_content": "A good presentation communicates clearly and keeps the audience engaged. Key principles: (1) Keep slides simple — avoid too much text (use bullet points, not paragraphs); (2) Use large, readable fonts (at least 24pt for body text); (3) Apply a consistent theme and color scheme; (4) Use high-quality images and graphics; (5) Limit animations and transitions — use them to emphasize, not distract; (6) Follow the 6×6 rule — no more than 6 bullet points per slide, 6 words per line; (7) Practice your delivery; (8) Use Speaker Notes for details; (9) End with a summary or Q&A slide; (10) Test the presentation on the actual equipment before presenting. Remember: the slides support you, not replace you.",
+          "key_concepts": [
+            "simplicity",
+            "readability",
+            "consistency",
+            "visual aids",
+            "audience engagement"
+          ],
+          "formulas": [],
+          "examples": [
+            "A science project presentation with one image per slide and 3-4 bullet points",
+            "A book report with a cover slide, summary, characters, and conclusion"
+          ],
+          "experiment": "Create a 5-slide presentation about your favorite hobby. Use a theme, add images, apply one transition, and add animations to your text."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Scratch Programming: Game Creation",
+      "definitions": {
+        "Scratch": "A block-based visual programming language developed by MIT, used to create games, stories, and animations.",
+        "Sprite": "An object in Scratch that can move, speak, and perform actions on the stage (e.g., a cat, character, or shape).",
+        "Stage": "The white area where sprites perform and the project is displayed.",
+        "Script (Code)": "A collection of blocks snapped together to give instructions to a sprite.",
+        "Block": "A single command in Scratch (e.g., 'move 10 steps', 'say Hello'). Blocks are color-coded by category.",
+        "Costume": "An appearance or image of a sprite; a sprite can have multiple costumes for animation.",
+        "Backdrop (Background)": "The background image of the stage; a project can have multiple backdrops.",
+        "Event Block": "A block that starts a script when something happens (e.g., 'When Green Flag Clicked', 'When Key Pressed').",
+        "Motion Block": "Blocks that control movement (e.g., move, turn, go to, glide).",
+        "Looks Block": "Blocks that control appearance (e.g., say, think, show, hide, change size, switch costume).",
+        "Sound Block": "Blocks that play sounds or music (e.g., play sound, change volume).",
+        "Control Block": "Blocks that manage the flow of the program (e.g., wait, repeat, if-then, forever).",
+        "Sensing Block": "Blocks that detect conditions (e.g., touching color, key pressed, mouse position).",
+        "Operators Block": "Blocks for math and logic (e.g., add, subtract, random number, comparison).",
+        "Variables Block": "Blocks for storing and changing values (e.g., score, lives, timer).",
+        "Pen Block": "Blocks that let a sprite draw on the stage (e.g., pen down, set color, set size).",
+        "Broadcast": "A message sent by one sprite to trigger scripts in other sprites or the stage.",
+        "Loop": "A control structure that repeats a set of instructions (e.g., repeat 10, forever).",
+        "Condition (If-Then)": "A control structure that performs an action only if a condition is true."
+      },
+      "key_concepts": {
+        "scratch_window": "The Scratch window has: Stage (right), Sprite pane (bottom-right), Blocks palette (left), Scripts area (center), Toolbar (top).",
+        "block_categories": "10 categories: Motion, Looks, Sound, Events, Control, Sensing, Operators, Variables, My Blocks, Pen.",
+        "event_driven": "Scratch programs are event-driven — scripts start when an event occurs (green flag, key press, click, broadcast).",
+        "sprite_interaction": "Sprites can interact through broadcasting, touching detection, and shared variables.",
+        "loops": "Loops (repeat, forever, repeat until) save time by repeating actions without rewriting code.",
+        "conditionals": "If-then and if-then-else blocks let the program make decisions based on conditions.",
+        "variables_usage": "Variables store values like score, lives, or timer that change during the game.",
+        "animation_technique": "Animation is created by switching costumes rapidly (e.g., next costume in a forever loop).",
+        "game_design": "A simple game needs: a player sprite, controls (arrow keys), a goal, scoring, and win/lose conditions."
+      },
+      "notable_figures": [
+        "Mitchel Resnick (1957-) - Led the Scratch project at MIT Media Lab",
+        "John Maloney - Lead designer of the Scratch programming language",
+        "Neil Fraser - Contributed to Scratch's block-based interface"
+      ],
+      "important_events": [
+        "2003 - Scratch 1.0 released by the MIT Media Lab Lifelong Kindergarten Group",
+        "2007 - Scratch 1.4 released with improved features",
+        "2013 - Scratch 2.0 released with online editor and cloud variables",
+        "2019 - Scratch 3.0 released with block-based editing in the browser",
+        "2020s - Scratch community exceeds 100 million shared projects worldwide"
+      ],
+      "worked_examples": [
+        "How do you make a sprite move across the screen? Use 'When Green Flag Clicked' → 'forever' → 'move 10 steps' → 'if on edge, bounce'.",
+        "How do you create a simple animation? Give a sprite two costumes, then use 'forever' → 'next costume' → 'wait 0.5 seconds'.",
+        "How do you make a sprite respond to a key press? Use 'When [Space] Key Pressed' → 'say Hello for 2 seconds'.",
+        "How do you keep score in a game? Create a variable 'score', set it to 0 at start, and 'change score by 1' when the goal is reached."
+      ],
+      "exercises": [
+        {
+          "question": "What is Scratch?",
+          "answer": "A block-based visual programming language for creating games, stories, and animations."
+        },
+        {
+          "question": "What is a sprite?",
+          "answer": "An object in Scratch that can move, speak, and perform actions on the stage."
+        },
+        {
+          "question": "What is the Stage?",
+          "answer": "The area where sprites perform and the project is displayed."
+        },
+        {
+          "question": "Name four categories of blocks in Scratch.",
+          "answer": "Motion, Looks, Sound, Events, Control, Sensing, Operators, Variables, Pen (any four)."
+        },
+        {
+          "question": "What is a costume?",
+          "answer": "An appearance or image of a sprite; a sprite can have multiple costumes."
+        },
+        {
+          "question": "What is a backdrop?",
+          "answer": "The background image of the stage."
+        },
+        {
+          "question": "How do you start a script in Scratch?",
+          "answer": "By using an event block like 'When Green Flag Clicked' or 'When Key Pressed'."
+        },
+        {
+          "question": "What is the difference between a loop and a conditional?",
+          "answer": "A loop repeats actions; a conditional performs an action only if a condition is true."
+        },
+        {
+          "question": "How do you make a sprite say something?",
+          "answer": "Use a Looks block: 'say [Hello] for [2] seconds' or 'say [Hello]'. "
+        },
+        {
+          "question": "What is broadcasting in Scratch?",
+          "answer": "A message sent by one sprite to trigger scripts in other sprites or the stage."
+        },
+        {
+          "question": "How do you create a variable?",
+          "answer": "Go to Variables → Make a Variable, give it a name, and choose its scope."
+        },
+        {
+          "question": "What is the Pen category used for?",
+          "answer": "To let a sprite draw shapes and patterns on the stage."
+        },
+        {
+          "question": "How do you make a sprite bounce off the edge?",
+          "answer": "Use 'if on edge, bounce' inside a motion loop."
+        },
+        {
+          "question": "What is the forever block used for?",
+          "answer": "To repeat the blocks inside it infinitely until the green flag is clicked again."
+        },
+        {
+          "question": "Name three components of the Scratch window.",
+          "answer": "Stage, Sprite pane, Blocks palette, Scripts area, Toolbar (any three)."
+        }
+      ],
+      "key_facts": [
+        "Scratch was developed at the MIT Media Lab by the Lifelong Kindergarten Group.",
+        "The default sprite in Scratch is an orange cat.",
+        "Scratch blocks snap together like puzzle pieces — they only fit where they logically belong.",
+        "Scratch is used in over 150 countries and is available in 70+ languages.",
+        "The Scratch community has shared over 100 million projects.",
+        "Scratch 3.0 runs in a web browser and does not require installation.",
+        "Yellow blocks are Event blocks (starters); Blue blocks are Motion; Purple are Looks.",
+        "Green blocks are Control, Light Blue are Sensing, Orange are Operators.",
+        "Cloud variables allow data to be shared online between users (in Scratch 2.0+).",
+        "Scratch teaches computational thinking: sequencing, loops, conditionals, and events."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Building a Simple Scratch Game",
+          "sub_topic": "Step-by-Step Game Design Process",
+          "detailed_content": "Creating a game in Scratch follows a design process: (1) Plan — decide the game idea, characters, and rules; (2) Set up — choose backdrops and sprites; (3) Code the player — add movement controls (arrow keys) using 'when key pressed' and 'change x/y by'; (4) Add a goal — create an object the player must collect or avoid; (5) Score — use a variable to track points; (6) Win/Lose conditions — use 'if touching' to detect collisions; (7) Test and debug — run the game and fix problems; (8) Polish — add sounds, animations, and a start/end screen. Example: A 'catch the falling objects' game where the player moves a basket left/right to catch falling fruits and gains points. This process teaches planning, problem-solving, and iterative design.",
+          "key_concepts": [
+            "game design",
+            "planning",
+            "player controls",
+            "scoring",
+            "collision detection",
+            "debugging"
+          ],
+          "formulas": [],
+          "examples": [
+            "A 'catch the apple' game: player moves a basket, catches falling apples, scores points",
+            "A 'maze' game: player navigates a sprite through a maze without touching walls"
+          ],
+          "experiment": "Create a simple game: Make a sprite move left/right with arrow keys and catch a falling object. Add a score variable that increases by 1 each time the object is caught."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "HTML: An Introduction",
+      "definitions": {
+        "HTML": "Hypertext Markup Language — the standard language for creating web pages and web applications.",
+        "Web Page": "A document that can be viewed in a web browser, written in HTML.",
+        "Markup Language": "A language that uses tags to define elements and structure of a document (not a programming language).",
+        "Tag": "A keyword in HTML enclosed in angle brackets (e.g., <html>, <p>, <a>) that defines an element.",
+        "Element": "A complete HTML unit consisting of an opening tag, content, and a closing tag (e.g., <p>Text</p>).",
+        "Attribute": "Additional information about an element, specified in the opening tag (e.g., <img src='pic.jpg'>).",
+        "Hypertext": "Text that contains links (hyperlinks) to other text or resources, allowing navigation between pages.",
+        "Hyperlink": "A clickable link (text or image) that navigates to another web page, file, or location.",
+        "Browser": "Software used to view web pages (e.g., Chrome, Firefox, Edge, Safari).",
+        "URL": "Uniform Resource Locator — the address of a web page on the internet (e.g., https://www.example.com).",
+        "DOCTYPE": "A declaration at the top of an HTML document telling the browser which HTML version is used (<!DOCTYPE html>).",
+        "Head": "The section of an HTML document containing metadata (title, charset, styles) not displayed on the page.",
+        "Body": "The section of an HTML document containing all visible content (text, images, links).",
+        "Heading Tags": "Tags h1 through h6 that define headings of different sizes (h1 is largest, h6 is smallest).",
+        "Paragraph Tag": "The <p> tag used to define a paragraph of text.",
+        "Line Break": "The <br> tag that inserts a line break without starting a new paragraph.",
+        "Horizontal Rule": "The <hr> tag that inserts a horizontal line to separate content.",
+        "Image Tag": "The <img> tag used to display an image on a web page.",
+        "Anchor Tag": "The <a> tag used to create hyperlinks.",
+        "List": "A collection of items; types include ordered (numbered), unordered (bulleted), and definition lists."
+      },
+      "key_concepts": {
+        "html_structure": "A basic HTML page: <!DOCTYPE html> → <html> → <head> (title, meta) → <body> (visible content).",
+        "tags_and_elements": "Tags are keywords in < >; an element = opening tag + content + closing tag (e.g., <p>Hi</p>).",
+        "void_elements": "Some tags don't need closing tags (self-closing): <br>, <hr>, <img>, <input>.",
+        "heading_hierarchy": "Use h1 for the main title, h2 for subheadings, down to h6; h1 should appear only once per page.",
+        "paragraphs_and_breaks": "Use <p> for paragraphs; <br> for a line break within text; <hr> for a horizontal separator.",
+        "images": "The <img> tag needs 'src' (image path) and 'alt' (alternative text) attributes.",
+        "hyperlinks": "The <a> tag with 'href' attribute creates links: <a href='page.html'>Click Here</a>.",
+        "lists": "Unordered list <ul> with <li> items (bullets); Ordered list <ol> with <li> items (numbers).",
+        "attributes": "Attributes provide extra info: src, href, alt, width, height, class, id, style.",
+        "viewing_html": "Save a file with .html extension and open it in a browser to see the rendered page."
+      },
+      "notable_figures": [
+        "Tim Berners-Lee (1955-) - Invented HTML and the World Wide Web at CERN in 1989-1991",
+        "Robert Cailliau - Co-developed the World Wide Web with Tim Berners-Lee",
+        "Ian Jacobs - Led the development of HTML 4.0 and co-founded the W3C",
+        "Anne van Kesteren - Contributed to modern HTML5 specifications"
+      ],
+      "important_events": [
+        "1989 - Tim Berners-Lee proposes the World Wide Web at CERN",
+        "1991 - HTML 1.0 first described publicly",
+        "1993 - HTML 2.0 standardized (RFC 1866)",
+        "1997 - HTML 4.0 published by W3C",
+        "2008 - HTML5 draft released, adding multimedia and semantic elements",
+        "2014 - HTML5 officially standardized by W3C"
+      ],
+      "worked_examples": [
+        "Write the basic structure of an HTML page. <!DOCTYPE html> <html> <head> <title>My Page</title> </head> <body> <h1>Hello</h1> <p>Welcome to my website.</p> </body> </html>",
+        "How do you display an image? Use <img src='photo.jpg' alt='A photo'>.",
+        "How do you create a hyperlink to another page? Use <a href='about.html'>About Us</a>.",
+        "What is the difference between <br> and <p>? <br> inserts a line break; <p> creates a new paragraph with spacing."
+      ],
+      "exercises": [
+        {
+          "question": "What does HTML stand for?",
+          "answer": "Hypertext Markup Language."
+        },
+        {
+          "question": "What is a tag in HTML?",
+          "answer": "A keyword enclosed in angle brackets (e.g., <p>, <h1>) that defines an element."
+        },
+        {
+          "question": "What is the difference between a tag and an element?",
+          "answer": "A tag is the keyword (<p>); an element is the complete unit (opening tag + content + closing tag)."
+        },
+        {
+          "question": "What is the purpose of the <head> section?",
+          "answer": "It contains metadata (title, charset, styles) not displayed on the page."
+        },
+        {
+          "question": "What is the purpose of the <body> section?",
+          "answer": "It contains all visible content (text, images, links) displayed on the page."
+        },
+        {
+          "question": "How many heading tags are there in HTML? Which is the largest?",
+          "answer": "Six (h1 to h6); h1 is the largest."
+        },
+        {
+          "question": "What is the <br> tag used for?",
+          "answer": "To insert a line break without starting a new paragraph."
+        },
+        {
+          "question": "How do you insert an image in HTML?",
+          "answer": "Use <img src='image.jpg' alt='description'>."
+        },
+        {
+          "question": "What is a hyperlink? How do you create one?",
+          "answer": "A clickable link; use <a href='url'>link text</a>."
+        },
+        {
+          "question": "What is the difference between <ul> and <ol>?",
+          "answer": "<ul> creates an unordered (bulleted) list; <ol> creates an ordered (numbered) list."
+        },
+        {
+          "question": "What is an attribute? Give two examples.",
+          "answer": "Additional info about an element in the opening tag; e.g., src, href, alt."
+        },
+        {
+          "question": "What is a void element? Give two examples.",
+          "answer": "An element that doesn't need a closing tag; e.g., <br>, <hr>, <img>."
+        },
+        {
+          "question": "What is the <hr> tag used for?",
+          "answer": "To insert a horizontal line to separate content."
+        },
+        {
+          "question": "What is a browser? Name two.",
+          "answer": "Software to view web pages; e.g., Chrome, Firefox, Edge, Safari."
+        },
+        {
+          "question": "What is a URL?",
+          "answer": "Uniform Resource Locator — the address of a web page on the internet."
+        }
+      ],
+      "key_facts": [
+        "HTML was invented by Tim Berners-Lee in 1989-1991 at CERN.",
+        "HTML is a markup language, NOT a programming language (it has no logic/variables).",
+        "The World Wide Web (WWW) was first demonstrated in 1991.",
+        "HTML5 added support for audio, video, canvas, and semantic elements (header, footer, nav, article).",
+        "The W3C (World Wide Web Consortium) maintains HTML standards.",
+        "HTML tags are case-insensitive (<P> and <p> work the same), but lowercase is the standard.",
+        "The <title> tag sets the text shown in the browser's title bar/tab.",
+        "Images can be in JPEG, PNG, GIF, SVG, or WebP formats.",
+        "The 'alt' attribute is important for accessibility (screen readers) and when images fail to load.",
+        "HTML files are saved with the .html or .htm extension."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Building Your First Web Page",
+          "sub_topic": "Step-by-Step HTML Basics",
+          "detailed_content": "Creating a web page involves: (1) Open a text editor (Notepad, VS Code); (2) Write the HTML structure: <!DOCTYPE html>, <html>, <head> with <title>, <body> with content; (3) Add headings (<h1> to <h6>), paragraphs (<p>), images (<img>), and links (<a>); (4) Save the file with a .html extension (e.g., mypage.html); (5) Open the file in a browser to view it. Example: A simple personal page with your name as <h1>, a paragraph about yourself, a photo, and a link to your favorite website. HTML is the foundation of all web pages — CSS styles them and JavaScript adds interactivity. Start with structure (HTML), then add style (CSS), then behavior (JavaScript).",
+          "key_concepts": [
+            "web page structure",
+            "text editor",
+            "headings",
+            "paragraphs",
+            "images",
+            "links"
+          ],
+          "formulas": [],
+          "examples": [
+            "A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a>",
+            "A school project page with a title, description, images, and references"
+          ],
+          "experiment": "Create a simple web page about yourself: Add your name as a heading, a paragraph about your hobbies, an image, and a link to a website you like. Save it as 'aboutme.html' and open in a browser."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Internet: Online Surfing",
+      "definitions": {
+        "Internet": "A global network of interconnected computers that communicate using standard protocols (TCP/IP).",
+        "Web (WWW)": "World Wide Web — a collection of web pages and resources accessible via the internet through browsers.",
+        "Website": "A collection of related web pages under a single domain name (e.g., www.google.com).",
+        "Web Page": "A single document on the web, written in HTML, viewable in a browser.",
+        "Search Engine": "A website that helps find information on the internet by searching keywords (e.g., Google, Bing, DuckDuckGo).",
+        "Browser": "Software used to access and view websites (e.g., Chrome, Firefox, Edge, Safari).",
+        "URL": "Uniform Resource Locator — the address of a web page (e.g., https://www.example.com/page).",
+        "Domain Name": "A human-readable address for a website (e.g., google.com); converted to an IP address by DNS.",
+        "IP Address": "A unique numerical label assigned to each device on a network (e.g., 192.168.1.1).",
+        "DNS": "Domain Name System — translates domain names into IP addresses.",
+        "HTTP/HTTPS": "Protocols for transferring web pages; HTTPS is the secure version with encryption.",
+        "Email": "Electronic mail — sending and receiving messages over the internet.",
+        "E-commerce": "Buying and selling goods and services online (e.g., Amazon, Flipkart).",
+        "Blogging": "Writing and publishing articles (blog posts) on a website.",
+        "Podcasting": "Creating and distributing audio (or video) episodes over the internet.",
+        "Cloud Storage": "Storing files on remote servers accessible via the internet (e.g., Google Drive, OneDrive, Dropbox).",
+        "Social Media": "Online platforms for sharing content and interacting (e.g., Facebook, Instagram, Twitter).",
+        "Cyber Safety": "Practices to stay safe online: strong passwords, not sharing personal info, avoiding suspicious links.",
+        "Phishing": "A scam where fraudsters trick people into revealing personal information (e.g., fake login pages).",
+        "Cookie": "A small file stored by a website on your computer to remember your preferences or login."
+      },
+      "key_concepts": {
+        "internet_vs_www": "The internet is the global network; the WWW is a service on the internet (web pages accessed via browsers).",
+        "how_web_works": "You type a URL → DNS finds the IP → browser sends HTTP request → server sends back HTML → browser renders the page.",
+        "search_engines": "Search engines crawl and index web pages; you enter keywords and get a list of relevant results.",
+        "email_services": "Gmail, Outlook, Yahoo Mail allow sending/receiving emails with attachments.",
+        "cloud_benefits": "Cloud storage allows access to files from any device, sharing, and automatic backup.",
+        "online_safety": "Use strong passwords, don't share personal info, verify website security (https), avoid suspicious links/emails.",
+        "digital_footprint": "The trail of data you leave online (posts, searches, purchases); it is permanent and public.",
+        "e_commerce_types": "B2C (business to consumer, e.g., Amazon), B2B (business to business), C2C (consumer to consumer, e.g., eBay).",
+        "blog_vs_podcast": "A blog is text-based articles; a podcast is audio/video episodes you can subscribe to and listen to."
+      },
+      "notable_figures": [
+        "Vint Cerf (1943-) - Co-designed TCP/IP, the foundation of the internet",
+        "Bob Kahn (1938-) - Co-designed TCP/IP with Vint Cerf",
+        "Tim Berners-Lee (1955-) - Invented the World Wide Web, HTML, and the first browser",
+        "Marc Andreessen (1971-) - Created Mosaic, the first popular graphical web browser"
+      ],
+      "important_events": [
+        "1969 - ARPANET (precursor to the internet) connects 4 universities",
+        "1971 - First email sent by Ray Tomlinson",
+        "1983 - TCP/IP adopted as the standard protocol for ARPANET",
+        "1989 - Tim Berners-Lee proposes the World Wide Web at CERN",
+        "1991 - WWW becomes publicly available",
+        "1993 - Mosaic, the first graphical browser, is released",
+        "1998 - Google search engine founded",
+        "2004 - Facebook launched; 2006 - Twitter launched",
+        "2007 - iPhone launched, popularizing mobile internet"
+      ],
+      "worked_examples": [
+        "What is the difference between the Internet and the WWW? The internet is the global network of computers; the WWW is a service (web pages) that runs on the internet.",
+        "How does a search engine work? It crawls and indexes web pages; when you search, it matches your keywords and shows relevant results ranked by relevance.",
+        "What is a domain name? A human-readable website address (e.g., google.com) that is converted to an IP address by DNS.",
+        "How do you stay safe online? Use strong passwords, don't share personal info, verify https, avoid suspicious links, and keep software updated."
+      ],
+      "exercises": [
+        {
+          "question": "What is the internet?",
+          "answer": "A global network of interconnected computers communicating via standard protocols."
+        },
+        {
+          "question": "What is the difference between the Internet and the WWW?",
+          "answer": "The internet is the network; the WWW is a service (web pages) on the internet."
+        },
+        {
+          "question": "What is a search engine? Name two.",
+          "answer": "A website that helps find information online; e.g., Google, Bing, DuckDuckGo."
+        },
+        {
+          "question": "What is a browser? Name two.",
+          "answer": "Software to access websites; e.g., Chrome, Firefox, Edge, Safari."
+        },
+        {
+          "question": "What is a URL?",
+          "answer": "Uniform Resource Locator — the address of a web page."
+        },
+        {
+          "question": "What is a domain name? Give an example.",
+          "answer": "A human-readable website address; e.g., google.com, wikipedia.org."
+        },
+        {
+          "question": "What is DNS?",
+          "answer": "Domain Name System — translates domain names into IP addresses."
+        },
+        {
+          "question": "What is email? How is it useful?",
+          "answer": "Electronic mail for sending/receiving messages over the internet; fast, cheap, and global."
+        },
+        {
+          "question": "What is e-commerce? Give two examples.",
+          "answer": "Buying/selling goods online; e.g., Amazon, Flipkart, eBay."
+        },
+        {
+          "question": "What is cloud storage? Name two services.",
+          "answer": "Storing files on remote servers; e.g., Google Drive, OneDrive, Dropbox."
+        },
+        {
+          "question": "What is blogging?",
+          "answer": "Writing and publishing articles (blog posts) on a website."
+        },
+        {
+          "question": "What is a podcast?",
+          "answer": "Audio or video episodes distributed over the internet that you can subscribe to."
+        },
+        {
+          "question": "What is cyber safety? Give three tips.",
+          "answer": "Practices to stay safe online: use strong passwords, don't share personal info, avoid suspicious links."
+        },
+        {
+          "question": "What is phishing?",
+          "answer": "A scam where fraudsters trick people into revealing personal information."
+        },
+        {
+          "question": "What is HTTPS? Why is it important?",
+          "answer": "Secure HTTP with encryption; it protects your data when visiting websites."
+        }
+      ],
+      "key_facts": [
+        "The internet began as ARPANET in 1969, connecting 4 universities.",
+        "The first email was sent in 1971 by Ray Tomlinson, who also introduced the @ symbol.",
+        "TCP/IP (1983) is the fundamental protocol suite of the internet.",
+        "The World Wide Web was invented by Tim Berners-Lee in 1989 at CERN.",
+        "The first web browser (WorldWideWeb) was created in 1990.",
+        "Google was founded in 1998 by Larry Page and Sergey Brin.",
+        "Over 5 billion people use the internet worldwide (as of 2024).",
+        "HTTPS encrypts data between your browser and the website for security.",
+        "A digital footprint is the permanent record of your online activity.",
+        "Two-factor authentication (2FA) adds an extra layer of security to accounts."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Staying Safe and Responsible Online",
+          "sub_topic": "Cyber Safety and Digital Citizenship",
+          "detailed_content": "Being safe online requires awareness and good habits: (1) Use strong, unique passwords for each account (mix letters, numbers, symbols); (2) Enable two-factor authentication (2FA) where available; (3) Never share personal information (address, phone, bank details) with strangers; (4) Be careful with links — don't click suspicious emails or messages (phishing); (5) Verify websites use HTTPS (padlock icon) before entering data; (6) Think before posting — your digital footprint is permanent; (7) Be respectful online (no cyberbullying); (8) Use privacy settings on social media; (9) Keep software and antivirus updated; (10) Report inappropriate content or scams. Being a good digital citizen means using the internet responsibly, respectfully, and safely.",
+          "key_concepts": [
+            "strong passwords",
+            "2FA",
+            "phishing",
+            "digital footprint",
+            "privacy",
+            "cyberbullying"
+          ],
+          "formulas": [],
+          "examples": [
+            "A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols)",
+            "Recognizing phishing: An email asking for your password with a suspicious link"
+          ],
+          "experiment": "Create a strong password for a hypothetical account. Check if a website you visit uses HTTPS (look for the padlock icon). Review the privacy settings on a social media account."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2054 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 6,
+    "subject": "Mathematics",
+    "textbook": "Concise Mathematics - 6 (Selina Publishers)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 22,
+    "description": "Exhaustive chapter-level content with definitions, formulas, worked examples, exercises, and enriched topics for ICSE Class 6 Mathematics RAG system",
+    "enriched_topics_added": 23,
+    "enrichment_date": "2026-12-03"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Number System (Including Estimation and Approximation)",
+      "definitions": {
+        "Number": "A mathematical value used for counting, measuring, and labeling. Numbers are represented by digits 0-9.",
+        "Digit": "Any of the ten symbols 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 used to write numbers.",
+        "Face Value": "The value of a digit as it is, regardless of its position in the number.",
+        "Place Value": "The value of a digit depending on its position in the number (ones, tens, hundreds, etc.).",
+        "Natural Numbers": "Counting numbers starting from 1: 1, 2, 3, 4, ... (denoted by N).",
+        "Whole Numbers": "Natural numbers including zero: 0, 1, 2, 3, ... (denoted by W).",
+        "Estimation": "Finding an approximate value by rounding off numbers to make calculation easier.",
+        "Approximation": "A value that is close to but not exactly equal to the actual value."
+      },
+      "key_concepts": {
+        "place_value_system": "Each position represents a power of 10: ones(10^0), tens(10^1), hundreds(10^2), thousands(10^3)...",
+        "face_vs_place": "Face value of 5 in 3527 is 5; place value of 5 in 3527 is 500.",
+        "smallest_natural": "1 is the smallest natural number.",
+        "smallest_whole": "0 is the smallest whole number.",
+        "successor": "Successor = number + 1",
+        "predecessor": "Predecessor = number - 1 (not defined for 0)"
+      },
+      "formulas": {
+        "place_value": "Place value = digit x value of position",
+        "expanded_form": "3527 = 3x1000 + 5x100 + 2x10 + 7x1",
+        "successor": "Successor of n = n + 1",
+        "predecessor": "Predecessor of n = n - 1",
+        "rounding_to_nearest_10": "If units digit < 5, round down; if >= 5, round up",
+        "rounding_to_nearest_100": "If last two digits < 50, round down; if >= 50, round up"
+      },
+      "worked_examples": [
+        "Write the place value of 7 in 47823: 7 is in the thousands place -> 7000.",
+        "Expanded form of 50604: 5x10000 + 0x1000 + 6x100 + 0x10 + 4x1.",
+        "Successor of 999: 999 + 1 = 1000.",
+        "Predecessor of 5000: 5000 - 1 = 4999.",
+        "Estimate 478 + 312 by rounding to nearest 100: 500 + 300 = 800.",
+        "Estimate 47 x 8 by rounding: 50 x 8 = 400."
+      ],
+      "exercises": [
+        {
+          "question": "Write the place value of 6 in 86341.",
+          "answer": "6000 (thousands place)"
+        },
+        {
+          "question": "Write 70902 in expanded form.",
+          "answer": "7x10000 + 0x1000 + 9x100 + 0x10 + 2x1"
+        },
+        {
+          "question": "Find the successor of 1999.",
+          "answer": "2000"
+        },
+        {
+          "question": "Find the predecessor of 30000.",
+          "answer": "29999"
+        },
+        {
+          "question": "Estimate 647 + 283 to the nearest 100.",
+          "answer": "600 + 300 = 900"
+        },
+        {
+          "question": "Round 468 to the nearest 10.",
+          "answer": "470"
+        }
+      ],
+      "key_facts": [
+        "The smallest natural number is 1.",
+        "The smallest whole number is 0.",
+        "Every natural number is a whole number, but 0 is a whole number that is not a natural number.",
+        "The place value of a digit increases by a factor of 10 as we move one position to the left.",
+        "Estimation gives a quick approximate answer useful for checking calculations."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Indian and International Number Systems",
+          "sub_topic": "Place Value Comparison",
+          "detailed_content": "In the Indian system, places are grouped as Ones, Tens, Hundreds, Thousands, Ten Thousands, Lakhs, Ten Lakhs, Crores. In the International system, places are Ones, Tens, Hundreds, Thousands, Ten Thousands, Hundred Thousands, Millions, Ten Millions. 1 lakh = 100,000 = 100 thousand; 1 crore = 10,000,000 = 10 million.",
+          "key_concepts": [
+            "lakhs",
+            "crores",
+            "millions",
+            "place value groups"
+          ],
+          "formulas": [
+            "1 Lakh = 1,00,000",
+            "1 Crore = 1,00,00,000",
+            "1 Million = 10,00,000"
+          ],
+          "examples": [
+            "5,47,832 in Indian = 547,832 in International",
+            "3 crores = 30 million"
+          ],
+          "experiment": "Write the same number in both Indian and International systems and compare the comma placement."
+        },
+        {
+          "topic": "Rounding Off Numbers",
+          "sub_topic": "Rules and Applications",
+          "detailed_content": "Rounding off simplifies numbers for quick estimation. To round to the nearest 10, look at the units digit: 0-4 round down, 5-9 round up. To round to the nearest 100, look at the tens digit. Rounding is widely used in everyday life for budgeting, measuring, and quick mental math.",
+          "key_concepts": [
+            "rounding",
+            "nearest 10",
+            "nearest 100",
+            "nearest 1000",
+            "estimation"
+          ],
+          "formulas": [
+            "Round 47 -> 50",
+            "Round 432 -> 400",
+            "Round 3500 -> 4000"
+          ],
+          "examples": [
+            "78 rounds to 80",
+            "342 rounds to 340",
+            "1678 rounds to 1700"
+          ],
+          "experiment": "Estimate the total cost of 5 items priced at Rs28, Rs52, Rs97, Rs34, Rs61 by rounding each to the nearest 10."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Numbers in Indian and International Systems (With Comparison)",
+      "definitions": {
+        "Indian Numeral System": "The place-value system used in India with periods: Ones, Thousands, Lakhs, Crores.",
+        "International Numeral System": "The place-value system used internationally with periods: Ones, Thousands, Millions, Billions.",
+        "Period": "A group of digits in a number separated by commas according to the place-value system.",
+        "Crore": "A unit in the Indian system equal to 10,000,000 (ten million). Written as 1,00,00,000.",
+        "Lakh": "A unit in the Indian system equal to 100,000 (one hundred thousand). Written as 1,00,000.",
+        "Million": "A unit in the International system equal to 1,000,000 (ten lakhs).",
+        "Billion": "A unit in the International system equal to 1,000,000,000 (one hundred crores)."
+      },
+      "key_concepts": {
+        "indian_periods": "Ones (3 digits), Thousands (2 digits), Lakhs (2 digits), Crores (2 digits)...",
+        "international_periods": "Ones (3 digits), Thousands (3 digits), Millions (3 digits), Billions (3 digits)...",
+        "comma_placement_indian": "From right: after 3 digits, then every 2 digits",
+        "comma_placement_intl": "From right: after every 3 digits",
+        "conversion": "1 Lakh = 100 Thousand; 1 Crore = 100 Lakh = 10 Million"
+      },
+      "formulas": {
+        "lakh_to_thousand": "1 Lakh = 100 Thousand = 1,00,000",
+        "crore_to_lakh": "1 Crore = 100 Lakh = 1,00,00,000",
+        "million_to_lakh": "1 Million = 10 Lakh = 10,00,000",
+        "billion_to_crore": "1 Billion = 100 Crore = 1,000,000,000"
+      },
+      "worked_examples": [
+        "Write 45,67,890 in words (Indian): Forty-five lakh sixty-seven thousand eight hundred ninety.",
+        "Write 45,67,890 in International: 4,567,890 - Four million five hundred sixty-seven thousand eight hundred ninety.",
+        "Convert 75 lakhs to millions: 75,00,000 = 7,500,000 = 7.5 million.",
+        "Convert 3 crores to millions: 3,00,00,000 = 30,000,000 = 30 million.",
+        "Place value of 5 in 7,54,321 (Indian): 5 is in the lakhs place -> 5,00,000."
+      ],
+      "exercises": [
+        {
+          "question": "Write 8,76,543 in words in the Indian system.",
+          "answer": "Eight lakh seventy-six thousand five hundred forty-three."
+        },
+        {
+          "question": "Write 12,345,678 in the Indian system with commas.",
+          "answer": "1,23,45,678"
+        },
+        {
+          "question": "Convert 50 lakhs to millions.",
+          "answer": "50,00,000 = 5,000,000 = 5 million"
+        },
+        {
+          "question": "Convert 2 billion to crores.",
+          "answer": "2,000,000,000 = 200 crores"
+        },
+        {
+          "question": "Write 3,05,00,400 in words.",
+          "answer": "Three crore five lakh four hundred."
+        }
+      ],
+      "key_facts": [
+        "The Indian system uses lakhs and crores; the International system uses millions and billions.",
+        "In the Indian system, commas are placed after the first 3 digits from the right, then after every 2 digits.",
+        "In the International system, commas are placed after every 3 digits from the right.",
+        "1 crore is the largest commonly used unit in the Indian system at the school level.",
+        "Both systems agree on the value of digits; only the grouping and naming differ."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Reading Large Numbers",
+          "sub_topic": "Word Form Conversion",
+          "detailed_content": "To read a large number, first place commas according to the system. In Indian system: read from left, naming each period (crore, lakh, thousand, ones). In International: read from left naming (billion, million, thousand, ones). Always say 'and' only before the last two digits if needed.",
+          "key_concepts": [
+            "reading numbers",
+            "word form",
+            "period names"
+          ],
+          "formulas": [],
+          "examples": [
+            "9,87,65,432 = Nine crore eighty-seven lakh sixty-five thousand four hundred thirty-two",
+            "987,654,321 = Nine hundred eighty-seven million six hundred fifty-four thousand three hundred twenty-one"
+          ],
+          "experiment": "Take a number like 56,78,901 and write it in words in both Indian and International systems."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Natural Numbers and Whole Numbers (Including Number Line and Patterns)",
+      "definitions": {
+        "Natural Numbers": "The set of counting numbers {1, 2, 3, 4, ...}. Denoted by N. They start from 1 and go on infinitely.",
+        "Whole Numbers": "The set of natural numbers together with zero {0, 1, 2, 3, ...}. Denoted by W.",
+        "Number Line": "A straight line on which numbers are marked at equal intervals, used to visualize and compare numbers.",
+        "Pattern": "A sequence of numbers or shapes that follows a specific rule.",
+        "Triangular Numbers": "Numbers that can form an equilateral triangle: 1, 3, 6, 10, 15, ...",
+        "Square Numbers": "Numbers that can form a square: 1, 4, 9, 16, 25, ... (n^2).",
+        "Rectangular Numbers": "Numbers that can form a rectangle: 6 = 2x3, 12 = 3x4, ..."
+      },
+      "key_concepts": {
+        "relationship": "All natural numbers are whole numbers, but 0 is a whole number that is not natural.",
+        "no_greatest": "There is no greatest natural or whole number; both sets are infinite.",
+        "successor_predecessor": "Successor = n+1, Predecessor = n-1 (predecessor of 0 does not exist in whole numbers)",
+        "number_line_addition": "To add on a number line, move to the right.",
+        "number_line_subtraction": "To subtract on a number line, move to the left."
+      },
+      "formulas": {
+        "sum_first_n_natural": "1 + 2 + ... + n = n(n+1)/2",
+        "sum_first_n_odd": "1 + 3 + 5 + ... + (2n-1) = n^2",
+        "square_number": "n^2 = n x n",
+        "triangular_number": "T_n = n(n+1)/2"
+      },
+      "worked_examples": [
+        "Sum of first 10 natural numbers = 10x11/2 = 55.",
+        "Sum of first 5 odd numbers = 1+3+5+7+9 = 25 = 5^2.",
+        "Next triangular number after 10: 10 + 5 = 15 (add next natural number).",
+        "Is 36 a square number? Yes, 36 = 6^2.",
+        "On a number line, 7 + 3: start at 7, move 3 steps right -> 10."
+      ],
+      "exercises": [
+        {
+          "question": "What is the smallest whole number?",
+          "answer": "0"
+        },
+        {
+          "question": "What is the smallest natural number?",
+          "answer": "1"
+        },
+        {
+          "question": "Find the sum of first 20 natural numbers.",
+          "answer": "20x21/2 = 210"
+        },
+        {
+          "question": "Is 49 a square number? If yes, of what?",
+          "answer": "Yes, 49 = 7^2"
+        },
+        {
+          "question": "Find the next number in the pattern: 1, 4, 9, 16, 25, ...",
+          "answer": "36 (next square number, 6^2)"
+        },
+        {
+          "question": "How many whole numbers are between 10 and 20?",
+          "answer": "9 (11, 12, ..., 19)"
+        }
+      ],
+      "key_facts": [
+        "0 is the only whole number that is not a natural number.",
+        "Every natural number has a successor; every whole number except 0 has a predecessor.",
+        "The sum of the first n odd natural numbers is always n^2.",
+        "Square numbers end in 0, 1, 4, 5, 6, or 9 (never 2, 3, 7, 8).",
+        "Triangular numbers are the sum of consecutive natural numbers starting from 1."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Number Patterns",
+          "sub_topic": "Recognizing and Extending Patterns",
+          "detailed_content": "Patterns help us predict the next term in a sequence. Common patterns include: adding a constant (arithmetic), multiplying by a constant (geometric), square numbers (n^2), triangular numbers (n(n+1)/2), and Fibonacci (each term is the sum of the two preceding).",
+          "key_concepts": [
+            "arithmetic pattern",
+            "geometric pattern",
+            "square numbers",
+            "triangular numbers",
+            "Fibonacci"
+          ],
+          "formulas": [
+            "Arithmetic: a, a+d, a+2d, ...",
+            "Fibonacci: F_n = F_{n-1} + F_{n-2}"
+          ],
+          "examples": [
+            "2, 4, 6, 8, ... (add 2)",
+            "1, 3, 6, 10, 15, ... (triangular)",
+            "1, 1, 2, 3, 5, 8, ... (Fibonacci)"
+          ],
+          "experiment": "Create your own pattern rule and ask a friend to find the next 3 terms."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Negative Numbers and Integers",
+      "definitions": {
+        "Integer": "The set of whole numbers and their negatives {..., -3, -2, -1, 0, 1, 2, 3, ...}. Denoted by Z or I.",
+        "Positive Integers": "Integers greater than zero: 1, 2, 3, ... (same as natural numbers).",
+        "Negative Integers": "Integers less than zero: -1, -2, -3, ...",
+        "Zero": "Neither positive nor negative; it is the additive identity.",
+        "Opposite (Additive Inverse)": "Two integers that are the same distance from 0 on the number line but on opposite sides. E.g., +5 and -5.",
+        "Absolute Value": "The distance of a number from 0, always non-negative. |-5| = 5, |5| = 5."
+      },
+      "key_concepts": {
+        "number_line_order": "On a number line, numbers increase from left to right. Left of 0 are negatives, right are positives.",
+        "comparison": "Every positive integer is greater than every negative integer. 0 is greater than all negatives and less than all positives.",
+        "addition_same_sign": "Add absolute values, keep the common sign.",
+        "addition_diff_sign": "Subtract smaller absolute value from larger, take sign of the number with larger absolute value.",
+        "subtraction": "Subtracting an integer = adding its opposite: a - b = a + (-b)."
+      },
+      "formulas": {
+        "add_same_sign": "(+3) + (+5) = +8; (-3) + (-5) = -8",
+        "add_diff_sign": "(+7) + (-4) = +3; (-7) + (+4) = -3",
+        "subtract": "a - b = a + (-b); e.g., 5 - (-3) = 5 + 3 = 8",
+        "multiply_pos_pos": "(+) x (+) = (+)",
+        "multiply_neg_neg": "(-) x (-) = (+)",
+        "multiply_pos_neg": "(+) x (-) = (-)",
+        "multiply_even_neg": "Product of even number of negatives is positive",
+        "multiply_odd_neg": "Product of odd number of negatives is negative",
+        "divide_rules": "Same signs -> positive; different signs -> negative"
+      },
+      "worked_examples": [
+        "(-8) + (+5) = -3 (larger absolute value is 8, sign is negative).",
+        "(-6) - (-9) = -6 + 9 = 3.",
+        "(-4) x (-7) = 28 (negative x negative = positive).",
+        "(-12) / 3 = -4 (negative / positive = negative).",
+        "(-2) x (-3) x (-4) = -24 (three negatives -> odd -> negative).",
+        "|-15| = 15; |+15| = 15."
+      ],
+      "exercises": [
+        {
+          "question": "Arrange in ascending order: -5, 3, 0, -8, 2.",
+          "answer": "-8, -5, 0, 2, 3"
+        },
+        {
+          "question": "Calculate: (-15) + 22.",
+          "answer": "7"
+        },
+        {
+          "question": "Calculate: (-9) - (-4).",
+          "answer": "-5"
+        },
+        {
+          "question": "Calculate: (-6) x (-8).",
+          "answer": "48"
+        },
+        {
+          "question": "Calculate: (-48) / 6.",
+          "answer": "-8"
+        },
+        {
+          "question": "Find the absolute value: |-23|.",
+          "answer": "23"
+        }
+      ],
+      "key_facts": [
+        "Zero is neither positive nor negative.",
+        "The absolute value of any integer is always non-negative.",
+        "The product of two integers with the same sign is positive.",
+        "The product of two integers with different signs is negative.",
+        "Subtracting a negative number is the same as adding a positive number."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Real-World Applications of Integers",
+          "sub_topic": "Temperature, Altitude, and Finance",
+          "detailed_content": "Integers are used in daily life: temperature below zero (-10C), depth below sea level (-150 m), bank account overdraft (-Rs500), and elevation above sea level (+2000 m). Positive and negative integers represent opposite directions or states.",
+          "key_concepts": [
+            "temperature",
+            "altitude",
+            "finance",
+            "opposite directions"
+          ],
+          "formulas": [],
+          "examples": [
+            "A temperature of -5C rising by 8C -> +3C",
+            "A submarine at -200 m rising 50 m -> -150 m",
+            "Depositing Rs300 then withdrawing Rs450 -> balance -Rs150"
+          ],
+          "experiment": "Track daily temperature changes for a week and represent rises as positive and falls as negative integers."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Sets",
+      "definitions": {
+        "Set": "A well-defined collection of distinct objects. The objects are called elements or members.",
+        "Element": "An object belonging to a set. Written as a in A.",
+        "Empty Set (Null Set)": "A set with no elements. Denoted by {} or empty set symbol.",
+        "Finite Set": "A set with a countable number of elements.",
+        "Infinite Set": "A set with an uncountable/infinite number of elements.",
+        "Universal Set": "The set containing all objects under consideration. Denoted by U.",
+        "Subset": "A set A is a subset of B if every element of A is also in B. Written A subset B.",
+        "Equal Sets": "Two sets are equal if they contain exactly the same elements.",
+        "Cardinal Number": "The number of elements in a set. Denoted n(A)."
+      },
+      "key_concepts": {
+        "roster_form": "Listing all elements: A = {1, 2, 3, 4, 5}",
+        "set_builder_form": "Describing the property: A = {x : x is a natural number less than 6}",
+        "empty_set_cardinal": "n(empty set) = 0",
+        "subset_count": "A set with n elements has 2^n subsets.",
+        "element_of_vs_subset": "a in A means a is an element; {a} subset A means {a} is a subset."
+      },
+      "formulas": {
+        "number_of_subsets": "If n(A) = n, then number of subsets = 2^n",
+        "number_of_proper_subsets": "2^n - 1",
+        "cardinal_union_disjoint": "If A and B are disjoint, n(A union B) = n(A) + n(B)"
+      },
+      "worked_examples": [
+        "Write A = {x : x is a natural number, 3 < x < 8} in roster form: A = {4, 5, 6, 7}.",
+        "Is {2, 4, 6} a subset of {1, 2, 3, 4, 5, 6}? Yes, because every element of the first is in the second.",
+        "n({a, b, c, d}) = 4, so it has 2^4 = 16 subsets.",
+        "The set of even prime numbers = {2} (only one element).",
+        "The set of natural numbers greater than 100 is infinite."
+      ],
+      "exercises": [
+        {
+          "question": "Write in roster form: A = {x : x is a vowel in English alphabet}.",
+          "answer": "A = {a, e, i, o, u}"
+        },
+        {
+          "question": "Is the set of all triangles with 4 sides empty?",
+          "answer": "Yes, it is an empty set."
+        },
+        {
+          "question": "If A = {1, 2, 3}, list all subsets of A.",
+          "answer": "empty, {1}, {2}, {3}, {1,2}, {1,3}, {2,3}, {1,2,3} (8 subsets)"
+        },
+        {
+          "question": "Find n(A) if A = {x : x is a prime number less than 10}.",
+          "answer": "A = {2, 3, 5, 7}, n(A) = 4"
+        },
+        {
+          "question": "Write {2, 4, 8, 16, 32} in set-builder form.",
+          "answer": "{x : x = 2^n, n in N, 1 <= n <= 5}"
+        }
+      ],
+      "key_facts": [
+        "The order of elements in a set does not matter: {1,2,3} = {3,2,1}.",
+        "Repeated elements are not counted: {1, 1, 2} = {1, 2}.",
+        "Every set is a subset of itself, and the empty set is a subset of every set.",
+        "A set with n elements has 2^n subsets.",
+        "Sets are represented by capital letters; elements by small letters."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Representation of Sets",
+          "sub_topic": "Roster vs Set-Builder Form",
+          "detailed_content": "A set can be represented in two ways. Roster (tabular) form lists all elements within braces, e.g., {1, 2, 3}. Set-builder form describes a common property, e.g., {x : x is a natural number <= 3}. Set-builder is preferred for large or infinite sets.",
+          "key_concepts": [
+            "roster form",
+            "set-builder form",
+            "elements",
+            "property"
+          ],
+          "formulas": [],
+          "examples": [
+            "{x : x is even, x < 10} = {2, 4, 6, 8}",
+            "{x : x^2 = 4} = {-2, 2}"
+          ],
+          "experiment": "Write the set of months of the year starting with 'J' in both roster and set-builder forms."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Fractions",
+      "definitions": {
+        "Fraction": "A number representing a part of a whole, written as a/b where a is the numerator and b is the denominator (b not 0).",
+        "Numerator": "The top number in a fraction; it tells how many parts are taken.",
+        "Denominator": "The bottom number in a fraction; it tells into how many equal parts the whole is divided.",
+        "Proper Fraction": "A fraction where the numerator < denominator (e.g., 3/5). Value < 1.",
+        "Improper Fraction": "A fraction where the numerator >= denominator (e.g., 7/4). Value >= 1.",
+        "Mixed Fraction": "A combination of a whole number and a proper fraction (e.g., 2 1/3).",
+        "Equivalent Fractions": "Fractions that represent the same value (e.g., 1/2 = 2/4 = 3/6).",
+        "Simplest Form": "A fraction where numerator and denominator have no common factor other than 1.",
+        "Like Fractions": "Fractions with the same denominator.",
+        "Unlike Fractions": "Fractions with different denominators."
+      },
+      "key_concepts": {
+        "equivalent_method": "Multiply or divide numerator and denominator by the same non-zero number.",
+        "simplification": "Divide numerator and denominator by their HCF.",
+        "mixed_to_improper": "Whole x denominator + numerator, over denominator.",
+        "improper_to_mixed": "Divide numerator by denominator; quotient is whole, remainder is new numerator.",
+        "adding_like": "Add numerators, keep denominator.",
+        "adding_unlike": "Find LCM of denominators, convert to like, then add."
+      },
+      "formulas": {
+        "mixed_to_improper": "a b/c = (a x c + b)/c",
+        "improper_to_mixed": "p/q: quotient = whole, remainder/q = fraction",
+        "add_like": "a/c + b/c = (a+b)/c",
+        "add_unlike": "a/b + c/d = (ad + bc)/(bd) [or use LCM]",
+        "multiply_fraction": "a/b x c/d = (a x c)/(b x d)",
+        "divide_fraction": "a/b / c/d = a/b x d/c",
+        "reciprocal": "Reciprocal of a/b is b/a (product = 1)"
+      },
+      "worked_examples": [
+        "Convert 3 2/5 to improper: (3x5 + 2)/5 = 17/5.",
+        "Convert 13/4 to mixed: 13 / 4 = 3 remainder 1 -> 3 1/4.",
+        "Simplify 18/24: HCF(18,24) = 6, so 18/24 = 3/4.",
+        "Add 2/5 + 1/5 = 3/5 (like fractions).",
+        "Add 1/3 + 1/4: LCM(3,4) = 12, so 4/12 + 3/12 = 7/12.",
+        "Multiply 2/3 x 3/5 = 6/15 = 2/5.",
+        "Divide 3/4 / 2 = 3/4 x 1/2 = 3/8."
+      ],
+      "exercises": [
+        {
+          "question": "Convert 5 3/7 to an improper fraction.",
+          "answer": "38/7"
+        },
+        {
+          "question": "Convert 22/5 to a mixed fraction.",
+          "answer": "4 2/5"
+        },
+        {
+          "question": "Simplify 36/48.",
+          "answer": "3/4"
+        },
+        {
+          "question": "Add 3/8 + 5/8.",
+          "answer": "8/8 = 1"
+        },
+        {
+          "question": "Add 2/3 + 1/6.",
+          "answer": "4/6 + 1/6 = 5/6"
+        },
+        {
+          "question": "Multiply 4/9 x 3/8.",
+          "answer": "12/72 = 1/6"
+        },
+        {
+          "question": "Divide 5/6 / 10.",
+          "answer": "5/6 x 1/10 = 1/12"
+        }
+      ],
+      "key_facts": [
+        "A proper fraction is always less than 1.",
+        "An improper fraction is equal to or greater than 1.",
+        "The reciprocal of a fraction is obtained by swapping numerator and denominator.",
+        "To compare fractions, convert them to like fractions or use cross-multiplication.",
+        "Every integer can be written as a fraction with denominator 1."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Comparing Fractions",
+          "sub_topic": "Methods of Comparison",
+          "detailed_content": "To compare fractions: (1) If like fractions, compare numerators. (2) If unlike, convert to like fractions using LCM of denominators. (3) Cross-multiplication: for a/b and c/d, compare a x d with b x c. (4) Convert to decimals.",
+          "key_concepts": [
+            "comparing",
+            "like fractions",
+            "cross-multiplication",
+            "decimals"
+          ],
+          "formulas": [
+            "a/b vs c/d: compare ad and bc"
+          ],
+          "examples": [
+            "3/5 vs 2/5 -> 3/5 is larger",
+            "2/3 vs 3/4: 2x4=8, 3x3=9, so 3/4 is larger"
+          ],
+          "experiment": "Arrange 2/3, 3/4, 5/6 in ascending order using the LCM method."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Decimal Fractions",
+      "definitions": {
+        "Decimal Fraction": "A fraction whose denominator is 10, 100, 1000, etc., written using a decimal point (e.g., 0.5, 3.25).",
+        "Decimal Point": "The dot that separates the whole number part from the fractional part.",
+        "Terminating Decimal": "A decimal that ends after a finite number of digits (e.g., 0.75).",
+        "Recurring (Repeating) Decimal": "A decimal in which a digit or group of digits repeats infinitely (e.g., 0.333... = 0.3 with bar).",
+        "Place Value in Decimals": "Tenths (1/10), Hundredths (1/100), Thousandths (1/1000), etc."
+      },
+      "key_concepts": {
+        "decimal_to_fraction": "Write the number without the decimal point as numerator; denominator = 1 followed by as many zeros as decimal places.",
+        "fraction_to_decimal": "Divide numerator by denominator.",
+        "adding_decimals": "Align decimal points and add as whole numbers.",
+        "multiplying_by_10_100": "Move the decimal point right by 1 or 2 places.",
+        "dividing_by_10_100": "Move the decimal point left by 1 or 2 places.",
+        "like_decimals": "Decimals with the same number of decimal places."
+      },
+      "formulas": {
+        "decimal_to_fraction": "0.35 = 35/100 = 7/20",
+        "multiply_by_10": "2.5 x 10 = 25",
+        "multiply_by_100": "2.5 x 100 = 250",
+        "divide_by_10": "25 / 10 = 2.5",
+        "multiply_decimals": "Multiply as whole numbers, then place decimal point (total decimal places in factors)",
+        "divide_decimal_by_whole": "Divide as whole numbers, place decimal point in quotient directly above"
+      },
+      "worked_examples": [
+        "Write 0.75 as a fraction: 75/100 = 3/4.",
+        "Write 3/8 as a decimal: 3 / 8 = 0.375.",
+        "Add 4.25 + 3.7 = 4.25 + 3.70 = 7.95.",
+        "Multiply 2.4 x 3.5: 24 x 35 = 840, total 2 decimal places -> 8.40 = 8.4.",
+        "Divide 9.6 / 4 = 2.4.",
+        "2.5 x 100 = 250 (move decimal 2 places right).",
+        "0.045 x 10 = 0.45 (move decimal 1 place right)."
+      ],
+      "exercises": [
+        {
+          "question": "Write 0.625 as a fraction in simplest form.",
+          "answer": "625/1000 = 5/8"
+        },
+        {
+          "question": "Convert 7/20 to a decimal.",
+          "answer": "0.35"
+        },
+        {
+          "question": "Add: 12.5 + 3.28 + 0.7.",
+          "answer": "16.48"
+        },
+        {
+          "question": "Multiply: 3.6 x 2.5.",
+          "answer": "9.0 = 9"
+        },
+        {
+          "question": "Divide: 14.4 / 6.",
+          "answer": "2.4"
+        },
+        {
+          "question": "Multiply 0.125 by 1000.",
+          "answer": "125"
+        }
+      ],
+      "key_facts": [
+        "Every decimal can be written as a fraction with a power of 10 as the denominator.",
+        "Adding zeros at the end of a decimal does not change its value (0.5 = 0.50).",
+        "When multiplying decimals, the total number of decimal places in the product equals the sum of decimal places in the factors.",
+        "Dividing by 10, 100, 1000 moves the decimal point to the left.",
+        "Recurring decimals can be converted to fractions using algebra."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Recurring Decimals to Fractions",
+          "sub_topic": "Algebraic Conversion",
+          "detailed_content": "To convert a recurring decimal to a fraction, let x = the recurring decimal, multiply by 10 (or 100, etc.) to shift one period, subtract the original equation, and solve for x. Example: x = 0.333... -> 10x = 3.333... -> 9x = 3 -> x = 1/3.",
+          "key_concepts": [
+            "recurring decimal",
+            "algebra",
+            "conversion",
+            "repeating"
+          ],
+          "formulas": [
+            "0.3(bar) = 1/3",
+            "0.6(bar) = 2/3",
+            "0.16(bar) = 1/6"
+          ],
+          "examples": [
+            "0.222... = 2/9",
+            "0.121212... = 12/99 = 4/33"
+          ],
+          "experiment": "Convert 0.1666... (0.16 with bar on 6) to a fraction using the algebraic method."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Playing with Numbers (Including H.C.F. and L.C.M.)",
+      "definitions": {
+        "Factor": "A number that divides another number exactly (without remainder).",
+        "Multiple": "A number obtained by multiplying a given number by an integer.",
+        "Prime Number": "A number with exactly two factors: 1 and itself (e.g., 2, 3, 5, 7, 11).",
+        "Composite Number": "A number with more than two factors (e.g., 4, 6, 8, 9).",
+        "Prime Factorization": "Expressing a number as a product of its prime factors.",
+        "Common Factor": "A factor shared by two or more numbers.",
+        "HCF (GCD)": "The Highest Common Factor - the largest number that divides all given numbers exactly.",
+        "LCM": "The Least Common Multiple - the smallest number that is a multiple of all given numbers.",
+        "Co-prime Numbers": "Two numbers whose HCF is 1 (e.g., 8 and 15).",
+        "Divisibility Rules": "Rules to check if a number is divisible by 2, 3, 4, 5, 6, 8, 9, 10, 11 without division."
+      },
+      "key_concepts": {
+        "1_is_factor": "1 is a factor of every number; every number is a factor of itself.",
+        "prime_has_2_factors": "A prime number has exactly 2 factors.",
+        "2_is_only_even_prime": "2 is the only even prime number.",
+        "hcf_leq_smallest": "HCF of numbers is never greater than the smallest number.",
+        "lcm_geq_largest": "LCM of numbers is never less than the largest number.",
+        "hcf_lcm_product": "For two numbers a and b: HCF(a,b) x LCM(a,b) = a x b.",
+        "coprime_lcm": "LCM of co-prime numbers = their product."
+      },
+      "formulas": {
+        "hcf_lcm_relation": "HCF(a, b) x LCM(a, b) = a x b",
+        "lcm_via_hcf": "LCM(a, b) = (a x b) / HCF(a, b)",
+        "divisibility_2": "Last digit is 0, 2, 4, 6, or 8",
+        "divisibility_3": "Sum of digits is divisible by 3",
+        "divisibility_4": "Number formed by last 2 digits is divisible by 4",
+        "divisibility_5": "Last digit is 0 or 5",
+        "divisibility_6": "Divisible by both 2 and 3",
+        "divisibility_8": "Number formed by last 3 digits is divisible by 8",
+        "divisibility_9": "Sum of digits is divisible by 9",
+        "divisibility_10": "Last digit is 0",
+        "divisibility_11": "Difference of sum of digits at odd and even places is 0 or divisible by 11"
+      },
+      "worked_examples": [
+        "Prime factorization of 60: 60 = 2^2 x 3 x 5.",
+        "HCF of 12 and 18: 12 = 2^2 x 3, 18 = 2 x 3^2, HCF = 2 x 3 = 6.",
+        "LCM of 12 and 18: LCM = 2^2 x 3^2 = 36.",
+        "Check divisibility of 3516 by 4: last 2 digits = 16, which is divisible by 4, so yes.",
+        "Check divisibility of 2457 by 9: sum = 2+4+5+7 = 18, divisible by 9, so yes.",
+        "Verify: HCF(15, 20) x LCM(15, 20) = 5 x 60 = 300 = 15 x 20. OK"
+      ],
+      "exercises": [
+        {
+          "question": "Find the prime factorization of 84.",
+          "answer": "84 = 2^2 x 3 x 7"
+        },
+        {
+          "question": "Find the HCF of 24 and 36.",
+          "answer": "12"
+        },
+        {
+          "question": "Find the LCM of 15 and 20.",
+          "answer": "60"
+        },
+        {
+          "question": "Is 12345 divisible by 3? Justify.",
+          "answer": "Sum = 1+2+3+4+5 = 15, divisible by 3, so yes."
+        },
+        {
+          "question": "Find the HCF and LCM of 18 and 24 and verify the product relation.",
+          "answer": "HCF = 6, LCM = 72; 6 x 72 = 432 = 18 x 24 OK"
+        },
+        {
+          "question": "Which of 2, 3, 5, 9 divide 450?",
+          "answer": "All: 2 (ends in 0), 3 (sum=9), 5 (ends in 0), 9 (sum=9)"
+        }
+      ],
+      "key_facts": [
+        "1 is neither prime nor composite.",
+        "2 is the smallest and the only even prime number.",
+        "Every composite number can be uniquely expressed as a product of prime factors.",
+        "HCF of two co-prime numbers is 1.",
+        "The product of two numbers equals the product of their HCF and LCM."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Applications of HCF and LCM",
+          "sub_topic": "Word Problems",
+          "detailed_content": "HCF is used when we need to divide things into equal smaller parts (e.g., cutting ropes, grouping items). LCM is used when we need to find a common time or common multiple (e.g., bells ringing together, finding the smallest number divisible by several numbers).",
+          "key_concepts": [
+            "word problems",
+            "grouping",
+            "common time",
+            "smallest number"
+          ],
+          "formulas": [],
+          "examples": [
+            "Two bells ring every 12 and 18 minutes; they ring together every LCM(12,18)=36 minutes.",
+            "Cut two ropes of 24 m and 36 m into equal pieces: longest piece = HCF(24,36)=12 m."
+          ],
+          "experiment": "Three lights flash every 6, 8, and 12 seconds. After how many seconds will they flash together? (Answer: LCM = 24 s)"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Ratio and Proportion (Including Unitary Method)",
+      "definitions": {
+        "Ratio": "A comparison of two quantities of the same kind by division, written as a : b or a/b. The quantities must have the same units.",
+        "Terms of a Ratio": "In a : b, a is the first term (antecedent) and b is the second term (consequent).",
+        "Proportion": "An equality of two ratios. If a : b = c : d, then a, b, c, d are in proportion, written a : b :: c : d.",
+        "Unitary Method": "A method of finding the value of one unit first, then using it to find the value of the required number of units.",
+        "Continued Proportion": "Three quantities a, b, c are in continued proportion if a : b = b : c (i.e., b^2 = ac).",
+        "Mean Proportional": "In a : b :: b : c, b is the mean proportional between a and c."
+      },
+      "key_concepts": {
+        "ratio_simplification": "Simplify by dividing both terms by their HCF.",
+        "ratio_order_matters": "a : b is not the same as b : a (unless a = b).",
+        "proportion_cross_product": "In a : b :: c : d, product of extremes = product of means: a x d = b x c.",
+        "finding_missing": "Use cross-multiplication to find the unknown term in a proportion.",
+        "unitary_direct": "If more requires more (or less requires less), it is direct variation."
+      },
+      "formulas": {
+        "ratio_form": "a : b = a/b",
+        "proportion_extremes_means": "a : b :: c : d -> a x d = b x c",
+        "mean_proportional": "b = sqrt(a x c)",
+        "third_proportional": "If a : b :: b : x, then x = b^2/a",
+        "fourth_proportional": "If a : b :: c : x, then x = (b x c)/a"
+      },
+      "worked_examples": [
+        "Simplify 24 : 36: HCF(24,36) = 12, so 24:36 = 2:3.",
+        "Are 4, 6, 8, 12 in proportion? 4x12 = 48, 6x8 = 48. Yes, 4:6::8:12.",
+        "Find x if 3 : 5 :: 9 : x. 3x = 5x9 -> 3x = 45 -> x = 15.",
+        "Find the mean proportional between 4 and 25: sqrt(4x25) = sqrt(100) = 10.",
+        "Unitary: Cost of 8 books = Rs240. Cost of 1 book = 240/8 = Rs30. Cost of 12 books = 30x12 = Rs360.",
+        "A car travels 180 km in 3 hours. Distance in 7 hours: 180/3 = 60 km/h, 60x7 = 420 km."
+      ],
+      "exercises": [
+        {
+          "question": "Simplify the ratio 45 : 60.",
+          "answer": "3 : 4"
+        },
+        {
+          "question": "Are 6, 9, 10, 15 in proportion? Justify.",
+          "answer": "6x15 = 90, 9x10 = 90. Yes."
+        },
+        {
+          "question": "Find x: 5 : 8 :: 15 : x.",
+          "answer": "x = 24"
+        },
+        {
+          "question": "Find the mean proportional between 9 and 16.",
+          "answer": "sqrt(144) = 12"
+        },
+        {
+          "question": "If 12 pens cost Rs180, find the cost of 20 pens.",
+          "answer": "180/12 = 15 per pen; 15x20 = Rs300"
+        },
+        {
+          "question": "A train covers 240 km in 4 hours. How far in 6 hours?",
+          "answer": "60 km/h x 6 = 360 km"
+        }
+      ],
+      "key_facts": [
+        "Ratios compare quantities of the same kind and in the same units.",
+        "A ratio is in its simplest form when the HCF of its terms is 1.",
+        "In a proportion, the product of the extremes equals the product of the means.",
+        "The unitary method is widely used in daily life for pricing and work problems.",
+        "Ratio has no unit since it is a comparison by division."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Direct and Inverse Variation",
+          "sub_topic": "Understanding Relationships",
+          "detailed_content": "In direct variation, when one quantity increases, the other increases proportionally (e.g., more items cost more). In inverse variation, when one increases, the other decreases (e.g., more workers finish work in less time). Ratio and proportion form the basis of these relationships.",
+          "key_concepts": [
+            "direct variation",
+            "inverse variation",
+            "proportional",
+            "unitary"
+          ],
+          "formulas": [
+            "Direct: x/y = constant",
+            "Inverse: x x y = constant"
+          ],
+          "examples": [
+            "Cost varies directly with quantity",
+            "Time varies inversely with speed for a fixed distance"
+          ],
+          "experiment": "If 6 workers build a wall in 10 days, how many days will 10 workers take? (Inverse: 6x10 = 10xd -> d = 6 days)"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Percent (Percentage)",
+      "definitions": {
+        "Percent": "A fraction with denominator 100, expressed with the symbol %. 'Per cent' means 'per hundred'.",
+        "Percentage": "A way of expressing a number as a fraction of 100.",
+        "Rate": "The percent value (the number before the % sign).",
+        "Base": "The total amount on which the percentage is calculated.",
+        "Amount": "The result obtained when a percentage is applied to the base."
+      },
+      "key_concepts": {
+        "percent_to_fraction": "x% = x/100",
+        "fraction_to_percent": "Multiply by 100 and add %",
+        "decimal_to_percent": "Multiply by 100 and add %",
+        "percent_to_decimal": "Divide by 100",
+        "finding_percent_of": "x% of y = (x/100) x y",
+        "percent_change": "Percent increase/decrease = (change/base) x 100"
+      },
+      "formulas": {
+        "x_percent_of_y": "x% of y = (x/100) x y",
+        "percent_of_number": "p% of N = pN/100",
+        "percent_increase": "[(New - Original)/Original] x 100%",
+        "percent_decrease": "[(Original - New)/Original] x 100%",
+        "profit_percent": "(Profit/CP) x 100%",
+        "loss_percent": "(Loss/CP) x 100%"
+      },
+      "worked_examples": [
+        "Convert 3/5 to percent: (3/5)x100 = 60%.",
+        "Convert 0.25 to percent: 0.25x100 = 25%.",
+        "Convert 72% to fraction: 72/100 = 18/25.",
+        "Find 20% of 150: (20/100)x150 = 30.",
+        "A shirt costs Rs800. Price increased by 15%. New price: 800 + (15/100x800) = 800 + 120 = Rs920.",
+        "In a class of 40, 25% are girls. Number of girls = (25/100)x40 = 10."
+      ],
+      "exercises": [
+        {
+          "question": "Convert 3/8 to a percentage.",
+          "answer": "(3/8)x100 = 37.5%"
+        },
+        {
+          "question": "Convert 0.6 to a percentage.",
+          "answer": "60%"
+        },
+        {
+          "question": "Find 12% of 250.",
+          "answer": "30"
+        },
+        {
+          "question": "A number increased from 80 to 100. Find the percent increase.",
+          "answer": "[(100-80)/80]x100 = 25%"
+        },
+        {
+          "question": "A book marked at Rs500 is sold at a 20% discount. Find the selling price.",
+          "answer": "500 - 100 = Rs400"
+        },
+        {
+          "question": "In an exam, a student scored 420 out of 500. What is the percentage?",
+          "answer": "84%"
+        }
+      ],
+      "key_facts": [
+        "100% of a number is the number itself.",
+        "50% of a number is half of it; 25% is one quarter.",
+        "Percentages are used in discounts, interest, profit/loss, and statistics.",
+        "Percentages allow easy comparison of different quantities.",
+        "A percentage greater than 100% means the amount exceeds the original."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Percentage in Real Life",
+          "sub_topic": "Discounts, Tax, and Interest",
+          "detailed_content": "Percentages are everywhere: shop discounts (20% off), GST/VAT (tax added as a percentage), interest on savings (bank gives % per year), and exam results (percentage of marks). Understanding percentages helps in smart shopping and financial planning.",
+          "key_concepts": [
+            "discount",
+            "GST",
+            "interest",
+            "profit",
+            "loss"
+          ],
+          "formulas": [
+            "SP after discount = MP - (discount% of MP)",
+            "Final price with tax = SP + (tax% of SP)"
+          ],
+          "examples": [
+            "MP Rs1000, 10% discount -> SP = Rs900",
+            "Rs5000 at 8% interest for 1 year -> interest = Rs400"
+          ],
+          "experiment": "Compare two shops: Shop A gives 30% off on Rs800; Shop B gives Rs200 off on Rs800. Which is cheaper?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Idea of Speed, Distance and Time",
+      "definitions": {
+        "Speed": "The distance covered per unit of time. Speed = Distance / Time.",
+        "Distance": "The total length of the path travelled by an object.",
+        "Time": "The duration for which an object is in motion.",
+        "Uniform Speed": "When an object covers equal distances in equal intervals of time.",
+        "Variable (Non-uniform) Speed": "When an object covers unequal distances in equal intervals of time.",
+        "Average Speed": "Total distance divided by total time taken."
+      },
+      "key_concepts": {
+        "speed_distance_time_triangle": "Speed = D/T, Distance = S x T, Time = D/S",
+        "units": "Speed in km/h or m/s; Distance in km or m; Time in h or s.",
+        "kmh_to_ms": "1 km/h = 5/18 m/s",
+        "ms_to_kmh": "1 m/s = 18/5 km/h = 3.6 km/h",
+        "average_speed_not_mean": "Average speed = total distance / total time (not the average of speeds)."
+      },
+      "formulas": {
+        "speed": "Speed = Distance / Time",
+        "distance": "Distance = Speed x Time",
+        "time": "Time = Distance / Speed",
+        "kmh_to_ms": "x km/h = x x (5/18) m/s",
+        "ms_to_kmh": "y m/s = y x (18/5) km/h",
+        "average_speed": "Average Speed = Total Distance / Total Time"
+      },
+      "worked_examples": [
+        "A car travels 150 km in 3 hours. Speed = 150/3 = 50 km/h.",
+        "A train moves at 60 km/h. Distance in 2.5 hours = 60 x 2.5 = 150 km.",
+        "How long to cover 200 km at 80 km/h? Time = 200/80 = 2.5 h.",
+        "Convert 72 km/h to m/s: 72 x 5/18 = 20 m/s.",
+        "Convert 15 m/s to km/h: 15 x 18/5 = 54 km/h.",
+        "A boy runs 400 m in 50 s. Speed = 400/50 = 8 m/s."
+      ],
+      "exercises": [
+        {
+          "question": "A cyclist covers 60 km in 4 hours. Find his speed.",
+          "answer": "15 km/h"
+        },
+        {
+          "question": "A car travels at 90 km/h. How far in 3 hours?",
+          "answer": "270 km"
+        },
+        {
+          "question": "How long does it take to travel 300 km at 75 km/h?",
+          "answer": "4 hours"
+        },
+        {
+          "question": "Convert 90 km/h to m/s.",
+          "answer": "90 x 5/18 = 25 m/s"
+        },
+        {
+          "question": "Convert 10 m/s to km/h.",
+          "answer": "10 x 18/5 = 36 km/h"
+        },
+        {
+          "question": "A train 150 m long crosses a pole in 10 s. Find its speed in m/s and km/h.",
+          "answer": "15 m/s = 54 km/h"
+        }
+      ],
+      "key_facts": [
+        "Speed tells how fast an object is moving.",
+        "The SI unit of speed is m/s; the common unit is km/h.",
+        "To convert km/h to m/s, multiply by 5/18.",
+        "Average speed is total distance divided by total time, not the simple average of speeds.",
+        "For the same distance, higher speed means less time."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Relative Speed",
+          "sub_topic": "Objects Moving Together",
+          "detailed_content": "When two objects move in the same direction, their relative speed is the difference of their speeds. When they move in opposite directions, relative speed is the sum. This is used in problems involving trains crossing each other or a person on a moving train.",
+          "key_concepts": [
+            "relative speed",
+            "same direction",
+            "opposite direction"
+          ],
+          "formulas": [
+            "Same direction: |v1 - v2|",
+            "Opposite direction: v1 + v2"
+          ],
+          "examples": [
+            "Two cars at 60 and 40 km/h same direction -> relative = 20 km/h",
+            "Opposite -> relative = 100 km/h"
+          ],
+          "experiment": "Two people walk from the same point: one at 4 km/h, one at 6 km/h in opposite directions. How far apart after 2 h? (Answer: (4+6)x2 = 20 km)"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Fundamental Concepts (With Operations on Algebraic Expressions)",
+      "definitions": {
+        "Variable": "A symbol (usually a letter) that represents an unknown or changing value. E.g., x, y, a, b.",
+        "Constant": "A fixed value that does not change. E.g., 5, -3, 0.",
+        "Algebraic Expression": "A combination of variables and constants using operations +, -, x, /. E.g., 3x + 5.",
+        "Term": "A part of an expression separated by + or -. E.g., in 3x + 5, terms are 3x and 5.",
+        "Coefficient": "The numerical factor of a term. In 5x, 5 is the coefficient of x.",
+        "Like Terms": "Terms with the same variable part. E.g., 3x and 7x.",
+        "Unlike Terms": "Terms with different variable parts. E.g., 3x and 5y.",
+        "Monomial": "An expression with one term (e.g., 4x, -7).",
+        "Binomial": "An expression with two terms (e.g., 3x + 2).",
+        "Trinomial": "An expression with three terms (e.g., x^2 + 2x + 1).",
+        "Polynomial": "An expression with one or more terms."
+      },
+      "key_concepts": {
+        "add_like_terms": "Add coefficients, keep the variable part.",
+        "cannot_add_unlike": "Unlike terms cannot be combined (3x + 5y stays as is).",
+        "subtract_terms": "Subtract coefficients of like terms.",
+        "multiplying_variable": "x x x = x^2, x x x x = x^3",
+        "distributive_law": "a(b + c) = ab + ac"
+      },
+      "formulas": {
+        "add_like": "ax + bx = (a+b)x",
+        "subtract_like": "ax - bx = (a-b)x",
+        "distributive": "a(b + c) = ab + ac",
+        "multiply_variables": "x^m x x^n = x^(m+n)",
+        "square_notation": "x x x = x^2",
+        "cube_notation": "x x x x = x^3"
+      },
+      "worked_examples": [
+        "Add 3x + 5x = 8x (like terms).",
+        "Simplify 4a + 3b - 2a + b = (4a - 2a) + (3b + b) = 2a + 4b.",
+        "Subtract 5x from 12x: 12x - 5x = 7x.",
+        "Expand 3(2x + 4) = 6x + 12 (distributive law).",
+        "Classify: 5x^2y is a monomial; 2x + 3y is a binomial; x^2 + 2x + 1 is a trinomial.",
+        "Coefficient of x in 7x - 3 is 7; constant term is -3."
+      ],
+      "exercises": [
+        {
+          "question": "Simplify: 6a + 4b - 2a + 3b.",
+          "answer": "4a + 7b"
+        },
+        {
+          "question": "Add: (3x + 5) + (2x - 7).",
+          "answer": "5x - 2"
+        },
+        {
+          "question": "Subtract: (8y - 3) - (2y + 5).",
+          "answer": "6y - 8"
+        },
+        {
+          "question": "Expand: 4(3x - 2).",
+          "answer": "12x - 8"
+        },
+        {
+          "question": "Identify the coefficient of x in 9x + 4.",
+          "answer": "9"
+        },
+        {
+          "question": "Classify 2x^2 + 3x - 5: monomial, binomial, or trinomial?",
+          "answer": "Trinomial"
+        }
+      ],
+      "key_facts": [
+        "Variables represent unknown or changing quantities.",
+        "Only like terms can be added or subtracted.",
+        "The coefficient is the numerical part of a term.",
+        "Expressions are classified by the number of terms: monomial, binomial, trinomial.",
+        "The distributive law is fundamental for expanding and factorizing expressions."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Forming Expressions from Word Problems",
+          "sub_topic": "Translating Words to Algebra",
+          "detailed_content": "Word problems can be translated into algebraic expressions. Key phrases: 'sum of' -> +, 'difference of' -> -, 'product of' -> x, 'quotient of' -> /, 'times a number' -> multiply by variable. Practice converting everyday statements into expressions.",
+          "key_concepts": [
+            "word to algebra",
+            "phrases",
+            "translation"
+          ],
+          "formulas": [],
+          "examples": [
+            "'5 more than x' -> x + 5",
+            "'3 times y minus 2' -> 3y - 2",
+            "'half of a number n' -> n/2"
+          ],
+          "experiment": "Write an expression for: 'The sum of twice a number and 7, minus 3' -> 2x + 7 - 3 = 2x + 4"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Framing Algebraic Expressions (Including Substitution and Linear Equations)",
+      "definitions": {
+        "Linear Equation": "An equation where the highest power of the variable is 1. E.g., 2x + 3 = 11.",
+        "Solution of Equation": "The value of the variable that makes the equation true.",
+        "LHS": "Left Hand Side of the equation (before the = sign).",
+        "RHS": "Right Hand Side of the equation (after the = sign).",
+        "Transposition": "Moving a term from one side of the equation to the other, changing its sign.",
+        "Framing an Equation": "Converting a word problem into an algebraic equation."
+      },
+      "key_concepts": {
+        "balance_method": "Whatever we do to LHS, do the same to RHS to keep equation balanced",
+        "transposition_addition": "Moving + to other side becomes -",
+        "transposition_multiplication": "Moving x to other side becomes /",
+        "check_solution": "Substitute back to verify",
+        "one_solution": "A linear equation in one variable has exactly one solution"
+      },
+      "formulas": {
+        "solving_ax_b_c": "ax + b = c -> x = (c - b)/a",
+        "solving_ax_bx_c": "ax - bx = c -> x = c/(a - b)",
+        "transposition_rule": "Move term to other side with opposite operation"
+      },
+      "worked_examples": [
+        "Solve 2x + 5 = 15: 2x = 15 - 5 = 10, x = 5.",
+        "Solve 3x - 7 = 8: 3x = 8 + 7 = 15, x = 5.",
+        "Solve x/4 = 6: x = 6 x 4 = 24.",
+        "Solve 5x + 3 = 2x + 12: 5x - 2x = 12 - 3, 3x = 9, x = 3.",
+        "Check: 2(5) + 5 = 15 OK",
+        "Word: 'A number increased by 7 is 15' -> x + 7 = 15 -> x = 8."
+      ],
+      "exercises": [
+        {
+          "question": "Solve: 4x + 9 = 25.",
+          "answer": "4x = 16, x = 4"
+        },
+        {
+          "question": "Solve: 7x - 3 = 18.",
+          "answer": "7x = 21, x = 3"
+        },
+        {
+          "question": "Solve: 2x/3 = 8.",
+          "answer": "2x = 24, x = 12"
+        },
+        {
+          "question": "Solve: 5x + 4 = 3x + 10.",
+          "answer": "2x = 6, x = 3"
+        },
+        {
+          "question": "Frame and solve: 'Twice a number minus 5 equals 11'.",
+          "answer": "2x - 5 = 11 -> 2x = 16 -> x = 8"
+        },
+        {
+          "question": "Verify x = 4 is a solution of 3x + 2 = 14.",
+          "answer": "3(4) + 2 = 14 OK"
+        }
+      ],
+      "key_facts": [
+        "An equation is like a balance scale - both sides must remain equal.",
+        "Transposition changes the sign of the term being moved.",
+        "Always verify your solution by substituting back into the original equation.",
+        "A linear equation in one variable has exactly one solution.",
+        "Word problems can be solved by framing an equation first."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Solving Word Problems with Equations",
+          "sub_topic": "Step-by-Step Approach",
+          "detailed_content": "To solve word problems: (1) Let the unknown be x. (2) Translate the statement into an equation. (3) Solve the equation. (4) Check the answer in the context of the problem. This systematic approach works for age problems, number problems, and money problems.",
+          "key_concepts": [
+            "word problems",
+            "framing equations",
+            "verification"
+          ],
+          "formulas": [],
+          "examples": [
+            "'Sum of two consecutive numbers is 35': x + (x+1) = 35 -> 2x+1=35 -> x=17, numbers are 17 and 18.",
+            "'Father is 3 times as old as son; sum is 48': 3x + x = 48 -> x=12, son=12, father=36."
+          ],
+          "experiment": "The sum of three consecutive even numbers is 60. Find them. (x + x+2 + x+4 = 60 -> 3x+6=60 -> x=18; numbers: 18, 20, 22)"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Fundamental Concepts (Including Angles and Their Properties)",
+      "definitions": {
+        "Point": "A precise location in space, represented by a dot. It has no size.",
+        "Line": "A straight path extending infinitely in both directions. It has no endpoints.",
+        "Ray": "A part of a line with one endpoint that extends infinitely in one direction.",
+        "Line Segment": "A part of a line with two endpoints. It has a definite length.",
+        "Angle": "The figure formed by two rays sharing a common endpoint (vertex).",
+        "Vertex": "The common endpoint of the two rays forming an angle.",
+        "Acute Angle": "An angle greater than 0 deg and less than 90 deg.",
+        "Right Angle": "An angle exactly equal to 90 deg.",
+        "Obtuse Angle": "An angle greater than 90 deg and less than 180 deg.",
+        "Straight Angle": "An angle exactly equal to 180 deg.",
+        "Reflex Angle": "An angle greater than 180 deg and less than 360 deg.",
+        "Complete Angle": "An angle exactly equal to 360 deg.",
+        "Complementary Angles": "Two angles whose sum is 90 deg.",
+        "Supplementary Angles": "Two angles whose sum is 180 deg.",
+        "Adjacent Angles": "Two angles that share a common vertex and a common side but no common interior points.",
+        "Vertically Opposite Angles": "Angles formed opposite to each other when two lines intersect; they are equal."
+      },
+      "key_concepts": {
+        "angle_measurement": "Measured in degrees (deg) using a protractor.",
+        "one_revolution": "360 deg = one complete revolution.",
+        "complementary_sum": "Complementary angles add to 90 deg.",
+        "supplementary_sum": "Supplementary angles add to 180 deg.",
+        "vertically_opposite_equal": "Vertically opposite angles are always equal.",
+        "parallel_lines": "Lines in a plane that never meet.",
+        "perpendicular_lines": "Lines that intersect at 90 deg."
+      },
+      "formulas": {
+        "complementary": "If A and B are complementary, A + B = 90 deg",
+        "supplementary": "If A and B are supplementary, A + B = 180 deg",
+        "vertically_opposite": "Angle1 = Angle3 and Angle2 = Angle4 (when two lines intersect)",
+        "angle_at_point": "Angles around a point sum to 360 deg",
+        "angle_on_line": "Angles on a straight line sum to 180 deg"
+      },
+      "worked_examples": [
+        "Classify 45 deg: Acute (less than 90 deg).",
+        "Classify 120 deg: Obtuse (between 90 deg and 180 deg).",
+        "Find the complement of 35 deg: 90 - 35 = 55 deg.",
+        "Find the supplement of 110 deg: 180 - 110 = 70 deg.",
+        "Two lines intersect; one angle is 50 deg. The vertically opposite angle is also 50 deg; the adjacent angles are 130 deg each.",
+        "Angles on a straight line: if one is 70 deg, the other is 180 - 70 = 110 deg."
+      ],
+      "exercises": [
+        {
+          "question": "Classify an angle of 89 deg.",
+          "answer": "Acute angle"
+        },
+        {
+          "question": "Find the complement of 62 deg.",
+          "answer": "28 deg"
+        },
+        {
+          "question": "Find the supplement of 45 deg.",
+          "answer": "135 deg"
+        },
+        {
+          "question": "If two angles are vertically opposite and one is 75 deg, what is the other?",
+          "answer": "75 deg"
+        },
+        {
+          "question": "Two adjacent angles on a straight line are in ratio 2:3. Find them.",
+          "answer": "2x+3x=180 -> 5x=180 -> x=36; angles are 72 deg and 108 deg"
+        },
+        {
+          "question": "What type of angle is 270 deg?",
+          "answer": "Reflex angle"
+        }
+      ],
+      "key_facts": [
+        "A right angle is exactly 90 deg; it is often marked with a small square.",
+        "Complementary angles sum to 90 deg; supplementary angles sum to 180 deg.",
+        "Vertically opposite angles formed by intersecting lines are always equal.",
+        "Angles around a point sum to 360 deg; angles on a straight line sum to 180 deg.",
+        "Perpendicular lines meet at right angles (90 deg)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Pairs of Angles",
+          "sub_topic": "Linear Pairs and Vertical Angles",
+          "detailed_content": "When two lines intersect, they form two pairs of vertically opposite angles (equal). Adjacent angles that form a straight line are a linear pair and sum to 180 deg. Understanding these relationships helps in solving geometry problems without measuring.",
+          "key_concepts": [
+            "linear pair",
+            "vertically opposite",
+            "adjacent",
+            "intersecting lines"
+          ],
+          "formulas": [
+            "Linear pair: A + B = 180 deg",
+            "Vertical angles: A = C, B = D"
+          ],
+          "examples": [
+            "If one angle at an intersection is 110 deg, the opposite is 110 deg and the adjacent ones are 70 deg each.",
+            "Linear pair 40 deg and 140 deg sum to 180 deg."
+          ],
+          "experiment": "Draw two intersecting lines. Measure all four angles. Verify that opposite angles are equal and adjacent angles sum to 180 deg."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Triangles (Including Types and Properties of Triangles)",
+      "definitions": {
+        "Triangle": "A closed plane figure bounded by three line segments. It has 3 sides, 3 angles, and 3 vertices.",
+        "Scalene Triangle": "A triangle with all three sides of different lengths.",
+        "Isosceles Triangle": "A triangle with at least two sides equal.",
+        "Equilateral Triangle": "A triangle with all three sides equal (and all angles 60 deg).",
+        "Acute Triangle": "A triangle with all three angles acute (< 90 deg).",
+        "Right Triangle": "A triangle with one right angle (90 deg). The side opposite is the hypotenuse.",
+        "Obtuse Triangle": "A triangle with one obtuse angle (> 90 deg).",
+        "Median": "A line segment from a vertex to the midpoint of the opposite side.",
+        "Altitude (Height)": "A perpendicular line segment from a vertex to the opposite side (or its extension).",
+        "Hypotenuse": "The side opposite the right angle in a right triangle; it is the longest side."
+      },
+      "key_concepts": {
+        "angle_sum": "The sum of the three angles of a triangle is always 180 deg.",
+        "exterior_angle": "An exterior angle equals the sum of the two opposite interior angles.",
+        "triangle_inequality": "The sum of any two sides is greater than the third side.",
+        "equilateral_angles": "In an equilateral triangle, each angle = 60 deg.",
+        "isosceles_base_angles": "In an isosceles triangle, angles opposite equal sides are equal.",
+        "right_triangle": "In a right triangle, the other two angles are acute and sum to 90 deg."
+      },
+      "formulas": {
+        "angle_sum": "Angle A + Angle B + Angle C = 180 deg",
+        "exterior_angle": "Exterior Angle = sum of two opposite interior angles",
+        "triangle_inequality": "a + b > c, b + c > a, c + a > b",
+        "pythagoras": "In a right triangle: (hypotenuse)^2 = (base)^2 + (height)^2",
+        "area_triangle": "Area = 1/2 x base x height",
+        "perimeter_triangle": "Perimeter = a + b + c"
+      },
+      "worked_examples": [
+        "In a triangle, two angles are 50 deg and 60 deg. Third angle = 180 - 110 = 70 deg.",
+        "Can sides 3, 4, 8 form a triangle? 3+4 = 7 < 8, so NO.",
+        "Can sides 5, 6, 7 form a triangle? 5+6=11>7, 6+7=13>5, 5+7=12>6. YES.",
+        "Find the hypotenuse of a right triangle with legs 3 and 4: sqrt(9+16) = sqrt(25) = 5.",
+        "Area of triangle with base 10 cm and height 6 cm = 1/2 x 10 x 6 = 30 cm^2.",
+        "An exterior angle of a triangle is 120 deg; one opposite interior angle is 50 deg. The other = 120 - 50 = 70 deg."
+      ],
+      "exercises": [
+        {
+          "question": "Two angles of a triangle are 45 deg and 75 deg. Find the third.",
+          "answer": "60 deg"
+        },
+        {
+          "question": "Can a triangle have sides 4 cm, 5 cm, 10 cm? Justify.",
+          "answer": "No, 4+5 = 9 < 10"
+        },
+        {
+          "question": "Find the hypotenuse of a right triangle with legs 6 and 8.",
+          "answer": "sqrt(36+64) = sqrt(100) = 10"
+        },
+        {
+          "question": "Find the area of a triangle with base 12 cm and height 5 cm.",
+          "answer": "30 cm^2"
+        },
+        {
+          "question": "In an isosceles triangle, the vertex angle is 40 deg. Find the base angles.",
+          "answer": "(180-40)/2 = 70 deg each"
+        },
+        {
+          "question": "Can a triangle have two right angles? Why?",
+          "answer": "No; sum would exceed 180 deg."
+        }
+      ],
+      "key_facts": [
+        "The sum of the interior angles of any triangle is 180 deg.",
+        "The longest side is opposite the largest angle.",
+        "An equilateral triangle is also equiangular (all angles 60 deg).",
+        "The altitude of a triangle may lie inside, on, or outside the triangle.",
+        "A triangle can have at most one right angle or one obtuse angle."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Pythagoras Theorem",
+          "sub_topic": "Right Triangles",
+          "detailed_content": "In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. This is used to find an unknown side. Pythagorean triples (3,4,5), (5,12,13), (8,15,17) are common sets of whole numbers satisfying this.",
+          "key_concepts": [
+            "hypotenuse",
+            "right triangle",
+            "Pythagorean triple"
+          ],
+          "formulas": [
+            "c^2 = a^2 + b^2",
+            "a^2 = c^2 - b^2"
+          ],
+          "examples": [
+            "(3,4,5): 3^2+4^2 = 9+16 = 25 = 5^2",
+            "If hypotenuse = 13 and one leg = 5, other leg = sqrt(169-25) = 12."
+          ],
+          "experiment": "Draw a right triangle with legs 6 cm and 8 cm. Measure the hypotenuse; it should be 10 cm."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Quadrilateral",
+      "definitions": {
+        "Quadrilateral": "A closed plane figure bounded by four line segments. It has 4 sides, 4 angles, 4 vertices, and 2 diagonals.",
+        "Parallelogram": "A quadrilateral with both pairs of opposite sides parallel.",
+        "Rectangle": "A parallelogram with all angles 90 deg.",
+        "Square": "A rectangle with all sides equal (also a special parallelogram and rhombus).",
+        "Rhombus": "A parallelogram with all sides equal.",
+        "Trapezium (Trapezoid)": "A quadrilateral with exactly one pair of parallel sides.",
+        "Kite": "A quadrilateral with two pairs of adjacent equal sides.",
+        "Diagonal": "A line segment joining two non-adjacent vertices.",
+        "Consecutive Angles": "Angles that share a common side.",
+        "Opposite Angles": "Angles that do not share a common side."
+      },
+      "key_concepts": {
+        "angle_sum_quad": "The sum of the four angles of a quadrilateral is 360 deg.",
+        "parallelogram_properties": "Opposite sides equal and parallel; opposite angles equal; diagonals bisect each other.",
+        "rectangle_properties": "All properties of parallelogram + all angles 90 deg + diagonals equal.",
+        "square_properties": "All properties of rectangle + rhombus (all sides equal, diagonals perpendicular bisectors).",
+        "rhombus_properties": "All sides equal; diagonals bisect at 90 deg and bisect the angles.",
+        "trapezium_properties": "One pair of parallel sides (bases); the other pair (legs) may be equal (isosceles trapezium)."
+      },
+      "formulas": {
+        "angle_sum_quad": "Angle A + Angle B + Angle C + Angle D = 360 deg",
+        "parallelogram_area": "Area = base x height",
+        "rectangle_area": "Area = length x breadth",
+        "square_area": "Area = side^2",
+        "rhombus_area": "Area = 1/2 x d1 x d2 (product of diagonals)",
+        "trapezium_area": "Area = 1/2 x (sum of parallel sides) x height",
+        "perimeter_quad": "Sum of all four sides"
+      },
+      "worked_examples": [
+        "Three angles of a quadrilateral are 80 deg, 90 deg, 110 deg. Fourth = 360 - 280 = 80 deg.",
+        "In a parallelogram, one angle is 70 deg. Opposite angle = 70 deg; adjacent angles = 110 deg each (consecutive angles are supplementary).",
+        "Area of a rectangle 12 cm x 8 cm = 96 cm^2.",
+        "Area of a rhombus with diagonals 10 cm and 24 cm = 1/2 x 10 x 24 = 120 cm^2.",
+        "Area of a trapezium with parallel sides 8 cm and 12 cm, height 5 cm = 1/2 x (8+12) x 5 = 50 cm^2.",
+        "A square with side 7 cm: perimeter = 28 cm, area = 49 cm^2."
+      ],
+      "exercises": [
+        {
+          "question": "Three angles of a quadrilateral are 70 deg, 80 deg, 120 deg. Find the fourth.",
+          "answer": "360 - 270 = 90 deg"
+        },
+        {
+          "question": "In a parallelogram, one angle is 110 deg. Find the other three.",
+          "answer": "110 deg, 70 deg, 70 deg"
+        },
+        {
+          "question": "Find the area of a parallelogram with base 15 cm and height 8 cm.",
+          "answer": "120 cm^2"
+        },
+        {
+          "question": "Find the area of a trapezium with parallel sides 10 cm, 14 cm and height 6 cm.",
+          "answer": "1/2 x 24 x 6 = 72 cm^2"
+        },
+        {
+          "question": "A rhombus has diagonals 16 cm and 12 cm. Find its area.",
+          "answer": "1/2 x 16 x 12 = 96 cm^2"
+        },
+        {
+          "question": "Find the perimeter and area of a square with side 9 cm.",
+          "answer": "Perimeter = 36 cm, Area = 81 cm^2"
+        }
+      ],
+      "key_facts": [
+        "The sum of the angles of a quadrilateral is 360 deg.",
+        "A square is the most special quadrilateral - it is a rectangle, a rhombus, and a parallelogram.",
+        "The diagonals of a parallelogram bisect each other.",
+        "The diagonals of a rhombus and a square are perpendicular to each other.",
+        "In a trapezium, only one pair of sides is parallel."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Hierarchy of Quadrilaterals",
+          "sub_topic": "How Shapes Relate",
+          "detailed_content": "Quadrilaterals form a hierarchy: Parallelogram -> (Rectangle and Rhombus) -> Square. Every square is a rectangle and a rhombus; every rectangle and rhombus is a parallelogram. A trapezium and kite are separate branches. Understanding this helps classify shapes by their properties.",
+          "key_concepts": [
+            "hierarchy",
+            "classification",
+            "special quadrilaterals"
+          ],
+          "formulas": [],
+          "examples": [
+            "All squares are rectangles, but not all rectangles are squares.",
+            "All rhombi are parallelograms, but not all parallelograms are rhombi."
+          ],
+          "experiment": "Draw a Venn diagram showing the relationship between quadrilaterals, parallelograms, rectangles, rhombi, and squares."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Circles",
+      "definitions": {
+        "Circle": "A simple closed curve where all points are equidistant from a fixed point (the center).",
+        "Center": "The fixed point inside a circle from which all points on the circle are equidistant.",
+        "Radius": "A line segment from the center to any point on the circle. All radii are equal.",
+        "Diameter": "A chord passing through the center. It is the longest chord. Diameter = 2 x radius.",
+        "Chord": "A line segment joining any two points on the circle.",
+        "Circumference": "The distance around the circle (its perimeter).",
+        "Arc": "A part of the circumference of a circle.",
+        "Sector": "A region bounded by two radii and an arc (like a slice of pizza).",
+        "Segment": "A region bounded by a chord and an arc.",
+        "Semicircle": "Half of a circle, bounded by a diameter and an arc (180 deg).",
+        "Concentric Circles": "Circles with the same center but different radii."
+      },
+      "key_concepts": {
+        "diameter_radius": "d = 2r, r = d/2",
+        "circumference_formula": "C = 2 pi r = pi d",
+        "pi_value": "pi ~= 22/7 ~= 3.14159",
+        "area_circle": "A = pi r^2",
+        "diameter_longest_chord": "The diameter is the longest chord of a circle.",
+        "radius_equal": "All radii of a circle are equal in length.",
+        "semicircle_angle": "Angle in a semicircle is 90 deg."
+      },
+      "formulas": {
+        "diameter": "d = 2r",
+        "circumference": "C = 2 pi r = pi d",
+        "area": "A = pi r^2",
+        "semi_circumference": "pi r",
+        "semi_area": "1/2 pi r^2",
+        "perimeter_semicircle": "pi r + 2r = r(pi + 2)"
+      },
+      "worked_examples": [
+        "Radius = 7 cm. Diameter = 14 cm. Circumference = 2 x 22/7 x 7 = 44 cm. Area = 22/7 x 49 = 154 cm^2.",
+        "Diameter = 10 cm. Radius = 5 cm. Circumference = 2 x 3.14 x 5 = 31.4 cm.",
+        "Circumference = 88 cm. Find radius: 2 pi r = 88 -> r = 88/(2x22/7) = 14 cm.",
+        "Area of a circle with radius 14 cm = 22/7 x 196 = 616 cm^2.",
+        "Perimeter of a semicircle with radius 7 cm = pi r + 2r = 22 + 14 = 36 cm.",
+        "Ratio of radii 2:3 -> ratio of areas = 2^2:3^2 = 4:9."
+      ],
+      "exercises": [
+        {
+          "question": "Find the circumference of a circle with radius 14 cm.",
+          "answer": "2 x 22/7 x 14 = 88 cm"
+        },
+        {
+          "question": "Find the area of a circle with diameter 20 cm.",
+          "answer": "r = 10; A = 3.14 x 100 = 314 cm^2"
+        },
+        {
+          "question": "The circumference of a circle is 132 cm. Find its radius.",
+          "answer": "2 pi r = 132 -> r = 21 cm"
+        },
+        {
+          "question": "Find the area of a semicircle with radius 7 cm.",
+          "answer": "1/2 x 22/7 x 49 = 77 cm^2"
+        },
+        {
+          "question": "If the radius of a circle is doubled, how does the area change?",
+          "answer": "Area becomes 4 times (since A proportional to r^2)"
+        },
+        {
+          "question": "Find the perimeter of a semicircle with diameter 14 cm.",
+          "answer": "r=7; pi r + 2r = 22 + 14 = 36 cm"
+        }
+      ],
+      "key_facts": [
+        "The ratio of circumference to diameter is always pi (pi), approximately 3.14159.",
+        "The diameter is the longest chord of a circle.",
+        "All radii of a circle are equal.",
+        "If the radius is doubled, the circumference doubles but the area becomes 4 times.",
+        "A chord through the center is a diameter."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Parts of a Circle",
+          "sub_topic": "Arcs, Sectors, and Segments",
+          "detailed_content": "A circle is divided into arcs (parts of circumference). A sector is the 'pie slice' between two radii; a segment is the region between a chord and an arc. A major arc/sector/segment is larger than half; a minor one is smaller. The angle at the center determines the size of a sector.",
+          "key_concepts": [
+            "arc",
+            "sector",
+            "segment",
+            "major",
+            "minor"
+          ],
+          "formulas": [
+            "Arc length = (theta/360) x 2 pi r",
+            "Sector area = (theta/360) x pi r^2"
+          ],
+          "examples": [
+            "A semicircle is a sector with theta = 180 deg.",
+            "Quarter circle: theta = 90 deg."
+          ],
+          "experiment": "Draw a circle of radius 5 cm. Mark a 90 deg sector. Calculate its area: (90/360) x pi x 25 = 19.6 cm^2."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Symmetry",
+      "definitions": {
+        "Symmetry": "When a figure can be divided into two identical halves that are mirror images of each other.",
+        "Line of Symmetry (Axis of Symmetry)": "A line that divides a figure into two mirror-image halves.",
+        "Reflection Symmetry": "Symmetry with respect to a line (mirror line).",
+        "Rotational Symmetry": "When a figure looks the same after being rotated by a certain angle about its center.",
+        "Order of Rotational Symmetry": "The number of times a figure coincides with itself in one full rotation (360 deg).",
+        "Angle of Rotation": "The angle through which a figure is rotated to coincide with itself.",
+        "Point of Symmetry (Center of Symmetry)": "A point about which a figure has rotational symmetry of order 2."
+      },
+      "key_concepts": {
+        "line_symmetry_count": "Different shapes have different numbers of lines of symmetry.",
+        "equilateral_triangle": "3 lines of symmetry; rotational order 3.",
+        "square": "4 lines of symmetry; rotational order 4.",
+        "rectangle": "2 lines of symmetry; rotational order 2.",
+        "circle": "Infinite lines of symmetry; infinite order of rotational symmetry.",
+        "regular_polygon": "A regular n-sided polygon has n lines of symmetry and rotational order n.",
+        "no_symmetry": "A scalene triangle and a general parallelogram have no line symmetry."
+      },
+      "formulas": {
+        "rotational_order": "Order = 360 deg / (angle of rotation)",
+        "regular_polygon_lines": "A regular n-gon has n lines of symmetry",
+        "regular_polygon_rotational": "A regular n-gon has rotational symmetry of order n"
+      },
+      "worked_examples": [
+        "An equilateral triangle has 3 lines of symmetry (each through a vertex and midpoint of opposite side).",
+        "A square has 4 lines of symmetry (2 diagonals + 2 through midpoints of opposite sides).",
+        "A rectangle (non-square) has 2 lines of symmetry (through midpoints of opposite sides).",
+        "A circle has infinite lines of symmetry (any diameter).",
+        "Rotational symmetry of a square: order 4 (90 deg, 180 deg, 270 deg, 360 deg).",
+        "The letter 'A' has 1 vertical line of symmetry; 'H' has 2 (vertical and horizontal)."
+      ],
+      "exercises": [
+        {
+          "question": "How many lines of symmetry does a regular hexagon have?",
+          "answer": "6"
+        },
+        {
+          "question": "Does a parallelogram have any line of symmetry? Explain.",
+          "answer": "No (in general)."
+        },
+        {
+          "question": "What is the order of rotational symmetry of an equilateral triangle?",
+          "answer": "3 (120 deg rotation)"
+        },
+        {
+          "question": "How many lines of symmetry does a circle have?",
+          "answer": "Infinite"
+        },
+        {
+          "question": "Name two letters of the English alphabet with vertical line symmetry.",
+          "answer": "A, H (also M, T, U, V, W, etc.)"
+        },
+        {
+          "question": "Find the angle of rotation for a regular pentagon.",
+          "answer": "360 deg/5 = 72 deg"
+        }
+      ],
+      "key_facts": [
+        "A figure may have one, several, or no lines of symmetry.",
+        "A circle has the maximum symmetry - infinite lines and infinite rotational order.",
+        "Regular polygons have as many lines of symmetry as their number of sides.",
+        "Rotational symmetry order = 360 deg / angle of rotation.",
+        "Some figures have line symmetry but not rotational symmetry (e.g., isosceles triangle)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Symmetry in Nature and Art",
+          "sub_topic": "Real-World Examples",
+          "detailed_content": "Symmetry is found everywhere: butterfly wings (bilateral symmetry), snowflakes (6-fold rotational), flowers (radial symmetry), and architecture (Mughal domes, Taj Mahal). Artists and designers use symmetry for balance and beauty. Understanding symmetry helps in recognizing patterns.",
+          "key_concepts": [
+            "bilateral",
+            "radial",
+            "patterns",
+            "nature"
+          ],
+          "formulas": [],
+          "examples": [
+            "Butterfly: 1 line of symmetry",
+            "Starfish: 5-fold rotational symmetry",
+            "Snowflake: 6-fold symmetry"
+          ],
+          "experiment": "Fold a paper, cut a shape, and unfold to see line symmetry. Try making a snowflake with 6-fold symmetry."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Constructions",
+      "definitions": {
+        "Construction": "Drawing geometric figures accurately using only a ruler (straightedge), compass, and protractor.",
+        "Perpendicular Bisector": "A line that divides a line segment into two equal parts at 90 deg.",
+        "Angle Bisector": "A ray that divides an angle into two equal angles.",
+        "Perpendicular Line": "A line that meets another line at 90 deg.",
+        "Parallel Lines": "Lines in a plane that never intersect; always equidistant.",
+        "Copied Angle": "An angle constructed to be equal to a given angle.",
+        "Constructed Triangle": "A triangle drawn using given measurements (sides and/or angles)."
+      },
+      "key_concepts": {
+        "compass_usage": "Compass is used to draw arcs and circles and to transfer lengths.",
+        "ruler_usage": "Ruler (unmarked straightedge) is used to draw straight lines and measure lengths.",
+        "protractor_usage": "Protractor is used to measure and draw angles.",
+        "perp_bisector_steps": "From each endpoint, draw arcs of equal radius (more than half the segment); join the intersection points.",
+        "angle_bisector_steps": "From vertex, draw an arc cutting both rays; from those points, draw equal arcs intersecting; join vertex to intersection.",
+        "60_degree_angle": "An equilateral triangle construction gives a 60 deg angle."
+      },
+      "formulas": {
+        "perp_bisector_property": "Every point on the perpendicular bisector is equidistant from the segment's endpoints",
+        "angle_bisector_property": "Every point on the angle bisector is equidistant from the two rays",
+        "construct_60": "Draw an arc from a point; without changing radius, draw another arc from the intersection; join to get 60 deg",
+        "construct_90": "Bisect a straight angle (180 deg) or construct 60 deg+30 deg",
+        "construct_30": "Bisect a 60 deg angle"
+      },
+      "worked_examples": [
+        "Construct the perpendicular bisector of a 6 cm segment AB: draw arcs from A and B (r > 3 cm), join intersections.",
+        "Bisect a 60 deg angle to get 30 deg: draw arc from vertex, then equal arcs from intersection points.",
+        "Construct a 90 deg angle: construct 60 deg then bisect the remaining 60 deg to get 30 deg, or bisect a straight line.",
+        "Copy an angle of 45 deg: draw an arc on the given angle, transfer the same arc to the new vertex, and copy the chord length.",
+        "Construct a triangle with sides 5 cm, 6 cm, 7 cm using SSS construction.",
+        "Draw a line parallel to a given line through an external point using corresponding angles."
+      ],
+      "exercises": [
+        {
+          "question": "Describe the steps to construct the perpendicular bisector of a line segment.",
+          "answer": "From each endpoint, draw arcs (r > half segment) on both sides; join the two intersection points."
+        },
+        {
+          "question": "How do you construct a 60 deg angle?",
+          "answer": "Draw a ray; from its endpoint draw an arc; from the arc's intersection draw another arc of same radius; join vertex to the new intersection."
+        },
+        {
+          "question": "How would you bisect an angle?",
+          "answer": "From vertex draw an arc cutting both rays; from those points draw equal arcs intersecting inside; join vertex to intersection."
+        },
+        {
+          "question": "Construct a triangle with sides 4 cm, 5 cm, 6 cm. What type is it?",
+          "answer": "Scalene triangle (SSS construction)."
+        },
+        {
+          "question": "How do you draw a line parallel to a given line through a point not on it?",
+          "answer": "Use corresponding or alternate angles with a transversal."
+        },
+        {
+          "question": "Construct a 120 deg angle.",
+          "answer": "Construct 60 deg twice, or 180 - 60."
+        }
+      ],
+      "key_facts": [
+        "Constructions use only a compass and straightedge (ruler) for precision.",
+        "The perpendicular bisector of a segment passes through its midpoint at 90 deg.",
+        "The angle bisector divides an angle into two equal parts.",
+        "A 60 deg angle can be constructed without a protractor using a compass.",
+        "Constructions develop accuracy and understanding of geometric properties."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Basic Constructions Summary",
+          "sub_topic": "What Can Be Constructed",
+          "detailed_content": "With compass and straightedge, we can construct: perpendicular bisectors, angle bisectors, 60, 30, 90, 120 deg angles, equilateral triangles, and parallel lines. More complex angles (like 15, 75, 105 deg) are made by combining/bisecting these. Protractors are used for arbitrary angles.",
+          "key_concepts": [
+            "compass",
+            "straightedge",
+            "constructible angles",
+            "precision"
+          ],
+          "formulas": [],
+          "examples": [
+            "15 deg = bisect 30 deg",
+            "75 deg = 60 deg + 15 deg",
+            "105 deg = 90 deg + 15 deg"
+          ],
+          "experiment": "Construct a 75 deg angle by first making 60 deg and then adding a 15 deg (bisected 30 deg) angle."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Recognition of Solids",
+      "definitions": {
+        "Solid (3D Figure)": "A three-dimensional figure that occupies space and has length, breadth, and height.",
+        "Face": "A flat (or curved) surface of a solid.",
+        "Edge": "A line segment where two faces meet.",
+        "Vertex (Vertices)": "A corner where edges meet.",
+        "Cube": "A solid with 6 square faces, 12 edges, and 8 vertices. All edges equal.",
+        "Cuboid (Rectangular Prism)": "A solid with 6 rectangular faces, 12 edges, and 8 vertices.",
+        "Cylinder": "A solid with two circular bases and a curved surface. No vertices, 2 edges (curved).",
+        "Cone": "A solid with a circular base, a curved surface, and one vertex (apex). 1 edge (curved).",
+        "Sphere": "A solid where every point on the surface is equidistant from the center. No faces, edges, or vertices.",
+        "Prism": "A solid with two parallel congruent bases and rectangular lateral faces.",
+        "Pyramid": "A solid with a polygonal base and triangular faces meeting at a common vertex (apex)."
+      },
+      "key_concepts": {
+        "cube_faces": "6 faces (all squares), 12 edges, 8 vertices.",
+        "cuboid_faces": "6 faces (rectangles), 12 edges, 8 vertices.",
+        "euler_formula": "For polyhedra: Faces + Vertices - Edges = 2 (F + V - E = 2).",
+        "cylinder_no_vertices": "A cylinder has 2 flat faces (circles) and 1 curved surface; 0 vertices.",
+        "cone_one_vertex": "A cone has 1 flat face (circle), 1 curved surface, 1 vertex.",
+        "sphere_no_edges": "A sphere has 1 curved surface, 0 faces, 0 edges, 0 vertices.",
+        "net_of_solid": "A 2D pattern that folds to form a 3D solid."
+      },
+      "formulas": {
+        "eulers_formula": "F + V - E = 2 (for convex polyhedra)",
+        "cube_volume": "V = a^3 (a = edge)",
+        "cuboid_volume": "V = l x b x h",
+        "cube_surface_area": "SA = 6a^2",
+        "cuboid_surface_area": "SA = 2(lb + bh + hl)"
+      },
+      "worked_examples": [
+        "Verify Euler's formula for a cube: F=6, V=8, E=12 -> 6+8-12 = 2. OK",
+        "Verify for a tetrahedron (triangular pyramid): F=4, V=4, E=6 -> 4+4-6 = 2. OK",
+        "A cuboid with l=5, b=3, h=4: Volume = 5x3x4 = 60 cm^3; SA = 2(15+12+20) = 94 cm^2.",
+        "A dice is a cube; a matchbox is a cuboid; an ice-cream cone is a cone; a ball is a sphere.",
+        "A cylinder has 2 flat circular faces and 1 curved surface.",
+        "A square pyramid has 5 faces (1 square + 4 triangles), 5 vertices, 8 edges."
+      ],
+      "exercises": [
+        {
+          "question": "How many faces, edges, and vertices does a cube have?",
+          "answer": "6 faces, 12 edges, 8 vertices"
+        },
+        {
+          "question": "Verify Euler's formula for a cuboid.",
+          "answer": "F=6, V=8, E=12; 6+8-12 = 2 OK"
+        },
+        {
+          "question": "Name a solid with no vertices and no edges.",
+          "answer": "Sphere"
+        },
+        {
+          "question": "How many faces does a triangular prism have?",
+          "answer": "5 (2 triangles + 3 rectangles)"
+        },
+        {
+          "question": "Find the volume of a cuboid 6 cm x 4 cm x 3 cm.",
+          "answer": "72 cm^3"
+        },
+        {
+          "question": "What is the difference between a cube and a cuboid?",
+          "answer": "A cube has all faces as squares; a cuboid has rectangular faces (all angles 90 deg)."
+        }
+      ],
+      "key_facts": [
+        "Solids are 3D figures with length, breadth, and height.",
+        "Euler's formula F + V - E = 2 holds for all convex polyhedra.",
+        "A cube is a special cuboid where all faces are squares.",
+        "A sphere has no flat faces, edges, or vertices.",
+        "The net of a solid is a 2D layout that can be folded into the 3D shape."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Nets of Solids",
+          "sub_topic": "From 2D to 3D",
+          "detailed_content": "A net is a 2D pattern that folds to make a 3D solid. A cube has 11 distinct nets. A cuboid's net has 6 rectangles. A cylinder's net has 2 circles and 1 rectangle. A cone's net has 1 circle and 1 sector. Making nets helps visualize solids and understand surface area.",
+          "key_concepts": [
+            "net",
+            "folding",
+            "surface area",
+            "visualization"
+          ],
+          "formulas": [],
+          "examples": [
+            "Cross-shaped net folds into a cube",
+            "A rectangle + 2 circles -> cylinder"
+          ],
+          "experiment": "Draw and cut out the net of a cube (6 squares). Fold and tape to make a 3D cube."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Perimeter and Area of Plane Figures",
+      "definitions": {
+        "Perimeter": "The total length of the boundary of a closed plane figure.",
+        "Area": "The amount of surface enclosed by a closed plane figure, measured in square units.",
+        "Square": "A quadrilateral with 4 equal sides and 4 right angles.",
+        "Rectangle": "A quadrilateral with opposite sides equal and 4 right angles.",
+        "Triangle": "A 3-sided polygon; area = 1/2 x base x height.",
+        "Parallelogram": "A quadrilateral with opposite sides parallel; area = base x height.",
+        "Rhombus": "A parallelogram with all sides equal; area = 1/2 x d1 x d2.",
+        "Trapezium": "A quadrilateral with one pair of parallel sides; area = 1/2 x (a+b) x h.",
+        "Regular Polygon": "A polygon with all sides and all angles equal."
+      },
+      "key_concepts": {
+        "perimeter_square": "4 x side",
+        "perimeter_rectangle": "2 x (length + breadth)",
+        "area_square": "side^2",
+        "area_rectangle": "length x breadth",
+        "area_triangle": "1/2 x base x height",
+        "area_parallelogram": "base x height",
+        "area_rhombus": "1/2 x product of diagonals",
+        "area_trapezium": "1/2 x (sum of parallel sides) x height",
+        "unit_conversion": "1 cm^2 = 100 mm^2; 1 m^2 = 10,000 cm^2; 1 hectare = 10,000 m^2; 1 km^2 = 100 hectares"
+      },
+      "formulas": {
+        "perimeter_square": "P = 4a",
+        "perimeter_rectangle": "P = 2(l + b)",
+        "area_square": "A = a^2",
+        "area_rectangle": "A = l x b",
+        "area_triangle": "A = 1/2 x b x h",
+        "area_parallelogram": "A = b x h",
+        "area_rhombus": "A = 1/2 x d1 x d2",
+        "area_trapezium": "A = 1/2 x (a + b) x h",
+        "area_regular_hexagon": "A = (3 sqrt(3)/2) x a^2"
+      },
+      "worked_examples": [
+        "Square with side 8 cm: Perimeter = 32 cm, Area = 64 cm^2.",
+        "Rectangle 12 cm x 5 cm: Perimeter = 34 cm, Area = 60 cm^2.",
+        "Triangle with base 10 cm, height 6 cm: Area = 1/2 x 10 x 6 = 30 cm^2.",
+        "Parallelogram base 15 cm, height 8 cm: Area = 120 cm^2.",
+        "Rhombus diagonals 12 cm and 16 cm: Area = 1/2 x 12 x 16 = 96 cm^2.",
+        "Trapezium parallel sides 8 cm and 12 cm, height 5 cm: Area = 1/2 x 20 x 5 = 50 cm^2.",
+        "Cost of fencing a rectangular field 50 m x 30 m at Rs20/m: Perimeter = 160 m, Cost = Rs3200."
+      ],
+      "exercises": [
+        {
+          "question": "Find the perimeter and area of a square with side 11 cm.",
+          "answer": "P = 44 cm, A = 121 cm^2"
+        },
+        {
+          "question": "Find the area of a rectangle 15 m x 8 m.",
+          "answer": "120 m^2"
+        },
+        {
+          "question": "Find the area of a triangle with base 14 cm and height 9 cm.",
+          "answer": "63 cm^2"
+        },
+        {
+          "question": "A rhombus has diagonals 10 cm and 24 cm. Find its area.",
+          "answer": "120 cm^2"
+        },
+        {
+          "question": "Find the area of a trapezium with parallel sides 6 cm, 10 cm and height 7 cm.",
+          "answer": "56 cm^2"
+        },
+        {
+          "question": "A rectangular garden 40 m x 25 m needs fencing at Rs30/m. Find the cost.",
+          "answer": "P = 130 m; Cost = Rs3900"
+        }
+      ],
+      "key_facts": [
+        "Perimeter is measured in linear units (cm, m); area in square units (cm^2, m^2).",
+        "For a given perimeter, a square encloses more area than a non-square rectangle.",
+        "The area of a triangle is half the area of a parallelogram with the same base and height.",
+        "The diagonals of a rhombus are perpendicular, making the 1/2 d1d2 formula work.",
+        "1 hectare = 10,000 m^2 is used for measuring land."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Composite Figures",
+          "sub_topic": "Combining Shapes",
+          "detailed_content": "Many real-world shapes are combinations of basic figures (e.g., a house shape = rectangle + triangle). To find the area, split the figure into known shapes, find each area, and add (or subtract for cut-outs). This skill is essential for practical problems.",
+          "key_concepts": [
+            "composite",
+            "split",
+            "add areas",
+            "subtract"
+          ],
+          "formulas": [],
+          "examples": [
+            "L-shaped figure: split into 2 rectangles",
+            "A path around a garden: area of outer minus area of inner rectangle"
+          ],
+          "experiment": "A figure is a rectangle 10x6 with a semicircle (diameter 6) on top. Find total area: rectangle 60 + semicircle 1/2 pi(3^2) = 60 + 14.14 = 74.14 cm^2."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Data Handling (Including Mean and Median)",
+      "definitions": {
+        "Data": "A collection of facts (numbers, words, measurements) collected for a purpose.",
+        "Raw Data": "Data in its original, unorganized form.",
+        "Arrayed Data": "Data arranged in ascending or descending order.",
+        "Frequency": "The number of times a particular value occurs in the data.",
+        "Frequency Table (Tally Table)": "A table showing each value and its frequency using tally marks.",
+        "Pictograph": "A graph that uses pictures or symbols to represent data.",
+        "Bar Graph (Bar Chart)": "A graph using rectangular bars of equal width with lengths proportional to values.",
+        "Mean (Average)": "The sum of all values divided by the number of values.",
+        "Median": "The middle value when data is arranged in order (or average of two middle values for even count).",
+        "Mode": "The value that occurs most frequently in the data."
+      },
+      "key_concepts": {
+        "mean_formula": "Mean = (Sum of all observations) / (Number of observations)",
+        "median_odd": "For n (odd) observations, median is the ((n+1)/2)th value.",
+        "median_even": "For n (even) observations, median is the average of the (n/2)th and (n/2 + 1)th values.",
+        "mode": "The most frequent value; a data set may have one mode, more than one, or no mode.",
+        "tally_marks": "Every 5th tally is drawn diagonally across the previous 4.",
+        "bar_graph_scale": "Choose an appropriate scale so bars fit and are easy to read."
+      },
+      "formulas": {
+        "mean": "Mean = Sum(x) / n",
+        "median_odd": "Position = (n+1)/2",
+        "median_even": "Median = (value at n/2 + value at n/2+1) / 2",
+        "range": "Range = Maximum value - Minimum value"
+      },
+      "worked_examples": [
+        "Find the mean of 4, 8, 6, 5, 7: (4+8+6+5+7)/5 = 30/5 = 6.",
+        "Find the median of 3, 7, 1, 9, 5: arrange -> 1,3,5,7,9; middle = 5.",
+        "Find the median of 2, 4, 6, 8: arrange -> 2,4,6,8; median = (4+6)/2 = 5.",
+        "Find the mode of 3, 5, 5, 7, 5, 8: mode = 5 (appears 3 times).",
+        "Find the range of 12, 8, 15, 6, 20: 20 - 6 = 14.",
+        "A bar graph shows sales: Mon=10, Tue=15, Wed=8, Thu=12, Fri=20. Total = 65 units."
+      ],
+      "exercises": [
+        {
+          "question": "Find the mean of 10, 15, 20, 25, 30.",
+          "answer": "100/5 = 20"
+        },
+        {
+          "question": "Find the median of 12, 7, 9, 15, 11.",
+          "answer": "Arrange: 7,9,11,12,15; median = 11"
+        },
+        {
+          "question": "Find the median of 4, 8, 12, 16, 20, 24.",
+          "answer": "(12+16)/2 = 14"
+        },
+        {
+          "question": "Find the mode of 2, 3, 3, 4, 5, 3, 6.",
+          "answer": "3"
+        },
+        {
+          "question": "Find the range of 5, 12, 8, 20, 3.",
+          "answer": "20 - 3 = 17"
+        },
+        {
+          "question": "The mean of 5 numbers is 18. Find their sum.",
+          "answer": "18 x 5 = 90"
+        }
+      ],
+      "key_facts": [
+        "The mean is affected by extreme values (outliers); the median is not.",
+        "The median is better when there are extreme values (e.g., incomes).",
+        "The mode is the most useful measure for categorical data (e.g., favorite color).",
+        "Data must be arranged in order to find the median.",
+        "Pictographs and bar graphs make data easy to understand visually."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Choosing the Right Average",
+          "sub_topic": "Mean vs Median vs Mode",
+          "detailed_content": "The mean is best for symmetric data without outliers. The median is better when there are extreme values (e.g., incomes). The mode is best for finding the most popular item. Real-world data analysis requires choosing the appropriate measure.",
+          "key_concepts": [
+            "mean",
+            "median",
+            "mode",
+            "outliers",
+            "skewness"
+          ],
+          "formulas": [],
+          "examples": [
+            "Salaries: 30k, 32k, 35k, 38k, 200k -> mean = 67k (misleading), median = 35k (better).",
+            "Shoe sizes sold: mode tells the most popular size."
+          ],
+          "experiment": "Collect the heights of 10 classmates. Find mean, median, and mode. Which best represents the 'typical' height?"
+        }
+      ]
+    }
+  ]
+}

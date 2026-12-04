@@ -1,0 +1,1220 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 6,
+    "subject": "English",
+    "textbook": "ICSE English Grammar & Composition (Wren & Martin / Total English)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "Exhaustive chapter-level content with definitions, key concepts, examples, exercises, and enriched topics for ICSE Class 6 English RAG system",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-03"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Parts of Speech: The Noun",
+      "definitions": {
+        "Noun": "A word used as the name of a person, place, animal, thing, or idea (e.g., Ram, Delhi, dog, book, happiness).",
+        "Common Noun": "A general name for a class of persons, places, or things (e.g., boy, city, dog, river).",
+        "Proper Noun": "The specific name of a particular person, place, or thing, always beginning with a capital letter (e.g., Ravi, Mumbai, Ganga).",
+        "Collective Noun": "A word that names a group or collection of individuals (e.g., team, flock, army, class, family).",
+        "Material Noun": "A noun that names a substance or material from which things are made (e.g., gold, iron, wood, water, cotton).",
+        "Abstract Noun": "A noun that names a quality, state, action, or idea that cannot be perceived by the senses (e.g., beauty, honesty, childhood, courage).",
+        "Countable Noun": "A noun that can be counted and has both singular and plural forms (e.g., apple/apples, book/books).",
+        "Uncountable Noun": "A noun that cannot be counted and usually has no plural form (e.g., water, rice, sugar, information, advice).",
+        "Singular Noun": "A noun that names one person, place, animal, or thing (e.g., cat, boy, city).",
+        "Plural Noun": "A noun that names more than one person, place, animal, or thing (e.g., cats, boys, cities).",
+        "Gender (Noun)": "The distinction of sex in nouns: masculine (boy), feminine (girl), common (child), neuter (book).",
+        "Masculine Gender": "Nouns that denote male beings (e.g., king, man, bull, actor).",
+        "Feminine Gender": "Nouns that denote female beings (e.g., queen, woman, cow, actress).",
+        "Common Gender": "Nouns that can be either male or female (e.g., child, student, doctor, parent).",
+        "Neuter Gender": "Nouns that denote things without sex (e.g., book, table, pen, tree).",
+        "Compound Noun": "A noun made up of two or more words (e.g., toothbrush, swimming pool, mother-in-law).",
+        "Proper Adjective": "An adjective derived from a proper noun (e.g., Indian from India, American from America).",
+        "Possessive Noun": "A noun that shows ownership or possession, formed by adding an apostrophe and 's (e.g., Ram's book, the dog's tail).",
+        "Noun Phrase": "A group of words that functions as a noun in a sentence (e.g., 'the tall boy', 'a red car').",
+        "Appositive": "A noun or noun phrase that renames or explains another noun right beside it (e.g., 'Mr. Sharma, my teacher, is kind.')."
+      },
+      "key_concepts": {
+        "five_types_of_nouns": "Common, Proper, Collective, Material, and Abstract nouns are the five main types.",
+        "countable_vs_uncountable": "Countable nouns can be counted (one book, two books); uncountable nouns cannot (water, rice, information).",
+        "singular_plural_rules": "Most nouns add 's' (cat→cats); words ending in s, x, z, ch, sh add 'es' (box→boxes); words ending in consonant+y change y to 'ies' (baby→babies).",
+        "irregular_plurals": "Some nouns have irregular plurals: man→men, woman→women, child→children, foot→feet, tooth→teeth, mouse→mice, goose→geese.",
+        "gender_rules": "Masculine→Feminine: king→queen, man→woman, bull→cow, boy→girl, father→mother, brother→sister.",
+        "collective_noun_examples": "A flock of sheep, a herd of cattle, a team of players, an army of soldiers, a class of students, a swarm of bees.",
+        "abstract_noun_formation": "Many abstract nouns are formed from adjectives: happy→happiness, kind→kindness, brave→bravery, strong→strength.",
+        "material_noun_usage": "Material nouns are usually uncountable; to count them, use units: a piece of wood, a glass of water, a bar of gold."
+      },
+      "notable_figures": [
+        "P. C. Wren and H. Martin - Authors of 'High School English Grammar and Composition', a standard grammar reference",
+        "Noam Chomsky (1928-) - Linguist who revolutionized the study of grammar and syntax",
+        "Ferdinand de Saussure (1857-1913) - Father of modern linguistics"
+      ],
+      "important_events": [
+        "1932 - Wren and Martin's 'High School English Grammar and Composition' first published",
+        "1916 - Ferdinand de Saussure's 'Course in General Linguistics' published, founding structural linguistics",
+        "1957 - Noam Chomsky's 'Syntactic Structures' transformed the study of grammar"
+      ],
+      "worked_examples": [
+        "Identify the type of noun: 'Honesty is the best policy.' Answer: 'Honesty' is an abstract noun (a quality).",
+        "Give the plural of: (a) child (b) tooth (c) mouse. Answer: (a) children (b) teeth (c) mice.",
+        "Change to feminine gender: (a) king (b) bull (c) actor. Answer: (a) queen (b) cow (c) actress.",
+        "Identify the collective noun: 'A flock of birds flew across the sky.' Answer: 'flock' is the collective noun."
+      ],
+      "exercises": [
+        {
+          "question": "What is a noun? Give three examples.",
+          "answer": "A word naming a person, place, animal, thing, or idea; e.g., Ram, Delhi, book."
+        },
+        {
+          "question": "What is the difference between a common noun and a proper noun?",
+          "answer": "A common noun is a general name (city); a proper noun is a specific name (Mumbai), always capitalized."
+        },
+        {
+          "question": "Name five collective nouns.",
+          "answer": "Team, flock, herd, army, class, family, swarm (any five)."
+        },
+        {
+          "question": "What is a material noun? Give three examples.",
+          "answer": "A noun naming a substance; e.g., gold, iron, wood, water."
+        },
+        {
+          "question": "What is an abstract noun? Give three examples.",
+          "answer": "A noun naming a quality, state, or idea; e.g., beauty, honesty, courage, childhood."
+        },
+        {
+          "question": "Give the plural of: (a) baby (b) box (c) man (d) tooth.",
+          "answer": "(a) babies (b) boxes (c) men (d) teeth."
+        },
+        {
+          "question": "Change to feminine gender: (a) king (b) uncle (c) bull (d) actor.",
+          "answer": "(a) queen (b) aunt (c) cow (d) actress."
+        },
+        {
+          "question": "What is a countable noun? Give two examples.",
+          "answer": "A noun that can be counted; e.g., apple, book, chair."
+        },
+        {
+          "question": "What is an uncountable noun? Give two examples.",
+          "answer": "A noun that cannot be counted; e.g., water, rice, sugar, information."
+        },
+        {
+          "question": "What are the four genders of nouns? Give one example of each.",
+          "answer": "Masculine (boy), Feminine (girl), Common (child), Neuter (book)."
+        },
+        {
+          "question": "Identify the abstract noun: 'Kindness is a virtue.'",
+          "answer": "Kindness."
+        },
+        {
+          "question": "What is a compound noun? Give two examples.",
+          "answer": "A noun made of two or more words; e.g., toothbrush, swimming pool, mother-in-law."
+        },
+        {
+          "question": "How do you form the possessive of a singular noun?",
+          "answer": "Add an apostrophe and 's' (Ram's book, the boy's toy)."
+        },
+        {
+          "question": "Give the plural of: (a) child (b) mouse (c) foot (d) goose.",
+          "answer": "(a) children (b) mice (c) feet (d) geese."
+        },
+        {
+          "question": "What is a proper adjective? Give two examples.",
+          "answer": "An adjective derived from a proper noun; e.g., Indian (from India), American (from America)."
+        }
+      ],
+      "key_facts": [
+        "The word 'noun' comes from the Latin 'nomen', meaning 'name'.",
+        "Proper nouns always begin with a capital letter, even in the middle of a sentence.",
+        "Some nouns are always plural (e.g., scissors, trousers, glasses, thanks).",
+        "The plural of 'deer' and 'sheep' is the same as the singular.",
+        "Abstract nouns cannot be seen, touched, or felt — they exist only in the mind.",
+        "Collective nouns take a singular verb when the group acts as one (The team is winning).",
+        "Material nouns are also called 'mass nouns' or 'uncountable nouns'.",
+        "The word 'information' is uncountable in English (not 'informations').",
+        "Some nouns change meaning in the plural (e.g., 'cloth' vs. 'clothes', 'damage' vs. 'damages').",
+        "The possessive form is also called the 'genitive case' in grammar."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Mastering Nouns: A Complete Guide",
+          "sub_topic": "Understanding All Types and Their Uses",
+          "detailed_content": "Nouns are the foundation of English grammar. To master them: (1) Learn the 5 types — Common (boy), Proper (Ravi), Collective (team), Material (gold), Abstract (honesty); (2) Understand countable vs uncountable — countable nouns take 'a/an' and have plurals; uncountable nouns don't; (3) Practice irregular plurals — man→men, child→children, mouse→mice; (4) Learn gender pairs — king/queen, man/woman, bull/cow; (5) Use collective nouns correctly — a flock of birds, a herd of cattle, a swarm of bees; (6) Form abstract nouns from adjectives — happy→happiness, kind→kindness, brave→bravery. Nouns are used as subjects, objects, and complements in sentences. A strong grasp of nouns is essential for building correct and expressive sentences.",
+          "key_concepts": [
+            "five types of nouns",
+            "countable vs uncountable",
+            "irregular plurals",
+            "gender pairs",
+            "collective nouns",
+            "abstract noun formation"
+          ],
+          "formulas": [],
+          "examples": [
+            "Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery",
+            "Collective nouns: a flock of birds, a herd of cattle, a swarm of bees"
+          ],
+          "experiment": "Create a 'Noun Chart' with 5 columns (Common, Proper, Collective, Material, Abstract). Write 5 examples in each column from your daily life. Share it with your class."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Parts of Speech: The Pronoun",
+      "definitions": {
+        "Pronoun": "A word used in place of a noun to avoid repetition (e.g., he, she, it, they, we, you).",
+        "Personal Pronoun": "A pronoun that represents a specific person or thing (e.g., I, you, he, she, it, we, they).",
+        "Reflexive Pronoun": "A pronoun that refers back to the subject of the sentence (e.g., myself, yourself, himself, herself, itself, ourselves, themselves).",
+        "Intensive Pronoun": "A reflexive pronoun used to emphasize a noun or another pronoun (e.g., 'I did it myself.').",
+        "Demonstrative Pronoun": "A pronoun that points to specific people or things (e.g., this, that, these, those).",
+        "Interrogative Pronoun": "A pronoun used to ask questions (e.g., who, whom, whose, which, what).",
+        "Relative Pronoun": "A pronoun that connects a clause or sentence to a noun or pronoun (e.g., who, which, that, whose, whom).",
+        "Indefinite Pronoun": "A pronoun that does not refer to any specific person or thing (e.g., someone, anyone, everyone, nobody, something, anything).",
+        "Reciprocal Pronoun": "A pronoun that shows mutual action or relationship (e.g., each other, one another).",
+        "Subject Pronoun": "A pronoun used as the subject of a sentence (e.g., I, you, he, she, it, we, they).",
+        "Object Pronoun": "A pronoun used as the object of a verb or preposition (e.g., me, you, him, her, it, us, them).",
+        "Possessive Pronoun": "A pronoun that shows ownership (e.g., mine, yours, his, hers, its, ours, theirs).",
+        "Possessive Adjective": "A word that shows ownership and comes before a noun (e.g., my, your, his, her, its, our, their).",
+        "Antecedent": "The noun that a pronoun replaces or refers to (e.g., in 'Ravi said he is happy', 'Ravi' is the antecedent of 'he').",
+        "Who": "An interrogative/relative pronoun used for people (subject form).",
+        "Whom": "An interrogative/relative pronoun used for people (object form).",
+        "Whose": "A possessive interrogative/relative pronoun (e.g., 'Whose book is this?').",
+        "Which": "A pronoun used for things or animals (e.g., 'Which color do you like?').",
+        "What": "A pronoun used to ask about things (e.g., 'What is your name?').",
+        "Each Other vs One Another": " 'Each other' is used for two people/things; 'one another' for more than two."
+      },
+      "key_concepts": {
+        "pronoun_types": "Personal, Reflexive, Demonstrative, Interrogative, Relative, Indefinite, Reciprocal, Possessive.",
+        "personal_pronoun_table": "Subject: I, you, he, she, it, we, they. Object: me, you, him, her, it, us, them.",
+        "reflexive_formation": "Add 'self' (singular) or 'selves' (plural) to possessive adjectives: my→myself, our→ourselves.",
+        "pronoun_antecedent_agreement": "A pronoun must agree with its antecedent in number, gender, and person (e.g., 'Ravi said he is happy' — not 'they').",
+        "who_vs_whom": "Use 'who' as a subject (Who called?); use 'whom' as an object (Whom did you call?).",
+        "this_that_these_those": "This/These = near; That/Those = far. This/That = singular; These/Those = plural.",
+        "indefinite_pronouns": "Someone, anyone, everyone, nobody, something, anything, nothing, few, many, several — refer to non-specific people or things.",
+        "possessive_pronoun_vs_adjective": "Possessive adjective comes before a noun (my book); possessive pronoun stands alone (the book is mine)."
+      },
+      "notable_figures": [
+        "P. C. Wren and H. Martin - Authors of the standard English grammar reference",
+        "L. S. S. O'Malley (1870-1942) - Compiled influential English grammar texts for Indian students",
+        "Noam Chomsky - Revolutionized the understanding of pronouns in generative grammar"
+      ],
+      "important_events": [
+        "1932 - Wren and Martin's grammar published, becoming a standard reference in India",
+        "1957 - Chomsky's 'Syntactic Structures' analyzed pronoun reference in generative grammar",
+        "1800s - Latin-based grammar rules for pronouns were introduced to English education in India"
+      ],
+      "worked_examples": [
+        "Identify the pronoun and its type: 'She herself did the work.' Answer: 'She' is a personal pronoun; 'herself' is a reflexive/intensive pronoun.",
+        "Choose the correct pronoun: (Ravi/Ravi's) said (he/him) is happy. Answer: 'Ravi' (noun as subject); 'he' (subject pronoun).",
+        "Fill in: The boys hurt ___ while playing. Answer: 'themselves' (reflexive pronoun).",
+        "Which is correct: 'Who called you?' or 'Whom called you?' Answer: 'Who called you?' (who = subject)."
+      ],
+      "exercises": [
+        {
+          "question": "What is a pronoun? Why is it used?",
+          "answer": "A word used in place of a noun to avoid repetition; e.g., he, she, it, they."
+        },
+        {
+          "question": "Name the personal pronouns.",
+          "answer": "I, you, he, she, it, we, they (subject); me, you, him, her, it, us, them (object)."
+        },
+        {
+          "question": "What is a reflexive pronoun? Give three examples.",
+          "answer": "A pronoun that refers back to the subject; e.g., myself, himself, themselves."
+        },
+        {
+          "question": "What is the difference between 'this' and 'that'?",
+          "answer": "'This' refers to something near; 'that' refers to something far."
+        },
+        {
+          "question": "What is an interrogative pronoun? Give three examples.",
+          "answer": "A pronoun used to ask questions; e.g., who, whom, whose, which, what."
+        },
+        {
+          "question": "What is a relative pronoun? Give three examples.",
+          "answer": "A pronoun that connects a clause to a noun; e.g., who, which, that, whose."
+        },
+        {
+          "question": "What is an indefinite pronoun? Give three examples.",
+          "answer": "A pronoun that doesn't refer to a specific person/thing; e.g., someone, anyone, everyone, nobody."
+        },
+        {
+          "question": "What is the difference between 'each other' and 'one another'?",
+          "answer": "'Each other' is for two; 'one another' is for more than two."
+        },
+        {
+          "question": "Fill in: The girl did the work ___ . (herself/hers)",
+          "answer": "herself (reflexive pronoun)."
+        },
+        {
+          "question": "Which is correct: 'Whom is your teacher?' or 'Who is your teacher?'",
+          "answer": "'Who is your teacher?' (who = subject)."
+        },
+        {
+          "question": "What is an antecedent? Give an example.",
+          "answer": "The noun a pronoun refers to; e.g., in 'Ravi said he is happy', 'Ravi' is the antecedent of 'he'."
+        },
+        {
+          "question": "What is the difference between 'my' and 'mine'?",
+          "answer": "'My' is a possessive adjective (my book); 'mine' is a possessive pronoun (the book is mine)."
+        },
+        {
+          "question": "Give the object form of: (a) I (b) he (c) she (d) we (e) they.",
+          "answer": "(a) me (b) him (c) her (d) us (e) them."
+        },
+        {
+          "question": "What is a demonstrative pronoun? Give four examples.",
+          "answer": "A pronoun that points to specific things; e.g., this, that, these, those."
+        },
+        {
+          "question": "Fill in: Ram and Shyam helped ___ . (each other/one another)",
+          "answer": "each other (two people)."
+        }
+      ],
+      "key_facts": [
+        "The word 'pronoun' comes from Latin 'pro' (for) + 'nomen' (name) — 'for a name'.",
+        "Reflexive pronouns always end in 'self' (singular) or 'selves' (plural).",
+        "The pronoun 'you' is both singular and plural, and the same for subject and object.",
+        " 'Whom' is becoming less common in everyday speech; 'who' is often used instead.",
+        "Indefinite pronouns like 'everyone' and 'nobody' are grammatically singular.",
+        "The reciprocal pronoun 'each other' shows mutual action between two subjects.",
+        "A pronoun must always agree with its antecedent in number and gender.",
+        "Demonstrative pronouns can also function as demonstrative adjectives (this book, those cars).",
+        "The pronoun 'it' is used for animals, things, and sometimes for time or weather (It is raining).",
+        "In formal English, 'whom' is used after prepositions (to whom, for whom)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Pronoun Agreement and Usage",
+          "sub_topic": "Avoiding Common Mistakes with Pronouns",
+          "detailed_content": "Pronouns must agree with their antecedents in number, gender, and person. Common mistakes: (1) 'Each of the boys did their work' — incorrect; should be 'his work' (each is singular); (2) 'Someone left their bag' — in formal writing, use 'his or her bag'; (3) 'Me and my friend went to the park' — incorrect; should be 'My friend and I went...'. Remember: use subject pronouns (I, he, she, we, they) as subjects; object pronouns (me, him, her, us, them) as objects. Reflexive pronouns are used when the subject and object are the same (I hurt myself). Demonstrative pronouns (this, that, these, those) point to specific things. Practice identifying pronouns and their antecedents in sentences to master this topic.",
+          "key_concepts": [
+            "pronoun agreement",
+            "antecedent",
+            "subject vs object pronouns",
+            "reflexive pronouns",
+            "demonstrative pronouns",
+            "common mistakes"
+          ],
+          "formulas": [],
+          "examples": [
+            "Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.'",
+            "Incorrect: 'Me and my friend went.' Correct: 'My friend and I went.'"
+          ],
+          "experiment": "Write 10 sentences using different types of pronouns (personal, reflexive, demonstrative, interrogative, relative, indefinite). Underline the pronouns and identify their type and antecedent."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Parts of Speech: The Verb and Tenses",
+      "definitions": {
+        "Verb": "A word that expresses an action (run, eat), a state (is, seem), or an occurrence (become, happen).",
+        "Action Verb": "A verb that shows physical or mental action (run, think, write, eat).",
+        "Linking Verb": "A verb that connects the subject to a subject complement (is, seem, become, appear, feel).",
+        "Helping Verb (Auxiliary)": "A verb that helps the main verb express tense, mood, or voice (is, are, was, were, have, has, do, does).",
+        "Main Verb": "The primary verb in a sentence that expresses the main action or state.",
+        "Transitive Verb": "A verb that requires a direct object to complete its meaning (eat an apple, kick the ball).",
+        "Intransitive Verb": "A verb that does not require a direct object (sleep, run, arrive, laugh).",
+        "Regular Verb": "A verb that forms its past tense and past participle by adding '-d' or '-ed' (play→played, walk→walked).",
+        "Irregular Verb": "A verb that does not follow the regular pattern for past tense (go→went, eat→ate, see→saw).",
+        "Tense": "The form of a verb that shows the time of an action or state (past, present, future).",
+        "Present Tense": "A verb form that shows an action happening now or a general truth (I play, he plays).",
+        "Past Tense": "A verb form that shows an action that happened in the past (I played, he played).",
+        "Future Tense": "A verb form that shows an action that will happen (I will play, he will play).",
+        "Simple Present": "Used for habits, general truths, and scheduled events (I eat breakfast every day).",
+        "Present Continuous": "Used for actions happening now (I am eating breakfast).",
+        "Present Perfect": "Used for actions completed recently or with present relevance (I have eaten breakfast).",
+        "Present Perfect Continuous": "Used for actions that started in the past and continue now (I have been eating for 10 minutes).",
+        "Simple Past": "Used for completed actions in the past (I ate breakfast).",
+        "Past Continuous": "Used for actions that were in progress in the past (I was eating breakfast).",
+        "Past Perfect": "Used for an action completed before another past action (I had eaten before he arrived).",
+        "Future Continuous": "Used for actions that will be in progress (I will be eating at 8 AM).",
+        "Future Perfect": "Used for actions that will be completed before a future time (I will have eaten by 9 AM)."
+      },
+      "key_concepts": {
+        "three_main_tenses": "Present, Past, and Future — each has 4 forms: Simple, Continuous, Perfect, Perfect Continuous.",
+        "twelve_tenses": "3 tenses × 4 forms = 12 tenses total in English grammar.",
+        "present_simple_usage": "Habits (I play cricket), general truths (The sun rises in the east), scheduled events (The train leaves at 6).",
+        "present_continuous_usage": "Actions happening now (I am playing), temporary actions (I am staying with my friend).",
+        "present_perfect_usage": "Recent actions (I have finished), experiences (I have been to Delhi), actions with present result (I have lost my key).",
+        "past_simple_usage": "Completed actions in the past (I played yesterday), past habits (I played when I was young).",
+        "past_perfect_usage": "An action completed before another past action (I had eaten before he came).",
+        "future_tense_formation": "Use 'will' or 'shall' + base verb (I will play, She will come).",
+        "subject_verb_agreement": "The verb must agree with the subject in number and person (He plays, They play).",
+        "irregular_verb_patterns": "go→went→gone, eat→ate→eaten, see→saw→seen, write→wrote→written, take→took→taken."
+      },
+      "notable_figures": [
+        "P. C. Wren and H. Martin - Authors of the standard English grammar reference",
+        "Otto Jespersen (1860-1943) - Danish linguist who wrote extensively on English grammar and tenses",
+        " Randolph Quirk (1920-2017) - Led the creation of the 'Comprehensive Grammar of the English Language'"
+      ],
+      "important_events": [
+        "1932 - Wren and Martin's grammar published with detailed tense explanations",
+        "1972 - Jespersen's 'The Philosophy of Grammar' analyzed tense and aspect",
+        "1985 - Quirk et al. published 'A Comprehensive Grammar of the English Language'"
+      ],
+      "worked_examples": [
+        "Change to past tense: 'She plays the piano.' Answer: 'She played the piano.'",
+        "Identify the tense: 'I have been studying for two hours.' Answer: Present Perfect Continuous.",
+        "Fill in: They ___ (go) to school every day. Answer: 'go' (Simple Present — habit).",
+        "Change to future: 'He writes a letter.' Answer: 'He will write a letter.'"
+      ],
+      "exercises": [
+        {
+          "question": "What is a verb? Give three examples.",
+          "answer": "A word that expresses an action, state, or occurrence; e.g., run, is, become."
+        },
+        {
+          "question": "What is the difference between a transitive and intransitive verb?",
+          "answer": "A transitive verb needs an object (eat an apple); an intransitive verb doesn't (sleep, run)."
+        },
+        {
+          "question": "Name the three main tenses.",
+          "answer": "Present, Past, and Future."
+        },
+        {
+          "question": "How many tenses are there in English? Name them.",
+          "answer": "12 tenses: 3 tenses × 4 forms (Simple, Continuous, Perfect, Perfect Continuous)."
+        },
+        {
+          "question": "What is the present continuous tense? Give an example.",
+          "answer": "An action happening now; e.g., 'I am playing cricket.'"
+        },
+        {
+          "question": "What is the past perfect tense? Give an example.",
+          "answer": "An action completed before another past action; e.g., 'I had eaten before he came.'"
+        },
+        {
+          "question": "Change to past tense: 'She reads a book.'",
+          "answer": "She read a book."
+        },
+        {
+          "question": "Change to future tense: 'They play football.'",
+          "answer": "They will play football."
+        },
+        {
+          "question": "What is subject-verb agreement? Give an example.",
+          "answer": "The verb must agree with the subject in number; e.g., 'He plays' (not 'He play')."
+        },
+        {
+          "question": "Give the past and past participle of: (a) go (b) eat (c) see (d) write.",
+          "answer": "(a) went/gone (b) ate/eaten (c) saw/seen (d) wrote/written."
+        },
+        {
+          "question": "What is a helping verb? Give three examples.",
+          "answer": "A verb that helps the main verb; e.g., is, are, was, have, has, do, does."
+        },
+        {
+          "question": "What is the present perfect tense? Give an example.",
+          "answer": "An action completed recently or with present relevance; e.g., 'I have finished my homework.'"
+        },
+        {
+          "question": "Fill in: She ___ (study) for two hours. (present perfect continuous)",
+          "answer": "has been studying."
+        },
+        {
+          "question": "What is a linking verb? Give three examples.",
+          "answer": "A verb that connects subject to a complement; e.g., is, seem, become, appear, feel."
+        },
+        {
+          "question": "Change to negative: 'I play cricket.'",
+          "answer": "I do not play cricket."
+        }
+      ],
+      "key_facts": [
+        "The word 'verb' comes from Latin 'verbum', meaning 'word'.",
+        "English has 12 tenses, formed by combining 3 times (past, present, future) with 4 aspects (simple, continuous, perfect, perfect continuous).",
+        "The verb 'to be' (am, is, are, was, were, been, being) is the most irregular verb in English.",
+        "Regular verbs add '-ed' for past tense; irregular verbs change form (go→went).",
+        "The present simple is used for general truths (The sun rises in the east).",
+        "The past perfect is called the 'past of the past' — it shows which of two past actions happened first.",
+        " 'Will' is used for all persons in modern English; 'shall' is traditional for first person (I/We).",
+        "Action verbs can be transitive (need an object) or intransitive (no object needed).",
+        "The continuous form always uses 'be' + verb-ing (is playing, was running).",
+        "The perfect form always uses 'have' + past participle (have played, had eaten)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Mastering the 12 Tenses",
+          "sub_topic": "A Complete Guide to English Verb Tenses",
+          "detailed_content": "English has 12 tenses formed by 3 times (Present, Past, Future) × 4 aspects (Simple, Continuous, Perfect, Perfect Continuous). Present: Simple (habits, truths), Continuous (happening now), Perfect (completed with present relevance), Perfect Continuous (started in past, continuing). Past: Simple (completed action), Continuous (was in progress), Perfect (completed before another past action), Perfect Continuous (was ongoing in past). Future: Simple (will + verb), Continuous (will be + verb-ing), Perfect (will have + past participle), Perfect Continuous (will have been + verb-ing). Key tips: (1) Use Simple Present for habits and facts; (2) Use Present Continuous for actions happening now; (3) Use Past Perfect to show which of two past actions happened first; (4) Use Future with 'will' for predictions and promises. Practice by writing sentences in all 12 tenses.",
+          "key_concepts": [
+            "12 tenses",
+            "present simple",
+            "present continuous",
+            "past perfect",
+            "future tense",
+            "subject-verb agreement"
+          ],
+          "formulas": [],
+          "examples": [
+            "Present Perfect: 'I have finished my homework.' (completed with present relevance)",
+            "Past Perfect: 'I had eaten before he came.' (completed before another past action)"
+          ],
+          "experiment": "Write 12 sentences about your daily routine, one in each tense. For example: 'I wake up at 6 AM' (Simple Present), 'I am waking up now' (Present Continuous), 'I woke up at 6 AM yesterday' (Simple Past)."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Parts of Speech: Adjectives, Adverbs, and Prepositions",
+      "definitions": {
+        "Adjective": "A word that describes or modifies a noun or pronoun (e.g., beautiful, tall, happy, red).",
+        "Adverb": "A word that modifies a verb, adjective, or another adverb (e.g., quickly, very, well, here).",
+        "Preposition": "A word placed before a noun or pronoun to show its relationship with another word (e.g., in, on, at, under, between).",
+        "Conjunction": "A word that connects words, phrases, or clauses (e.g., and, but, or, because, although).",
+        "Interjection": "A word or phrase that expresses strong emotion (e.g., Wow! Ouch! Alas! Hurrah!).",
+        "Adjective of Quality": "An adjective that describes the kind or quality of a noun (e.g., beautiful, honest, tall).",
+        "Adjective of Quantity": "An adjective that shows how much of something (e.g., some, many, few, little, enough).",
+        "Adjective of Number": "An adjective that shows how many (e.g., one, two, first, second, single, double).",
+        "Demonstrative Adjective": "An adjective that points out which noun (e.g., this, that, these, those).",
+        "Possessive Adjective": "An adjective that shows ownership (e.g., my, your, his, her, its, our, their).",
+        "Adverb of Manner": "An adverb that shows how an action is done (e.g., quickly, slowly, well, badly).",
+        "Adverb of Time": "An adverb that shows when an action happens (e.g., now, then, today, yesterday, soon).",
+        "Adverb of Place": "An adverb that shows where an action happens (e.g., here, there, everywhere, inside).",
+        "Adverb of Degree": "An adverb that shows the intensity or degree (e.g., very, too, quite, almost, enough).",
+        "Adverb of Frequency": "An adverb that shows how often (e.g., always, often, sometimes, never, rarely).",
+        "Comparative Adjective": "An adjective used to compare two things (e.g., taller, bigger, more beautiful).",
+        "Superlative Adjective": "An adjective used to compare three or more things (e.g., tallest, biggest, most beautiful).",
+        "Regular Comparison": "Add '-er' (comparative) and '-est' (superlative) to short adjectives (tall→taller→tallest).",
+        "Irregular Comparison": "Some adjectives have irregular forms (good→better→best, bad→worse→worst).",
+        "Preposition of Time": "Prepositions used with time: at (specific time), on (days/dates), in (months/years/seasons)."
+      },
+      "key_concepts": {
+        "adjective_placement": "Adjectives usually come before the noun (a beautiful flower) or after a linking verb (The flower is beautiful).",
+        "adverb_formation": "Most adverbs are formed by adding '-ly' to adjectives (quick→quickly, happy→happily, careful→carefully).",
+        "good_vs_well": " 'Good' is an adjective (She is a good student); 'well' is an adverb (She sings well). Exception: 'well' can be an adjective meaning healthy.",
+        "preposition_rules": "at (specific time/place), on (days/dates/surfaces), in (months/years/enclosed spaces, countries/cities).",
+        "conjunction_types": "Coordinating (and, but, or, so, yet), Subordinating (because, although, if, when, while), Correlative (either...or, neither...nor).",
+        "comparative_superlative": "1-syllable: add -er/-est (tall→taller→tallest); 2+ syllables: use more/most (beautiful→more beautiful→most beautiful).",
+        "irregular_comparatives": "good→better→best, bad→worse→worst, many/much→more→most, little→less→least, far→farther/further→farthest/furthest.",
+        "adjective_order": "When multiple adjectives are used, order is: Opinion, Size, Age, Shape, Color, Origin, Material, Purpose (e.g., 'a beautiful small old round red Indian wooden writing table').",
+        "adverb_vs_adjective": "Adjectives modify nouns; adverbs modify verbs, adjectives, or other adverbs.",
+        "preposition_of_place": "in (inside), on (surface), at (specific point), under (below), over (above), between (two things), among (more than two)."
+      },
+      "notable_figures": [
+        "P. C. Wren and H. Martin - Authors of the standard English grammar reference",
+        "Randolph Quirk - Led comprehensive grammar research on adjectives and adverbs",
+        "Henry Sweet (1845-1912) - Pioneering English philologist and grammarian"
+      ],
+      "important_events": [
+        "1932 - Wren and Martin's grammar published with detailed sections on adjectives and adverbs",
+        "1874 - Henry Sweet's 'A New English Grammar' influenced modern English grammar teaching",
+        "1985 - Quirk et al. published comprehensive analysis of adjective and adverb usage"
+      ],
+      "worked_examples": [
+        "Identify the adjective: 'The tall boy won the race.' Answer: 'tall' is the adjective (describes 'boy').",
+        "Identify the adverb: 'She sings beautifully.' Answer: 'beautifully' is the adverb (modifies 'sings').",
+        "Choose the correct preposition: The book is ___ the table. Answer: 'on' (surface).",
+        "Compare: This book is (good) than that one. Answer: 'better' (comparative of good)."
+      ],
+      "exercises": [
+        {
+          "question": "What is an adjective? Give three examples.",
+          "answer": "A word that describes a noun; e.g., beautiful, tall, happy, red."
+        },
+        {
+          "question": "What is an adverb? Give three examples.",
+          "answer": "A word that modifies a verb, adjective, or adverb; e.g., quickly, very, well, here."
+        },
+        {
+          "question": "What is a preposition? Give three examples.",
+          "answer": "A word placed before a noun to show relationship; e.g., in, on, at, under, between."
+        },
+        {
+          "question": "What is a conjunction? Give three examples.",
+          "answer": "A word that connects words, phrases, or clauses; e.g., and, but, or, because."
+        },
+        {
+          "question": "What is an interjection? Give three examples.",
+          "answer": "A word expressing strong emotion; e.g., Wow! Ouch! Alas! Hurrah!"
+        },
+        {
+          "question": "How do you form an adverb from an adjective? Give two examples.",
+          "answer": "Add '-ly'; e.g., quick→quickly, happy→happily, careful→carefully."
+        },
+        {
+          "question": "What is the difference between 'good' and 'well'?",
+          "answer": "'Good' is an adjective (a good student); 'well' is an adverb (sings well)."
+        },
+        {
+          "question": "What are the comparative and superlative of: (a) tall (b) good (c) beautiful (d) bad?",
+          "answer": "(a) taller/tallest (b) better/best (c) more beautiful/most beautiful (d) worse/worst."
+        },
+        {
+          "question": "Choose the correct preposition: The cat is ___ the box. (in/on/at)",
+          "answer": "in (inside the box)."
+        },
+        {
+          "question": "What is an adjective of quantity? Give two examples.",
+          "answer": "Shows how much; e.g., some, many, few, little, enough."
+        },
+        {
+          "question": "What is an adverb of frequency? Give three examples.",
+          "answer": "Shows how often; e.g., always, often, sometimes, never, rarely."
+        },
+        {
+          "question": "Identify the type of adverb: 'She always arrives on time.'",
+          "answer": "Adverb of frequency ('always')."
+        },
+        {
+          "question": "What is the difference between 'between' and 'among'?",
+          "answer": "'Between' is for two things; 'among' is for more than two."
+        },
+        {
+          "question": "Fill in: He is ___ (honest) man I know. (superlative)",
+          "answer": "the most honest."
+        },
+        {
+          "question": "Name the coordinating conjunctions.",
+          "answer": "and, but, or, so, yet, for, nor (FANBOYS)."
+        }
+      ],
+      "key_facts": [
+        "The word 'adjective' comes from Latin 'adjectivus', meaning 'added to'.",
+        "The word 'adverb' comes from Latin 'ad' (to) + 'verbum' (verb) — 'to a verb'.",
+        "Most adverbs end in '-ly', but not all (e.g., fast, hard, late are adverbs without -ly).",
+        "Some words can be both adjectives and adverbs (e.g., 'fast' — a fast car / he runs fast).",
+        "The order of adjectives in English follows a specific pattern (opinion, size, age, shape, color, origin, material, purpose).",
+        " 'Very' is an adverb of degree; it cannot modify a verb (not 'I very like it').",
+        "Prepositions of time: at (at 5 PM), on (on Monday), in (in July, in 2024).",
+        "The comparative is used for 2 items; the superlative for 3 or more.",
+        " 'Good' is one of the most commonly misused words (should be 'well' as an adverb).",
+        "Interjections are followed by an exclamation mark (!) or a comma (,)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Adjectives and Adverbs: Precision in Description",
+          "sub_topic": "Enhancing Your Writing with Descriptive Words",
+          "detailed_content": "Adjectives and adverbs make your writing vivid and precise. Adjectives describe nouns: instead of 'a dog', say 'a fierce, loyal, brown dog'. Adverbs describe verbs: instead of 'She ran', say 'She ran quickly and gracefully'. Key rules: (1) Form adverbs by adding '-ly' (quick→quickly); (2) Use comparative for 2 items (taller), superlative for 3+ (tallest); (3) Remember irregular forms (good→better→best); (4) Don't confuse 'good' (adjective) with 'well' (adverb); (5) Place adjectives before nouns or after linking verbs; (6) Use prepositions correctly: at (specific), on (days/surfaces), in (months/enclosed). Practice by describing objects, people, and actions using multiple adjectives and adverbs. Read descriptive passages and identify the adjectives and adverbs used.",
+          "key_concepts": [
+            "adjective types",
+            "adverb formation",
+            "comparative and superlative",
+            "prepositions of time and place",
+            "good vs well",
+            "descriptive writing"
+          ],
+          "formulas": [],
+          "examples": [
+            "Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives)",
+            "Instead of 'She ran', write 'She ran quickly and gracefully' (adverbs of manner)"
+          ],
+          "experiment": "Describe your favorite place using at least 5 adjectives and 3 adverbs. For example: 'My beautiful, peaceful, green garden is always quiet and serene. The birds sing happily in the morning.'"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Reading Comprehension and Story Writing",
+      "definitions": {
+        "Comprehension": "The ability to understand and interpret a written passage; a reading exercise with questions based on a text.",
+        "Passage": "A short piece of writing on a specific topic, used for reading comprehension exercises.",
+        "Inference": "A conclusion reached on the basis of evidence and reasoning; reading between the lines.",
+        "Main Idea": "The central point or most important thought of a passage.",
+        "Supporting Details": "Facts, examples, or reasons that support the main idea of a passage.",
+        "Summary": "A brief statement of the main points of a text, in your own words.",
+        "Vocabulary in Context": "Understanding the meaning of a word based on how it is used in a sentence or passage.",
+        "Synonym": "A word that means the same or nearly the same as another word (e.g., happy/glad, big/large).",
+        "Antonym": "A word that means the opposite of another word (e.g., hot/cold, happy/sad).",
+        "Homophone": "Words that sound the same but have different meanings and spellings (e.g., to/two/too, there/their/they're).",
+        "Story Writing": "The craft of creating a narrative with characters, setting, plot, and theme.",
+        "Plot": "The sequence of events in a story (beginning, middle, end).",
+        "Character": "A person, animal, or being in a story.",
+        "Setting": "The time and place where a story occurs.",
+        "Theme": "The central message or lesson of a story.",
+        "Moral": "The lesson or principle taught by a story, especially a fable or parable.",
+        "Narrator": "The voice or person who tells the story.",
+        "Dialogue": "The conversation between characters in a story.",
+        "Conflict": "The main problem or struggle in a story (person vs. person, person vs. self, person vs. nature).",
+        "Climax": "The most intense or exciting point of a story."
+      },
+      "key_concepts": {
+        "comprehension_strategies": "Read the passage carefully, identify the main idea, note supporting details, understand vocabulary in context, and answer questions based on the text.",
+        "types_of_comprehension": "Factual (direct answers from text), Inferential (reading between lines), Vocabulary (word meaning in context), Summary (condensing the passage).",
+        "story_elements": "Every story has: Characters, Setting, Plot (beginning, middle, end), Conflict, Theme, and Resolution.",
+        "story_structure": "Introduction (set the scene), Rising Action (build tension), Climax (peak), Falling Action (resolve), Conclusion (ending).",
+        "writing_a_summary": "Read the passage, identify the main idea and key points, write in your own words, keep it brief (1/3 of original), don't add new information.",
+        "finding_main_idea": "The main idea is often in the first or last sentence; ask 'What is this passage mostly about?'",
+        "making_inferences": "Use clues from the text + your own knowledge to draw conclusions not directly stated.",
+        "story_writing_tips": "Create interesting characters, set a vivid scene, build a clear plot with conflict, use dialogue, and end with a resolution or moral."
+      },
+      "notable_figures": [
+        "Aesop (c. 620-564 BCE) - Ancient Greek storyteller, author of Aesop's Fables",
+        "Brothers Grimm (Jacob 1785-1863, Wilhelm 1786-1859) - Collected and published German folk tales",
+        "Oscar Wilde (1854-1900) - Irish writer, author of 'The Happy Prince and Other Tales'",
+        "R.K. Narayan (1906-2001) - Indian author, creator of 'Malgudi Days'",
+        "Roald Dahl (1916-1990) - British author of children's stories (Charlie and the Chocolate Factory, Matilda)"
+      ],
+      "important_events": [
+        "c. 600 BCE - Aesop's Fables compiled (moral stories with animals)",
+        "1812 - Brothers Grimm publish 'Grimm's Fairy Tales'",
+        "1891 - Oscar Wilde publishes 'The Happy Prince and Other Tales'",
+        "1963 - R.K. Narayan publishes 'Malgudi Days'",
+        "1943 - Roald Dahl publishes 'The Gremlins', his first children's book"
+      ],
+      "worked_examples": [
+        "Read this passage and find the main idea: 'Bees are important pollinators. They help flowers produce fruits and seeds. Without bees, many plants would die. Farmers rely on bees for their crops.' Main idea: Bees are essential for plant reproduction and agriculture.",
+        "Write a summary of a story about a boy who learns to share. Answer: A boy who never shared his toys learns the value of sharing when a new child befriends him. He realizes that sharing brings happiness and friendship.",
+        "Identify the setting: 'Once upon a time, in a small village near a forest, there lived a kind old woman.' Answer: A small village near a forest, long ago.",
+        "What is the moral of 'The Tortoise and the Hare'? Answer: Slow and steady wins the race (persistence and consistency lead to success)."
+      ],
+      "exercises": [
+        {
+          "question": "What is reading comprehension?",
+          "answer": "The ability to understand and interpret a written passage."
+        },
+        {
+          "question": "What is the main idea of a passage?",
+          "answer": "The central point or most important thought of the passage."
+        },
+        {
+          "question": "What is an inference?",
+          "answer": "A conclusion based on evidence and reasoning; reading between the lines."
+        },
+        {
+          "question": "What are the elements of a story?",
+          "answer": "Characters, Setting, Plot, Conflict, Theme, and Resolution."
+        },
+        {
+          "question": "What is the plot of a story?",
+          "answer": "The sequence of events (beginning, middle, end)."
+        },
+        {
+          "question": "What is the setting of a story?",
+          "answer": "The time and place where the story occurs."
+        },
+        {
+          "question": "What is a summary? How do you write one?",
+          "answer": "A brief statement of main points in your own words; read, identify key points, condense, don't add new info."
+        },
+        {
+          "question": "What is the difference between a synonym and an antonym?",
+          "answer": "A synonym means the same (happy/glad); an antonym means the opposite (hot/cold)."
+        },
+        {
+          "question": "What is a homophone? Give two examples.",
+          "answer": "Words that sound the same but have different meanings; e.g., to/two, there/their, flower/flour."
+        },
+        {
+          "question": "What is the climax of a story?",
+          "answer": "The most intense or exciting point of the story."
+        },
+        {
+          "question": "What is a moral? Give an example.",
+          "answer": "The lesson taught by a story; e.g., 'Honesty is the best policy.'"
+        },
+        {
+          "question": "What is dialogue in a story?",
+          "answer": "The conversation between characters."
+        },
+        {
+          "question": "What is the conflict in a story?",
+          "answer": "The main problem or struggle (person vs. person, self, or nature)."
+        },
+        {
+          "question": "Name three types of comprehension questions.",
+          "answer": "Factual, Inferential, Vocabulary, Summary (any three)."
+        },
+        {
+          "question": "Write a one-sentence summary: 'A boy planted a seed. He watered it daily. It grew into a big tree. He shared the fruits with his neighbors.'",
+          "answer": "A boy planted a seed, nurtured it into a tree, and shared its fruits with his neighbors."
+        }
+      ],
+      "key_facts": [
+        "Aesop's Fables are among the oldest stories in the world, dating back to 600 BCE.",
+        "The Brothers Grimm collected over 200 folk tales, including Cinderella, Snow White, and Hansel and Gretel.",
+        "The main idea of a passage is often stated in the first or last sentence.",
+        "A good summary is about one-third the length of the original text.",
+        "Inferences require combining text clues with your own knowledge and experience.",
+        "Fables are short stories, often with animals as characters, that teach a moral lesson.",
+        "The climax is the turning point of a story where the conflict reaches its peak.",
+        "Roald Dahl wrote many beloved children's books, including 'Charlie and the Chocolate Factory' and 'Matilda'.",
+        "R.K. Narayan's 'Malgudi' is a fictional town in South India where most of his stories are set.",
+        "Reading comprehension is a key skill tested in all English examinations."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Becoming a Skilled Comprehension Reader",
+          "sub_topic": "Strategies for Understanding Any Passage",
+          "detailed_content": "To master reading comprehension: (1) Read the passage twice — once for general understanding, once for details; (2) Identify the main idea (what is it mostly about?); (3) Note key supporting details and examples; (4) Underline unfamiliar words and guess their meaning from context; (5) Answer questions in complete sentences; (6) For inference questions, use text clues + your knowledge; (7) For summary questions, condense the passage to 1/3 length in your own words; (8) Practice with different types of passages (narrative, descriptive, argumentative, informational). Regular reading of stories, articles, and poems builds vocabulary and comprehension skills. Read actively — ask questions, make predictions, and connect to your own experiences.",
+          "key_concepts": [
+            "comprehension strategies",
+            "main idea",
+            "inference",
+            "summary",
+            "vocabulary in context",
+            "active reading"
+          ],
+          "formulas": [],
+          "examples": [
+            "Read the passage twice: first for general understanding, then for details",
+            "For inference: use text clues + your own knowledge to draw conclusions"
+          ],
+          "experiment": "Read a short story or news article. Write: (1) the main idea in one sentence, (2) three supporting details, (3) a 3-sentence summary, (4) two new words you learned and their meanings."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Writing Skills: Letters, Notices, Emails, and Paragraphs",
+      "definitions": {
+        "Letter Writing": "The skill of composing formal or informal letters for communication.",
+        "Formal Letter": "A letter written to an official or for official purposes (e.g., to a principal, editor, manager).",
+        "Informal Letter": "A letter written to family, friends, or acquaintances in a casual tone.",
+        "Letter Head (Sender's Address)": "The sender's address at the top of a formal letter.",
+        "Date": "The day the letter is written, placed below the sender's address.",
+        "Receiver's Address (Inside Address)": "The recipient's name and address in a formal letter.",
+        "Salutation": "The greeting at the beginning of a letter (e.g., Dear Sir/Madam, Dear Friend).",
+        "Subject Line": "A brief statement of the letter's purpose in a formal letter.",
+        "Body": "The main content of the letter, divided into paragraphs.",
+        "Complimentary Close": "The ending phrase (e.g., Yours faithfully, Yours sincerely, Your loving son).",
+        "Signature": "The sender's name signed at the end of the letter.",
+        "Notice": "A written announcement displayed publicly to inform people about an event or information.",
+        "Notice Board": "A board where notices are displayed for public information.",
+        "Headline (Notice)": "The word 'NOTICE' written at the top center of a notice.",
+        "Name of Organization": "The name of the school, club, or organization issuing the notice.",
+        "Date (Notice)": "The date the notice is issued, placed on the left or right below the headline.",
+        "Body (Notice)": "The main content answering Who, What, When, Where, and Why (in about 50 words).",
+        "Signature (Notice)": "The name and designation of the person issuing the notice.",
+        "Email": "Electronic mail; a message sent electronically over the internet.",
+        "Paragraph": "A distinct section of writing dealing with a single topic, usually indented."
+      },
+      "key_concepts": {
+        "formal_letter_format": "Sender's Address → Date → Receiver's Address → Salutation → Subject → Body → Complimentary Close → Signature.",
+        "informal_letter_format": "Sender's Address → Date → Salutation (Dear...) → Body → Complimentary Close (Your loving...) → Signature.",
+        "formal_salutations": "Dear Sir/Madam (if name unknown), Dear Mr./Ms. [Name] (if name known).",
+        "formal_closings": "Yours faithfully (if salutation is Sir/Madam), Yours sincerely (if salutation is by name).",
+        "notice_format": "NOTICE (centered) → Name of Organization → Date → Body (Who, What, When, Where, Why) → Signature (Name + Designation).",
+        "notice_body": "Should be concise (about 50 words), clear, and answer the 5 Ws (Who, What, When, Where, Why).",
+        "email_format": "To → Subject → Salutation → Body → Closing → Signature. Keep it brief and professional.",
+        "paragraph_writing": "A paragraph has: Topic Sentence (main idea), Supporting Sentences (details), Concluding Sentence (summary).",
+        "letter_writing_tips": "Be clear, concise, and polite. Use formal language for formal letters; casual tone for informal. Proofread before sending.",
+        "types_of_formal_letters": "Letter to Principal, Letter to Editor, Complaint Letter, Application Letter, Inquiry Letter."
+      },
+      "notable_figures": [
+        "Samuel Pepys (1633-1703) - Famous for his detailed diary letters in 17th century England",
+        "Vincent van Gogh (1853-1890) - Wrote hundreds of famous letters to his brother Theo",
+        "Rabindranath Tagore (1861-1941) - Wrote many letters on education, culture, and philosophy"
+      ],
+      "important_events": [
+        "1660s - Samuel Pepys' diary letters provide a record of 17th century London",
+        "1840 - The Penny Post (uniform letter postage) introduced in Britain by Rowland Hill",
+        "1971 - First email sent by Ray Tomlinson",
+        "1980s-1990s - Email becomes widely used for personal and business communication"
+      ],
+      "worked_examples": [
+        "Write the salutation and close for a formal letter to a principal. Salutation: 'Dear Sir/Madam'; Close: 'Yours faithfully'.",
+        "Write a notice about a school sports day. NOTICE → St. Xavier's School → Date → 'Sports Day will be held on Dec 15 in the school ground. All students must participate. Contact the PE teacher for details.' → P. Sharma, Sports Coordinator.",
+        "What is the topic sentence of a paragraph? It is the first sentence that states the main idea of the paragraph.",
+        "Write a formal letter close if you addressed the letter to 'Dear Mr. Sharma'. Answer: 'Yours sincerely'."
+      ],
+      "exercises": [
+        {
+          "question": "What is the difference between a formal and informal letter?",
+          "answer": "A formal letter is for official purposes (to a principal, editor); an informal letter is for friends/family in a casual tone."
+        },
+        {
+          "question": "What are the parts of a formal letter?",
+          "answer": "Sender's Address, Date, Receiver's Address, Salutation, Subject, Body, Complimentary Close, Signature."
+        },
+        {
+          "question": "When do you use 'Yours faithfully' vs 'Yours sincerely'?",
+          "answer": "'Yours faithfully' if you don't know the name (Dear Sir/Madam); 'Yours sincerely' if you know the name (Dear Mr. Sharma)."
+        },
+        {
+          "question": "What are the parts of a notice?",
+          "answer": "Headline (NOTICE), Name of Organization, Date, Body, Signature (Name + Designation)."
+        },
+        {
+          "question": "What should a notice body answer?",
+          "answer": "The 5 Ws: Who, What, When, Where, and Why."
+        },
+        {
+          "question": "How many words should a notice body be?",
+          "answer": "About 50 words."
+        },
+        {
+          "question": "What is the format of an email?",
+          "answer": "To, Subject, Salutation, Body, Closing, Signature."
+        },
+        {
+          "question": "What are the three parts of a paragraph?",
+          "answer": "Topic Sentence, Supporting Sentences, Concluding Sentence."
+        },
+        {
+          "question": "What is a topic sentence?",
+          "answer": "The first sentence of a paragraph that states the main idea."
+        },
+        {
+          "question": "Write the salutation for a letter to your friend.",
+          "answer": "Dear [Friend's Name],"
+        },
+        {
+          "question": "What is a complaint letter? When is it written?",
+          "answer": "A formal letter to complain about a problem (defective product, poor service)."
+        },
+        {
+          "question": "What is an application letter? Give an example.",
+          "answer": "A formal letter requesting something; e.g., application for leave, application for a job."
+        },
+        {
+          "question": "Where is the date placed in a formal letter?",
+          "answer": "Below the sender's address, on the left or right side."
+        },
+        {
+          "question": "What is the subject line in a formal letter?",
+          "answer": "A brief statement of the letter's purpose, placed after the salutation."
+        },
+        {
+          "question": "Write a one-line notice headline.",
+          "answer": "NOTICE"
+        }
+      ],
+      "key_facts": [
+        "The formal letter format is standardized and expected in official communication.",
+        " 'Yours faithfully' is used with 'Dear Sir/Madam'; 'Yours sincerely' is used with a name.",
+        "A notice should be clear, concise, and answer the 5 Ws (Who, What, When, Where, Why).",
+        "Emails have largely replaced traditional letters for business communication.",
+        "The Penny Post (1840) made letter writing affordable for everyone in Britain.",
+        "A paragraph should focus on one main idea, expressed in the topic sentence.",
+        "Formal letters should avoid contractions (use 'do not' instead of 'don't').",
+        "The complimentary close must match the salutation in formality.",
+        "Ray Tomlinson sent the first email in 1971 and chose the '@' symbol for addresses.",
+        "A good letter is polite, clear, and to the point."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Mastering Formal and Informal Writing",
+          "sub_topic": "Adapting Your Tone for Different Audiences",
+          "detailed_content": "Effective writing requires adapting your tone to the audience. Formal writing (letters to principals, editors, managers) uses: polite language, full sentences, no contractions, standard grammar, and a clear structure. Informal writing (letters to friends, family) uses: casual tone, contractions, personal expressions, and a relaxed structure. Notice writing must be concise (50 words), clear, and answer the 5 Ws. Email writing should be brief, professional, and include a clear subject line. Paragraph writing follows the 'hamburger' structure: topic sentence (top bun), supporting details (meat/veggies), concluding sentence (bottom bun). Practice writing different types of letters and notices to master tone and format. Always proofread before sending.",
+          "key_concepts": [
+            "formal vs informal tone",
+            "letter format",
+            "notice writing",
+            "email etiquette",
+            "paragraph structure",
+            "audience awareness"
+          ],
+          "formulas": [],
+          "examples": [
+            "Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?'",
+            "Notice: 'NOTICE — Annual Picnic on Dec 20. All students welcome. Meet at school gate at 8 AM.' — P. Sharma, Coordinator"
+          ],
+          "experiment": "Write: (1) A formal letter to your principal requesting a library extension, (2) An informal letter to a friend about your holidays, (3) A notice about a school event. Compare the tone and format of each."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Literature: Poetry and Prose",
+      "definitions": {
+        "Literature": "Written works, especially those considered to have artistic or intellectual value (poetry, prose, drama).",
+        "Poetry": "Literary work in which special intensity is given to the expression of feelings and ideas (verse).",
+        "Prose": "Written or spoken language in its ordinary form, without metrical structure (stories, essays, articles).",
+        "Verse": "A single line of poetry or writing in metrical form.",
+        "Stanza": "A group of lines in a poem, separated by a blank line (like a paragraph in prose).",
+        "Rhyme": "The repetition of similar sounding words, usually at the end of lines (e.g., cat/hat, sun/fun).",
+        "Rhyme Scheme": "The pattern of rhymes in a poem, marked with letters (e.g., AABB, ABAB).",
+        "Rhythm": "The pattern of stressed and unstressed syllables in a line of poetry.",
+        "Meter": "The measured flow of words in poetry, based on stressed and unstressed syllables.",
+        "Imagery": "Descriptive language that appeals to the senses (sight, sound, touch, taste, smell).",
+        "Metaphor": "A figure of speech that compares two unlike things without using 'like' or 'as' (e.g., 'The world is a stage.').",
+        "Simile": "A figure of speech that compares two unlike things using 'like' or 'as' (e.g., 'as brave as a lion').",
+        "Personification": "Giving human qualities to non-human things (e.g., 'The wind whispered through the trees.').",
+        "Alliteration": "The repetition of the same consonant sound at the beginning of nearby words (e.g., 'Peter Piper picked').",
+        "Onomatopoeia": "A word that imitates the sound it represents (e.g., buzz, hiss, bang, splash).",
+        "Hyperbole": "An extreme exaggeration used for emphasis (e.g., 'I've told you a million times.').",
+        "Ode": "A lyric poem expressing praise or admiration for a person, thing, or event.",
+        "Haiku": "A Japanese poem of 3 lines with 5-7-5 syllables.",
+        "Free Verse": "Poetry that does not follow a regular rhyme scheme or meter.",
+        "Narrative Poetry": "Poetry that tells a story (e.g., ballads, epics)."
+      },
+      "key_concepts": {
+        "poetry_elements": "Poetry has: Stanza, Verse, Rhyme, Rhythm, Meter, Imagery, and Figures of Speech.",
+        "rhyme_schemes": "Common patterns: AABB (couplet), ABAB (alternate), ABCB (ballad), ABBA (enclosed).",
+        "figure_of_speech": "A word or phrase used in a non-literal way to create a special effect (simile, metaphor, personification, etc.).",
+        "simile_vs_metaphor": "Simile uses 'like' or 'as' (as brave as a lion); metaphor does not (he is a lion in battle).",
+        "personification_examples": " 'The sun smiled down on us.' 'The flowers danced in the breeze.' (giving human actions to non-human things).",
+        "imagery_purpose": "Imagery helps the reader visualize and experience the poem through sensory details.",
+        "types_of_poems": "Narrative (tells a story), Lyrical (expresses emotion), Descriptive (paints a picture), Haiku, Free Verse, Ode.",
+        "prose_types": "Fiction (novels, short stories), Non-fiction (essays, biographies, articles), Drama (plays).",
+        "reading_poetry": "Read aloud to hear the rhythm and rhyme; visualize the imagery; identify the mood and theme.",
+        "analyzing_poetry": "Identify the speaker, subject, tone, imagery, figures of speech, and rhyme scheme."
+      },
+      "notable_figures": [
+        "William Shakespeare (1564-1616) - English playwright and poet, wrote sonnets and plays",
+        "William Wordsworth (1770-1850) - English Romantic poet, wrote 'I Wandered Lonely as a Cloud'",
+        "Rabindranath Tagore (1861-1941) - First Asian Nobel laureate, wrote 'Gitanjali' (poems)",
+        "Robert Frost (1874-1963) - American poet, wrote 'The Road Not Taken', 'Stopping by Woods'",
+        "Emily Dickinson (1830-1886) - American poet known for her unique style and short poems",
+        "Kahlil Gibran (1883-1931) - Lebanese-American poet, wrote 'The Prophet'"
+      ],
+      "important_events": [
+        "1609 - Shakespeare's Sonnets published",
+        "1807 - Wordsworth's 'Poems, in Two Volumes' includes 'I Wandered Lonely as a Cloud'",
+        "1913 - Tagore wins Nobel Prize for 'Gitanjali' (Song Offerings)",
+        "1916 - Robert Frost publishes 'Mountain Interval' (includes 'The Road Not Taken')",
+        "1923 - Emily Dickinson's complete poems published posthumously"
+      ],
+      "worked_examples": [
+        "Identify the figure of speech: 'The wind whispered through the trees.' Answer: Personification (wind is given the human ability to whisper).",
+        "Identify the simile: 'She is as brave as a lion.' Answer: Simile (compares bravery to a lion using 'as').",
+        "Identify the metaphor: 'The world is a stage.' Answer: Metaphor (compares the world to a stage directly).",
+        "What is the rhyme scheme of: 'Roses are red (A), Violets are blue (B), Sugar is sweet (A), And so are you (B).' Answer: ABAB."
+      ],
+      "exercises": [
+        {
+          "question": "What is the difference between poetry and prose?",
+          "answer": "Poetry is written in verse with rhythm and rhyme; prose is ordinary written language (stories, essays)."
+        },
+        {
+          "question": "What is a stanza?",
+          "answer": "A group of lines in a poem, separated by a blank line."
+        },
+        {
+          "question": "What is a rhyme scheme? Give an example.",
+          "answer": "The pattern of rhymes; e.g., AABB, ABAB, ABCB."
+        },
+        {
+          "question": "What is the difference between a simile and a metaphor?",
+          "answer": "A simile uses 'like' or 'as' (as brave as a lion); a metaphor does not (he is a lion)."
+        },
+        {
+          "question": "What is personification? Give an example.",
+          "answer": "Giving human qualities to non-human things; e.g., 'The sun smiled down.'"
+        },
+        {
+          "question": "What is alliteration? Give an example.",
+          "answer": "Repetition of the same consonant sound; e.g., 'Peter Piper picked a peck.'"
+        },
+        {
+          "question": "What is onomatopoeia? Give three examples.",
+          "answer": "A word that imitates a sound; e.g., buzz, hiss, bang, splash, crash."
+        },
+        {
+          "question": "What is imagery in poetry?",
+          "answer": "Descriptive language that appeals to the senses (sight, sound, touch, taste, smell)."
+        },
+        {
+          "question": "What is a haiku? What is its structure?",
+          "answer": "A Japanese poem of 3 lines with 5-7-5 syllables."
+        },
+        {
+          "question": "What is free verse?",
+          "answer": "Poetry that does not follow a regular rhyme scheme or meter."
+        },
+        {
+          "question": "Who wrote 'Gitanjali' and won the Nobel Prize?",
+          "answer": "Rabindranath Tagore (1913)."
+        },
+        {
+          "question": "What is the difference between narrative and lyrical poetry?",
+          "answer": "Narrative poetry tells a story; lyrical poetry expresses personal emotions."
+        },
+        {
+          "question": "Identify the figure of speech: 'I've waited a million years.'",
+          "answer": "Hyperbole (extreme exaggeration)."
+        },
+        {
+          "question": "What is an ode?",
+          "answer": "A lyric poem expressing praise or admiration for a person, thing, or event."
+        },
+        {
+          "question": "Name two famous English poets.",
+          "answer": "William Shakespeare, William Wordsworth, Robert Frost, Emily Dickinson (any two)."
+        }
+      ],
+      "key_facts": [
+        "The word 'poetry' comes from the Greek 'poiesis', meaning 'making' or 'creation'.",
+        "Shakespeare wrote 154 sonnets and 39 plays.",
+        "Rabindranath Tagore was the first non-European to win the Nobel Prize in Literature (1913).",
+        "A haiku has exactly 17 syllables (5-7-5 pattern) and often describes nature.",
+        "Free verse poetry has no set rhyme or meter, giving the poet freedom of expression.",
+        "The sonnet is a 14-line poem, popularized by Shakespeare and Petrarch.",
+        "Emily Dickinson wrote nearly 1,800 poems, but only a few were published during her lifetime.",
+        "Robert Frost's 'The Road Not Taken' is one of the most misinterpreted poems in English.",
+        "Personification makes writing more vivid by giving life to inanimate objects.",
+        "Reading poetry aloud helps you appreciate its rhythm, rhyme, and sound."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Appreciating Poetry: A Reader's Guide",
+          "sub_topic": "Understanding and Enjoying Poems",
+          "detailed_content": "To appreciate poetry: (1) Read the poem aloud — hear the rhythm, rhyme, and sound; (2) Identify the speaker and subject — who is speaking and what is it about?; (3) Look for imagery — what pictures does the poet create?; (4) Find figures of speech — similes, metaphors, personification; (5) Note the rhyme scheme and meter; (6) Understand the tone and mood — is it happy, sad, angry, peaceful?; (7) Identify the theme — the central message or feeling. Poetry is meant to be felt, not just read. Don't worry if you don't understand everything at first — read it again, visualize the images, and let the words sink in. Great poets like Tagore, Wordsworth, and Frost use simple words to express deep emotions. Practice by reading a poem daily and identifying its elements.",
+          "key_concepts": [
+            "poetry appreciation",
+            "imagery",
+            "figures of speech",
+            "rhyme scheme",
+            "tone and mood",
+            "theme"
+          ],
+          "formulas": [],
+          "examples": [
+            "Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing",
+            "Identify: 'The fog comes on little cat feet' (Carl Sandburg) — metaphor and imagery"
+          ],
+          "experiment": "Choose a poem you like. Read it aloud. Identify: (1) the speaker, (2) the subject, (3) one figure of speech, (4) the rhyme scheme, (5) the mood. Write a short paragraph about what the poem makes you feel."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Vocabulary, Spelling, and Figures of Speech",
+      "definitions": {
+        "Vocabulary": "The set of words known and used by a person; the building blocks of language.",
+        "Affix": "A group of letters added to a word to change its meaning (prefix or suffix).",
+        "Prefix": "A group of letters added to the beginning of a word (e.g., un- in unhappy, re- in rewrite).",
+        "Suffix": "A group of letters added to the end of a word (e.g., -ful in beautiful, -less in hopeless).",
+        "Root Word": "The basic part of a word that carries the main meaning (e.g., 'play' in playful, replay).",
+        "Synonym": "A word that means the same or nearly the same as another (e.g., big/large, happy/glad).",
+        "Antonym": "A word that means the opposite of another (e.g., hot/cold, happy/sad).",
+        "Homophone": "Words that sound the same but have different meanings and spellings (e.g., to/two, there/their).",
+        "Homograph": "Words that are spelled the same but have different meanings (e.g., bat-animal/bat-sport, tear-rip/tear-cry).",
+        "Polysemy": "A word with multiple related meanings (e.g., 'head' of a person, 'head' of a company).",
+        "Idiom": "A phrase whose meaning is different from the literal meaning of its words (e.g., 'break a leg' = good luck).",
+        "Phrase": "A group of words that works together but doesn't have a subject and verb (e.g., 'in the morning', 'on the table').",
+        "Clause": "A group of words that contains a subject and a verb (e.g., 'because I was late', 'when she arrived').",
+        "Figures of Speech": "Ways of using words that go beyond their literal meaning to create special effects.",
+        "Simile": "A comparison using 'like' or 'as' (e.g., 'as brave as a lion').",
+        "Metaphor": "A direct comparison without 'like' or 'as' (e.g., 'Time is money.').",
+        "Personification": "Giving human qualities to non-human things (e.g., 'The wind howled.').",
+        "Alliteration": "Repetition of the same consonant sound at the beginning of words (e.g., 'sweet smell of success').",
+        "Onomatopoeia": "A word that imitates the sound it represents (e.g., buzz, hiss, splash).",
+        "Hyperbole": "An extreme exaggeration for effect (e.g., 'I'm so hungry I could eat a horse.').",
+        "Understatement": "Representing something as less important than it is (e.g., 'It's just a scratch' when it's a big cut).",
+        "Irony": "Saying one thing but meaning the opposite (e.g., 'What a beautiful day!' during a storm).",
+        "Oxymoron": "A combination of contradictory words (e.g., 'bittersweet', 'deafening silence').",
+        "Pun": "A play on words that have similar sounds but different meanings (e.g., 'Time flies when you're having fun')."
+      },
+      "key_concepts": {
+        "vocabulary_building": "Read widely, use a dictionary, learn word roots/affixes, practice new words in sentences, and review regularly.",
+        "common_prefixes": "un- (not), re- (again), pre- (before), dis- (not/opposite), im-/in- (not), over- (too much), under- (too little).",
+        "common_suffixes": "-ful (full of), -less (without), -ness (state of), -ly (in a manner), -er (one who), -tion (action of).",
+        "synonym_antonym_pairs": "happy/glad/sad, big/large/small, fast/quick/slow, beautiful/handsome/ugly, begin/start/stop.",
+        "homophone_examples": "to/two/too, there/their/they're, its/it's, your/you're, flower/flour, sea/see, right/write/rite.",
+        "idiom_examples": " 'Break a leg' (good luck), 'Piece of cake' (easy), 'Hit the nail on the head' (exactly right), 'Once in a blue moon' (rarely).",
+        "figure_of_speech_types": "Simile, Metaphor, Personification, Alliteration, Onomatopoeia, Hyperbole, Understatement, Irony, Oxymoron, Pun.",
+        "spelling_rules": "i before e except after c (believe, receive); drop 'e' before -ing (make→making); double consonant after short vowel (run→running).",
+        "context_clues": "Use surrounding words to guess the meaning of an unfamiliar word (definition, example, contrast, synonym).",
+        "word_origins": "Many English words come from Latin, Greek, French, and German; knowing roots helps understand new words."
+      },
+      "notable_figures": [
+        "Samuel Johnson (1709-1784) - Compiled the first comprehensive English dictionary (1755)",
+        "Noah Webster (1758-1843) - Compiled 'Webster's Dictionary', standardized American English spelling",
+        "James Murray (1837-1915) - Primary editor of the Oxford English Dictionary",
+        "George Bernard Shaw (1856-1950) - Irish playwright who criticized English spelling inconsistencies"
+      ],
+      "important_events": [
+        "1755 - Samuel Johnson publishes 'A Dictionary of the English Language'",
+        "1828 - Noah Webster publishes 'An American Dictionary of the English Language'",
+        "1884 - First part of the Oxford English Dictionary published",
+        "1928 - The complete Oxford English Dictionary (10 volumes) is published"
+      ],
+      "worked_examples": [
+        "Add a prefix to 'happy' to make its opposite. Answer: 'unhappy' (un- = not).",
+        "Add a suffix to 'care' to make an adjective. Answer: 'careful' (-ful = full of).",
+        "Identify the figure of speech: 'The sun smiled down on us.' Answer: Personification.",
+        "What does the idiom 'piece of cake' mean? Answer: Something very easy."
+      ],
+      "exercises": [
+        {
+          "question": "What is vocabulary? Why is it important?",
+          "answer": "The set of words known and used; it is the building block of language and communication."
+        },
+        {
+          "question": "What is a prefix? Give three examples.",
+          "answer": "Letters added to the beginning of a word; e.g., un- (unhappy), re- (rewrite), pre- (preview)."
+        },
+        {
+          "question": "What is a suffix? Give three examples.",
+          "answer": "Letters added to the end of a word; e.g., -ful (beautiful), -less (hopeless), -ness (happiness)."
+        },
+        {
+          "question": "What is the difference between a synonym and an antonym?",
+          "answer": "A synonym means the same (big/large); an antonym means the opposite (big/small)."
+        },
+        {
+          "question": "What is a homophone? Give three examples.",
+          "answer": "Words that sound the same but have different meanings; e.g., to/two, there/their, sea/see."
+        },
+        {
+          "question": "What is a homograph? Give two examples.",
+          "answer": "Words spelled the same but with different meanings; e.g., bat (animal/sport), tear (rip/cry)."
+        },
+        {
+          "question": "What is an idiom? Give two examples.",
+          "answer": "A phrase with a meaning different from its literal words; e.g., 'break a leg' (good luck), 'piece of cake' (easy)."
+        },
+        {
+          "question": "What is the difference between a phrase and a clause?",
+          "answer": "A phrase has no subject and verb; a clause has a subject and a verb."
+        },
+        {
+          "question": "Identify the figure of speech: 'He is a night owl.'",
+          "answer": "Metaphor (comparing him to an owl without 'like' or 'as')."
+        },
+        {
+          "question": "Identify the figure of speech: 'The bees buzzed around the flowers.'",
+          "answer": "Onomatopoeia (buzz imitates the sound)."
+        },
+        {
+          "question": "What is alliteration? Give an example.",
+          "answer": "Repetition of the same consonant sound; e.g., 'sweet smell of success', 'Peter Piper picked.'"
+        },
+        {
+          "question": "What is hyperbole? Give an example.",
+          "answer": "An extreme exaggeration; e.g., 'I'm so hungry I could eat a horse.'"
+        },
+        {
+          "question": "What is an oxymoron? Give two examples.",
+          "answer": "A combination of contradictory words; e.g., 'bittersweet', 'deafening silence', 'living dead'. "
+        },
+        {
+          "question": "What is the spelling rule for 'i before e'?",
+          "answer": " 'I' before 'e' except after 'c' (e.g., believe, receive)."
+        },
+        {
+          "question": "Use context clues to find the meaning: 'The arid desert had very little water.' What does 'arid' mean?",
+          "answer": "Dry (from the context 'very little water')."
+        }
+      ],
+      "key_facts": [
+        "English has over 170,000 words in current use, making it one of the largest vocabularies of any language.",
+        "Samuel Johnson's dictionary (1755) was the first comprehensive English dictionary.",
+        "Noah Webster standardized American English spelling (e.g., 'color' instead of 'colour').",
+        "The Oxford English Dictionary has over 600,000 word entries across 20 volumes.",
+        "Many English words come from Latin and Greek roots (e.g., 'biology' = bio + logy).",
+        "The prefix 'un-' is the most common negative prefix in English (unhappy, unable, unknown).",
+        "Idioms are culturally specific and often don't make sense when translated literally.",
+        "Onomatopoeic words vary by language (a dog barks 'woof' in English, 'wan wan' in Japanese).",
+        "George Bernard Shaw suggested that 'ghoti' could be spelled 'fish' (gh from cough, o from women, ti from nation).",
+        "Reading widely is the best way to build vocabulary naturally."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Building a Strong Vocabulary",
+          "sub_topic": "Strategies for Learning and Remembering New Words",
+          "detailed_content": "A strong vocabulary improves reading, writing, and communication. Strategies: (1) Read daily — books, articles, poems — and note unfamiliar words; (2) Use a dictionary — look up meanings, pronunciations, and example sentences; (3) Learn word roots, prefixes, and suffixes — 'un-' (not), 're-' (again), '-ful' (full of); (4) Use new words in sentences — practice makes permanent; (5) Create a word journal — write new words with meanings and examples; (6) Use context clues — guess meanings from surrounding words; (7) Play word games — crosswords, Scrabble, word puzzles; (8) Review regularly — spaced repetition helps retention. Learn synonyms and antonyms to expand your word choices. Idioms and figures of speech add color to your language. The more you read and use words, the larger your vocabulary grows.",
+          "key_concepts": [
+            "vocabulary building",
+            "prefixes and suffixes",
+            "word roots",
+            "context clues",
+            "synonyms and antonyms",
+            "idioms"
+          ],
+          "formulas": [],
+          "examples": [
+            "Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph",
+            "Use context: 'The opaque glass let no light through' — opaque means not transparent"
+          ],
+          "experiment": "Create a 'Word Journal' with 10 new words you learn this week. For each word, write: the word, its meaning, a synonym, an antonym, and a sentence using it. Review it every day."
+        }
+      ]
+    }
+  ]
+}

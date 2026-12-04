@@ -1,0 +1,676 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 6,
+    "subject": "Geography",
+    "textbook": "ICSE Geography - 6 (Voyage / Ratna Sagar)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "Exhaustive theme-level content with definitions, key concepts, examples, exercises, and enriched topics for ICSE Class 6 Geography RAG system",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-03"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Representation of Geographical Features (Maps)",
+      "definitions": {
+        "Geography": "The study of the Earth's physical features, climate, population, and the relationship between humans and their environment.",
+        "Map": "A representation or drawing of the Earth's surface (or a part of it) on a flat sheet of paper, drawn to a scale.",
+        "Globe": "A true, three-dimensional miniature model of the Earth, showing the correct shapes, sizes, and positions of continents and oceans.",
+        "Sketch": "A rough drawing of an area made from memory or observation, without a scale.",
+        "Plan": "A detailed drawing of a small area (like a room or building) drawn to a large scale.",
+        "Scale": "The ratio between the distance on a map and the corresponding actual distance on the ground.",
+        "Cardinal Points": "The four main directions: North, South, East, and West.",
+        "Intercardinal Points": "The four intermediate directions: North-East, North-West, South-East, and South-West.",
+        "Conventional Symbols": "Standardized signs and symbols used on maps to represent features like roads, rivers, and buildings.",
+        "Atlas": "A book of maps collected together.",
+        "Cadastral Map": "A large-scale map showing the boundaries of fields, plots, and houses in a village or town.",
+        "Topographical Map": "A detailed large-scale map showing both natural and man-made features of an area.",
+        "Meander": "A winding, curve-like bend in the course of a river.",
+        "Delta": "A triangular deposit of silt at the mouth of a river where it splits into several channels."
+      },
+      "key_concepts": {
+        "map_vs_globe": "A globe is accurate for the whole Earth but not detailed; a map gives more detail of a small area but distorts shapes/sizes on large scales.",
+        "map_vs_sketch": "A map is drawn to scale with symbols; a sketch is a rough drawing without a scale.",
+        "map_vs_plan": "A plan is a large-scale drawing of a very small area (like a room); a map covers a larger area.",
+        "three_elements_of_map": "Distance (scale), Direction (compass), and Symbols are the three essential elements of a map.",
+        "eight_directions": "The four cardinal points (N, S, E, W) and four intercardinal points (NE, NW, SE, SW) give precise direction.",
+        "types_of_maps_by_scale": "Large-scale maps (Cadastral, Topographical) show small areas in detail; Small-scale maps (Wall maps, Atlas maps) show large areas with less detail.",
+        "importance_of_maps": "Maps help us locate places, find directions, study physical and political features, plan routes, and understand the distribution of phenomena.",
+        "standard_symbols": "Standard signs and symbols allow map readers to understand features quickly without cluttering the map with words."
+      },
+      "notable_figures": [
+        "Anaximander (c. 610-546 BCE) - ancient Greek who made one of the first known maps of the world",
+        "Eratosthenes (c. 276-194 BCE) - Greek scholar who calculated the Earth's circumference and coined the term 'Geography'",
+        "Claudius Ptolemy (c. 100-170 CE) - Greek geographer who created maps using latitude and longitude"
+      ],
+      "important_events": [
+        "c. 600 BCE - Anaximander's map of the known world",
+        "c. 240 BCE - Eratosthenes calculates the Earth's circumference",
+        "c. 150 CE - Ptolemy's Geographia with grid of latitudes and longitudes",
+        "1569 - Gerardus Mercator publishes the Mercator projection map"
+      ],
+      "worked_examples": [
+        "What is the difference between a map and a globe? A globe is a 3D model of the whole Earth (accurate but not detailed); a map is a 2D drawing of an area on paper (detailed but with some distortion).",
+        "Name the three essential elements of a map: Distance (scale), Direction (compass), and Symbols.",
+        "What are the eight directions? North, South, East, West (cardinal) and North-East, North-West, South-East, South-West (intercardinal).",
+        "What is a conventional symbol? A standard sign used on maps to represent a feature, like a blue line for a river or a red dot for a city."
+      ],
+      "exercises": [
+        {
+          "question": "What is a map?",
+          "answer": "A representation of the Earth's surface (or part of it) on a flat sheet, drawn to a scale."
+        },
+        {
+          "question": "Differentiate between a map and a sketch.",
+          "answer": "A map is drawn to scale with symbols; a sketch is a rough drawing without a scale."
+        },
+        {
+          "question": "Name the three essential elements of a map.",
+          "answer": "Distance (scale), Direction, and Symbols."
+        },
+        {
+          "question": "What are the four cardinal points?",
+          "answer": "North, South, East, and West."
+        },
+        {
+          "question": "What is a conventional symbol? Give two examples.",
+          "answer": "A standard sign on a map; e.g., blue line for a river, red dot for a city."
+        },
+        {
+          "question": "What is the difference between a large-scale and a small-scale map?",
+          "answer": "Large-scale maps show small areas in detail (e.g., cadastral); small-scale maps show large areas with less detail (e.g., atlas)."
+        },
+        {
+          "question": "What is a delta?",
+          "answer": "A triangular deposit of silt at the mouth of a river where it splits into channels."
+        },
+        {
+          "question": "Why is a globe not always convenient to use?",
+          "answer": "It cannot be rolled up or carried easily, and it cannot show detailed features of a small area."
+        }
+      ],
+      "key_facts": [
+        "The word 'Geography' comes from Greek: 'geo' (Earth) + 'graphos' (description).",
+        "Eratosthenes was the first to calculate the Earth's circumference with remarkable accuracy.",
+        "Blue on a map usually represents water; green represents vegetation/plains; brown represents mountains.",
+        "The compass rose shows the directions on a map.",
+        "A cadastral map is used for property and land records.",
+        "Maps have been used since ancient times for navigation, trade, and warfare.",
+        "The Mercator projection (1569) is widely used for navigation but distorts size near the poles.",
+        "A topographical map shows contours, elevations, and both natural and man-made features."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Types of Maps and Their Uses",
+          "sub_topic": "Physical, Political, and Thematic Maps",
+          "detailed_content": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps focus on a specific theme like population, climate, or resources. By scale: large-scale (detailed, small area) and small-scale (general, large area). Understanding map types helps us choose the right map for the right task.",
+          "key_concepts": [
+            "physical map",
+            "political map",
+            "thematic map",
+            "scale",
+            "purpose"
+          ],
+          "formulas": [],
+          "examples": [
+            "A physical map of India shows the Himalayas and the Deccan Plateau.",
+            "A thematic map of India showing rainfall distribution."
+          ],
+          "experiment": "Find three different types of maps (physical, political, thematic) and compare what each shows about the same region."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Landforms",
+      "definitions": {
+        "Landform": "A natural feature of the Earth's surface, such as a mountain, plateau, plain, or valley.",
+        "Mountain": "A large natural elevation of the Earth's surface, rising abruptly from the surrounding land, with a steep slope and a peak.",
+        "Plateau": "A raised flat-topped area of land, higher than the surrounding land, with steep sides (also called a tableland).",
+        "Plain": "A large area of flat or gently rolling land, usually at a low elevation.",
+        "Valley": "A low area of land between hills or mountains, often with a river flowing through it.",
+        "Fold Mountains": "Mountains formed by the folding of rock layers due to compressional forces in the Earth's crust.",
+        "Block Mountains (Fault Mountains)": "Mountains formed when large blocks of the Earth's crust are uplifted or tilted along faults.",
+        "Volcanic Mountains": "Mountains formed by the accumulation of lava, ash, and volcanic materials erupted from the Earth's interior.",
+        "Rift Valley": "A long, narrow valley formed between two parallel faults, where a block of land has sunk.",
+        "Endogenous Processes": "Internal forces (like folding, faulting, volcanism) that build up the Earth's surface.",
+        "Exogenous Processes": "External forces (like weathering, erosion, deposition by wind, water, ice) that wear down the Earth's surface."
+      },
+      "key_concepts": {
+        "young_fold_mountains": "Formed by recent tectonic folding; high, steep, and rugged. Examples: Himalayas, Alps, Rockies, Andes, Great Dividing Range, Atlas.",
+        "old_fold_mountains": "Formed long ago; eroded, rounded, and lower. Examples: Urals, Appalachians, Aravalis.",
+        "block_mountains": "Formed by faulting; have steep sides and a flat top. Examples: Black Forest (Germany), Vosges, Vindhyas, Satpuras.",
+        "volcanic_mountains": "Formed by volcanic activity; conical shape. Examples: Mount Kilimanjaro (Africa), Mount Fujiyama (Japan), Mount Cotopaxi (South America).",
+        "rift_valleys": "Formed when a block of land sinks between two faults. Examples: Rhine Valley, Narmada Valley, Nile Valley, East African Rift.",
+        "plateaus": "Raised flat lands. Types: Intermontane plateaus (surrounded by mountains, e.g., Tibet) and Volcanic plateaus (formed by lava, e.g., Deccan Plateau).",
+        "plains": "Flat lands. Types: Depositional plains (formed by river/wind/ice deposition, e.g., Gangetic Plains) and Erosional plains (worn down by erosion).",
+        "landforms_and_people": "Mountains are difficult to live in (cold, steep) but offer tourism, minerals, and water; plains are ideal for farming, settlement, and transport."
+      },
+      "notable_figures": [
+        "Mount Everest - highest peak in the world (8,849 m), on the Nepal-China border in the Himalayas",
+        "Mount Kilimanjaro - highest peak in Africa (5,895 m), a volcanic mountain in Tanzania",
+        "Mount Fujiyama - sacred volcanic mountain in Japan (3,776 m)"
+      ],
+      "important_events": [
+        "Formation of the Himalayas - ongoing process, the youngest fold mountains (still rising)",
+        "The Aravallis are among the oldest fold mountains in the world (highly eroded)",
+        "The Deccan Plateau was formed by massive volcanic eruptions (flood basalts) around 65 million years ago",
+        "The East African Rift Valley is an active rift zone where the continent is slowly splitting"
+      ],
+      "worked_examples": [
+        "What are the three main types of mountains? Fold, Block, and Volcanic.",
+        "Name two young and two old fold mountains. Young: Himalayas, Alps. Old: Urals, Aravalis.",
+        "How are block mountains formed? By faulting - when the Earth's crust cracks and a block is uplifted or tilted between two faults.",
+        "What is the difference between an intermontane and a volcanic plateau? An intermontane plateau is surrounded by mountains (e.g., Tibet); a volcanic plateau is formed by lava flows (e.g., Deccan)."
+      ],
+      "exercises": [
+        {
+          "question": "What is a landform? Name four major types.",
+          "answer": "A natural feature of the Earth's surface. Mountains, plateaus, plains, and valleys."
+        },
+        {
+          "question": "How are fold mountains formed?",
+          "answer": "By the folding of rock layers due to compressional forces in the Earth's crust."
+        },
+        {
+          "question": "Name two young and two old fold mountains.",
+          "answer": "Young: Himalayas, Andes. Old: Urals, Aravalis."
+        },
+        {
+          "question": "What is a block mountain? Give an example.",
+          "answer": "A mountain formed by faulting; e.g., Black Forest, Vindhyas."
+        },
+        {
+          "question": "Name a volcanic mountain in Africa and one in Japan.",
+          "answer": "Mount Kilimanjaro (Africa), Mount Fujiyama (Japan)."
+        },
+        {
+          "question": "What is a rift valley? Give an example.",
+          "answer": "A valley formed between two parallel faults where a block has sunk; e.g., Rhine, Narmada."
+        },
+        {
+          "question": "Why are plains ideal for human settlement?",
+          "answer": "Flat land, fertile soil, easy transport, and availability of water make plains ideal for farming and living."
+        },
+        {
+          "question": "What is the difference between endogenous and exogenous processes?",
+          "answer": "Endogenous (internal) forces build up the surface (folding, volcanism); exogenous (external) forces wear it down (erosion, weathering)."
+        }
+      ],
+      "key_facts": [
+        "Mount Everest (8,849 m) is the highest peak in the world.",
+        "The Himalayas are still rising due to the collision of the Indian and Eurasian plates.",
+        "The Aravallis are the oldest fold mountains in India.",
+        "The Deccan Plateau is one of the largest volcanic plateaus in the world.",
+        "The Gangetic Plains are among the most fertile and densely populated plains in the world.",
+        "Plateaus are rich in mineral resources.",
+        "Rift valleys are often associated with earthquakes and volcanic activity.",
+        "The Andes is the longest mountain range in the world (along the west coast of South America)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Landforms and Human Life",
+          "sub_topic": "How Terrain Shapes Settlement and Economy",
+          "detailed_content": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to fertile soil, easy transport, and farming. Valleys often host rivers and fertile land. Understanding this helps in planning settlements, agriculture, and infrastructure.",
+          "key_concepts": [
+            "settlement",
+            "agriculture",
+            "mining",
+            "tourism",
+            "transport"
+          ],
+          "formulas": [],
+          "examples": [
+            "The Himalayas feed major rivers like the Ganga and Indus, supporting millions.",
+            "The Deccan Plateau's black soil is ideal for cotton."
+          ],
+          "experiment": "Compare the population density and main occupations of a mountain region vs a plain region in India."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Water Bodies: Oceans, Seas, Lakes and Rivers",
+      "definitions": {
+        "Ocean": "A vast expanse of salt water that covers most of the Earth's surface. There are five oceans.",
+        "Sea": "A smaller part of an ocean, often partially enclosed by land. Seas are usually shallower than oceans.",
+        "Lake": "A large body of water surrounded by land. Lakes can be fresh water or salt water.",
+        "River": "A large natural stream of water flowing in a channel towards a sea, ocean, or another river.",
+        "Pacific Ocean": "The largest and deepest ocean, lying between Asia/Australia and the Americas.",
+        "Atlantic Ocean": "The second-largest ocean, lying between the Americas and Europe/Africa; S-shaped.",
+        "Indian Ocean": "The third-largest ocean, lying south of Asia, between Africa and Australia.",
+        "Arctic Ocean": "The smallest and coldest ocean, located around the North Pole.",
+        "Southern (Antarctic) Ocean": "The ocean surrounding Antarctica, recognized as a separate ocean.",
+        "Marginal Sea": "A sea partially enclosed by land but connected to an ocean (e.g., Arabian Sea, North Sea).",
+        "Inland Sea": "A sea almost completely surrounded by land (e.g., Caspian Sea, Dead Sea, Aral Sea).",
+        "Tributary": "A smaller river or stream that flows into a larger river.",
+        "Distributary": "A branch of a river that flows away from the main stream, usually near the mouth."
+      },
+      "key_concepts": {
+        "five_oceans": "Pacific (largest), Atlantic (S-shaped, busiest), Indian (entirely in Eastern Hemisphere), Arctic (smallest, frozen), Southern (around Antarctica).",
+        "importance_of_oceans": "Oceans regulate climate, provide food (fish), minerals, oil and gas, transport routes, and are a source of energy (tidal, wave).",
+        "major_seas": "Marginal: Arabian Sea, North Sea, Caribbean Sea, Bering Sea. Inland: Caspian Sea (largest inland), Dead Sea (saltiest), Black Sea, Aral Sea.",
+        "major_lakes": "Caspian Sea (largest lake), Lake Baikal (deepest, freshest), Five Great Lakes (USA), Lake Victoria (largest in Africa), Lake Titicaca (highest navigable).",
+        "major_rivers": "Nile (longest in the world), Amazon (largest by volume), Ganga, Indus, Yangtze, Mississippi, Danube, Rhine, Ob, Murray.",
+        "river_basin": "The area of land drained by a river and its tributaries.",
+        "ocean_currents": "Continuous movements of ocean water that distribute heat and affect climate.",
+        "water_cycle": "The continuous movement of water from oceans to atmosphere (evaporation), to land (precipitation), and back to oceans (rivers/runoff)."
+      },
+      "notable_figures": [
+        "The Nile - traditionally considered the longest river in the world (c. 6,650 km), flowing through northeastern Africa",
+        "The Amazon - the largest river by water volume, in South America",
+        "Caspian Sea - the largest inland body of water in the world"
+      ],
+      "important_events": [
+        "c. 327 BCE - Alexander the Great's fleet explored the Indus and Arabian Sea routes",
+        "1492 - Christopher Columbus's voyage across the Atlantic",
+        "1498 - Vasco da Gama's sea route to India via the Cape of Good Hope",
+        "1519-1522 - Magellan's expedition first circumnavigated the globe by sea"
+      ],
+      "worked_examples": [
+        "Name the five oceans in order of size: Pacific, Atlantic, Indian, Southern, Arctic.",
+        "What is the difference between a marginal sea and an inland sea? A marginal sea is partially enclosed by land but connected to an ocean (e.g., Arabian Sea); an inland sea is almost completely surrounded by land (e.g., Caspian Sea).",
+        "Which is the longest river in the world and which is the largest by volume? The Nile is the longest; the Amazon is the largest by volume.",
+        "Why are oceans important? They regulate climate, provide food, minerals, oil, transport routes, and energy."
+      ],
+      "exercises": [
+        {
+          "question": "Name the five oceans of the world.",
+          "answer": "Pacific, Atlantic, Indian, Arctic, and Southern (Antarctic)."
+        },
+        {
+          "question": "Which is the largest and which is the smallest ocean?",
+          "answer": "Largest: Pacific. Smallest: Arctic."
+        },
+        {
+          "question": "What is the difference between a sea and an ocean?",
+          "answer": "An ocean is a vast deep expanse of salt water; a sea is smaller, shallower, and often partially enclosed by land."
+        },
+        {
+          "question": "Name the longest river in the world.",
+          "answer": "The Nile."
+        },
+        {
+          "question": "What is a tributary? Give an example.",
+          "answer": "A smaller river flowing into a larger one; e.g., the Yamuna is a tributary of the Ganga."
+        },
+        {
+          "question": "Name the largest inland sea.",
+          "answer": "The Caspian Sea."
+        },
+        {
+          "question": "Why is the Atlantic Ocean important?",
+          "answer": "It is the busiest ocean for trade, with many important ports and shipping routes."
+        },
+        {
+          "question": "What is a distributary? Give an example.",
+          "answer": "A branch of a river that flows away from the main stream near the mouth; e.g., the Hooghly is a distributary of the Ganga."
+        }
+      ],
+      "key_facts": [
+        "Oceans cover about 71% of the Earth's surface.",
+        "The Pacific Ocean is larger than all the land areas of the Earth combined.",
+        "The Dead Sea has the highest salinity, making it easy to float in.",
+        "The Caspian Sea is the largest lake (inland sea) in the world.",
+        "Lake Baikal in Russia is the deepest and oldest freshwater lake.",
+        "The Atlantic Ocean is S-shaped and the busiest for international trade.",
+        "The Indian Ocean is the only ocean named after a country (India).",
+        "Ocean currents help regulate the Earth's climate by distributing heat."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Ocean Conservation and Marine Resources",
+          "sub_topic": "Protecting Our Oceans",
+          "detailed_content": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (coral reefs, mangroves) are essential. International efforts like the UN Convention on the Law of the Sea (UNCLOS) govern ocean use.",
+          "key_concepts": [
+            "pollution",
+            "overfishing",
+            "marine resources",
+            "conservation",
+            "UNCLOS"
+          ],
+          "formulas": [],
+          "examples": [
+            "The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.",
+            "Coral reefs support 25% of marine life but are dying due to warming."
+          ],
+          "experiment": "Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Agriculture",
+      "definitions": {
+        "Agriculture": "The art and science of cultivating the land, growing crops, and rearing animals for food, fibre, and other products.",
+        "Farming": "The practice of cultivating land and raising crops and livestock.",
+        "Subsistence Farming": "Farming to meet the needs of the farmer's family, with little or no surplus for sale.",
+        "Commercial Farming": "Farming for sale and profit, using large land areas, capital, and modern technology.",
+        "Plantation Agriculture": "A type of commercial farming where a single cash crop (like tea, coffee, rubber) is grown on a large estate.",
+        "Shifting Cultivation": "A method where a plot of land is cleared, cultivated for a few years, then abandoned to regain fertility while the farmer moves to a new plot.",
+        "Crop": "A plant grown in large quantities for food, fibre, or sale.",
+        "Kharif Crops": "Crops sown in the monsoon season (June-July) and harvested in autumn (Sept-Oct); e.g., rice, maize, cotton.",
+        "Rabi Crops": "Crops sown in winter (Oct-Dec) and harvested in spring (March-April); e.g., wheat, mustard, peas.",
+        "Zaid Crops": "Crops grown in the short summer season (March-June); e.g., watermelon, cucumber, moong.",
+        "Irrigation": "The artificial supply of water to crops.",
+        "Horticulture": "The branch of agriculture dealing with garden crops, especially fruits, vegetables, and flowers."
+      },
+      "key_concepts": {
+        "factors_affecting_agriculture": "Climate (temperature, rainfall), soil, topography, water availability, technology, and labour.",
+        "subsistence_vs_commercial": "Subsistence: small scale, family labour, low technology, for self-consumption. Commercial: large scale, hired labour, high technology, for market sale.",
+        "kharif_rabi_zaid": "Kharif (monsoon): rice, maize, cotton, soybean. Rabi (winter): wheat, barley, mustard, gram. Zaid (summer): watermelon, cucumber, moong.",
+        "major_food_crops": "Rice (staple for half the world), wheat (major in temperate regions), maize, millets, pulses.",
+        "major_cash_crops": "Cotton, jute, sugarcane, tea, coffee, rubber.",
+        "rice_conditions": "High temperature (20-30C), heavy rainfall (100-200 cm), alluvial/clayey soil, abundant labour. Main in West Bengal, Punjab, Uttar Pradesh.",
+        "wheat_conditions": "Moderate temperature, moderate rainfall (50-100 cm), well-drained loamy soil. Main in Punjab, Haryana, Uttar Pradesh.",
+        "irrigation_methods": "Canals, wells, tube wells, tanks, and drip/sprinkler systems (modern, water-efficient).",
+        "green_revolution": "The introduction of high-yielding variety (HYV) seeds, chemical fertilizers, and modern techniques in the 1960s that greatly increased food production in India."
+      },
+      "notable_figures": [
+        "M.S. Swaminathan - the 'Father of the Green Revolution' in India",
+        "Norman Borlaug - 'Father of the Green Revolution' worldwide, Nobel Peace Prize winner"
+      ],
+      "important_events": [
+        "c. 10,000 BCE - Beginning of agriculture (Neolithic Revolution) in the Fertile Crescent",
+        "1960s - The Green Revolution begins in India, transforming food production",
+        "Modern era - Development of drip and sprinkler irrigation for water conservation"
+      ],
+      "worked_examples": [
+        "What is the difference between subsistence and commercial farming? Subsistence farming meets the family's needs with little surplus; commercial farming is for sale and profit using large scale and modern technology.",
+        "Name three Kharif and three Rabi crops. Kharif: rice, maize, cotton. Rabi: wheat, mustard, gram.",
+        "What are the conditions needed for rice cultivation? High temperature (20-30C), heavy rainfall (100-200 cm), alluvial/clayey soil, and abundant labour.",
+        "What is plantation agriculture? Commercial farming of a single cash crop (tea, coffee, rubber) on a large estate for export and sale."
+      ],
+      "exercises": [
+        {
+          "question": "What is agriculture?",
+          "answer": "The art and science of cultivating land, growing crops, and rearing animals for food and other products."
+        },
+        {
+          "question": "Differentiate between subsistence and commercial farming.",
+          "answer": "Subsistence: for family needs, small scale. Commercial: for sale/profit, large scale, modern technology."
+        },
+        {
+          "question": "Name three Kharif and three Rabi crops.",
+          "answer": "Kharif: rice, maize, cotton. Rabi: wheat, mustard, gram."
+        },
+        {
+          "question": "What are the conditions needed for wheat cultivation?",
+          "answer": "Moderate temperature, moderate rainfall (50-100 cm), well-drained loamy soil."
+        },
+        {
+          "question": "What is plantation agriculture? Give two examples of crops.",
+          "answer": "Commercial farming of a single cash crop on a large estate; e.g., tea, coffee, rubber."
+        },
+        {
+          "question": "What is the Green Revolution?",
+          "answer": "The introduction of HYV seeds, fertilizers, and modern techniques in the 1960s that increased food production."
+        },
+        {
+          "question": "Name two modern methods of irrigation.",
+          "answer": "Drip irrigation and sprinkler irrigation."
+        },
+        {
+          "question": "Which state in India is the largest producer of rice?",
+          "answer": "West Bengal (also major in Punjab and Uttar Pradesh)."
+        }
+      ],
+      "key_facts": [
+        "Rice is the staple food for more than half of the world's population.",
+        "India is the world's largest producer of milk, pulses, and jute, and the second-largest producer of rice and wheat.",
+        "The Green Revolution made India self-sufficient in food grains.",
+        "Plantation crops like tea and coffee are major Indian exports.",
+        "Drip irrigation saves water by delivering it directly to plant roots.",
+        "Jute is known as the 'golden fibre' of India.",
+        "Shifting cultivation is practised in the northeastern states of India (called 'jhum').",
+        "Horticulture (fruits and vegetables) is a growing sector in Indian agriculture."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Sustainable Agriculture and Food Security",
+          "sub_topic": "Farming for the Future",
+          "detailed_content": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to optimize inputs. Food security means all people have access to enough nutritious food. India promotes schemes like zero-budget natural farming and soil health cards.",
+          "key_concepts": [
+            "sustainable",
+            "organic farming",
+            "crop rotation",
+            "food security",
+            "precision agriculture"
+          ],
+          "formulas": [],
+          "examples": [
+            "Organic farming avoids chemical fertilizers and pesticides.",
+            "Crop rotation (e.g., legumes after cereals) restores soil nitrogen."
+          ],
+          "experiment": "Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Minerals",
+      "definitions": {
+        "Mineral": "A naturally occurring, inorganic solid with a definite chemical composition and crystalline structure.",
+        "Ore": "A rock that contains a high enough concentration of a mineral to make it worth extracting.",
+        "Metallic Mineral": "A mineral that contains one or more metals (e.g., iron ore, bauxite, copper).",
+        "Non-Metallic Mineral": "A mineral that does not contain metals (e.g., limestone, mica, gypsum).",
+        "Mineral Fuel": "A mineral used as a source of energy (e.g., coal, petroleum, natural gas).",
+        "Iron Ore": "The ore from which iron is extracted; main types are haematite and magnetite.",
+        "Bauxite": "The ore from which aluminium is extracted.",
+        "Mica": "A non-metallic mineral that is an excellent conductor of electricity and used in electronics.",
+        "Limestone": "A non-metallic mineral used in cement manufacturing and steel production.",
+        "Petroleum (Crude Oil)": "A fossil fuel found in liquid form, refined into petrol, diesel, kerosene, etc.",
+        "Natural Gas": "A fossil fuel found in gaseous form, used for cooking, heating, and power generation.",
+        "Mining": "The process of extracting minerals from the Earth's crust."
+      },
+      "key_concepts": {
+        "metallic_minerals": "Contain metals; are usually hard, shiny, malleable, ductile, and good conductors of heat and electricity. Examples: iron, bauxite (aluminium), copper, manganese, gold.",
+        "non_metallic_minerals": "Do not contain metals; examples: limestone (cement), mica (electronics), gypsum (plaster), salt, sulphur.",
+        "mineral_fuels": "Coal (solid), petroleum (liquid), natural gas (gaseous) - formed from the remains of ancient plants and animals; non-renewable.",
+        "iron_ore": "India has large deposits; major mines in Jharkhand, Odisha, Chhattisgarh, Karnataka. Used for steel.",
+        "bauxite": "Source of aluminium; found in Odisha, Gujarat, Jharkhand, Maharashtra. Aluminium is light and corrosion-resistant.",
+        "coal_types": "Peat, lignite, bituminous, anthracite (highest quality). Major fields: Jharia, Raniganj, Bokaro.",
+        "petroleum_fields": "Mumbai High (offshore), Assam (Digboi, Naharkatia), Gujarat (Ankleshwar, Kalol).",
+        "conservation": "Minerals are non-renewable; conserve by recycling, using alternatives, efficient use, and reducing waste.",
+        "mining_methods": "Open-cast mining (shallow deposits), shaft mining (deep deposits), quarrying (surface rocks like limestone)."
+      },
+      "notable_figures": [
+        "The Bingham Canyon Mine (USA) - one of the largest open-pit copper mines in the world",
+        "Kiruna Mine (Sweden) - one of the world's largest iron ore mines"
+      ],
+      "important_events": [
+        "c. 3300 BCE - Beginning of the Chalcolithic (Copper) Age",
+        "c. 1200 BCE - The Iron Age begins with widespread iron smelting",
+        "1859 - First commercial oil well drilled at Titusville, Pennsylvania (Petroleum Age begins)",
+        "1960s - Formation of OPEC (Organization of the Petroleum Exporting Countries)"
+      ],
+      "worked_examples": [
+        "What is the difference between a mineral and an ore? A mineral is a naturally occurring inorganic solid; an ore is a mineral (or rock) with enough concentration to be mined profitably.",
+        "Name two metallic and two non-metallic minerals. Metallic: iron ore, bauxite. Non-metallic: limestone, mica.",
+        "What are the three types of mineral fuels? Coal, petroleum, and natural gas.",
+        "Why should we conserve minerals? They are non-renewable and take millions of years to form; recycling and efficient use help preserve them for the future."
+      ],
+      "exercises": [
+        {
+          "question": "What is a mineral? What is an ore?",
+          "answer": "A mineral is a naturally occurring inorganic solid; an ore is a mineral with enough concentration to be mined profitably."
+        },
+        {
+          "question": "Differentiate between metallic and non-metallic minerals.",
+          "answer": "Metallic minerals contain metals (iron, bauxite); non-metallic do not (limestone, mica)."
+        },
+        {
+          "question": "Name the three mineral fuels.",
+          "answer": "Coal, petroleum, and natural gas."
+        },
+        {
+          "question": "From which ore is aluminium extracted?",
+          "answer": "Bauxite."
+        },
+        {
+          "question": "Name two major iron ore mining states in India.",
+          "answer": "Odisha and Jharkhand (also Chhattisgarh, Karnataka)."
+        },
+        {
+          "question": "What is the highest quality of coal?",
+          "answer": "Anthracite."
+        },
+        {
+          "question": "Name two methods of mining.",
+          "answer": "Open-cast mining and shaft mining (also quarrying)."
+        },
+        {
+          "question": "How can we conserve minerals?",
+          "answer": "By recycling, using alternatives, efficient use, and reducing waste."
+        }
+      ],
+      "key_facts": [
+        "Minerals are non-renewable resources that take millions of years to form.",
+        "Iron is the most widely used metal in the world (for steel).",
+        "Aluminium is light, strong, and corrosion-resistant; used in aircraft and packaging.",
+        "Coal is called 'black gold' due to its economic importance.",
+        "Petroleum is called 'black gold' and is the most important energy source globally.",
+        "Mica is an excellent insulator and used in electrical appliances.",
+        "India is one of the largest producers of iron ore and mica in the world.",
+        "OPEC controls a large share of the world's petroleum reserves and prices."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Mineral Conservation and Renewable Energy",
+          "sub_topic": "Transitioning Away from Fossil Fuels",
+          "detailed_content": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power (National Solar Mission) and wind energy. Sustainable mining practices reduce environmental damage.",
+          "key_concepts": [
+            "conservation",
+            "recycling",
+            "renewable energy",
+            "solar",
+            "wind"
+          ],
+          "formulas": [],
+          "examples": [
+            "Recycling aluminium saves 95% of the energy needed to make new aluminium.",
+            "India's target of 500 GW of non-fossil energy by 2030."
+          ],
+          "experiment": "Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Study of Continents: North America and South America",
+      "definitions": {
+        "Continent": "One of the seven large continuous landmasses of the Earth.",
+        "North America": "The third-largest continent, located entirely in the Northern and Western Hemispheres.",
+        "South America": "The fourth-largest continent, mostly in the Southern and Western Hemispheres.",
+        "Isthmus of Panama": "A narrow strip of land connecting North and South America.",
+        "Rocky Mountains": "A major mountain range in western North America, the longest in North America.",
+        "Andes Mountains": "The longest mountain range in the world, along the western coast of South America.",
+        "Appalachian Mountains": "An old fold mountain range in eastern North America.",
+        "Great Plains": "A vast flat area in central North America, important for agriculture.",
+        "Amazon Basin": "The drainage basin of the Amazon River, home to the world's largest tropical rainforest.",
+        "Mississippi-Missouri": "The longest river system in North America.",
+        "Amazon River": "The largest river in the world by water volume, in South America.",
+        "Pampas": "The vast fertile grasslands of Argentina and Uruguay in South America.",
+        "Atacama Desert": "The driest desert in the world, in Chile, South America.",
+        "Grand Canyon": "A steep gorge in Arizona, USA, carved by the Colorado River."
+      },
+      "key_concepts": {
+        "north_america_location": "Bounded by the Arctic Ocean (N), Atlantic (E), Pacific (W), and South America (S). Third-largest continent.",
+        "north_america_physical": "Western Cordilleras (Rocky Mountains), Central Lowlands (Great Plains), Eastern Highlands (Appalachians).",
+        "north_america_rivers": "Mississippi-Missouri (longest), St. Lawrence, Colorado (Grand Canyon), Mackenzie, Yukon.",
+        "north_america_climate": "Varies from arctic (north) to tropical (south); deserts in the southwest, temperate in the centre.",
+        "south_america_location": "Bounded by the Pacific (W), Atlantic (E), and connected to North America by the Isthmus of Panama.",
+        "south_america_physical": "Andes (west, longest range), Amazon Basin (centre, largest rainforest), Guiana and Brazilian Highlands (east), Pampas (south).",
+        "south_america_rivers": "Amazon (largest by volume), Orinoco, Parana, Sao Francisco.",
+        "amazon_rainforest": "The 'Lungs of the Earth', home to immense biodiversity; being threatened by deforestation.",
+        "south_america_climate": "Mostly tropical (Amazon), temperate in the south; Atacama Desert (driest) in the west.",
+        "countries": "North America: Canada, USA, Mexico (and Central America/Caribbean). South America: Brazil (largest), Argentina, Peru, Colombia, Chile, etc."
+      },
+      "notable_figures": [
+        "Christopher Columbus - Italian explorer who reached the Americas in 1492 (for Spain)",
+        "Amerigo Vespucci - Italian explorer after whom 'America' is named",
+        "Ferdinand Magellan - led the first circumnavigation (his expedition, 1519-1522)"
+      ],
+      "important_events": [
+        "1492 - Christopher Columbus reaches the Americas",
+        "1499-1504 - Amerigo Vespucci's voyages; the continents named 'America' after him",
+        "1519-1522 - Magellan-Elcano expedition first circumnavigates the globe",
+        "1869 - Completion of the First Transcontinental Railroad in the USA",
+        "1914 - Opening of the Panama Canal, connecting the Atlantic and Pacific"
+      ],
+      "worked_examples": [
+        "Name the three major physical regions of North America: (1) Western Cordilleras (Rocky Mountains), (2) Central Lowlands (Great Plains), (3) Eastern Highlands (Appalachians).",
+        "What is the longest mountain range in the world? The Andes in South America.",
+        "Which is the largest river by volume and where is it? The Amazon River in South America.",
+        "What is the Amazon rainforest called and why? The 'Lungs of the Earth' because its trees produce huge amounts of oxygen."
+      ],
+      "exercises": [
+        {
+          "question": "Which is the third-largest continent?",
+          "answer": "North America."
+        },
+        {
+          "question": "Name the mountain range in western North America.",
+          "answer": "The Rocky Mountains (Western Cordilleras)."
+        },
+        {
+          "question": "What is the longest river system in North America?",
+          "answer": "The Mississippi-Missouri."
+        },
+        {
+          "question": "Name the longest mountain range in the world.",
+          "answer": "The Andes (in South America)."
+        },
+        {
+          "question": "What is the Amazon Basin known for?",
+          "answer": "It is home to the world's largest tropical rainforest."
+        },
+        {
+          "question": "What are the Pampas?",
+          "answer": "The vast fertile grasslands of Argentina and Uruguay."
+        },
+        {
+          "question": "Which is the driest desert in the world and where is it?",
+          "answer": "The Atacama Desert, in Chile, South America."
+        },
+        {
+          "question": "What connects North and South America?",
+          "answer": "The Isthmus of Panama."
+        }
+      ],
+      "key_facts": [
+        "North America is the third-largest continent; South America is the fourth-largest.",
+        "The Rocky Mountains are the longest mountain range in North America.",
+        "The Andes is the longest mountain range in the world (over 7,000 km).",
+        "The Amazon River carries more water than any other river in the world.",
+        "The Amazon rainforest produces about 20% of the world's oxygen.",
+        "Brazil is the largest country in South America by area and population.",
+        "The Grand Canyon, carved by the Colorado River, is one of the natural wonders of the world.",
+        "The Panama Canal (1914) is a crucial shipping route connecting the Atlantic and Pacific Oceans."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "The Amazon Rainforest - Earth's Green Lungs",
+          "sub_topic": "Biodiversity and Conservation",
+          "detailed_content": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Threats: deforestation for agriculture, logging, mining, and fires. Conservation efforts aim to balance development with protecting this vital ecosystem.",
+          "key_concepts": [
+            "biodiversity",
+            "deforestation",
+            "carbon cycle",
+            "conservation",
+            "ecosystem"
+          ],
+          "formulas": [],
+          "examples": [
+            "The Amazon holds about 390 billion individual trees.",
+            "Deforestation releases stored carbon, contributing to climate change."
+          ],
+          "experiment": "Research the impact of deforestation on the Amazon and propose three ways to protect it."
+        }
+      ]
+    }
+  ]
+}

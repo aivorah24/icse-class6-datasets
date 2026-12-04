@@ -1,0 +1,1440 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 6,
+    "subject": "Biology",
+    "textbook": "Concise Biology - 6 (Selina Publishers) / A Textbook of Biology - 6 (Anita Prasad)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 5,
+    "description": "Exhaustive chapter-level content with definitions, properties, experiments, formulas, examples, and Q&A for ICSE Class 6 Biology RAG system",
+    "enriched_topics_added": 26,
+    "enrichment_date": "2026-12-03",
+    "enrichment_source": "Web research compilation from KnowledgeBoat Selina Solutions, edurev"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Plant Life",
+      "definitions": {
+        "Leaf": "The flat, green part of a plant where photosynthesis takes place. It is the food factory of the plant.",
+        "Lamina/Leaf Blade": "The wide, flat, green portion of the leaf where photosynthesis occurs.",
+        "Petiole": "The stalk that attaches the leaf base to the stem at the node.",
+        "Midrib": "The central, thick vein running lengthwise down the middle of the leaf.",
+        "Vein": "Thin, thread-like structures in the lamina that transport water, minerals, and food.",
+        "Venation": "The arrangement of veins and veinlets in the lamina of a leaf.",
+        "Node": "The point on a stem where a leaf or branch arises.",
+        "Internode": "The part of the stem between two successive nodes.",
+        "Phyllotaxy": "The pattern of arrangement of leaves on a stem.",
+        "Photosynthesis": "The process by which green plants make their own food (glucose) from carbon dioxide and water in the presence of sunlight and chlorophyll, releasing oxygen.",
+        "Transpiration": "The loss of excess water from a plant in the form of water vapour, mainly through the stomata in leaves.",
+        "Respiration (in plants)": "The process by which plants take in oxygen and release carbon dioxide to obtain energy from food.",
+        "Stomata": "Tiny pores on the surface of leaves (mainly the lower surface) that allow gas exchange and transpiration.",
+        "Chlorophyll": "The green pigment in leaves that captures sunlight energy for photosynthesis.",
+        "Pollination": "The transfer of pollen grains from the anther of a stamen to the stigma of a pistil.",
+        "Fertilization": "The fusion of the male gamete (in pollen) with the female gamete (in ovule) to form a zygote.",
+        "Fruit": "The mature ovary of a flower that contains seeds.",
+        "Seed": "The fertilized ovule that can grow into a new plant.",
+        "Germination": "The process by which a seed develops into a new plant (seedling) under suitable conditions."
+      },
+      "leaf_structure": {
+        "parts": [
+          "Leaf base (hypopodium)",
+          "Petiole (stalk)",
+          "Lamina (leaf blade)"
+        ],
+        "lamina_features": [
+          "Midrib (central vein)",
+          "Lateral veins",
+          "Veinlets",
+          "Stomata (pores)"
+        ],
+        "epidermis": "The outer protective layer of the leaf, covered by a waxy cuticle to reduce water loss."
+      },
+      "venation_types": {
+        "Reticulate": "Veins and veinlets are irregularly distributed, forming a network (net-like pattern). Found in dicot plants. Examples: Mango, Peepal, Guava, Rose, Hibiscus, Gram.",
+        "Parallel": "Veins run parallel to each other from the base to the tip of the leaf. Found in monocot plants. Examples: Banana, Maize (corn), Grass, Wheat, Rice, Bamboo, Sugarcane."
+      },
+      "leaf_types": {
+        "Simple Leaf": "The lamina is undivided and forms a single, continuous blade. The midrib is not divided into leaflets. Examples: Banyan, Mango, Banana, Peepal, Hibiscus, Guava.",
+        "Compound Leaf": "The lamina is divided into smaller parts called leaflets, all attached to a common stalk (rachis). Examples: Rose, Neem, Silk Cotton, Clover, tamarind, coconut."
+      },
+      "functions_of_leaves": [
+        "Photosynthesis: Preparing food (glucose) from CO2 and water using chlorophyll and sunlight.",
+        "Transpiration: Loss of water vapour from leaf surface; creates a pull that helps draw water up from roots; cools the plant.",
+        "Respiration: Gas exchange — taking in oxygen and releasing CO2.",
+        "Guttation: Exudation of water droplets from leaf margins (in some plants like grasses).",
+        "Storage: Some leaves store food (e.g., onion, garlic, aloe vera).",
+        "Protection: Modified into spines (cactus) to reduce water loss and protect from herbivores."
+      ],
+      "leaf_modifications": [
+        {
+          "type": "Leaf Tendrils",
+          "function": "Help climbing plants coil around supports",
+          "example": "Sweet Pea, Grapevine, Lablab"
+        },
+        {
+          "type": "Leaf Spines",
+          "function": "Reduce water loss by transpiration; protect from animals",
+          "example": "Cactus, Acacia"
+        },
+        {
+          "type": "Scale Leaves",
+          "function": "Store food and protect buds",
+          "example": "Onion, Garlic, Ginger, Lotus stem"
+        },
+        {
+          "type": "Insectivorous (Pitcher) Leaves",
+          "function": "Trap and digest insects to obtain nitrogen",
+          "example": "Pitcher Plant, Venus Flytrap"
+        },
+        {
+          "type": "Bryophyllum Leaves",
+          "function": "Produce adventitious buds on leaf margins for vegetative propagation",
+          "example": "Bryophyllum (Kalanchoe)"
+        }
+      ],
+      "insectivorous_plants": [
+        {
+          "name": "Pitcher Plant (Nepenthes)",
+          "feature": "Lamina modified into pitcher-shaped trap with a lid; contains digestive juices; found in Meghalaya and NE India",
+          "reason": "Grow in nitrogen-deficient soils"
+        },
+        {
+          "name": "Venus Flytrap (Dionaea)",
+          "feature": "Leaves have pointed hairs; snaps shut like a hinge when insect touches trigger hairs",
+          "reason": "Obtain nitrogen from insects"
+        },
+        {
+          "name": "Bladderwort (Utricularia)",
+          "feature": "Aquatic plant with tiny bladder-like traps that suck in small organisms",
+          "reason": "Carnivorous aquatic plant"
+        }
+      ],
+      "phyllotaxy_types": {
+        "Alternate": "One leaf arises at each node, alternating sides along the stem. Examples: Mint, Peepal, Sunflower, Hibiscus, Mango.",
+        "Opposite": "Two leaves arise at each node, directly opposite to each other. Examples: Jasmine, Guava, Calotropis, Maple.",
+        "Whorled": "More than two leaves arise at a node, forming a whorl (circle). Examples: Nerium (Oleander), Alstonia (Devil's tree)."
+      },
+      "flower_parts": {
+        "Calyx": "Outermost whorl, made of sepals (usually green). Protects the flower in bud stage.",
+        "Corolla": "Second whorl, made of petals (usually coloured). Attracts insects for pollination.",
+        "Androecium": "Male whorl, made of stamens. Each stamen has an anther (produces pollen) and a filament (stalk).",
+        "Gynoecium": "Female whorl, made of pistil(s) (carpel). Each pistil has stigma (receives pollen), style (tube), and ovary (contains ovules).",
+        "Receptacle (Thalamus)": "The swollen tip of the flower stalk where all floral parts are attached."
+      },
+      "pollination_types": {
+        "Self-pollination": "Pollen from the anther of a flower lands on the stigma of the same flower (or another flower on the same plant). Advantages: No waste of pollen, no dependence on external agents. Disadvantages: No new variations, weaker offspring.",
+        "Cross-pollination": "Pollen from the anther of one flower lands on the stigma of a flower on a different plant of the same species. Advantages: New variations, stronger offspring. Disadvantages: Wastage of pollen, depends on external agents."
+      },
+      "pollination_agents": [
+        "Wind (Anemophily): Light, dry pollen carried by air. Examples: Grass, Maize, Rice, Wheat, Pine.",
+        "Insects (Entomophily): Brightly coloured, fragrant flowers with nectar attract bees, butterflies, beetles. Examples: Rose, Sunflower, Hibiscus, Bougainvillea.",
+        "Water (Hydrophily): Pollen carried through water. Examples: Hydrilla, Vallisneria, Water lily.",
+        "Birds (Ornithophily): Bright red flowers with lots of nectar attract birds. Examples: Gulmohar, Coral tree, Bottle brush.",
+        "Bats (Chiropterophily): Large, pale, night-blooming, strong-smelling flowers. Examples: Baobab, some Cacti."
+      ],
+      "fertilization_process": "After pollination, the pollen grain germinates on the stigma and grows a pollen tube down through the style to the ovary. The male gamete travels through the pollen tube and fuses with the female gamete (egg) in the ovule. This fusion forms a zygote. The zygote develops into an embryo inside the seed.",
+      "fruit_formation": {
+        "after_fertilization": [
+          "Ovary → Fruit",
+          "Ovule → Seed",
+          "Zygote → Embryo",
+          "Ovule integuments → Seed coat (testa)",
+          "Ovary wall → Pericarp (fruit wall)"
+        ],
+        "pericarp_parts": [
+          "Epicarp (outer layer)",
+          "Mesocarp (middle, often fleshy part)",
+          "Endocarp (inner layer, may be stony)"
+        ],
+        "fruit_types": {
+          "Dry Fruits": "Pericarp is dry. Examples: Pea, Bean, Mustard, Coconut (dry), Rice, Wheat.",
+          "Fleshy Fruits": "Pericarp is fleshy and juicy. Examples: Mango, Apple, Banana, Tomato, Orange, Grapes."
+        }
+      },
+      "seed_parts": {
+        "Seed Coat (Testa)": "The tough outer covering that protects the seed.",
+        "Embryo": "The young plant inside the seed, consisting of: Radicle (future root), Plumule (future shoot/stem and leaves), Cotyledons (seed leaves that store food).",
+        "Cotyledons": "Seed leaves. Monocots have 1 cotyledon (e.g., Maize, Rice, Wheat, Bamboo). Dicots have 2 cotyledons (e.g., Bean, Pea, Gram, Mango, Groundnut)."
+      },
+      "seed_types": {
+        "Monocot Seeds": "Have one cotyledon. Food stored in endosperm (usually). Examples: Maize, Rice, Wheat, Sugarcane, Bamboo, Onion.",
+        "Dicot Seeds": "Have two cotyledons. Food stored in cotyledons (usually). Examples: Bean, Pea, Gram, Groundnut, Mango, Mustard."
+      },
+      "germination": {
+        "conditions_required": [
+          "Water (moisture) — softens seed coat, activates enzymes",
+          "Warmth (suitable temperature) — activates enzymes",
+          "Oxygen — for respiration to provide energy",
+          "Sometimes light (for some seeds) or darkness (for others)"
+        ],
+        "process": [
+          "Seed absorbs water (imbibition) and swells",
+          "Seed coat ruptures",
+          "Radicle emerges first (grows down as root)",
+          "Plumule emerges (grows up as shoot)",
+          "First leaves (cotyledons or true leaves) unfold"
+        ],
+        "types": {
+          "Epigeal Germination": "Cotyledons are pushed above the ground. Examples: Bean, Gram, Castor, Onion.",
+          "Hypogeal Germination": "Cotyledons remain below the ground. Examples: Maize, Pea, Mango, Coconut."
+        }
+      },
+      "vegetative_propagation": "The process of producing new plants from vegetative parts (root, stem, leaf) of a plant, without seeds. Advantages: Faster, preserves desirable traits. Examples: Bryophyllum (leaf), Potato (stem tuber), Sugarcane (stem cutting), Rose (stem cutting), Sweet potato (root).",
+      "enriched_topics": [
+        {
+          "topic": "Photosynthesis Process",
+          "sub_topic": "Detailed Equation and Conditions",
+          "detailed_content": "Photosynthesis is the process by which green plants make their own food (glucose) from carbon dioxide and water in the presence of sunlight and chlorophyll, releasing oxygen. The chemical equation is: 6CO2 + 6H2O + light energy → C6H12O6 + 6O2. Conditions required: Sunlight (provides energy), Chlorophyll (captures light), Carbon dioxide (from air through stomata), Water (from soil through roots), Suitable temperature. Products: Glucose (food) and Oxygen (by-product). Glucose is stored as starch. Oxygen is released into the air through stomata.",
+          "key_concepts": [
+            "photosynthesis",
+            "glucose",
+            "chlorophyll",
+            "stomata",
+            "starch",
+            "oxygen",
+            "carbon dioxide"
+          ],
+          "formulas": [
+            "6CO2 + 6H2O + light → C6H12O6 + 6O2"
+          ],
+          "examples": [
+            "Green plants make food through photosynthesis",
+            "Oxygen released during photosynthesis supports life"
+          ],
+          "experiment": "Place a potted plant in darkness for 24 hours (destarch), then expose one leaf to sunlight. Test both leaves with iodine: sunlight leaf turns blue-black (starch present), dark leaf stays brown (no starch)."
+        },
+        {
+          "topic": "Transpiration",
+          "sub_topic": "Types and Importance",
+          "detailed_content": "Transpiration is the loss of excess water from a plant in the form of water vapour, mainly through the stomata in leaves. Types: Stomatal transpiration (through stomata, ~90%), Lenticular transpiration (through lenticels on stems), Cuticular transpiration (through cuticle). Importance: Creates a transpiration pull that draws water and minerals up from roots; cools the plant (like sweating); helps in distribution of water; prevents excess water accumulation. Factors affecting: Temperature (higher = more), Humidity (lower = more), Wind (more = more), Light (stomata open in light).",
+          "key_concepts": [
+            "transpiration",
+            "stomata",
+            "transpiration pull",
+            "cooling",
+            "lenticels",
+            "cuticle"
+          ],
+          "formulas": [],
+          "examples": [
+            "Transpiration pull draws water up tall trees",
+            "Plant cools on a hot day through transpiration"
+          ],
+          "experiment": "Cover a potted plant with a polythene bag; place in sunlight. After a few hours, water droplets appear inside the bag (transpiration)."
+        },
+        {
+          "topic": "Parts of a Flower",
+          "sub_topic": "Four Whorls Detailed",
+          "detailed_content": "A flower has four whorls arranged from outside to inside: (1) Calyx - outermost whorl of sepals (usually green), protects the flower in bud stage. (2) Corolla - second whorl of petals (usually coloured), attracts insects for pollination. (3) Androecium - male whorl of stamens; each stamen has an anther (produces pollen grains containing male gametes) and a filament (stalk). (4) Gynoecium - female whorl of pistil(s)/carpel(s); each pistil has stigma (sticky top that receives pollen), style (tube connecting stigma to ovary), and ovary (swollen base containing ovules with female gametes). Sepals and petals are accessory (non-reproductive) whorls; stamens and carpels are reproductive whorls.",
+          "key_concepts": [
+            "calyx",
+            "corolla",
+            "androecium",
+            "gynoecium",
+            "sepal",
+            "petal",
+            "stamen",
+            "pistil",
+            "stigma",
+            "style",
+            "ovary"
+          ],
+          "formulas": [],
+          "examples": [
+            "Calyx: Green sepals of rose",
+            "Corolla: Coloured petals of sunflower",
+            "Androecium: Stamens with anthers",
+            "Gynoecium: Pistil with ovary"
+          ],
+          "experiment": "Dissect a hibiscus flower: remove sepals, petals, stamens, and pistil one by one; observe and label each part."
+        },
+        {
+          "topic": "Pollination and Fertilization",
+          "sub_topic": "Process and Types",
+          "detailed_content": "Pollination is the transfer of pollen grains from the anther to the stigma. Types: Self-pollination (within same flower or plant) and Cross-pollination (between different plants). Cross-pollination agents: Wind (anemophily - grass, maize), Insects (entomophily - rose, sunflower), Water (hydrophily - hydrilla, Vallisneria), Birds (ornithophily - gulmohar), Bats (chiropterophily - baobab). Fertilization: After pollination, pollen grain germinates on stigma and grows a pollen tube down the style to the ovary. The male gamete travels through the pollen tube and fuses with the female gamete (egg) in the ovule, forming a zygote. The zygote develops into an embryo inside the seed.",
+          "key_concepts": [
+            "pollination",
+            "self-pollination",
+            "cross-pollination",
+            "fertilization",
+            "pollen tube",
+            "zygote",
+            "anemophily",
+            "entomophily"
+          ],
+          "formulas": [],
+          "examples": [
+            "Wind: Grass, maize pollination",
+            "Insects: Bee pollinating rose",
+            "Water: Vallisneria pollination"
+          ],
+          "experiment": "Observe a flower being visited by a bee; note pollen sticking to the bee's body (insect pollination)."
+        },
+        {
+          "topic": "Fruit and Seed Formation",
+          "sub_topic": "After Fertilization Changes",
+          "detailed_content": "After fertilization, the following changes occur: Ovary → Fruit, Ovule → Seed, Zygote → Embryo, Ovule integuments → Seed coat (testa), Ovary wall → Pericarp (fruit wall). Pericarp has three layers: Epicarp (outer), Mesocarp (middle, often fleshy), Endocarp (inner, may be stony). Fruits are classified as: Dry fruits (pericarp dry - pea, bean, mustard, coconut) and Fleshy fruits (pericarp fleshy - mango, apple, banana, tomato, orange). True fruit develops from ovary only (mango, tomato). False fruit develops from other parts too (apple - fleshy part from thalamus/receptacle). Seed parts: Seed coat (testa + tegmen), Embryo (radicle → root, plumule → shoot, cotyledons → food store).",
+          "key_concepts": [
+            "fruit",
+            "seed",
+            "pericarp",
+            "epicarp",
+            "mesocarp",
+            "endocarp",
+            "true fruit",
+            "false fruit",
+            "embryo",
+            "cotyledon"
+          ],
+          "formulas": [],
+          "examples": [
+            "True fruit: Mango (from ovary)",
+            "False fruit: Apple (from thalamus)",
+            "Dry fruit: Pea pod",
+            "Fleshy fruit: Mango"
+          ],
+          "experiment": "Cut a mango fruit lengthwise; observe epicarp (skin), mesocarp (fleshy part), endocarp (stony layer), and seed inside."
+        },
+        {
+          "topic": "Seed Germination",
+          "sub_topic": "Conditions and Types",
+          "detailed_content": "Germination is the process by which a seed develops into a new plant (seedling). Conditions required: Water (moisture) - softens seed coat, activates enzymes; Warmth (suitable temperature) - activates enzymes; Oxygen - for respiration to provide energy; sometimes light (for some seeds) or darkness (for others). Soil is NOT necessary for germination (seed has stored food). Process: Seed absorbs water (imbibition) and swells; seed coat ruptures; radicle emerges first (grows down as root); plumule emerges (grows up as shoot); first leaves unfold. Types: Epigeal germination - cotyledons pushed above ground (bean, gram, castor, onion). Hypogeal germination - cotyledons remain below ground (maize, pea, mango, coconut).",
+          "key_concepts": [
+            "germination",
+            "imbibition",
+            "radicle",
+            "plumule",
+            "epigeal",
+            "hypogeal",
+            "cotyledon"
+          ],
+          "formulas": [],
+          "examples": [
+            "Epigeal: Bean, gram (cotyledons above soil)",
+            "Hypogeal: Maize, pea (cotyledons below soil)"
+          ],
+          "experiment": "Germinate bean seeds on moist cotton; observe radicle emerging first, then plumule. Classify as epigeal (cotyledons rise above)."
+        },
+        {
+          "topic": "Vegetative Propagation",
+          "sub_topic": "Natural and Artificial Methods",
+          "detailed_content": "Vegetative propagation is the production of new plants from vegetative parts (root, stem, leaf) without seeds. Advantages: Faster than seed germination, preserves desirable traits, plants are genetically identical to parent. Natural methods: Runners (grass, strawberry), Tubers (potato - eyes are buds), Bulbs (onion, garlic), Corms (gladiolus), Suckers (banana, chrysanthemum), Leaf buds (Bryophyllum). Artificial methods: Cutting (rose, sugarcane - stem piece planted), Grafting (joining scion to rootstock - mango, apple), Layering (bending branch to soil - jasmine, lemon), Tissue culture (growing plant cells in nutrient medium).",
+          "key_concepts": [
+            "vegetative propagation",
+            "cutting",
+            "grafting",
+            "layering",
+            "tuber",
+            "bulb",
+            "runner",
+            "tissue culture"
+          ],
+          "formulas": [],
+          "examples": [
+            "Cutting: Rose stem in water/soil",
+            "Grafting: Mango scion on rootstock",
+            "Tuber: Potato eyes grow new plants",
+            "Leaf: Bryophyllum plantlets"
+          ],
+          "experiment": "Plant a rose stem cutting in moist soil; after a few weeks, observe new roots and shoots (vegetative propagation by cutting)."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Cell",
+      "definitions": {
+        "Cell": "The basic structural and functional unit of all living organisms. All living things are made of one or more cells.",
+        "Cell Theory": "All living organisms are composed of cells; the cell is the basic unit of life; all cells arise from pre-existing cells (proposed by Schleiden, Schwann, and Virchow).",
+        "Cell Wall": "The rigid, non-living outer covering found only in plant cells, made of cellulose. Provides shape, protection, and support.",
+        "Cell Membrane (Plasma Membrane)": "A thin, flexible, semi-permeable membrane surrounding the cytoplasm in both plant and animal cells. Controls what enters and leaves the cell.",
+        "Cytoplasm": "The jelly-like substance between the cell membrane and nucleus, containing cell organelles. Site of many chemical reactions.",
+        "Nucleus": "The control centre of the cell, usually spherical, containing chromosomes (DNA) that carry genetic information (genes).",
+        "Chromosomes": "Thread-like structures in the nucleus that carry genes (hereditary information).",
+        "Genes": "Units of heredity that determine traits; located on chromosomes.",
+        "Plastids": "Double-membrane organelles found only in plant cells. Contain pigments. Types: Chloroplasts (green, photosynthesis), Chromoplasts (coloured, in flowers/fruits), Leucoplasts (colourless, store food).",
+        "Chloroplast": "A green plastid containing chlorophyll; site of photosynthesis.",
+        "Vacuole": "A membrane-bound storage sac for water, food, and waste. Large and central in plant cells; small and temporary in animal cells.",
+        "Mitochondria": "Rod-shaped organelles that produce energy (ATP) through respiration. Called the 'powerhouse of the cell'.",
+        "Ribosomes": "Small granules that synthesize proteins. Found in cytoplasm and on rough endoplasmic reticulum.",
+        "Endoplasmic Reticulum (ER)": "A network of membrane-bound tubes and sacs. Rough ER (with ribosomes) transports proteins; Smooth ER (without ribosomes) transports lipids.",
+        "Golgi Body (Golgi Apparatus)": "Stacks of membrane-bound sacs that package and transport proteins and lipids; forms lysosomes.",
+        "Lysosomes": "Small sacs containing digestive enzymes; break down waste materials and old organelles. Called 'suicidal bags of the cell'."
+      },
+      "plant_cell_features": {
+        "has_cell_wall": true,
+        "cell_wall_material": "Cellulose",
+        "has_plastids": true,
+        "plastid_types": "Chloroplasts, Chromoplasts, Leucoplasts",
+        "vacuole": "One large central vacuole",
+        "shape": "Rectangular/regular (due to cell wall)",
+        "centrioles": "Absent (usually)",
+        "lysosomes": "Rarely present",
+        "energy_storage": "Starch",
+        "examples": "Onion peel cell, Elodea leaf cell, Cheek cell comparison"
+      },
+      "animal_cell_features": {
+        "has_cell_wall": false,
+        "has_plastids": false,
+        "vacuole": "Small, temporary vacuoles (or none)",
+        "shape": "Round/irregular",
+        "centrioles": "Present (help in cell division)",
+        "lysosomes": "Present",
+        "energy_storage": "Glycogen",
+        "examples": "Human cheek cell, blood cell, muscle cell"
+      },
+      "plant_vs_animal_cell": [
+        {
+          "feature": "Cell Wall",
+          "plant": "Present (cellulose)",
+          "animal": "Absent"
+        },
+        {
+          "feature": "Cell Membrane",
+          "plant": "Present (inside cell wall)",
+          "animal": "Present (outermost)"
+        },
+        {
+          "feature": "Plastids",
+          "plant": "Present (chloroplasts, etc.)",
+          "animal": "Absent"
+        },
+        {
+          "feature": "Vacuole",
+          "plant": "One large central vacuole",
+          "animal": "Small or absent"
+        },
+        {
+          "feature": "Shape",
+          "plant": "Rectangular/regular",
+          "animal": "Round/irregular"
+        },
+        {
+          "feature": "Centrioles",
+          "plant": "Absent (usually)",
+          "animal": "Present"
+        },
+        {
+          "feature": "Lysosomes",
+          "plant": "Rarely present",
+          "animal": "Present"
+        },
+        {
+          "feature": "Energy Storage",
+          "plant": "Starch",
+          "animal": "Glycogen"
+        },
+        {
+          "feature": "Size",
+          "plant": "Generally larger",
+          "animal": "Generally smaller"
+        }
+      ],
+      "cell_organelles_functions": [
+        {
+          "organelle": "Nucleus",
+          "function": "Control centre; contains genetic material (DNA); controls cell activities and heredity"
+        },
+        {
+          "organelle": "Mitochondria",
+          "function": "Powerhouse; produces energy (ATP) through cellular respiration"
+        },
+        {
+          "organelle": "Ribosomes",
+          "function": "Protein synthesis"
+        },
+        {
+          "organelle": "Endoplasmic Reticulum",
+          "function": "Transport of materials within the cell; Rough ER — proteins; Smooth ER — lipids"
+        },
+        {
+          "organelle": "Golgi Body",
+          "function": "Packaging and transport of proteins and lipids; formation of lysosomes"
+        },
+        {
+          "organelle": "Lysosomes",
+          "function": "Digestion of waste; breakdown of old organelles; defence"
+        },
+        {
+          "organelle": "Chloroplast",
+          "function": "Photosynthesis (only in plant cells); converts light energy to chemical energy"
+        },
+        {
+          "organelle": "Vacuole",
+          "function": "Storage of water, food, and waste; maintains turgor pressure in plants"
+        },
+        {
+          "organelle": "Cell Membrane",
+          "function": "Semi-permeable; controls entry and exit of substances; protection"
+        },
+        {
+          "organelle": "Cell Wall",
+          "function": "Rigid support and protection (only in plant cells); maintains shape"
+        }
+      ],
+      "microscope_usage": {
+        "parts": [
+          "Eyepiece (ocular lens)",
+          "Objective lenses (low, high power)",
+          "Stage (holds slide)",
+          "Mirror/Light source",
+          "Coarse and Fine adjustment knobs",
+          "Diaphragm (controls light)"
+        ],
+        "preparing_slide": "Place a thin slice of specimen on a slide, add a drop of water/stain, cover with cover slip, remove air bubbles.",
+        "magnification": "Total magnification = Eyepiece magnification × Objective lens magnification (e.g., 10× eyepiece × 40× objective = 400×)"
+      },
+      "observing_cells": [
+        "Onion peel cell: Peel inner layer of onion scale, mount in water/iodine, observe rectangular cells with cell wall, nucleus, cytoplasm.",
+        "Cheek cell: Scrape inner cheek with clean toothpick, smear on slide, add methylene blue stain, observe round cells with cell membrane, cytoplasm, nucleus (no cell wall).",
+        "Elodea leaf cell: Mount a leaf in water, observe chloroplasts moving in cytoplasm (cyclosis)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Cell Theory and History",
+          "sub_topic": "Scientists and Discoveries",
+          "detailed_content": "Cell Theory (proposed by Schleiden and Schwann, modified by Virchow): (1) All living organisms are composed of one or more cells. (2) The cell is the basic structural and functional unit of life. (3) All cells arise from pre-existing cells (Omnis cellula e cellula - Virchow). History: Robert Hooke (1665) - coined the term 'cell' after observing cork cells under a compound microscope; Antonie Van Leeuwenhoek - first to observe living cells (bacteria, protozoa) using a simple microscope with a single biconvex lens. Cytology is the study of cells. Protoplasm is the living substance of the cell, comprising cytoplasm and nucleus.",
+          "key_concepts": [
+            "cell theory",
+            "Schleiden",
+            "Schwann",
+            "Virchow",
+            "Hooke",
+            "Leeuwenhoek",
+            "cytology",
+            "protoplasm"
+          ],
+          "formulas": [],
+          "examples": [
+            "Hooke: Coined 'cell' from cork",
+            "Leeuwenhoek: First living cells",
+            "Virchow: All cells from pre-existing cells"
+          ],
+          "experiment": "Observe cork slices under a compound microscope; see the box-like cells (as Hooke did in 1665)."
+        },
+        {
+          "topic": "Cell Organelles Detailed",
+          "sub_topic": "Structure and Functions",
+          "detailed_content": "Nucleus: Control centre; contains chromatin network (chromosomes with genes); surrounded by nuclear membrane with nuclear pores; contains nucleolus (makes ribosomes). Mitochondria: Rod-shaped; powerhouse of the cell; produce ATP (energy) through cellular respiration; have their own DNA. Ribosomes: Small granules; site of protein synthesis; found free in cytoplasm or on rough ER. Endoplasmic Reticulum (ER): Network of membranes; Rough ER (with ribosomes) - protein transport; Smooth ER (no ribosomes) - lipid transport, detoxification. Golgi Body: Stacks of flattened sacs; packages and transports proteins and lipids; forms lysosomes and cell wall material. Lysosomes: Small sacs with digestive enzymes; break down waste, old organelles, and foreign particles; 'suicidal bags'. Vacuole: Membrane-bound sac with cell sap (water, salts, sugars); large in plants (turgor pressure), small in animals.",
+          "key_concepts": [
+            "nucleus",
+            "mitochondria",
+            "ribosomes",
+            "ER",
+            "Golgi body",
+            "lysosomes",
+            "vacuole",
+            "ATP",
+            "chromosomes"
+          ],
+          "formulas": [],
+          "examples": [
+            "Mitochondria: Powerhouse (ATP production)",
+            "Lysosomes: Suicidal bags (digestion)",
+            "Vacuole: Storage (cell sap)"
+          ],
+          "experiment": "Observe onion peel cells under microscope with iodine stain; identify nucleus (dark spot), cytoplasm, cell wall."
+        },
+        {
+          "topic": "Chromosomes and Genes",
+          "sub_topic": "Heredity Basics",
+          "detailed_content": "Chromosomes are thread-like structures in the nucleus that carry genes. They are made of DNA and proteins. Humans have 23 pairs (46 chromosomes) - 22 pairs of autosomes and 1 pair of sex chromosomes (XX in females, XY in males). Genes are units of heredity located on chromosomes; they determine traits (eye colour, height, etc.) and transmit them from parents to offspring. Chromatin network is the diffuse form of chromosomes seen when the cell is not dividing; chromosomes become visible during cell division. Sex determination: XX = female, XY = male.",
+          "key_concepts": [
+            "chromosomes",
+            "genes",
+            "DNA",
+            "heredity",
+            "autosomes",
+            "sex chromosomes",
+            "XX",
+            "XY",
+            "chromatin"
+          ],
+          "formulas": [],
+          "examples": [
+            "Humans: 23 pairs (46) chromosomes",
+            "Sex chromosomes: XX (female), XY (male)",
+            "Genes: Determine eye colour, height"
+          ],
+          "experiment": "Draw a diagram of chromosomes; label autosomes and sex chromosomes. Discuss how traits are inherited."
+        },
+        {
+          "topic": "Microscope and Cell Observation",
+          "sub_topic": "Types and Usage",
+          "detailed_content": "Microscopes are instruments to view tiny objects. Types: Simple microscope (single biconvex lens, invented by Leeuwenhoek), Compound microscope (two convex lenses - eyepiece and objective, used in school labs). Parts: Eyepiece (ocular lens, usually 10×), Objective lenses (low power 10×, high power 40×, oil immersion 100×), Stage (holds slide), Mirror/Light source, Coarse and Fine adjustment knobs, Diaphragm (controls light). Magnification: Total = Eyepiece × Objective (e.g., 10× × 40× = 400×). Preparing a slide: Place thin specimen on slide, add water/stain (iodine, methylene blue), cover with cover slip, remove air bubbles. Cell shape is determined by function: RBCs spherical (oxygen transport), nerve cells elongated (signal transmission), muscle cells spindle-shaped (contraction).",
+          "key_concepts": [
+            "microscope",
+            "simple",
+            "compound",
+            "magnification",
+            "eyepiece",
+            "objective",
+            "slide preparation",
+            "stain"
+          ],
+          "formulas": [
+            "Total magnification = Eyepiece × Objective"
+          ],
+          "examples": [
+            "10× eyepiece × 40× objective = 400× total",
+            "Iodine stain for plant cells",
+            "Methylene blue for animal cells"
+          ],
+          "experiment": "Prepare a slide of onion peel (iodine stain) and human cheek cells (methylene blue); observe under compound microscope at low and high power."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Human Body",
+      "definitions": {
+        "Digestion": "The process of breaking down complex food molecules into simple, soluble, absorbable forms.",
+        "Alimentary Canal (Digestive Tract)": "The long muscular tube from mouth to anus through which food passes (mouth, oesophagus, stomach, small intestine, large intestine, rectum, anus).",
+        "Peristalsis": "Rhythmic wave-like contractions of the muscles of the alimentary canal that push food forward.",
+        "Absorption": "The process by which digested food passes from the small intestine into the blood.",
+        "Assimilation": "The process by which absorbed nutrients are used by cells for energy, growth, and repair.",
+        "Egestion": "The removal of undigested food (faeces) from the body through the anus.",
+        "Respiration": "The process of releasing energy from food (glucose) using oxygen, producing CO2 and water.",
+        "Breathing": "The physical process of inhaling oxygen and exhaling carbon dioxide (part of respiration).",
+        "Circulation": "The movement of blood through the heart and blood vessels to transport substances throughout the body."
+      },
+      "digestive_system": {
+        "organs": [
+          {
+            "organ": "Mouth (Buccal Cavity)",
+            "parts": "Teeth, tongue, salivary glands",
+            "function": "Mechanical digestion (chewing by teeth); chemical digestion (saliva contains salivary amylase that breaks starch into maltose); forms bolus (food ball)"
+          },
+          {
+            "organ": "Oesophagus (Food Pipe)",
+            "length": "~25 cm",
+            "function": "Transports food from mouth to stomach by peristalsis; no digestion"
+          },
+          {
+            "organ": "Stomach",
+            "shape": "J-shaped muscular bag",
+            "function": "Stores food; mixes with gastric juice (HCl kills germs, pepsin digests proteins, mucus protects stomach wall); partial protein digestion; forms chyme (semi-liquid)"
+          },
+          {
+            "organ": "Small Intestine",
+            "length": "~7 m (duodenum 25 cm, jejunum, ileum)",
+            "function": "Main site of chemical digestion and absorption; receives bile (from liver) and pancreatic juice (from pancreas); inner walls have villi (finger-like projections) that increase surface area for absorption"
+          },
+          {
+            "organ": "Large Intestine",
+            "length": "~1.5 m (caecum, colon, rectum)",
+            "function": "Absorbs water and minerals from undigested food; forms and stores faeces"
+          },
+          {
+            "organ": "Rectum and Anus",
+            "function": "Rectum stores faeces; Anus (with sphincter muscles) controls egestion"
+          }
+        ],
+        "digestive_glands": [
+          {
+            "gland": "Salivary Glands (3 pairs)",
+            "secretion": "Saliva (contains salivary amylase/ptyalin)",
+            "function": "Begins starch digestion (starch → maltose); moistens food"
+          },
+          {
+            "gland": "Liver (largest gland)",
+            "secretion": "Bile (stored in gall bladder)",
+            "function": "Emulsifies fats (breaks into small droplets); neutralizes acidic chyme; no enzymes"
+          },
+          {
+            "gland": "Pancreas",
+            "secretion": "Pancreatic juice (trypsin, amylase, lipase)",
+            "function": "Digests proteins (trypsin), carbohydrates (amylase), and fats (lipase)"
+          },
+          {
+            "gland": "Gastric Glands (in stomach wall)",
+            "secretion": "Gastric juice (HCl, pepsin, mucus)",
+            "function": "Protein digestion; kills germs; protects stomach"
+          }
+        ],
+        "digestion_of_nutrients": {
+          "Carbohydrates": "Mouth (salivary amylase: starch → maltose) → Small intestine (pancreatic amylase: starch → glucose; intestinal enzymes: maltose → glucose). End product: Glucose.",
+          "Proteins": "Stomach (pepsin: proteins → peptides) → Small intestine (trypsin: proteins → peptides; intestinal enzymes: peptides → amino acids). End product: Amino acids.",
+          "Fats (Lipids)": "Small intestine (bile emulsifies fats; pancreatic lipase: fats → fatty acids + glycerol; intestinal lipase). End product: Fatty acids + Glycerol."
+        },
+        "teeth": {
+          "types": [
+            "Incisors (4 pairs, cutting)",
+            "Canines (2 pairs, tearing)",
+            "Premolars (4 pairs, crushing)",
+            "Molars (6 pairs, grinding)"
+          ],
+          "milk_teeth": "20 teeth (deciduous); appear 6-7 months; fall out 6-7 years",
+          "permanent_teeth": "32 teeth (including 4 wisdom teeth); appear 17-25 years",
+          "structure": "Crown (visible part), Neck, Root (in jaw); Enamel (hardest substance), Dentine, Pulp (nerves and blood vessels)"
+        }
+      },
+      "respiratory_system": {
+        "parts": [
+          {
+            "part": "Nose / Nasal Cavity",
+            "function": "Air enters through nostrils; hairs and mucus trap dust and germs; blood vessels warm and moisten air"
+          },
+          {
+            "part": "Pharynx (Throat)",
+            "function": "Common passage for air and food; connects nasal cavity to larynx and oesophagus"
+          },
+          {
+            "part": "Larynx (Voice Box)",
+            "function": "Contains vocal cords for sound production; has epiglottis (flap) that closes during swallowing to prevent food entering windpipe"
+          },
+          {
+            "part": "Trachea (Windpipe)",
+            "length": "~10-12 cm",
+            "function": "Strengthened by C-shaped cartilaginous rings (prevents collapse); lined with cilia and mucus to trap particles; divides into two bronchi"
+          },
+          {
+            "part": "Bronchi",
+            "function": "Two tubes (one to each lung) that branch into smaller bronchioles"
+          },
+          {
+            "part": "Bronchioles",
+            "function": "Smaller branches that end in alveoli"
+          },
+          {
+            "part": "Alveoli",
+            "function": "Millions of tiny, thin-walled air sacs (grape-like clusters) where gas exchange occurs; surrounded by capillaries"
+          }
+        ],
+        "breathing_mechanism": {
+          "Inhalation (Inspiration)": "Diaphragm contracts and moves down; ribs move up and out; chest cavity volume increases; air pressure decreases; air rushes in. Active process.",
+          "Exhalation (Expiration)": "Diaphragm relaxes and moves up; ribs move down and in; chest cavity volume decreases; air pressure increases; air is pushed out. Passive process."
+        },
+        "gas_exchange": "In alveoli: Oxygen from inhaled air diffuses across thin alveolar walls into blood capillaries; CO2 from blood diffuses into alveoli to be exhaled. Oxygen binds to haemoglobin in RBCs.",
+        "respiration_vs_breathing": "Breathing is the physical process of inhaling and exhaling (mechanical). Respiration is the chemical process of releasing energy from food in cells (includes breathing + cellular respiration).",
+        "respiratory_diseases": [
+          "Asthma: Chronic inflammation of airways; wheezing, breathlessness; triggered by allergens.",
+          "Bronchitis: Inflammation of bronchi; cough with mucus; often from smoking or infection.",
+          "Pneumonia: Infection of alveoli (bacterial/viral); filled with fluid; fever, cough, difficulty breathing.",
+          "Tuberculosis (TB): Bacterial infection (Mycobacterium tuberculosis); affects lungs; cough, weight loss, fever; spread by air."
+        ]
+      },
+      "circulatory_system": {
+        "components": [
+          {
+            "component": "Heart",
+            "structure": "Muscular organ, size of fist, 4 chambers (2 atria/auricles on top, 2 ventricles on bottom), separated by septum, valves prevent backflow",
+            "function": "Pumps blood throughout the body; right side pumps deoxygenated blood to lungs; left side pumps oxygenated blood to body"
+          },
+          {
+            "component": "Blood",
+            "function": "Red fluid connective tissue; transports oxygen, nutrients, hormones, waste, and fights infection"
+          },
+          {
+            "component": "Blood Vessels",
+            "types": "Arteries (carry blood away from heart, thick walls, high pressure), Veins (carry blood to heart, thin walls, valves), Capillaries (tiny vessels connecting arteries and veins, site of exchange)"
+          }
+        ],
+        "blood_components": [
+          {
+            "component": "Plasma",
+            "percentage": "~55% of blood",
+            "function": "Yellowish liquid; transports nutrients, hormones, waste products, proteins"
+          },
+          {
+            "component": "RBC (Red Blood Cells / Erythrocytes)",
+            "function": "Contain haemoglobin (red pigment); carry oxygen from lungs to body; no nucleus in mature form; lifespan ~120 days"
+          },
+          {
+            "component": "WBC (White Blood Cells / Leukocytes)",
+            "function": "Fight infections and diseases; produce antibodies; larger than RBCs; have nucleus"
+          },
+          {
+            "component": "Platelets (Thrombocytes)",
+            "function": "Help in blood clotting (coagulation) to stop bleeding; no nucleus"
+          }
+        ],
+        "blood_groups": "Four main types: A, B, AB, O. O is universal donor (can donate to all); AB is universal recipient (can receive from all). Rh factor: Positive (+) or Negative (-).",
+        "double_circulation": {
+          "pulmonary_circulation": "Heart (right ventricle) → Lungs (oxygenation) → Heart (left atrium). Carries deoxygenated blood to lungs and returns oxygenated blood.",
+          "systemic_circulation": "Heart (left ventricle) → Body (all organs) → Heart (right atrium). Carries oxygenated blood to body and returns deoxygenated blood."
+        },
+        "heart_facts": [
+          "Beats ~72 times per minute (resting rate)",
+          "Pumps ~5 litres of blood per minute",
+          "Beats ~100,000 times per day",
+          "Pulse: Rhythmic expansion of arteries with each heartbeat; felt at wrist, neck",
+          "Blood pressure: Force of blood against artery walls; normal ~120/80 mmHg",
+          "Keep heart healthy: Regular exercise, balanced diet, no smoking, manage stress"
+        ]
+      },
+      "excretory_system_brief": {
+        "organs": "Kidneys (2), Ureters (2), Urinary bladder, Urethra",
+        "function": "Kidneys filter blood, remove urea and excess water as urine; urine stored in bladder and expelled through urethra",
+        "skin_lungs_liver": "Skin excretes sweat (water, salts, urea); Lungs excrete CO2 and water vapour; Liver converts ammonia to urea"
+      },
+      "enriched_topics": [
+        {
+          "topic": "Five Steps of Nutrition",
+          "sub_topic": "Ingestion to Egestion",
+          "detailed_content": "Nutrition is the process by which organisms obtain and use food. Five steps: (1) Ingestion - taking in food through the mouth. (2) Digestion - breaking down complex food into simple, soluble forms (mechanical: chewing; chemical: enzymes). (3) Absorption - digested food passes from small intestine into blood through villi. (4) Assimilation - absorbed nutrients are used by cells for energy, growth, and repair. (5) Egestion - removal of undigested food (faeces) through the anus. Five major groups of nutrients: Carbohydrates (energy), Proteins (growth and repair), Fats (energy storage, insulation), Vitamins (protective, regulate body processes), Minerals (bones, teeth, body functions).",
+          "key_concepts": [
+            "nutrition",
+            "ingestion",
+            "digestion",
+            "absorption",
+            "assimilation",
+            "egestion",
+            "nutrients",
+            "carbohydrates",
+            "proteins",
+            "fats",
+            "vitamins",
+            "minerals"
+          ],
+          "formulas": [],
+          "examples": [
+            "Ingestion: Eating food",
+            "Digestion: Starch → glucose",
+            "Absorption: Glucose into blood",
+            "Assimilation: Glucose used for energy"
+          ],
+          "experiment": "Trace the path of food through the digestive system using a diagram; label each step of nutrition."
+        },
+        {
+          "topic": "Digestive Enzymes",
+          "sub_topic": "Enzymes and Their Actions",
+          "detailed_content": "Digestive enzymes break down food: In Saliva (salivary glands): Amylase (ptyalin) - converts starch into maltose. In Gastric juice (stomach): Pepsin - converts proteins into peptones; HCl - kills germs, activates pepsin, creates acidic medium. In Pancreatic juice (pancreas): Amylase - digests starch into maltose; Trypsin - converts proteins/peptones into peptides; Lipase - converts emulsified fats into fatty acids and glycerol. In Intestinal juice (small intestine): Maltase - maltose → glucose; Lactase - lactose → glucose + galactose; Sucrase - sucrose → glucose + fructose; Rennin - converts milk protein (casein) into curd (in infants). Emulsification: Bile (from liver, stored in gall bladder) breaks fats into tiny droplets (no enzyme, just physical breakdown).",
+          "key_concepts": [
+            "enzymes",
+            "amylase",
+            "pepsin",
+            "trypsin",
+            "lipase",
+            "maltase",
+            "rennin",
+            "emulsification",
+            "bile"
+          ],
+          "formulas": [
+            "Starch →(amylase)→ Maltose →(maltase)→ Glucose",
+            "Proteins →(pepsin)→ Peptones →(trypsin)→ Peptides →(peptidase)→ Amino acids",
+            "Fats →(bile emulsification + lipase)→ Fatty acids + Glycerol"
+          ],
+          "examples": [
+            "Amylase: Starch digestion in mouth",
+            "Pepsin: Protein digestion in stomach",
+            "Lipase: Fat digestion in small intestine"
+          ],
+          "experiment": "Chew a piece of bread for 1-2 minutes; notice it becomes sweet (amylase breaking starch into maltose)."
+        },
+        {
+          "topic": "Teeth Structure and Types",
+          "sub_topic": "Detailed Anatomy",
+          "detailed_content": "Teeth are hard structures in the mouth for mechanical digestion. Four types: Incisors (4 pairs, chisel-shaped, for biting and cutting), Canines (2 pairs, pointed, for tearing), Premolars (4 pairs, flat with ridges, for crushing and grinding), Molars (6 pairs, large flat, for finer grinding). Total: 20 milk teeth (deciduous, appear 6-7 months, fall out 6-7 years) and 32 permanent teeth (28-32, including 4 wisdom teeth, appear 17-25 years). Tooth structure: Enamel (hardest substance in the body, covers crown, white), Dentine (hard like bone, beneath enamel, yellowish), Cement (covers root), Pulp (innermost, contains nerves and blood vessels, sensitive). Wisdom teeth are the last molars (4th molar) appearing at 17-20 years; often impacted.",
+          "key_concepts": [
+            "teeth",
+            "incisors",
+            "canines",
+            "premolars",
+            "molars",
+            "enamel",
+            "dentine",
+            "pulp",
+            "milk teeth",
+            "permanent teeth",
+            "wisdom teeth"
+          ],
+          "formulas": [],
+          "examples": [
+            "Incisors: Cutting food",
+            "Canines: Tearing meat",
+            "Molars: Grinding food",
+            "Wisdom teeth: 17-20 years"
+          ],
+          "experiment": "Look in a mirror and count your teeth; identify incisors, canines, premolars, and molars. Draw a tooth showing enamel, dentine, pulp."
+        },
+        {
+          "topic": "Breathing Mechanism",
+          "sub_topic": "Inhalation and Exhalation",
+          "detailed_content": "Breathing is the physical process of inhaling oxygen and exhaling carbon dioxide. Inhalation (Inspiration - active process): Diaphragm contracts and moves down (flattens); rib muscles contract, ribs move up and out; chest cavity volume increases; air pressure inside decreases; air rushes in through nose/mouth. Exhalation (Expiration - passive process): Diaphragm relaxes and moves up (dome-shaped); rib muscles relax, ribs move down and in; chest cavity volume decreases; air pressure inside increases; air is pushed out. Normal breathing rate: 12-20 breaths per minute in adults. Respiration vs Breathing: Breathing is mechanical (inhalation/exhalation); Respiration includes breathing + cellular respiration (energy release in cells).",
+          "key_concepts": [
+            "breathing",
+            "inhalation",
+            "exhalation",
+            "diaphragm",
+            "ribs",
+            "chest cavity",
+            "air pressure",
+            "respiration"
+          ],
+          "formulas": [],
+          "examples": [
+            "Inhalation: Diaphragm down, ribs up (active)",
+            "Exhalation: Diaphragm up, ribs down (passive)",
+            "Breathing rate: 12-20/min"
+          ],
+          "experiment": "Place hands on chest; breathe in deeply (chest expands) and out (chest contracts). Feel diaphragm movement by placing hand on abdomen."
+        },
+        {
+          "topic": "Gas Exchange in Alveoli",
+          "sub_topic": "Oxygen and Carbon Dioxide Transfer",
+          "detailed_content": "Alveoli are millions of tiny, thin-walled air sacs (grape-like clusters) at the end of bronchioles in the lungs. Each alveolus is surrounded by a network of capillaries. Gas exchange occurs by diffusion: Oxygen from inhaled air (high concentration in alveoli) diffuses across the thin alveolar wall into the blood in capillaries (low concentration); binds to haemoglobin in RBCs to form oxyhaemoglobin. Carbon dioxide from the blood (high concentration) diffuses into the alveoli (low concentration) to be exhaled. Alveoli have a large surface area (due to millions of sacs), thin walls (one cell thick), and are moist (helps gas dissolution) for efficient gas exchange. This is called external respiration.",
+          "key_concepts": [
+            "alveoli",
+            "gas exchange",
+            "diffusion",
+            "oxygen",
+            "carbon dioxide",
+            "haemoglobin",
+            "capillaries",
+            "external respiration"
+          ],
+          "formulas": [],
+          "examples": [
+            "O2: Alveoli → blood (binds to haemoglobin)",
+            "CO2: Blood → alveoli (exhaled)",
+            "Alveoli: ~300 million in human lungs"
+          ],
+          "experiment": "Breathe out into lime water; it turns milky (CO2 in exhaled air). Compare with normal air (less CO2)."
+        },
+        {
+          "topic": "Blood Circulation and Heart",
+          "sub_topic": "Double Circulation",
+          "detailed_content": "The heart is a muscular organ (size of fist) with 4 chambers: 2 atria (auricles, upper, receive blood) and 2 ventricles (lower, pump blood), separated by a septum. Valves (tricuspid, bicuspid/mitral, semilunar) prevent backflow. Double circulation: Pulmonary circulation - Right ventricle → Lungs (oxygenation) → Left atrium (carries deoxygenated blood to lungs, returns oxygenated). Systemic circulation - Left ventricle → Body (all organs) → Right atrium (carries oxygenated blood to body, returns deoxygenated). Blood flow: Body → Right atrium → Right ventricle → Lungs → Left atrium → Left ventricle → Body. Heart facts: Beats ~72 times/min, pumps ~5 litres/min, ~100,000 beats/day. Pulse: Rhythmic expansion of arteries (felt at wrist, neck). Blood pressure: Force against artery walls; normal ~120/80 mmHg.",
+          "key_concepts": [
+            "heart",
+            "atria",
+            "ventricles",
+            "valves",
+            "double circulation",
+            "pulmonary",
+            "systemic",
+            "pulse",
+            "blood pressure"
+          ],
+          "formulas": [],
+          "examples": [
+            "Pulmonary: Heart → Lungs → Heart",
+            "Systemic: Heart → Body → Heart",
+            "Heart rate: 72 beats/min",
+            "BP: 120/80 mmHg"
+          ],
+          "experiment": "Feel your pulse at the wrist (radial artery) for 15 seconds; multiply by 4 to get beats per minute. Exercise and re-measure (rate increases)."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Health and Hygiene",
+      "definitions": {
+        "Health": "A state of complete physical, mental, and social well-being, not merely the absence of disease (WHO definition).",
+        "Disease": "A condition that impairs normal functioning of the body or mind; causes discomfort or dysfunction.",
+        "Hygiene": "Practices and conditions that help maintain health and prevent disease (cleanliness, safe food, clean water, etc.).",
+        "Pathogen": "A microorganism (bacterium, virus, fungus, protozoan) that causes disease.",
+        "Immunity": "The body's ability to resist or fight off diseases.",
+        "Vaccination": "Administration of a vaccine to stimulate the body's immune system to develop immunity against a specific disease."
+      },
+      "types_of_diseases": {
+        "Communicable (Infectious) Diseases": "Diseases that can spread from an infected person/animal to a healthy person. Caused by pathogens. Examples: Cold, flu, cholera, TB, malaria, dengue, measles.",
+        "Non-Communicable (Non-infectious) Diseases": "Diseases that cannot spread from person to person. Caused by genetics, lifestyle, nutrition, environment. Examples: Diabetes, heart disease, cancer, anaemia, scurvy, rickets."
+      },
+      "communicable_diseases_by_cause": {
+        "Bacterial Diseases": [
+          {
+            "disease": "Cholera",
+            "caused_by": "Vibrio cholerae",
+            "spread_by": "Contaminated water and food",
+            "symptoms": "Severe watery diarrhoea, vomiting, dehydration"
+          },
+          {
+            "disease": "Typhoid",
+            "caused_by": "Salmonella typhi",
+            "spread_by": "Contaminated food and water",
+            "symptoms": "High fever, weakness, stomach pain, headache"
+          },
+          {
+            "disease": "Tuberculosis (TB)",
+            "caused_by": "Mycobacterium tuberculosis",
+            "spread_by": "Air (coughing, sneezing)",
+            "symptoms": "Persistent cough, weight loss, fever, night sweats"
+          },
+          {
+            "disease": "Tetanus",
+            "caused_by": "Clostridium tetani",
+            "spread_by": "Through wounds (soil, dust)",
+            "symptoms": "Muscle stiffness, lockjaw"
+          },
+          {
+            "disease": "Diphtheria",
+            "caused_by": "Corynebacterium diphtheriae",
+            "spread_by": "Air, direct contact",
+            "symptoms": "Sore throat, fever, swelling of neck"
+          }
+        ],
+        "Viral Diseases": [
+          {
+            "disease": "Common Cold",
+            "caused_by": "Rhinovirus",
+            "spread_by": "Air, direct contact",
+            "symptoms": "Runny nose, sneezing, cough, mild fever"
+          },
+          {
+            "disease": "Influenza (Flu)",
+            "caused_by": "Influenza virus",
+            "spread_by": "Air, direct contact",
+            "symptoms": "High fever, body ache, cough, fatigue"
+          },
+          {
+            "disease": "Dengue",
+            "caused_by": "Dengue virus",
+            "spread_by": "Aedes mosquito bite",
+            "symptoms": "High fever, severe headache, joint pain, rash"
+          },
+          {
+            "disease": "Measles",
+            "caused_by": "Measles virus",
+            "spread_by": "Air (coughing, sneezing)",
+            "symptoms": "Fever, rash, cough, red eyes"
+          },
+          {
+            "disease": "Polio",
+            "caused_by": "Poliovirus",
+            "spread_by": "Contaminated food, water",
+            "symptoms": "Fever, headache, paralysis (in severe cases)"
+          }
+        ],
+        "Protozoal Diseases": [
+          {
+            "disease": "Malaria",
+            "caused_by": "Plasmodium (protozoan)",
+            "spread_by": "Female Anopheles mosquito",
+            "symptoms": "High fever with chills, sweating, headache, anaemia"
+          },
+          {
+            "disease": "Dysentery (Amoebic)",
+            "caused_by": "Entamoeba histolytica",
+            "spread_by": "Contaminated food and water",
+            "symptoms": "Bloody diarrhoea, stomach pain, fever"
+          }
+        ],
+        "Worm Diseases": [
+          {
+            "disease": "Roundworm (Ascariasis)",
+            "caused_by": "Ascaris lumbricoides",
+            "spread_by": "Contaminated food, water",
+            "symptoms": "Abdominal pain, malnutrition, cough"
+          },
+          {
+            "disease": "Tapeworm",
+            "caused_by": "Taenia",
+            "spread_by": "Undercooked pork/beef",
+            "symptoms": "Abdominal pain, weight loss, weakness"
+          },
+          {
+            "disease": "Hookworm",
+            "caused_by": "Ancylostoma",
+            "spread_by": "Skin contact with contaminated soil",
+            "symptoms": "Anaemia, abdominal pain, fatigue"
+          }
+        ]
+      },
+      "modes_of_transmission": [
+        "Air (Airborne): Coughing, sneezing, talking (e.g., cold, flu, TB, measles).",
+        "Water and Food (Waterborne/Foodborne): Contaminated water and food (e.g., cholera, typhoid, dysentery).",
+        "Direct Contact: Touching, kissing, sexual contact (e.g., HIV, ringworm).",
+        "Vectors (Vector-borne): Insects and animals that carry pathogens (e.g., mosquito → malaria, dengue; housefly → cholera; tick → Lyme disease).",
+        "Through Wounds: Cuts, scratches contaminated with soil/dust (e.g., tetanus, rabies from animal bite)."
+      ],
+      "prevention_of_communicable_diseases": [
+        "Personal Hygiene: Bathing daily, washing hands with soap (especially before eating and after toilet), brushing teeth.",
+        "Clean Surroundings: Keep home and environment clean; remove stagnant water (breeding ground for mosquitoes); proper garbage disposal.",
+        "Safe Food and Water: Drink boiled/filtered/purified water; eat fresh, clean food; cover food to prevent flies.",
+        "Vaccination: Get vaccinated against diseases (BCG for TB, polio drops, measles, DPT, etc.).",
+        "Vector Control: Use mosquito nets, repellents; eliminate stagnant water; keep surroundings clean.",
+        "Balanced Diet: Eat nutritious food to build immunity.",
+        "Exercise and Rest: Regular physical activity and adequate sleep strengthen the body.",
+        "Isolation: Keep infected persons isolated to prevent spread.",
+        "Use of Mosquito Nets and Repellents: Especially for malaria and dengue prevention."
+      ],
+      "hygiene_practices": [
+        "Personal Hygiene: Daily bathing, hand washing, nail trimming, hair cleaning, oral hygiene (brushing, flossing).",
+        "Food Hygiene: Wash fruits and vegetables; cook food properly; store food at correct temperatures; avoid stale food.",
+        "Environmental Hygiene: Clean and dry surroundings; proper drainage; safe garbage disposal (segregate wet/dry); composting.",
+        "Public Hygiene: Clean public toilets; safe water supply; waste management; pest control.",
+        "Safe Disposal of Garbage: Segregate biodegradable (compost) and non-biodegradable (recycle/dispose); avoid littering; bury or burn waste properly."
+      ],
+      "vitamin_deficiency_diseases": [
+        {
+          "vitamin": "Vitamin A",
+          "deficiency": "Night blindness, dry eyes, scurvy of skin",
+          "sources": "Carrots, papaya, mango, spinach, liver, milk"
+        },
+        {
+          "vitamin": "Vitamin B1 (Thiamine)",
+          "deficiency": "Beri-beri (nerve and heart problems)",
+          "sources": "Whole grains, pulses, nuts, meat"
+        },
+        {
+          "vitamin": "Vitamin C (Ascorbic Acid)",
+          "deficiency": "Scurvy (bleeding gums, weak bones)",
+          "sources": "Citrus fruits (orange, lemon), amla, tomatoes, guava"
+        },
+        {
+          "vitamin": "Vitamin D",
+          "deficiency": "Rickets (soft, deformed bones in children), osteomalacia",
+          "sources": "Sunlight, fish, egg yolk, fortified milk"
+        },
+        {
+          "vitamin": "Vitamin K",
+          "deficiency": "Poor blood clotting (excessive bleeding)",
+          "sources": "Green leafy vegetables, liver"
+        },
+        {
+          "mineral": "Iron",
+          "deficiency": "Anaemia (fatigue, pale skin)",
+          "sources": "Spinach, jaggery, liver, pulses"
+        },
+        {
+          "mineral": "Iodine",
+          "deficiency": "Goitre (swollen thyroid gland)",
+          "sources": "Iodised salt, seafood, dairy"
+        },
+        {
+          "mineral": "Calcium",
+          "deficiency": "Weak bones and teeth, rickets",
+          "sources": "Milk, cheese, curd, green leafy vegetables"
+        }
+      ],
+      "first_aid_basics": {
+        "cuts_and_scrapes": "Wash with clean water, apply antiseptic, cover with bandage.",
+        "burns": "Cool under running water (not ice), cover with clean cloth, do not apply oil/paste.",
+        "nose_bleed": "Sit upright, lean forward, pinch nose for 10 minutes.",
+        "choking": "Encourage coughing; Heimlich manoeuvre if severe.",
+        "fracture": "Do not move the injured part; immobilize with splint; seek medical help."
+      },
+      "enriched_topics": [
+        {
+          "topic": "Balanced Diet and Nutrients",
+          "sub_topic": "Functions and Sources",
+          "detailed_content": "A balanced diet contains all nutrients in right proportions: Carbohydrates - main energy source; sources: rice, wheat, sugar, potato. Proteins - growth and repair of body; sources: pulses, eggs, meat, milk, fish. Fats - energy storage, insulation, protection of organs; sources: oil, ghee, butter, nuts. Vitamins - regulate body processes, protective; sources: fruits, vegetables (A: carrots, C: citrus, D: sunlight, B: grains, K: greens). Minerals - bones, teeth, body functions; sources: milk (calcium), iron (spinach, jaggery), iodine (iodised salt). Water - essential for digestion, transport, temperature regulation; 6-8 glasses/day. Roughage (fibre) - aids digestion, prevents constipation; sources: whole grains, vegetables, fruits. Deficiency diseases: Scurvy (vitamin C), Rickets (vitamin D), Anaemia (iron), Goitre (iodine), Night blindness (vitamin A).",
+          "key_concepts": [
+            "balanced diet",
+            "carbohydrates",
+            "proteins",
+            "fats",
+            "vitamins",
+            "minerals",
+            "water",
+            "roughage",
+            "deficiency diseases"
+          ],
+          "formulas": [],
+          "examples": [
+            "Carbs: Rice, wheat (energy)",
+            "Proteins: Eggs, pulses (growth)",
+            "Vitamins: Fruits, vegetables (protection)",
+            "Roughage: Whole grains (digestion)"
+          ],
+          "experiment": "Plan a balanced diet for one day including all food groups; identify sources of each nutrient."
+        },
+        {
+          "topic": "Vaccination and Immunity",
+          "sub_topic": "Prevention of Diseases",
+          "detailed_content": "Vaccination is the administration of a vaccine (weakened or dead pathogens) to stimulate the body's immune system to produce antibodies against a specific disease, providing immunity. Immunity is the body's ability to resist or fight off diseases. Types: Natural immunity (born with it), Acquired immunity (developed after infection or vaccination). Vaccines for children (immunisation schedule): BCG (tuberculosis), Polio drops (poliomyelitis), DPT (diphtheria, pertussis, tetanus), MMR (measles, mumps, rubella), Hepatitis B. Edward Jenner developed the first vaccine (smallpox, 1796). Vaccines work on the principle of memory cells - the immune system 'remembers' the pathogen and responds quickly on re-exposure. Herd immunity: When a large portion of the population is vaccinated, it protects those who cannot be vaccinated.",
+          "key_concepts": [
+            "vaccination",
+            "vaccine",
+            "immunity",
+            "antibodies",
+            "immunisation",
+            "BCG",
+            "DPT",
+            "MMR",
+            "herd immunity"
+          ],
+          "formulas": [],
+          "examples": [
+            "BCG: Tuberculosis vaccine",
+            "Polio drops: Poliomyelitis",
+            "DPT: Diphtheria, pertussis, tetanus",
+            "Jenner: First smallpox vaccine"
+          ],
+          "experiment": "Check your immunisation card; list all vaccines received. Discuss how vaccines prevent diseases."
+        },
+        {
+          "topic": "First Aid Basics",
+          "sub_topic": "Common Emergencies",
+          "detailed_content": "First aid is the immediate care given to an injured or sick person before medical help arrives. Basic principles: Keep the person calm, ensure safety, call for help if serious. Cuts and scrapes: Wash with clean water, apply antiseptic (Dettol, savlon), cover with sterile bandage. Burns: Cool under running water (10-20 minutes, not ice), cover with clean cloth, do NOT apply oil/paste/toothpaste, seek medical help for severe burns. Nose bleed: Sit upright, lean forward (not backward), pinch soft part of nose for 10 minutes, apply cold compress. Choking: Encourage coughing; if severe, perform Heimlich manoeuvre (abdominal thrusts). Fracture: Do not move the injured part; immobilise with a splint; seek medical help. Fainting: Lay the person down, elevate legs, loosen clothing, ensure fresh air.",
+          "key_concepts": [
+            "first aid",
+            "cuts",
+            "burns",
+            "nose bleed",
+            "choking",
+            "fracture",
+            "fainting",
+            "antiseptic",
+            "splint"
+          ],
+          "formulas": [],
+          "examples": [
+            "Cuts: Wash, antiseptic, bandage",
+            "Burns: Cool water, no oil",
+            "Nose bleed: Lean forward, pinch nose",
+            "Fracture: Immobilise, don't move"
+          ],
+          "experiment": "Practice applying a bandage to a friend's arm; learn the Heimlich manoeuvre from a trained instructor."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Adaptation",
+      "definitions": {
+        "Habitat": "The natural home or environment where an organism lives. It provides food, water, shelter, and space.",
+        "Adaptation": "Special structural, functional, or behavioural features that help an organism survive and reproduce in its habitat.",
+        "Acclimatisation": "Short-term adjustments an organism makes to cope with changes in its environment (e.g., wearing more clothes in winter).",
+        "Natural Selection": "The process by which organisms with favourable adaptations survive and reproduce, passing on those traits (Darwin's theory).",
+        "Stimulus": "A change in the environment that evokes a response from an organism.",
+        "Response": "The reaction of an organism to a stimulus."
+      },
+      "habitat_types": {
+        "Aquatic Habitat": "Water bodies — oceans, seas, rivers, lakes, ponds. Organisms: Fish, whales, dolphins, frogs, aquatic plants.",
+        "Terrestrial Habitat": "Land — forests, deserts, mountains, grasslands, polar regions. Organisms: Trees, deer, camels, goats, humans.",
+        "Aerial Habitat": "Air — birds, insects, bats fly here but need land/water for food and shelter."
+      },
+      "aquatic_adaptations": {
+        "plants": {
+          "floating_plants": {
+            "examples": "Duckweed, Water hyacinth, Pistia",
+            "adaptations": "Spongy, air-filled tissues (aerenchyma) for buoyancy; leaves float on surface; roots hang in water"
+          },
+          "submerged_plants": {
+            "examples": "Hydrilla, Ceratophyllum, Vallisneria",
+            "adaptations": "Thin, flexible leaves; no roots or poorly developed; stomata absent (gas exchange through surface); aerenchyma for buoyancy"
+          },
+          "fixed_plants": {
+            "examples": "Lotus, Water lily",
+            "adaptations": "Roots fixed in mud; long, flexible petioles; leaves and flowers float on surface; waxy upper surface; air spaces in tissues"
+          }
+        },
+        "animals": {
+          "fish": {
+            "adaptations": "Streamlined body (reduces water resistance); gills for breathing dissolved oxygen; fins for swimming and balance; scales for protection; swim bladder for buoyancy; lateral line for detecting vibrations",
+            "examples": "Rohu, Catla, Shark, Goldfish"
+          },
+          "other_aquatic": {
+            "examples": "Whale, Dolphin (mammals — breathe air through blowhole, streamlined body, flippers)",
+            "frog": "Webbed feet for swimming, moist skin for gas exchange in water"
+          }
+        }
+      },
+      "desert_adaptations": {
+        "plants_cactus": {
+          "spines": "Leaves modified into spines to reduce water loss by transpiration and protect from herbivores.",
+          "fleshy_stem": "Thick, green, fleshy stem stores water and performs photosynthesis (replaces leaves).",
+          "waxy_cuticle": "Thick waxy coating on stem reduces water loss.",
+          "deep_roots": "Long, deep roots reach groundwater; shallow, spreading roots absorb rainwater quickly.",
+          "stomata": "Stomata open at night (CAM photosynthesis) to reduce water loss during hot day."
+        },
+        "animals_camel": {
+          "hump": "Stores fat (not water); fat is metabolized to provide energy and water when food is scarce.",
+          "long_legs": "Keep body away from hot sand; help see far in desert.",
+          "water_conservation": "Can go days without water; produces very concentrated urine; dry faeces; can tolerate high body temperature (up to 42°C) without sweating.",
+          "nostrils": "Can close nostrils to keep out sand during storms.",
+          "eyelashes": "Long, thick eyelashes and bushy eyebrows protect eyes from sand.",
+          "wide_feet": "Broad, padded feet prevent sinking in sand."
+        },
+        "other_desert_animals": {
+          "examples": "Fennec fox (large ears release heat), Desert lizard (basks in sun, burrows to escape heat), Scorpion (nocturnal)"
+        },
+        "other_desert_plants": {
+          "examples": "Babul (Acacia), Kikar, Date palm, Agave"
+        }
+      },
+      "mountain_adaptations": {
+        "trees": {
+          "shape": "Cone-shaped (sloping) to shed snow and rain easily.",
+          "leaves": "Needle-like, thick, waxy leaves reduce water loss and withstand cold/wind.",
+          "examples": "Pine (Chir), Fir, Deodar, Spruce, Cedar."
+        },
+        "animals": {
+          "mountain_goat": "Strong, hooved feet with rubbery pads for gripping rocky slopes; thick fur for warmth.",
+          "yak": "Thick fur and large lungs for cold, thin air at high altitudes; long hair protects from snow.",
+          "snow_leopard": "Thick fur, large paws (act as snowshoes), long tail for balance and warmth.",
+          "other": "Tahr, Blue sheep, Musk deer, Himalayan brown bear (hibernates in winter)."
+        }
+      },
+      "aerial_adaptations": {
+        "birds": {
+          "body": "Streamlined, spindle-shaped body reduces air resistance.",
+          "bones": "Hollow, lightweight bones (pneumatic) reduce weight for flight.",
+          "forelimbs": "Modified into wings for flying.",
+          "feathers": "Provide lift, insulation, and streamlined body shape.",
+          "breast_muscles": "Strong pectoral (breast) muscles power wing movement.",
+          "respiratory": "Efficient lungs with air sacs for continuous oxygen supply during flight.",
+          "examples": "Sparrow, Pigeon, Eagle, Parrot, Crow."
+        },
+        "aerial_plants": {
+          "coconut": "Fruit (coconut) has fibrous husk that floats on water for dispersal.",
+          "dandelion": "Seeds have parachute-like structures (pappus) to float on wind.",
+          "maple": "Seeds have wing-like structures (samaras) to glide on wind.",
+          "orchids": "Epiphytes (grow on trees); aerial roots absorb moisture from air."
+        },
+        "insects": {
+          "examples": "Butterfly, Bee, Housefly — have wings; exoskeleton; lightweight body."
+        },
+        "bats": "Only mammals that fly; wings are modified forelimbs with skin membrane; use echolocation."
+      },
+      "arctic_polar_adaptations": {
+        "polar_bear": "Thick fur and layer of fat (blubber) for insulation; white fur for camouflage; large paws for swimming and walking on snow; keen sense of smell.",
+        "penguin": "Thick layer of fat and dense feathers for insulation; huddle together for warmth; webbed feet for swimming; streamlined body.",
+        "arctic_fox": "White fur in winter (camouflage), brown in summer; thick fur and small ears to reduce heat loss."
+      },
+      "grassland_adaptations": {
+        "animals": {
+          "adaptations": "Fast running speed to escape predators; good eyesight (eyes on sides of head); burrowing to hide; herding for protection.",
+          "examples": "Deer, Horse, Zebra, Lion, Cheetah, Elephant."
+        },
+        "plants": {
+          "adaptations": "Tall, flexible grasses withstand wind; deep roots access water; seeds disperse by wind/animals; some have thorns to deter herbivores.",
+          "examples": "Various grasses, Acacia, Baobab (in African savanna)."
+        }
+      },
+      "enriched_topics": [
+        {
+          "topic": "Adaptation Concepts",
+          "sub_topic": "Structural, Functional, Behavioural",
+          "detailed_content": "Adaptation refers to special structural, functional, or behavioural features that help an organism survive and reproduce in its habitat. Structural adaptations: Physical features (body shape, colour, size, special organs). Examples: Fish streamlined body, camel hump, cactus spines. Functional adaptations: Internal body processes (metabolism, hibernation, estivation). Examples: Camel conserving water, bear hibernating, kangaroo rat producing concentrated urine. Behavioural adaptations: Actions/behaviours that help survival. Examples: Migration (birds flying to warmer places in winter), hibernation (bears sleeping through winter), nocturnal activity (desert animals active at night), playing dead (opossum). Acclimatisation: Short-term adjustments to environmental changes (e.g., wearing more clothes in winter, sweating in summer). Natural selection: Organisms with favourable adaptations survive and reproduce (Darwin's theory).",
+          "key_concepts": [
+            "adaptation",
+            "structural",
+            "functional",
+            "behavioural",
+            "acclimatisation",
+            "natural selection",
+            "migration",
+            "hibernation"
+          ],
+          "formulas": [],
+          "examples": [
+            "Structural: Fish streamlined body",
+            "Functional: Camel water conservation",
+            "Behavioural: Bird migration, bear hibernation"
+          ],
+          "experiment": "Observe animals in a zoo or park; identify structural (body features), functional (behaviour), and behavioural adaptations."
+        },
+        {
+          "topic": "Aquatic Plant Adaptations",
+          "sub_topic": "Floating, Submerged, Fixed",
+          "detailed_content": "Aquatic plants live in water and have special adaptations: Floating plants (duckweed, water hyacinth, Pistia): Spongy, air-filled tissues (aerenchyma) for buoyancy; leaves float on surface with stomata on upper surface; roots hang freely in water to absorb nutrients. Submerged plants (Hydrilla, Ceratophyllum, Vallisneria): Thin, flexible leaves to withstand water current; no roots or poorly developed; stomata absent (gas exchange directly through surface); aerenchyma for buoyancy; long ribbon-like leaves. Fixed plants (Lotus, Water lily): Roots fixed in mud at the bottom; long, flexible petioles to reach surface; leaves and flowers float on surface; waxy upper surface to repel water; air spaces in tissues for buoyancy; stomata on upper surface. All aquatic plants have aerenchyma (air channels) for buoyancy and oxygen transport.",
+          "key_concepts": [
+            "aquatic plants",
+            "floating",
+            "submerged",
+            "fixed",
+            "aerenchyma",
+            "buoyancy",
+            "stomata",
+            "roots"
+          ],
+          "formulas": [],
+          "examples": [
+            "Floating: Duckweed, water hyacinth",
+            "Submerged: Hydrilla, Vallisneria",
+            "Fixed: Lotus, water lily"
+          ],
+          "experiment": "Collect samples of floating (duckweed), submerged (Hydrilla), and fixed (lotus) plants; observe their adaptations (air spaces, leaf position, roots)."
+        },
+        {
+          "topic": "Fish Adaptations",
+          "sub_topic": "Aquatic Animal Features",
+          "detailed_content": "Fish are aquatic animals with adaptations for water life: Streamlined, spindle-shaped body - reduces water resistance for fast swimming. Gills - extract dissolved oxygen from water; water enters through mouth, passes over gills (gas exchange), exits through gill slits. Fins - dorsal fin (balance), pectoral and pelvic fins (steering, braking), caudal fin (tail, propulsion), anal fin (balance). Scales - overlapping bony plates for protection and reducing friction. Swim bladder - gas-filled sac that controls buoyancy (rise or sink without swimming). Lateral line - sensory organ that detects vibrations and pressure changes in water. Mucus coating - reduces friction and protects from infection. Cold-blooded (ectothermic) - body temperature matches water. Examples: Rohu, Catla, Shark, Goldfish, Trout.",
+          "key_concepts": [
+            "fish",
+            "streamlined",
+            "gills",
+            "fins",
+            "scales",
+            "swim bladder",
+            "lateral line",
+            "mucus",
+            "buoyancy"
+          ],
+          "formulas": [],
+          "examples": [
+            "Streamlined body: Reduces drag",
+            "Gills: Extract oxygen from water",
+            "Fins: Swimming and balance",
+            "Swim bladder: Buoyancy control"
+          ],
+          "experiment": "Observe a fish in an aquarium; note body shape, fin movement, gill movement (water flow), and how it maintains position in water."
+        },
+        {
+          "topic": "Desert Plant and Animal Adaptations",
+          "sub_topic": "Cactus and Camel",
+          "detailed_content": "Desert plants (xerophytes) adaptations: Cactus - leaves modified into spines (reduce transpiration, protect from herbivores); thick, green, fleshy stem stores water and performs photosynthesis; thick waxy cuticle reduces water loss; deep roots reach groundwater, shallow spreading roots absorb rainwater quickly; stomata open at night (CAM photosynthesis) to reduce water loss. Other desert plants: Babul (Acacia) - small leaves, deep roots; Date palm - long roots, waxy leaves. Desert animals adaptations: Camel - hump stores fat (metabolised for energy and water); long legs keep body away from hot sand; can go days without water; produces concentrated urine and dry faeces; tolerates high body temperature (up to 42°C) without sweating; closes nostrils against sand; long eyelashes protect eyes; broad padded feet prevent sinking. Other desert animals: Fennec fox (large ears release heat), desert lizard (basks in sun, burrows to escape heat), scorpion (nocturnal).",
+          "key_concepts": [
+            "desert",
+            "xerophyte",
+            "cactus",
+            "spines",
+            "camel",
+            "hump",
+            "water conservation",
+            "CAM photosynthesis"
+          ],
+          "formulas": [],
+          "examples": [
+            "Cactus: Spines (leaves), fleshy stem (water storage)",
+            "Camel: Hump (fat), long legs, water conservation",
+            "Fennec fox: Large ears (heat release)"
+          ],
+          "experiment": "Compare a cactus with a normal plant; observe spines vs leaves, thick stem vs thin stem. Discuss how each is adapted to its habitat."
+        },
+        {
+          "topic": "Mountain and Aerial Adaptations",
+          "sub_topic": "Trees, Animals, Birds",
+          "detailed_content": "Mountain plant adaptations: Pine, Fir, Deodar - cone-shaped (sloping) to shed snow and rain; needle-like, thick, waxy leaves reduce water loss and withstand cold/wind; deep roots anchor in rocky soil. Mountain animal adaptations: Mountain goat - strong hooved feet with rubbery pads for gripping rocky slopes; thick fur for warmth. Yak - thick fur, large lungs for cold thin air at high altitudes, long hair protects from snow. Snow leopard - thick fur, large paws (snowshoes), long tail for balance and warmth. Aerial (bird) adaptations: Streamlined, spindle-shaped body reduces air resistance; hollow, lightweight (pneumatic) bones reduce weight; forelimbs modified into wings; feathers provide lift, insulation, streamlined shape; strong pectoral (breast) muscles power wing movement; efficient lungs with air sacs for continuous oxygen supply; keen eyesight. Examples: Sparrow, Pigeon, Eagle, Parrot. Aerial plants: Coconut (fruit floats for dispersal), Dandelion (seeds with parachute for wind dispersal), Maple (winged seeds).",
+          "key_concepts": [
+            "mountain",
+            "aerial",
+            "cone-shaped",
+            "needle leaves",
+            "hollow bones",
+            "wings",
+            "feathers",
+            "flight"
+          ],
+          "formulas": [],
+          "examples": [
+            "Mountain: Pine (cone shape), mountain goat (hooves)",
+            "Aerial: Birds (hollow bones, wings, feathers)",
+            "Aerial plants: Coconut (floats), dandelion (wind)"
+          ],
+          "experiment": "Observe a bird in flight; note body shape, wing movement, feather arrangement. Compare a pine tree with a mango tree (cone vs round shape)."
+        },
+        {
+          "topic": "Polar and Grassland Adaptations",
+          "sub_topic": "Arctic and Savanna",
+          "detailed_content": "Polar/Arctic adaptations: Polar bear - thick fur and layer of fat (blubber) for insulation; white fur for camouflage in snow; large paws for swimming and walking on snow; keen sense of smell to find prey under ice. Penguin - thick layer of fat and dense feathers for insulation; huddle together for warmth; webbed feet for swimming; streamlined body. Arctic fox - white fur in winter (camouflage), brown in summer; thick fur and small ears to reduce heat loss. Grassland adaptations (animals): Fast running speed to escape predators (cheetah, gazelle); good eyesight (eyes on sides of head for wide vision); burrowing to hide (rabbits); herding for protection (zebra, wildebeest); long legs for speed. Grassland adaptations (plants): Tall, flexible grasses withstand wind; deep roots access water during dry seasons; seeds disperse by wind/animals; some have thorns to deter herbivores; fire-resistant (regrow after grass fires). Examples: Deer, Horse, Zebra, Lion, Cheetah, Elephant (animals); various grasses, Acacia, Baobab (plants).",
+          "key_concepts": [
+            "polar",
+            "arctic",
+            "grassland",
+            "blubber",
+            "camouflage",
+            "herding",
+            "speed",
+            "fire-resistant"
+          ],
+          "formulas": [],
+          "examples": [
+            "Polar bear: White fur (camouflage), blubber (insulation)",
+            "Penguin: Huddle for warmth",
+            "Grassland: Cheetah (speed), zebra (herding)"
+          ],
+          "experiment": "Research polar and grassland animals; create a chart of their adaptations. Compare adaptations of polar bear vs camel (extreme habitats)."
+        }
+      ]
+    }
+  ]
+}

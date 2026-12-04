@@ -1,0 +1,1232 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 6,
+    "subject": "Physics",
+    "textbook": "Concise Physics - 6 (Selina Publishers)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "Exhaustive chapter-level content with definitions, properties, experiments, formulas, examples, and Q&A for ICSE Class 6 Physics RAG system",
+    "enriched_topics_added": 28,
+    "enrichment_date": "2026-12-03"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Matter",
+      "definitions": {
+        "Matter": "Any substance that occupies space and has mass. It is made up of molecules which are very small in size (~10⁻⁹ m to 10⁻¹⁰ m).",
+        "Molecule": "The smallest particle of a substance that is made up of one or more than one atoms of the same kind or of different kinds.",
+        "Atom": "The smallest part of an element that has all its properties. Some atoms exist alone (noble gases), others combine to form molecules.",
+        "Inter-molecular spacing": "The spacing between molecules of matter. Least in solids, more in liquids, still more in gases.",
+        "Inter-molecular forces": "The force of attraction between the constituent particles of matter. Strongest in solids, weaker in liquids, negligible in gases.",
+        "Cohesive force": "The force of attraction between the particles of the same substance.",
+        "Adhesive force": "The force of attraction between the particles of two different substances."
+      },
+      "molecular_concepts": {
+        "molecular_size": "Approximately 10⁻¹⁰ m to 10⁻⁹ m",
+        "molecular_motion": "Molecules follow a zig-zag path and are in constant random motion",
+        "monoatomic_example": "Neon (Ne)",
+        "diatomic_example": "Hydrogen (H₂)",
+        "triatomic_example": "Ozone (O₃)",
+        "three_states_of_water": "Ice (solid), water (liquid), water vapour (gas)"
+      },
+      "states_of_matter": {
+        "Solid": {
+          "shape": "Definite shape",
+          "volume": "Definite volume",
+          "size": "Definite size (length, area, volume)",
+          "density": "Highly dense",
+          "compressibility": "Not compressible",
+          "rigidity": "Highly rigid",
+          "fluidity": "Not possible",
+          "molecular_arrangement": "Very closely packed with negligible intermolecular space",
+          "molecular_motion": "Molecules vibrate about their mean positions but remain at fixed positions",
+          "intermolecular_forces": "Strongest",
+          "expansion_on_heating": "Low",
+          "diffusion": "Slow",
+          "pressure": "Exerts pressure only at base, downwards",
+          "viscosity": "No",
+          "surface_tension": "No",
+          "free_surfaces": "Any number of free surfaces",
+          "examples": "Wood, stone, iron, ice"
+        },
+        "Liquid": {
+          "shape": "No definite shape (acquires shape of container)",
+          "volume": "Definite volume",
+          "size": "Definite volume but not definite shape",
+          "density": "Less dense than solids",
+          "compressibility": "Negligibly compressible",
+          "rigidity": "Less rigid",
+          "fluidity": "Can flow",
+          "molecular_arrangement": "Loosely packed, greater intermolecular space than solids",
+          "molecular_motion": "Move within boundary in zig-zag path",
+          "intermolecular_forces": "Weaker than solids but stronger than gases",
+          "expansion_on_heating": "More than solids",
+          "diffusion": "Fast",
+          "pressure": "Exerts pressure at all points in all directions inside the boundary",
+          "viscosity": "More viscous",
+          "surface_tension": "Due to cohesive force tends to occupy minimum surface area",
+          "free_surfaces": "Only one free surface",
+          "examples": "Water, oil, mercury, alcohol"
+        },
+        "Gas": {
+          "shape": "No definite shape",
+          "volume": "No definite volume (acquires volume available)",
+          "size": "Indefinite, acquires the size available",
+          "density": "Least dense",
+          "compressibility": "Highly compressible",
+          "rigidity": "Not rigid",
+          "fluidity": "Can flow",
+          "molecular_arrangement": "Molecules lie much farther apart",
+          "molecular_motion": "Move freely in all directions at all possible speeds randomly",
+          "intermolecular_forces": "Negligible",
+          "expansion_on_heating": "More than liquids",
+          "diffusion": "Very fast",
+          "pressure": "Exerts pressure on walls of container due to continuous molecular collisions",
+          "viscosity": "Least viscous",
+          "surface_tension": "No",
+          "free_surfaces": "None",
+          "examples": "Air, oxygen, nitrogen, water vapour"
+        }
+      },
+      "change_of_state": {
+        "Melting": "Change from solid to liquid at constant temperature (melting point). Heat energy increases amplitude of molecular vibrations. Molecules acquire sufficient energy to overcome attractive forces. Solid → Liquid (heat absorbed).",
+        "Boiling": "Change from liquid to gas at constant temperature (boiling point). Heat energy increases molecular energy. Molecules begin to move rapidly. Liquid → Gas (heat absorbed).",
+        "Condensation": "Change from gas to liquid (heat released).",
+        "Freezing": "Change from liquid to solid at constant temperature (freezing point) (heat released).",
+        "Sublimation": "Change from solid directly to gas without becoming liquid."
+      },
+      "experiments": [
+        {
+          "title": "Existence of Inter-molecular Spacing",
+          "procedure": "Take 100 ml of water in a measuring cylinder. Add 20 gram of salt in water gently and stir it well so as to dissolve the salt. It is noticed that the level of water does not change. It shows that the particles of salt have occupied the spaces between the particles of water."
+        },
+        {
+          "title": "Molecules are in Constant Motion",
+          "procedure": "Take a beaker. Fill it partly with water. Add some lycopodium powder in the beaker. Stir the contents with a glass rod. Take out few drops of this suspension on a glass plate. Place the plate on the table and illuminate it with a table lamp. Observe through a microscope. The fine particles of lycopodium powder move rapidly in a random manner and their path is zig-zag. The reason is that the particles of water are in random motion which collide with the suspended fine particles and make them move in a zig-zag path."
+        }
+      ],
+      "key_facts": [
+        "All the molecules of a substance are identical.",
+        "Inter-molecular forces are effective only at very short distances (a few nanometers).",
+        "The molecules in a substance are in random motion following a zig-zag path.",
+        "In a gas, the molecules can move anywhere in space.",
+        "Liquids are generally more viscous than gases.",
+        "A solid exerts pressure downwards on its base.",
+        "Gases are least dense.",
+        "Solids are most rigid."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Intermolecular Spacing",
+          "sub_topic": "Scale of Molecular Distance",
+          "detailed_content": "The average distance between molecules in solids and liquids is approximately 10⁻⁹ m (one nanometre). This distance is roughly ten times the diameter of a single molecule. In gases, the intermolecular spacing is much larger—about 10 times the molecular diameter or more, allowing gas molecules to move freely.",
+          "key_concepts": [
+            "nanometre",
+            "10⁻⁹ m",
+            "molecular diameter",
+            "spacing ratio"
+          ],
+          "formulas": [],
+          "examples": [
+            "Distance between water molecules ≈ 10⁻⁹ m",
+            "Gas molecules are much farther apart than in liquids"
+          ],
+          "experiment": "Observation of diffusion of potassium permanganate in water demonstrates the space between molecules."
+        },
+        {
+          "topic": "Diffusion",
+          "sub_topic": "Definition and Mechanism",
+          "detailed_content": "Diffusion is the process by which molecules of one substance mix with molecules of another substance due to their random motion. It occurs fastest in gases, slower in liquids, and is negligible in solids. Diffusion happens because molecules are in constant motion and have spaces between them.",
+          "key_concepts": [
+            "diffusion",
+            "random motion",
+            "mixing",
+            "rate of diffusion"
+          ],
+          "formulas": [],
+          "examples": [
+            "Smell of perfume spreading in a room",
+            "Sugar dissolving in water",
+            "Ink spreading in water"
+          ],
+          "experiment": "Drop ink in a glass of water without stirring and observe how it spreads on its own over time."
+        },
+        {
+          "topic": "Cohesion vs Adhesion",
+          "sub_topic": "Comparison Table",
+          "detailed_content": "Cohesion is the force of attraction between molecules of the SAME substance (e.g., water molecules attracting each other, forming water droplets). Adhesion is the force of attraction between molecules of DIFFERENT substances (e.g., water sticking to glass, glue sticking to paper). Cohesive forces are stronger in solids, weaker in liquids, and weakest in gases.",
+          "key_concepts": [
+            "cohesion",
+            "adhesion",
+            "same substance",
+            "different substances",
+            "intermolecular force"
+          ],
+          "formulas": [],
+          "examples": [
+            "Cohesion: Water droplets forming spheres, mercury beads",
+            "Adhesion: Water wetting glass, chalk marking on blackboard"
+          ],
+          "experiment": "Place a drop of water and a drop of mercury on a glass surface; water spreads (adhesion > cohesion) while mercury forms a bead (cohesion > adhesion)."
+        },
+        {
+          "topic": "State Changes",
+          "sub_topic": "Melting Point and Boiling Point",
+          "detailed_content": "Melting point is the fixed temperature at which a solid changes to liquid (ice melts at 0°C). Boiling point is the fixed temperature at which a liquid changes to gas (water boils at 100°C at standard atmospheric pressure). During a change of state, temperature remains constant as the heat energy is used to overcome intermolecular forces rather than raise temperature.",
+          "key_concepts": [
+            "melting point",
+            "boiling point",
+            "latent heat",
+            "constant temperature",
+            "phase change"
+          ],
+          "formulas": [],
+          "examples": [
+            "Ice melts at 0°C",
+            "Water boils at 100°C",
+            "Iron melts at 1538°C"
+          ],
+          "experiment": "Heat ice in a beaker and record temperature every minute; note that temperature stays at 0°C during melting."
+        },
+        {
+          "topic": "Properties of Gases",
+          "sub_topic": "Compressibility and Expansion",
+          "detailed_content": "Gases are highly compressible because there is a large amount of space between gas molecules. When pressure is applied, gas molecules can be pushed closer together. Gases also expand to fill the entire volume of their container because the intermolecular forces are negligible and molecules move freely in all directions. Heating a gas increases the speed of its molecules, causing further expansion.",
+          "key_concepts": [
+            "compressibility",
+            "expansion",
+            "gas molecules",
+            "intermolecular space",
+            "pressure"
+          ],
+          "formulas": [],
+          "examples": [
+            "Air in a syringe can be compressed",
+            "Balloon expands when filled with air",
+            "Gas fills the entire container"
+          ],
+          "experiment": "Block the nozzle of a syringe and try to push the plunger; air compresses easily, showing high compressibility of gases."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Physical Quantities and Measurement",
+      "definitions": {
+        "Measurement": "A comparison of an unknown quantity with a known fixed quantity of the same kind. Expressed as: Measurement = n × u (number × unit).",
+        "Unit": "A standard quantity used for measurement. Must be of convenient size and universally accepted (value remains same at all places and times).",
+        "Physical Quantity": "A quantity that can be measured (e.g., length, mass, time, temperature).",
+        "Length": "Distance between two points. SI unit: metre (m).",
+        "Mass": "The quantity of matter contained in a body. SI unit: kilogram (kg).",
+        "Time": "Duration between two events. SI unit: second (s).",
+        "Temperature": "The measure of degree of hotness or coldness of an object. SI unit: Kelvin (K).",
+        "Area": "The total surface occupied by an object. SI unit: square metre (m²).",
+        "Clinical Thermometer": "Special thermometer used by doctors for measuring body temperature. Range: 35°C to 42°C.",
+        "Constriction": "A slight bend/kink in the stem of a clinical thermometer just above the bulb that prevents mercury from falling back by itself."
+      },
+      "si_units": {
+        "Length": {
+          "unit": "metre",
+          "symbol": "m"
+        },
+        "Mass": {
+          "unit": "kilogram",
+          "symbol": "kg"
+        },
+        "Time": {
+          "unit": "second",
+          "symbol": "s"
+        },
+        "Temperature": {
+          "unit": "Kelvin",
+          "symbol": "K"
+        },
+        "Area": {
+          "unit": "square metre",
+          "symbol": "m²"
+        }
+      },
+      "length_definitions": {
+        "One metre": "Defined as the distance travelled by light in air in 1/(3×10⁸) of a second.",
+        "Multiple": "Kilometre (km): 1 km = 1000 m",
+        "Submultiple": "Centimetre (cm): 1 cm = 1/100 m = 10⁻² m; Millimetre (mm): 1 mm = 1/1000 m = 10⁻³ m"
+      },
+      "mass_definitions": {
+        "One kilogram": "The mass of 1 litre (1000 ml) of water at 4°C.",
+        "Relationships": {
+          "1 quintal": "100 kg",
+          "1 metric tonne": "1000 kg",
+          "1 gram": "10⁻³ kg",
+          "1 kg": "1000 g = 2.20462 lb",
+          "1 lb": "453.59 g = 0.45359 kg"
+        }
+      },
+      "time_definitions": {
+        "One second": "1/86400 part of a mean solar day.",
+        "Relationships": {
+          "1 minute": "60 seconds",
+          "1 hour": "3600 seconds",
+          "1 day": "86400 seconds",
+          "1 year": "3.15 × 10⁷ seconds"
+        }
+      },
+      "area_definitions": {
+        "One square metre": "The area of a square of each side length 1 metre.",
+        "Relationships": {
+          "1 square yard": "0.836 m²",
+          "1 hectare": "10000 m² = 10⁴ m²",
+          "1 km²": "10⁶ m²",
+          "1 cm²": "10⁻⁴ m²",
+          "1 mm²": "10⁻⁶ m²"
+        }
+      },
+      "temperature_facts": {
+        "Symbol of degree celsius": "°C",
+        "Melting ice": "0°C",
+        "Boiling water": "100°C",
+        "Normal human body temperature": "37°C or 98.6°F",
+        "Clinical thermometer range": "35°C to 42°C",
+        "Clinical thermometer cannot measure boiling water": "It can measure only up to 42°C"
+      },
+      "measurement_tools": {
+        "Length (large)": "Measuring tape",
+        "Length (small)": "Metre ruler (graduated in mm)",
+        "Mass": "Beam balance",
+        "Short time interval": "Stop clock, Stop watch",
+        "Temperature": "Thermometer (clinical for body)",
+        "Area of irregular surface": "Graph paper"
+      },
+      "measurement_techniques": {
+        "Measuring length with ruler": "Place ruler with markings close to object. Coincide zero mark with one end. Read other end from vertically above position to minimize parallax error.",
+        "Broken ruler": "Place object close to a specific marking. Read both ends. Difference gives length.",
+        "Area of square": "Side × Side = l²",
+        "Area of leaf (graph paper)": "Count complete squares + half or more than half incomplete squares. Multiply by area of one square.",
+        "Perimeter of playground": "Use measuring tape. Measure each side. Add all sides."
+      },
+      "conversion_examples": [
+        "12 inch = 1 ft",
+        "1 ft = 30.48 cm",
+        "20 cm = 0.2 m",
+        "4.2 m = 420 cm",
+        "0.2 km = 200 m",
+        "0.2 cm = 2 mm",
+        "1 yard = 0.91 m",
+        "3 min 15 s = 195 s",
+        "5 hr 2 min 5 s = 18125 s",
+        "2500 kg = 2.5 metric tonne",
+        "150 kg = 1.5 quintal",
+        "10 lb = 4.5359 kg",
+        "2500 g = 2.5 kg",
+        "0.01 kg = 10 g",
+        "5 mg = 5 × 10⁻⁶ kg"
+      ],
+      "enriched_topics": [
+        {
+          "topic": "SI Units",
+          "sub_topic": "Base Units Table",
+          "detailed_content": "The International System of Units (SI) defines seven base units: metre (m) for length, kilogram (kg) for mass, second (s) for time, kelvin (K) for temperature, ampere (A) for electric current, mole (mol) for amount of substance, and candela (cd) for luminous intensity. All other units are derived from these base units.",
+          "key_concepts": [
+            "SI units",
+            "base units",
+            "derived units",
+            "metre",
+            "kilogram",
+            "second"
+          ],
+          "formulas": [],
+          "examples": [
+            "Length: metre (m)",
+            "Mass: kilogram (kg)",
+            "Time: second (s)",
+            "Temperature: kelvin (K)"
+          ],
+          "experiment": "Use a metre scale to measure the length of a table in metres and centimetres."
+        },
+        {
+          "topic": "Measurement of Length",
+          "sub_topic": "Least Count of a Scale",
+          "detailed_content": "The least count of a measuring instrument is the smallest measurement it can accurately measure. For a standard metre scale, the least count is 1 mm (0.1 cm). When measuring, the reading should be recorded to the nearest division on the scale. Parallax error occurs when the eye is not positioned directly perpendicular to the scale marking.",
+          "key_concepts": [
+            "least count",
+            "parallax error",
+            "accuracy",
+            "precision",
+            "scale reading"
+          ],
+          "formulas": [
+            "Least count = Value of 1 main scale division / Number of divisions"
+          ],
+          "examples": [
+            "Metre scale least count = 1 mm",
+            "Vernier caliper least count = 0.1 mm"
+          ],
+          "experiment": "Measure the diameter of a coin using a metre scale by placing it between two books and reading the scale."
+        },
+        {
+          "topic": "Measurement of Volume",
+          "sub_topic": "Volume of Irregular Solids",
+          "detailed_content": "The volume of an irregular solid (like a stone) can be measured using the water displacement method. Immerse the solid in a graduated cylinder partially filled with water. The rise in water level equals the volume of the solid. 1 mL = 1 cm³ = 1 cc.",
+          "key_concepts": [
+            "water displacement",
+            "graduated cylinder",
+            "irregular solid",
+            "volume measurement"
+          ],
+          "formulas": [
+            "Volume of solid = Final water level - Initial water level"
+          ],
+          "examples": [
+            "Stone volume measured by water displacement",
+            "1 mL = 1 cm³"
+          ],
+          "experiment": "Fill a graduated cylinder with 50 mL water, note the level, immerse a stone, and record the new level. The difference is the stone's volume."
+        },
+        {
+          "topic": "Measurement of Mass",
+          "sub_topic": "Units and Conversion",
+          "detailed_content": "Mass is the amount of matter in an object and is measured in kilograms (kg) in SI. Common conversions: 1 kg = 1000 g, 1 g = 1000 mg, 1 quintal = 100 kg, 1 tonne = 1000 kg. Mass remains constant everywhere (on Earth, Moon, or in space), unlike weight which varies with gravity.",
+          "key_concepts": [
+            "mass",
+            "kilogram",
+            "weight vs mass",
+            "invariance of mass"
+          ],
+          "formulas": [
+            "1 kg = 1000 g",
+            "1 tonne = 1000 kg",
+            "1 quintal = 100 kg"
+          ],
+          "examples": [
+            "A bag of rice = 5 kg",
+            "An apple ≈ 150 g",
+            "A student ≈ 40 kg"
+          ],
+          "experiment": "Use a beam balance to compare the mass of two objects."
+        },
+        {
+          "topic": "Measurement of Time",
+          "sub_topic": "Units and Instruments",
+          "detailed_content": "Time is measured in seconds (s) in SI. Common conversions: 1 minute = 60 s, 1 hour = 3600 s, 1 day = 86400 s, 1 year ≈ 3.15 × 10⁷ s. Instruments for measuring time include: sundial (ancient, uses shadow), water clock, mechanical clock, stopwatch (accurate to 0.1 s), and atomic clock (most accurate, used in GPS). A simple pendulum's period depends on its length.",
+          "key_concepts": [
+            "time units",
+            "second",
+            "stopwatch",
+            "pendulum",
+            "atomic clock"
+          ],
+          "formulas": [
+            "1 min = 60 s",
+            "1 h = 3600 s",
+            "T = 2π√(L/g) for a simple pendulum"
+          ],
+          "examples": [
+            "School bell rings after 40 minutes",
+            "A race measured in seconds",
+            "Earth rotates once in 24 hours"
+          ],
+          "experiment": "Make a simple pendulum with a thread and a weight; count the number of oscillations in 30 seconds."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Force",
+      "definitions": {
+        "Force": "That cause which changes the state of rest or the state of motion of a body or changes the size and shape of the body. A force has both magnitude and direction. Applied as push or pull.",
+        "Weight": "The force by which earth attracts a body. Also called force due to gravity. Unit: kgf or gf.",
+        "Friction": "The force that opposes the relative motion between the two surfaces in contact with each other.",
+        "Gravitational Force": "The force of attraction that exists between any two objects having mass. Same force that pulls objects towards Earth's centre and keeps planets in orbit.",
+        "Muscular Force": "Force applied by muscles (contact force).",
+        "Magnetic Force": "Force exerted by a magnet (non-contact force).",
+        "Electrostatic Force": "Force exerted by a charged body (non-contact force).",
+        "Tension Force": "Force exerted by a stretched string/rope.",
+        "Static Friction": "The maximum opposing force between object and surface so long as the object remains stationary even on applying external force.",
+        "Sliding Friction": "When the body begins to slide on a surface, the force exerted by the surface on the object.",
+        "Rolling Friction": "When an object rolls over a surface, the force which opposes the rolling motion."
+      },
+      "effects_of_force": [
+        "Can make a stationary body move (e.g., pushing a car at rest).",
+        "Can stop a moving body (e.g., fielder catching a cricket ball).",
+        "Can slow down a moving body (e.g., applying brakes).",
+        "Can speed up a moving body (force in same direction as motion).",
+        "Can change the direction of motion (e.g., hockey stick deflecting ball).",
+        "Can change the shape or size of a body (e.g., squeezing rubber).",
+        "A force does NOT change the mass of the body."
+      ],
+      "types_of_forces": {
+        "Contact Forces": {
+          "description": "Forces that act only when in contact with the body.",
+          "examples": [
+            "Muscular force",
+            "Frictional force",
+            "Tension force"
+          ]
+        },
+        "Non-Contact Forces": {
+          "description": "Forces that act without physical contact.",
+          "examples": [
+            "Gravitational force",
+            "Magnetic force",
+            "Electrostatic force"
+          ]
+        }
+      },
+      "friction_details": {
+        "cause": "The interlocking of the irregular projections on the two surfaces in contact.",
+        "factors_affecting": [
+          "The smoothness of the surface.",
+          "The weight of the moving body (greater weight = more friction).",
+          "The nature of medium (solid, liquid, or gas) in which the body moves."
+        ],
+        "friction_order": "Static friction > Sliding friction > Rolling friction",
+        "disadvantages": [
+          "Opposes motion, decreases efficiency (more force needed).",
+          "Causes wear and tear in moving parts.",
+          "Produces heat."
+        ],
+        "advantages": [
+          "Helps us walk without slipping.",
+          "Enables writing on paper.",
+          "Stops vehicles (brakes work due to friction).",
+          "Helps hold/grip objects.",
+          "Supports a ladder inclined to a wall.",
+          "Necessary to light a match-stick."
+        ],
+        "reducing_friction": [
+          "By making the surfaces smooth.",
+          "By use of lubricants (oil, grease).",
+          "By the use of ball bearings.",
+          "By making surfaces wet."
+        ],
+        "increasing_friction": [
+          "By making the surfaces rough.",
+          "By using dry surfaces.",
+          "By increasing the weight."
+        ]
+      },
+      "force_examples": [
+        {
+          "action": "Opening a door",
+          "type": "Push"
+        },
+        {
+          "action": "Pulling a rickshaw",
+          "type": "Pull"
+        },
+        {
+          "action": "Stretching a spring",
+          "type": "Stretch"
+        },
+        {
+          "action": "Squeezing a gum tube",
+          "type": "Squeeze (shape changes)"
+        },
+        {
+          "action": "Coolie lifting luggage",
+          "type": "Muscular force"
+        },
+        {
+          "action": "Bicycle stopping when pedalling stops",
+          "type": "Frictional force"
+        },
+        {
+          "action": "Stone falling from roof",
+          "type": "Gravitational force"
+        },
+        {
+          "action": "Comb rubbed with silk attracting paper",
+          "type": "Electrostatic force"
+        },
+        {
+          "action": "Magnet attracting iron pin",
+          "type": "Magnetic force"
+        },
+        {
+          "action": "Man rowing a boat",
+          "type": "Muscular force"
+        }
+      ],
+      "key_facts": [
+        "Friction is a necessary evil - essential for many activities but causes damage and energy loss.",
+        "A wet oily road offers LESS friction than a dry rough road.",
+        "Liquids offer more friction than gases.",
+        "A loaded truck has more friction with the road than an empty one.",
+        "Wooden surface offers more friction than a glass surface.",
+        "Rocket launch must overcome both gravitational force and frictional force of atmosphere."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Types of Forces",
+          "sub_topic": "Contact vs Non-Contact Forces",
+          "detailed_content": "Forces are classified into contact forces (require physical touch: friction, muscular force, normal force, tension) and non-contact forces (act at a distance: gravitational force, magnetic force, electrostatic force). Muscular force is the force applied by muscles of the body. Friction always opposes motion.",
+          "key_concepts": [
+            "contact force",
+            "non-contact force",
+            "friction",
+            "gravitational force",
+            "magnetic force",
+            "electrostatic force"
+          ],
+          "formulas": [],
+          "examples": [
+            "Contact: Pushing a cart, kicking a ball",
+            "Non-contact: Apple falling (gravity), magnet attracting iron"
+          ],
+          "experiment": "Rub a plastic pen on hair and bring it near small pieces of paper to demonstrate electrostatic force."
+        },
+        {
+          "topic": "Friction",
+          "sub_topic": "Types of Friction",
+          "detailed_content": "There are three main types of friction: (1) Static friction—acts on a body at rest, preventing it from moving; it is the strongest. (2) Sliding (kinetic) friction—acts on a body sliding over a surface; weaker than static friction. (3) Rolling friction—acts on a body rolling over a surface; the weakest of all. Rolling friction is much less than sliding friction, which is why wheels are used.",
+          "key_concepts": [
+            "static friction",
+            "sliding friction",
+            "rolling friction",
+            "friction order",
+            "wheels reduce friction"
+          ],
+          "formulas": [
+            "Static friction > Sliding friction > Rolling friction"
+          ],
+          "examples": [
+            "Static: Pushing a heavy box that won't move",
+            "Sliding: A book sliding on a table",
+            "Rolling: A ball rolling on the ground"
+          ],
+          "experiment": "Try to push a heavy book (static friction), then slide it (sliding friction), then place it on round pencils and push (rolling friction)—rolling requires least force."
+        },
+        {
+          "topic": "Friction",
+          "sub_topic": "Advantages and Disadvantages",
+          "detailed_content": "Advantages of friction: enables walking, writing, braking, holding objects. Disadvantages: causes wear and tear, produces heat, reduces efficiency of machines. Friction can be increased by making surfaces rough (treads on tyres, grooves on shoes) or decreased by using lubricants (oil, grease), ball bearings, or streamlining.",
+          "key_concepts": [
+            "advantages of friction",
+            "disadvantages of friction",
+            "lubricants",
+            "ball bearings",
+            "streamlining",
+            "wear and tear"
+          ],
+          "formulas": [],
+          "examples": [
+            "Increase: Treads on tyres, sand on icy roads",
+            "Decrease: Oil in engines, ball bearings in wheels"
+          ],
+          "experiment": "Apply oil on a hinge and observe how the door opens more smoothly (reduced friction)."
+        },
+        {
+          "topic": "Gravitational Force",
+          "sub_topic": "Weight and Mass Relationship",
+          "detailed_content": "Weight is the force with which Earth attracts an object towards its centre. Weight = mass × gravitational acceleration (W = m × g). On Earth, g ≈ 9.8 m/s². Weight is measured in newtons (N) using a spring balance. Weight changes with location (less on the Moon—about 1/6th of Earth's), but mass remains constant.",
+          "key_concepts": [
+            "weight",
+            "gravitational force",
+            "W = mg",
+            "spring balance",
+            "newton",
+            "g = 9.8 m/s²"
+          ],
+          "formulas": [
+            "W = m × g",
+            "g on Earth ≈ 9.8 m/s²",
+            "g on Moon ≈ 1.6 m/s² (≈1/6 of Earth)"
+          ],
+          "examples": [
+            "A 10 kg object weighs 98 N on Earth",
+            "Same object weighs ≈16 N on the Moon"
+          ],
+          "experiment": "Hang an object from a spring balance and note the reading; this is its weight in newtons."
+        },
+        {
+          "topic": "Effects of Force",
+          "sub_topic": "Six Effects of Force",
+          "detailed_content": "A force can produce six effects: (1) Move a stationary object (push a cart); (2) Stop a moving object (catch a ball); (3) Change the speed of a moving object (pedal harder on a cycle); (4) Change the direction of a moving object (hit a tennis ball); (5) Change the shape of an object (squeeze a sponge); (6) Change the size of an object (stretch a rubber band).",
+          "key_concepts": [
+            "effects of force",
+            "motion",
+            "speed change",
+            "direction change",
+            "shape change",
+            "size change"
+          ],
+          "formulas": [],
+          "examples": [
+            "Move: Kicking a football",
+            "Stop: Goalkeeper catching ball",
+            "Shape: Moulding clay"
+          ],
+          "experiment": "Apply force to a rubber ball by pressing, rolling, and throwing to observe different effects."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Simple Machines (Energy)",
+      "definitions": {
+        "Work": "Work is said to be done if the force applied on the body moves it. If no motion or change in position takes place, no work is done.",
+        "Energy": "The capacity (or ability) of a body to do work.",
+        "Machine": "A device which helps us to do work more easily by applying less force and spending less energy. Works on the principle of conservation of energy.",
+        "Work Input": "The work done on a machine by the effort (input force).",
+        "Work Output": "The work done by the machine on the load.",
+        "Mechanical Advantage (MA)": "The factor by which a machine multiplies the force applied. MA = Load / Effort.",
+        "Efficiency": "The ratio of useful work done by the machine to the work put into the machine. Efficiency = Work output / Work input.",
+        "Ideal Machine": "A machine in which no part of the work done is wasted (efficiency = 1 or 100%). In practice, no machine has 100% efficiency due to friction.",
+        "Lever": "A simple machine which in its simplest form is a rod that can turn about a fixed point called the fulcrum.",
+        "Fulcrum": "The fixed point about which a lever turns.",
+        "Effort Arm": "The distance between the fulcrum and the point where effort is applied.",
+        "Load Arm": "The distance between the fulcrum and the point where load is applied.",
+        "Pulley": "A simple machine by which the direction of effort is changed to raise up a load.",
+        "Inclined Plane": "A sloping surface used to raise heavy objects with less effort (e.g., ramp).",
+        "Wedge": "A simple machine having a sharp edge formed by putting two inclined planes together.",
+        "Screw": "An inclined plane wound around a rod with a pointed tip.",
+        "Wheel and Axle": "A wheel attached to a central rod (axle) where both rotate together."
+      },
+      "formulas": {
+        "Mechanical Advantage (general)": "MA = Load / Effort",
+        "Mechanical Advantage (lever)": "MA = Load / Effort = Effort Arm / Load Arm",
+        "Principle of Lever": "Load × Load Arm = Effort × Effort Arm",
+        "Efficiency": "Efficiency = Work output / Work input",
+        "Area of square": "Side × Side = l²",
+        "Perimeter of rectangle": "2 × (length + breadth)"
+      },
+      "six_simple_machines": [
+        {
+          "machine": "Lever",
+          "example": "Beam balance, see-saw, crowbar, pliers, scissors"
+        },
+        {
+          "machine": "Pulley",
+          "example": "Well pulley, flag pole pulley"
+        },
+        {
+          "machine": "Wheel and Axle",
+          "example": "Steering wheel, door knob, screw driver"
+        },
+        {
+          "machine": "Inclined Plane",
+          "example": "Ramp, sloping plank, staircase"
+        },
+        {
+          "machine": "Wedge",
+          "example": "Knife, axe, needle, nail"
+        },
+        {
+          "machine": "Screw",
+          "example": "Bottle cap, car jack screw"
+        }
+      ],
+      "lever_classes": {
+        "Class I": {
+          "arrangement": "Fulcrum is between the load and the effort",
+          "effort_arm": "Can be shorter, equal to, or longer than the load arm",
+          "mechanical_advantage": "Can be less than 1, equal to 1, or greater than 1",
+          "examples": {
+            "MA > 1": "Pliers, crowbar",
+            "MA = 1": "Beam balance",
+            "MA < 1": "Scissors (when effort arm shorter)"
+          }
+        },
+        "Class II": {
+          "arrangement": "Load is between the fulcrum and the effort",
+          "effort_arm": "Always longer than the load arm",
+          "mechanical_advantage": "Always greater than 1",
+          "examples": "Nut cracker, wheelbarrow, lemon squeezer, bottle opener"
+        },
+        "Class III": {
+          "arrangement": "Effort is between the fulcrum and the load",
+          "effort_arm": "Always shorter than the load arm",
+          "mechanical_advantage": "Always less than 1",
+          "examples": "Knife, sugar tongs, fishing rod, forearm holding a load, broom"
+        }
+      },
+      "increasing_ma_of_lever": "By increasing the effort arm or reducing the load arm.",
+      "friction_at_fulcrum": "Friction at the fulcrum uses up part of the effort, reducing the mechanical advantage.",
+      "pulley_details": {
+        "purpose": "Changes the direction of effort to raise a load.",
+        "ideal MA": "1 (effort = load)",
+        "advantage": "Helps to apply force in a convenient direction (downward to lift upward)."
+      },
+      "wheel_axle_details": {
+        "why_used": "Rolling friction is less than sliding friction.",
+        "function": "Acts as a force multiplier. Effort applied to larger wheel, load on smaller axle.",
+        "examples": "Steering wheel of a car, door knob, screw driver"
+      },
+      "machine_care": [
+        "Keep machines clean and free from dust.",
+        "Paint iron parts to prevent rusting.",
+        "Lubricate moving parts from time to time to reduce friction and wear."
+      ],
+      "numerical_examples": [
+        {
+          "problem": "Effort 10 kgf lifts load 100 kgf",
+          "solution": "MA = 100/10 = 10"
+        },
+        {
+          "problem": "MA = 5, effort = 2 kgf",
+          "solution": "Load = 5 × 2 = 10 kgf"
+        },
+        {
+          "problem": "MA = 2, load = 15 kgf",
+          "solution": "Effort = 15/2 = 7.5 kgf"
+        },
+        {
+          "problem": "Lever 100 cm, effort 15 kgf at 40 cm from fulcrum",
+          "solution": "Load = (40/100) × 15 = 6 kgf"
+        },
+        {
+          "problem": "Fulcrum 30 cm from load, effort 90 cm from load",
+          "solution": "Load arm = 30 cm, Effort arm = 120 cm, MA = 120/30 = 4"
+        }
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Simple Machines",
+          "sub_topic": "Six Types and Examples",
+          "detailed_content": "There are six types of simple machines: (1) Lever—seesaw, crowbar, scissors; (2) Wheel and axle—steering wheel, screwdriver, bicycle wheel; (3) Pulley—well pulley, crane, flag pole; (4) Inclined plane—ramp, staircase, ladder; (5) Wedge—knife, axe, needle; (6) Screw—jar lid, screw, spiral staircase. Simple machines make work easier by multiplying force, changing direction of force, or increasing speed.",
+          "key_concepts": [
+            "lever",
+            "wheel and axle",
+            "pulley",
+            "inclined plane",
+            "wedge",
+            "screw",
+            "mechanical advantage"
+          ],
+          "formulas": [
+            "Mechanical Advantage (MA) = Load / Effort"
+          ],
+          "examples": [
+            "Lever: Seesaw, crowbar",
+            "Pulley: Drawing water from well",
+            "Inclined plane: Ramp for wheelchairs"
+          ],
+          "experiment": "Use a ruler and a pencil as a lever to lift a book; move the pencil closer to the book to see how less effort is needed."
+        },
+        {
+          "topic": "Lever",
+          "sub_topic": "Three Classes of Levers",
+          "detailed_content": "Levers are classified into three classes based on the relative positions of fulcrum (F), load (L), and effort (E): Class I—F is between L and E (seesaw, scissors, pliers); Class II—L is between F and E (wheelbarrow, nutcracker, bottle opener); Class III—E is between F and L (tongs, fishing rod, human forearm). Class I and II levers have MA > 1 (force multiplier); Class III has MA < 1 (speed multiplier).",
+          "key_concepts": [
+            "Class I lever",
+            "Class II lever",
+            "Class III lever",
+            "fulcrum",
+            "load",
+            "effort",
+            "mechanical advantage"
+          ],
+          "formulas": [
+            "MA = Load / Effort",
+            "MA > 1 for Class I and II",
+            "MA < 1 for Class III"
+          ],
+          "examples": [
+            "Class I: Seesaw, scissors, crowbar",
+            "Class II: Wheelbarrow, nutcracker",
+            "Class III: Tongs, fishing rod"
+          ],
+          "experiment": "Use a stapler (Class II), scissors (Class I), and tongs (Class III) to identify the positions of F, L, and E."
+        },
+        {
+          "topic": "Pulley",
+          "sub_topic": "Fixed and Movable Pulley",
+          "detailed_content": "A pulley is a grooved wheel that rotates on an axle with a rope running in the groove. A fixed pulley is attached to a rigid support and changes the direction of effort (pull down to lift up) but has MA = 1. A movable pulley moves with the load and provides MA = 2 (effort is half the load). A combination of fixed and movable pulleys (block and tackle) gives higher MA.",
+          "key_concepts": [
+            "fixed pulley",
+            "movable pulley",
+            "block and tackle",
+            "direction change",
+            "mechanical advantage"
+          ],
+          "formulas": [
+            "Fixed pulley MA = 1",
+            "Movable pulley MA = 2"
+          ],
+          "examples": [
+            "Fixed: Flag pole, well pulley",
+            "Movable: Construction cranes",
+            "Block and tackle: Elevators"
+          ],
+          "experiment": "Set up a single fixed pulley to lift a weight; note that pulling down lifts the weight up with same force."
+        },
+        {
+          "topic": "Inclined Plane",
+          "sub_topic": "Mechanical Advantage",
+          "detailed_content": "An inclined plane is a sloping surface used to raise heavy objects with less effort. The longer and less steep the incline, the less the effort required. Mechanical advantage increases with the length of the slope. Examples include ramps, staircases, ladders, and winding mountain roads. The trade-off is that the object must be moved over a longer distance.",
+          "key_concepts": [
+            "inclined plane",
+            "ramp",
+            "mechanical advantage",
+            "slope",
+            "effort reduction"
+          ],
+          "formulas": [
+            "MA = Length of slope / Height of slope"
+          ],
+          "examples": [
+            "Ramp for wheelchairs",
+            "Staircase",
+            "Winding mountain road",
+            "Ladder"
+          ],
+          "experiment": "Roll a toy car up a long gentle ramp vs a short steep ramp; the gentle ramp requires less force."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Light",
+      "definitions": {
+        "Light": "A form of energy that affects our eyes to produce the sensation of vision.",
+        "Luminous Body": "A body that shines/emit light by its own (e.g., sun, candle, lighted bulb, firefly).",
+        "Non-Luminous Body": "A body that does not emit light by its own; becomes visible when light from a luminous body falls on it (e.g., moon, earth, table).",
+        "Transparent Medium": "A medium through which light passes easily; objects can be distinctly seen across it (e.g., glass, air, water).",
+        "Translucent Medium": "A medium through which only a part of light passes; objects cannot be distinctly seen (e.g., ground glass, tracing paper, grease paper, oiled paper).",
+        "Opaque Medium": "A medium through which light cannot pass; objects cannot be seen through it (e.g., wooden screen, metallic sheets, black paper).",
+        "Ray of Light": "The light travelling in any one direction in a straight line.",
+        "Beam of Light": "A group of light rays given out from a source.",
+        "Rectilinear Propagation of Light": "The motion of light in a straight line path.",
+        "Pin Hole Camera": "A simple camera without a lens that uses a tiny hole to project an inverted image onto a screen. Works on the principle of rectilinear propagation of light.",
+        "Shadow": "A dark patch formed on a screen when an opaque object blocks light from a source.",
+        "Umbra": "The darkest portion of a shadow where no light reaches from the source (complete darkness).",
+        "Penumbra": "The less dark portion of a shadow where a portion of light reaches (partial brightness).",
+        "Eclipse": "When the sun, earth, and moon come in a straight line, one casts its shadow on the other.",
+        "Solar Eclipse": "When the moon comes between the sun and the earth, casting its shadow on the earth. Occurs on certain new moon's day.",
+        "Lunar Eclipse": "When the earth comes between the sun and the moon, casting its shadow on the moon. Occurs on certain full moon's night.",
+        "Annular Solar Eclipse": "When only the tip of the umbra of the moon falls on the earth, so the outer rim of the sun (corona) is visible as a ring."
+      },
+      "sources_of_light": {
+        "Natural": "Sun, firefly, stars, candle flame (natural fire)",
+        "Artificial": "Electric tubelight, burning candle, kerosene lamp, torch"
+      },
+      "rectilinear_propagation": {
+        "definition": "Light travels in a straight line path.",
+        "experiment": "Place a lighted candle on a table. Look at the flame through a straight drinking straw - clearly visible. Now bend the straw - the flame is not visible. This shows light travels in a straight line.",
+        "applications": [
+          "Pin hole camera",
+          "Formation of shadows",
+          "Formation of eclipses"
+        ]
+      },
+      "pinhole_camera": {
+        "image_type": "Real, inverted, and generally smaller than the object",
+        "why_inverted": "Light rays from the top of the object pass through the pinhole and reach the bottom of the screen; rays from the bottom reach the top.",
+        "factors_affecting_size": [
+          "Distance of screen from the pin hole",
+          "Distance of object in front of the pin hole"
+        ],
+        "effects": {
+          "bigger_hole": "Blurred image (multiple overlapping images)",
+          "object_moved_towards_pinhole": "Image size increases",
+          "screen_moved_away": "Image size increases",
+          "two_holes": "Two images formed, may overlap and blur"
+        }
+      },
+      "shadow_details": {
+        "formation": "Shadow is formed because light travels in straight lines. An opaque object blocks light, creating a dark region on the screen behind it.",
+        "umbra_vs_penumbra": {
+          "Umbra": "No light reaches; completely dark",
+          "Penumbra": "Partial light reaches; dim/less bright"
+        },
+        "only_penumbra_conditions": [
+          "Light source must be extended (not a point source)",
+          "Size of source bigger than the opaque object",
+          "Opaque object very close to the light source",
+          "Screen placed far from the object"
+        ],
+        "shadow_size": "If the screen is moved away from the object, the size of shadow increases.",
+        "noon_vs_morning": "Shadows at noon are shorter because the sun is directly overhead, causing sunlight to fall vertically.",
+        "birds_no_shadow": "Birds flying high don't cast visible shadows on earth because the umbra is absent and penumbra is too large and faint at that distance.",
+        "shadow_does_not_show": "The colour of the object (only shows outline and shape)."
+      },
+      "eclipse_details": {
+        "solar_eclipse": {
+          "when": "Moon comes between sun and earth",
+          "day": "Certain new moon's day (not every new moon due to orbital tilt)",
+          "shadow_on": "Earth"
+        },
+        "lunar_eclipse": {
+          "when": "Earth comes between sun and moon",
+          "night": "Certain full moon's night (not every full moon due to orbital tilt)",
+          "shadow_on": "Moon"
+        },
+        "why_not_every_month": "The Moon's orbit is slightly tilted with respect to Earth's orbit, so Sun, Earth, and Moon do not always line up perfectly."
+      },
+      "multiple_shadows": "An object can have more than one shadow if there are two or more light sources from different directions.",
+      "enriched_topics": [
+        {
+          "topic": "Rectilinear Propagation",
+          "sub_topic": "Light Travels in Straight Lines",
+          "detailed_content": "Light always travels in a straight line path—this property is called rectilinear propagation of light. This is why shadows are formed, why we cannot see around corners, and why pinhole cameras produce inverted images. The straight-line path of light is called a ray; a group of rays is called a beam.",
+          "key_concepts": [
+            "rectilinear propagation",
+            "ray of light",
+            "beam of light",
+            "straight line"
+          ],
+          "formulas": [],
+          "examples": [
+            "Light through a narrow slit forms a straight beam",
+            "Shadows prove light travels in straight lines"
+          ],
+          "experiment": "Align three cardboard pieces with holes; look through them—all holes must be in a straight line to see the light."
+        },
+        {
+          "topic": "Shadows",
+          "sub_topic": "Umbra and Penumbra",
+          "detailed_content": "A shadow has two parts: Umbra—the completely dark central region where no light reaches; Penumbra—the partially lit outer region where some light reaches. Umbra is formed when the light source is small (point source) or when the object completely blocks the light. Penumbra is formed when the light source is large (extended source). A solar eclipse has both umbra and penumbra regions.",
+          "key_concepts": [
+            "umbra",
+            "penumbra",
+            "point source",
+            "extended source",
+            "shadow formation"
+          ],
+          "formulas": [],
+          "examples": [
+            "Umbra: Total darkness in centre of shadow",
+            "Penumbra: Fuzzy edge of shadow"
+          ],
+          "experiment": "Hold a ball between a torch and a wall; observe the dark centre (umbra) and fuzzy edge (penumbra)."
+        },
+        {
+          "topic": "Pinhole Camera",
+          "sub_topic": "Working and Image Characteristics",
+          "detailed_content": "A pinhole camera works on the principle of rectilinear propagation of light. Light from the top of an object passes through the pinhole and forms the bottom of the image, and vice versa—producing an inverted (upside-down) image. The image is real (can be captured on a screen), inverted, and can be smaller or larger depending on the distance of the object and screen from the pinhole. If the hole is made bigger, the image becomes blurred.",
+          "key_concepts": [
+            "pinhole camera",
+            "inverted image",
+            "real image",
+            "rectilinear propagation",
+            "image blur"
+          ],
+          "formulas": [],
+          "examples": [
+            "Image of a tree appears upside down",
+            "Bigger hole = blurrier image",
+            "Smaller hole = sharper but dimmer image"
+          ],
+          "experiment": "Make a pinhole camera using a cardboard box, wax paper, and a pin; observe the inverted image of a candle."
+        },
+        {
+          "topic": "Eclipses",
+          "sub_topic": "Solar and Lunar Eclipse",
+          "detailed_content": "A solar eclipse occurs when the Moon comes between the Sun and Earth, casting its shadow on Earth (Sun-Moon-Earth alignment). It happens only on a new moon day. A lunar eclipse occurs when Earth comes between the Sun and Moon, casting its shadow on the Moon (Sun-Earth-Moon alignment). It happens only on a full moon day. Solar eclipse can be total, partial, or annular; lunar eclipse can be total or partial.",
+          "key_concepts": [
+            "solar eclipse",
+            "lunar eclipse",
+            "new moon",
+            "full moon",
+            "umbra",
+            "penumbra"
+          ],
+          "formulas": [],
+          "examples": [
+            "Solar eclipse: New moon day",
+            "Lunar eclipse: Full moon day",
+            "Total solar eclipse: Moon completely covers Sun"
+          ],
+          "experiment": "Use a globe (Earth), a small ball (Moon), and a torch (Sun) to demonstrate solar and lunar eclipse alignments."
+        },
+        {
+          "topic": "Reflection of Light",
+          "sub_topic": "Laws of Reflection",
+          "detailed_content": "When light falls on a smooth, shiny surface, it bounces back—this is called reflection. The two laws of reflection are: (1) The angle of incidence equals the angle of reflection (∠i = ∠r); (2) The incident ray, reflected ray, and the normal (perpendicular to the surface at the point of incidence) all lie in the same plane. Reflection allows us to see non-luminous objects and forms images in mirrors.",
+          "key_concepts": [
+            "reflection",
+            "angle of incidence",
+            "angle of reflection",
+            "normal",
+            "laws of reflection",
+            "mirror"
+          ],
+          "formulas": [
+            "∠i = ∠r"
+          ],
+          "examples": [
+            "Image in a plane mirror",
+            "Seeing your reflection in still water",
+            "Periscope uses reflection"
+          ],
+          "experiment": "Use a plane mirror, a laser pointer, and a protractor to verify that the angle of incidence equals the angle of reflection."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Magnetism",
+      "definitions": {
+        "Magnet": "A substance which has the property of attracting iron, nickel, and cobalt.",
+        "Magnetic Substances": "Substances that get attracted by a magnet (e.g., iron, steel, nickel, cobalt).",
+        "Non-Magnetic Substances": "Substances that do not get attracted by a magnet (e.g., wood, plastic, copper, aluminium, glass).",
+        "Natural Magnet": "Naturally occurring substances with magnetic properties (e.g., lodestone).",
+        "Artificial Magnet": "Man-made magnets created by magnetizing magnetic materials (e.g., bar magnet, horseshoe magnet).",
+        "Poles": "The ends of a magnet where the attractive property is maximum. A magnet has two poles: North pole and South pole.",
+        "Magnetic Field": "The space around a magnet in which a magnetic substance gets attracted towards the magnet.",
+        "Magnetic Induction": "When a piece of iron is placed near a magnet, it acquires magnetic properties temporarily. On removing the magnet, it loses them.",
+        "Electromagnet": "A magnet produced by passing electric current through a coil wound around a soft iron core.",
+        "Permanent Magnet": "A magnet that retains its magnetism for a long time (made of steel).",
+        "Temporary Magnet": "A magnet that loses its magnetism quickly (made of soft iron).",
+        "Magnetic Keeper": "A soft iron piece placed across the poles of a magnet during storage to preserve its magnetism.",
+        "Magnetic Compass": "An instrument with a magnetic needle that rests in the north-south direction, used to find geographic directions."
+      },
+      "properties_of_magnet": [
+        "Attractive property: A magnet attracts iron, nickel, cobalt. Maximum at the poles.",
+        "Directive property: A freely suspended magnet always rests in the north-south direction.",
+        "Like poles repel, unlike poles attract.",
+        "Poles always exist in pairs (cannot be separated).",
+        "If a magnet is broken, each piece becomes a magnet with both poles."
+      ],
+      "magnetic_field_details": {
+        "recognition": "Place a magnet below a sheet of stiff paper. Spread iron filings on it. Tap gently. The filings arrange in a definite pattern showing the magnetic field.",
+        "direction": "From north pole to south pole (outside the magnet).",
+        "strength": "Strong near the magnet, weak at a distance."
+      },
+      "earth_magnetism": {
+        "fact": "Earth acts like a giant magnet.",
+        "magnetic_poles": "Magnetic south is near geographic north; magnetic north is near geographic south.",
+        "evidence": "A freely suspended bar magnet always comes to rest in the north-south direction."
+      },
+      "making_magnets": {
+        "single_touch_method": "Place iron/steel bar on table. Stroke with a magnet along the length in one direction only, from one end to the other. Repeat 20-30 times. The bar becomes a magnet.",
+        "double_touch_method": "Use two magnets at the centre of the bar with opposite poles on the same side. Move them together towards one end, then back to the other end. Repeat 20 times each side.",
+        "electrical_method": "Wind insulated copper wire around the iron bar. Connect to a battery through a switch. Pass current. The bar becomes an electromagnet. End where current enters clockwise = South pole; other end = North pole.",
+        "magnetic_induction": "Bring a magnet near an iron nail. The nail becomes a temporary magnet. Remove the magnet - the nail loses magnetism."
+      },
+      "electromagnet": {
+        "core_material_temporary": "Soft iron",
+        "core_material_permanent": "Steel",
+        "increasing_strength": [
+          "By increasing the current in the coil",
+          "By increasing the total number of turns of the coil"
+        ],
+        "reversing_polarity": "By reversing the direction of current in the coil",
+        "uses": "Electric bell, electric motor, crane for lifting scrap metal, MRI machines"
+      },
+      "demagnetization": {
+        "ways": [
+          "By rough handling",
+          "By hammering the magnet repeatedly",
+          "By dropping the magnet repeatedly on a hard surface",
+          "By heating the magnet to a high temperature",
+          "By passing alternating current through a coil around the magnet (kept in east-west direction)"
+        ]
+      },
+      "temporary_vs_permanent": {
+        "Temporary": {
+          "material": "Soft iron",
+          "demagnetization": "Easily demagnetised",
+          "strength_control": "Magnetic strength can be changed"
+        },
+        "Permanent": {
+          "material": "Steel",
+          "demagnetization": "Not easily demagnetised",
+          "strength_control": "Magnetic strength cannot be changed"
+        }
+      },
+      "storing_magnets": [
+        "Store in magnetic keepers (soft iron pieces across poles).",
+        "Keepers provide a closed path for magnetic field lines, preventing loss of magnetism.",
+        "Keep magnets away from heat, hammering, and dropping.",
+        "Keep away from electronics and computer devices."
+      ],
+      "uses_of_magnets": [
+        "Permanent magnets in electrical measuring instruments (galvanometer, ammeter, voltmeter).",
+        "Magnets in electric motors, dynamo, speaker, computer hard drives.",
+        "Magnetic compass for finding geographic direction (sailors, pilots).",
+        "Electromagnets in cranes for lifting scrap metal.",
+        "MRI machines in hospitals."
+      ],
+      "artificial_magnet_shapes": "Bar magnet, U-shaped (horseshoe) magnet, ring magnet, cylindrical magnet",
+      "why_artificial_preferred": [
+        "Can be made much stronger than natural magnets.",
+        "Magnetic strength can be controlled and increased.",
+        "Can be made in different shapes for specific applications.",
+        "Can be easily made in large numbers in factories.",
+        "More stable over time; natural magnets (lodestone) are brittle and weaker."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Magnetic Field",
+          "sub_topic": "Field Lines and Properties",
+          "detailed_content": "A magnetic field is the region around a magnet where its magnetic force can be detected. Magnetic field lines are imaginary lines that represent the direction and strength of the magnetic field. Field lines emerge from the North pole and enter the South pole outside the magnet, and run from South to North inside the magnet, forming closed loops. Field lines never intersect each other. The density of field lines indicates field strength—closer lines mean a stronger field.",
+          "key_concepts": [
+            "magnetic field",
+            "field lines",
+            "North pole",
+            "South pole",
+            "closed loops",
+            "field strength"
+          ],
+          "formulas": [],
+          "examples": [
+            "Field lines from N to S outside magnet",
+            "Denser lines near poles = stronger field"
+          ],
+          "experiment": "Sprinkle iron filings on paper placed over a bar magnet; the filings align along the magnetic field lines."
+        },
+        {
+          "topic": "Magnetic Materials",
+          "sub_topic": "Ferromagnetic, Paramagnetic, Diamagnetic",
+          "detailed_content": "Materials are classified by their magnetic behaviour: Ferromagnetic materials (iron, nickel, cobalt, steel) are strongly attracted to magnets and can be magnetised. Paramagnetic materials (aluminium, platinum) are weakly attracted. Diamagnetic materials (copper, gold, bismuth, water) are weakly repelled. Only ferromagnetic materials are used to make permanent magnets.",
+          "key_concepts": [
+            "ferromagnetic",
+            "paramagnetic",
+            "diamagnetic",
+            "magnetic attraction",
+            "magnetisation"
+          ],
+          "formulas": [],
+          "examples": [
+            "Ferromagnetic: Iron nail, steel paperclip",
+            "Paramagnetic: Aluminium foil",
+            "Diamagnetic: Copper wire, water"
+          ],
+          "experiment": "Test various objects (iron nail, copper coin, aluminium foil, plastic pen) with a magnet to classify them."
+        },
+        {
+          "topic": "Making Magnets",
+          "sub_topic": "Methods of Magnetisation",
+          "detailed_content": "Magnets can be made from magnetic materials by: (1) Stroking method—rubbing a steel bar repeatedly in one direction with a magnet's pole; (2) Electrical method—winding insulated copper wire around a steel bar and passing electric current (electromagnet); (3) Heating and cooling in a magnetic field. Temporary magnets (like electromagnets) lose magnetism quickly; permanent magnets (like bar magnets) retain it for a long time.",
+          "key_concepts": [
+            "stroking method",
+            "electrical method",
+            "electromagnet",
+            "temporary magnet",
+            "permanent magnet"
+          ],
+          "formulas": [],
+          "examples": [
+            "Stroking: Rubbing iron nail with a bar magnet",
+            "Electrical: Electromagnet in a scrapyard crane"
+          ],
+          "experiment": "Stroke an iron nail 30-40 times in one direction with a magnet; test if it can now pick up paper clips."
+        },
+        {
+          "topic": "Uses of Magnets",
+          "sub_topic": "Practical Applications",
+          "detailed_content": "Magnets have numerous practical applications: (1) In electric motors and generators—convert electrical energy to mechanical energy and vice versa; (2) In loudspeakers and microphones—convert electrical signals to sound; (3) In magnetic compass—shows direction (North-South); (4) In MRI machines—medical imaging; (5) In scrap yards—electromagnets separate iron from waste; (6) In data storage—hard disks, credit card strips; (7) In refrigerator doors—magnetic seals.",
+          "key_concepts": [
+            "electric motor",
+            "generator",
+            "loudspeaker",
+            "compass",
+            "MRI",
+            "electromagnet",
+            "data storage"
+          ],
+          "formulas": [],
+          "examples": [
+            "Compass needle aligns North-South",
+            "Electromagnet lifts heavy iron in scrapyards",
+            "Hard disk stores data magnetically"
+          ],
+          "experiment": "Use a magnetic compass to find the direction; observe the needle always points North."
+        }
+      ]
+    }
+  ]
+}
