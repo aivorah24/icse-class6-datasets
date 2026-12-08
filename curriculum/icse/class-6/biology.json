@@ -444,7 +444,7 @@
             ],
             "Question Bank": {
               "chapter": "Plant Life",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -482,18 +482,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as photosynthesis?",
-                    "options": [
-                      "photosynthesis",
-                      "glucose",
-                      "chlorophyll",
-                      "stomata"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -502,6 +490,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define photosynthesi is a concept covered in the Plant Life chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -532,13 +526,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of photosynthesis in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -547,18 +534,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Place a potted plant in darkness for 24 hours (destarch), th...' and explain what it demonstrates about photosynthesis.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where photosynthesis is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -1039,7 +1014,7 @@
             ],
             "Question Bank": {
               "chapter": "Plant Life",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -1077,18 +1052,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as transpiration?",
-                    "options": [
-                      "transpiration",
-                      "stomata",
-                      "transpiration pull",
-                      "cooling"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -1097,6 +1060,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define transpiration is a concept covered in the Plant Life chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -1127,13 +1096,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of transpiration in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -1142,18 +1104,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Cover a potted plant with a polythene bag; place in sunlight...' and explain what it demonstrates about transpiration.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where transpiration is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -1634,7 +1584,7 @@
             ],
             "Question Bank": {
               "chapter": "Plant Life",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -1672,18 +1622,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as calyx?",
-                    "options": [
-                      "calyx",
-                      "corolla",
-                      "androecium",
-                      "gynoecium"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -1692,6 +1630,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define calyx and ide is a concept covered in the Plant Life chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -1722,13 +1666,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of calyx in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -1737,18 +1674,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Dissect a hibiscus flower: remove sepals, petals, stamens, a...' and explain what it demonstrates about calyx.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where calyx is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -2229,7 +2154,7 @@
             ],
             "Question Bank": {
               "chapter": "Plant Life",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -2267,18 +2192,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as pollination?",
-                    "options": [
-                      "pollination",
-                      "self-pollination",
-                      "cross-pollination",
-                      "fertilization"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -2287,6 +2200,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define pollination a is a concept covered in the Plant Life chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -2317,13 +2236,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of pollination in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -2332,18 +2244,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Observe a flower being visited by a bee; note pollen stickin...' and explain what it demonstrates about pollination.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where pollination is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -2824,7 +2724,7 @@
             ],
             "Question Bank": {
               "chapter": "Plant Life",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -2862,18 +2762,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as fruit?",
-                    "options": [
-                      "fruit",
-                      "seed",
-                      "pericarp",
-                      "epicarp"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -2882,6 +2770,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define fruit and ide is a concept covered in the Plant Life chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -2912,13 +2806,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of fruit in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -2927,18 +2814,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Cut a mango fruit lengthwise; observe epicarp (skin), mesoca...' and explain what it demonstrates about fruit.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where fruit is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -3419,7 +3294,7 @@
             ],
             "Question Bank": {
               "chapter": "Plant Life",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -3457,18 +3332,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as germination?",
-                    "options": [
-                      "germination",
-                      "imbibition",
-                      "radicle",
-                      "plumule"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -3477,6 +3340,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define germination a is a concept covered in the Plant Life chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -3507,13 +3376,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of germination in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -3522,18 +3384,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Germinate bean seeds on moist cotton; observe radicle emergi...' and explain what it demonstrates about germination.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where germination is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -4014,7 +3864,7 @@
             ],
             "Question Bank": {
               "chapter": "Plant Life",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -4052,18 +3902,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as vegetative propagation?",
-                    "options": [
-                      "vegetative propagation",
-                      "cutting",
-                      "grafting",
-                      "layering"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -4072,6 +3910,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define vegetative pr is a concept covered in the Plant Life chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -4102,13 +3946,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of vegetative propagation in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -4117,18 +3954,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Plant a rose stem cutting in moist soil; after a few weeks, ...' and explain what it demonstrates about vegetative propagation.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where vegetative propagation is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -4623,7 +4448,7 @@
             ],
             "Question Bank": {
               "chapter": "The Cell",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -4661,18 +4486,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as cell theory?",
-                    "options": [
-                      "cell theory",
-                      "Schleiden",
-                      "Schwann",
-                      "Virchow"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -4681,6 +4494,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define cell theory a is a concept covered in the The Cell chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -4711,13 +4530,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of cell theory in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -4726,18 +4538,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Observe cork slices under a compound microscope; see the box...' and explain what it demonstrates about cell theory.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where cell theory is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -5218,7 +5018,7 @@
             ],
             "Question Bank": {
               "chapter": "The Cell",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -5256,18 +5056,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as nucleus?",
-                    "options": [
-                      "nucleus",
-                      "mitochondria",
-                      "ribosomes",
-                      "ER"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -5276,6 +5064,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define nucleus and i is a concept covered in the The Cell chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -5306,13 +5100,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of nucleus in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -5321,18 +5108,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Observe onion peel cells under microscope with iodine stain;...' and explain what it demonstrates about nucleus.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where nucleus is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -5813,7 +5588,7 @@
             ],
             "Question Bank": {
               "chapter": "The Cell",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -5851,18 +5626,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as chromosomes?",
-                    "options": [
-                      "chromosomes",
-                      "genes",
-                      "DNA",
-                      "heredity"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -5871,6 +5634,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define chromosomes a is a concept covered in the The Cell chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -5901,13 +5670,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of chromosomes in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -5916,18 +5678,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Draw a diagram of chromosomes; label autosomes and sex chrom...' and explain what it demonstrates about chromosomes.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where chromosomes is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -6422,7 +6172,7 @@
             ],
             "Question Bank": {
               "chapter": "The Cell",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -6460,18 +6210,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as microscope?",
-                    "options": [
-                      "microscope",
-                      "simple",
-                      "compound",
-                      "magnification"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -6480,6 +6218,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define microscope an is a concept covered in the The Cell chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -6510,13 +6254,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of microscope in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -6525,18 +6262,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Prepare a slide of onion peel (iodine stain) and human cheek...' and explain what it demonstrates about microscope.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where microscope is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -7033,7 +6758,7 @@
             ],
             "Question Bank": {
               "chapter": "Human Body",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -7071,18 +6796,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as nutrition?",
-                    "options": [
-                      "nutrition",
-                      "ingestion",
-                      "digestion",
-                      "absorption"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -7091,6 +6804,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define nutrition and is a concept covered in the Human Body chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -7121,13 +6840,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of nutrition in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -7136,18 +6848,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Trace the path of food through the digestive system using a ...' and explain what it demonstrates about nutrition.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where nutrition is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -7642,7 +7342,7 @@
             ],
             "Question Bank": {
               "chapter": "Human Body",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -7680,18 +7380,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as enzymes?",
-                    "options": [
-                      "enzymes",
-                      "amylase",
-                      "pepsin",
-                      "trypsin"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -7700,6 +7388,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define enzymes and i is a concept covered in the Human Body chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -7730,13 +7424,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of enzymes in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -7745,18 +7432,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Chew a piece of bread for 1-2 minutes; notice it becomes swe...' and explain what it demonstrates about enzymes.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where enzymes is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -8237,7 +7912,7 @@
             ],
             "Question Bank": {
               "chapter": "Human Body",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -8275,18 +7950,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as teeth?",
-                    "options": [
-                      "teeth",
-                      "incisors",
-                      "canines",
-                      "premolars"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -8295,6 +7958,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define teeth and ide is a concept covered in the Human Body chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -8325,13 +7994,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of teeth in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -8340,18 +8002,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Look in a mirror and count your teeth; identify incisors, ca...' and explain what it demonstrates about teeth.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where teeth is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -8832,7 +8482,7 @@
             ],
             "Question Bank": {
               "chapter": "Human Body",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -8870,18 +8520,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as breathing?",
-                    "options": [
-                      "breathing",
-                      "inhalation",
-                      "exhalation",
-                      "diaphragm"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -8890,6 +8528,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define breathing and is a concept covered in the Human Body chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -8920,13 +8564,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of breathing in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -8935,18 +8572,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Place hands on chest; breathe in deeply (chest expands) and ...' and explain what it demonstrates about breathing.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where breathing is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -9427,7 +9052,7 @@
             ],
             "Question Bank": {
               "chapter": "Human Body",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -9465,18 +9090,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as alveoli?",
-                    "options": [
-                      "alveoli",
-                      "gas exchange",
-                      "diffusion",
-                      "oxygen"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -9485,6 +9098,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define alveoli and i is a concept covered in the Human Body chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -9515,13 +9134,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of alveoli in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -9530,18 +9142,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Breathe out into lime water; it turns milky (CO2 in exhaled ...' and explain what it demonstrates about alveoli.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where alveoli is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -10022,7 +9622,7 @@
             ],
             "Question Bank": {
               "chapter": "Human Body",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -10060,18 +9660,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as heart?",
-                    "options": [
-                      "heart",
-                      "atria",
-                      "ventricles",
-                      "valves"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -10080,6 +9668,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define heart and ide is a concept covered in the Human Body chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -10110,13 +9704,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of heart in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -10125,18 +9712,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Feel your pulse at the wrist (radial artery) for 15 seconds;...' and explain what it demonstrates about heart.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where heart is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -10630,7 +10205,7 @@
             ],
             "Question Bank": {
               "chapter": "Health and Hygiene",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -10668,18 +10243,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as balanced diet?",
-                    "options": [
-                      "balanced diet",
-                      "carbohydrates",
-                      "proteins",
-                      "fats"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -10688,6 +10251,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define balanced diet is a concept covered in the Health and Hygiene chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -10718,13 +10287,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of balanced diet in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -10733,18 +10295,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Plan a balanced diet for one day including all food groups; ...' and explain what it demonstrates about balanced diet.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where balanced diet is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -11225,7 +10775,7 @@
             ],
             "Question Bank": {
               "chapter": "Health and Hygiene",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -11263,18 +10813,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as vaccination?",
-                    "options": [
-                      "vaccination",
-                      "vaccine",
-                      "immunity",
-                      "antibodies"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -11283,6 +10821,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define vaccination a is a concept covered in the Health and Hygiene chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -11313,13 +10857,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of vaccination in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -11328,18 +10865,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Check your immunisation card; list all vaccines received. Di...' and explain what it demonstrates about vaccination.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where vaccination is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -11820,7 +11345,7 @@
             ],
             "Question Bank": {
               "chapter": "Health and Hygiene",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -11858,18 +11383,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as first aid?",
-                    "options": [
-                      "first aid",
-                      "cuts",
-                      "burns",
-                      "nose bleed"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -11878,6 +11391,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define first aid and is a concept covered in the Health and Hygiene chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -11908,13 +11427,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of first aid in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -11923,18 +11435,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Practice applying a bandage to a friend's arm; learn the Hei...' and explain what it demonstrates about first aid.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where first aid is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -12431,7 +11931,7 @@
             ],
             "Question Bank": {
               "chapter": "Adaptation",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -12469,18 +11969,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as adaptation?",
-                    "options": [
-                      "adaptation",
-                      "structural",
-                      "functional",
-                      "behavioural"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -12489,6 +11977,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define adaptation an is a concept covered in the Adaptation chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -12519,13 +12013,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of adaptation in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -12534,18 +12021,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Observe animals in a zoo or park; identify structural (body ...' and explain what it demonstrates about adaptation.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where adaptation is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -13026,7 +12501,7 @@
             ],
             "Question Bank": {
               "chapter": "Adaptation",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -13064,18 +12539,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as aquatic plants?",
-                    "options": [
-                      "aquatic plants",
-                      "floating",
-                      "submerged",
-                      "fixed"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -13084,6 +12547,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define aquatic plant is a concept covered in the Adaptation chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -13114,13 +12583,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of aquatic plants in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -13129,18 +12591,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Collect samples of floating (duckweed), submerged (Hydrilla)...' and explain what it demonstrates about aquatic plants.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where aquatic plants is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -13621,7 +13071,7 @@
             ],
             "Question Bank": {
               "chapter": "Adaptation",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -13659,18 +13109,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as fish?",
-                    "options": [
-                      "fish",
-                      "streamlined",
-                      "gills",
-                      "fins"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -13679,6 +13117,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define fish and iden is a concept covered in the Adaptation chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -13709,13 +13153,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of fish in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -13724,18 +13161,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Observe a fish in an aquarium; note body shape, fin movement...' and explain what it demonstrates about fish.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where fish is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -14216,7 +13641,7 @@
             ],
             "Question Bank": {
               "chapter": "Adaptation",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -14254,18 +13679,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as desert?",
-                    "options": [
-                      "desert",
-                      "xerophyte",
-                      "cactus",
-                      "spines"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -14274,6 +13687,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define desert and id is a concept covered in the Adaptation chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -14304,13 +13723,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of desert in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -14319,18 +13731,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Compare a cactus with a normal plant; observe spines vs leav...' and explain what it demonstrates about desert.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where desert is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -14811,7 +14211,7 @@
             ],
             "Question Bank": {
               "chapter": "Adaptation",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -14849,18 +14249,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as mountain?",
-                    "options": [
-                      "mountain",
-                      "aerial",
-                      "cone-shaped",
-                      "needle leaves"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -14869,6 +14257,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define mountain and  is a concept covered in the Adaptation chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -14899,13 +14293,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of mountain in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -14914,18 +14301,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Observe a bird in flight; note body shape, wing movement, fe...' and explain what it demonstrates about mountain.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where mountain is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
@@ -15406,7 +14781,7 @@
             ],
             "Question Bank": {
               "chapter": "Adaptation",
-              "total_questions": 13,
+              "total_questions": 10,
               "questions": {
                 "multiple_choice": [
                   {
@@ -15444,18 +14819,6 @@
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Which of these is NOT the same as polar?",
-                    "options": [
-                      "polar",
-                      "arctic",
-                      "grassland",
-                      "blubber"
-                    ],
-                    "correct_answer": 1,
-                    "difficulty": "medium",
-                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
@@ -15464,6 +14827,12 @@
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Remember: Define polar and ide is a concept covered in the Adaptation chapter of biology. (True/False)",
+                    "correct_answer": "True",
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   }
                 ],
                 "short_answer": [
@@ -15494,13 +14863,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Evaluate"
-                  },
-                  {
-                    "question": "Describe the importance of polar in biology with real-life examples.",
-                    "expected_length": "200-250 words",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
@@ -15509,18 +14871,6 @@
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Describe the experiment 'Research polar and grassland animals; create a chart of thei...' and explain what it demonstrates about polar.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Apply"
-                  },
-                  {
-                    "question": "Think of a situation in your daily life where polar is relevant. Describe it and explain the connection.",
-                    "difficulty": "hard",
-                    "marks": 5,
-                    "bloom_level": "Create"
                   }
                 ]
               },
