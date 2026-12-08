@@ -5,42 +5,42 @@
   "generated_from": "icse_class6_complete.json",
   "subjects": {
     "physics": {
-      "display": "physics",
+      "display": "Physics",
       "chapters": 6,
       "topics": 28
     },
     "chemistry": {
-      "display": "chemistry",
+      "display": "Chemistry",
       "chapters": 5,
       "topics": 60
     },
     "biology": {
-      "display": "biology",
+      "display": "Biology",
       "chapters": 5,
       "topics": 26
     },
     "mathematics": {
-      "display": "mathematics",
+      "display": "Mathematics",
       "chapters": 22,
       "topics": 23
     },
     "history_civics": {
-      "display": "history and civics",
+      "display": "History & Civics",
       "chapters": 8,
       "topics": 9
     },
     "geography": {
-      "display": "geography",
+      "display": "Geography",
       "chapters": 6,
       "topics": 6
     },
     "computer_applications": {
-      "display": "computer applications",
+      "display": "Computer Applications",
       "chapters": 8,
       "topics": 8
     },
     "general_knowledge": {
-      "display": "general knowledge",
+      "display": "General Knowledge",
       "chapters": 8,
       "topics": 8
     },
