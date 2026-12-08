@@ -1,7 +1,7 @@
 {
   "board": "ICSE",
   "grade": 6,
-  "curriculum_version": "1.1",
+  "curriculum_version": "2.0",
   "generated_from": "icse_class6_complete.json",
   "subjects": {
     "physics": {

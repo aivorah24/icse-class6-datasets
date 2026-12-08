@@ -5,7 +5,7 @@
     "subject": "Geography",
     "subject_key": "geography",
     "academic_year": "2026-27",
-    "curriculum_version": "1.1",
+    "curriculum_version": "2.0",
     "total_chapters": 6
   },
   "chapters": [
@@ -20,91 +20,102 @@
       "topics": [
         {
           "Learning objectives": [
-            "Define and explain the concept of physical map as it relates to Representation of Geographical Features (Maps) in geography.",
-            "Identify and describe the relationship between physical map and political map.",
-            "Apply the concept of physical map to explain real-world phenomena such as A physical map of India shows the Himalayas and the Deccan Plateau..",
-            "Compare different aspects of Representation of Geographical Features (Maps) and explain why this topic is important in the study of geography."
+            "Remember: Define physical map and identify its key characteristics in the context of Representation of Geographical Features (Maps).",
+            "Understand: Explain in your own words the relationship between physical map and political map.",
+            "Apply: Use the concept of physical map to explain the real-world example: A physical map of India shows the Himalayas and the Deccan Plateau..",
+            "Analyze: Compare and contrast physical map, political map, and thematic map to distinguish their unique features.",
+            "Create: Design or justify a real-life application of physical map and explain its importance in geography."
           ],
-          "Textbook explanation": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps focus on a specific theme like population, climate, or resources. By scale: large-scale (detailed, small area) and small-scale (general, large area). Understanding map types helps us choose the right map for the right task.\n\n**Key Concepts:**\n- physical map\n- political map\n- thematic map\n- scale\n- purpose\n\n**Examples:**\n- A physical map of India shows the Himalayas and the Deccan Plateau.\n- A thematic map of India showing rainfall distribution.\n\n**Experiment:** Find three different types of maps (physical, political, thematic) and compare what each shows about the same region.",
-          "Simplified explanation": "Let's understand **Representation of Geographical Features (Maps)** in simple words:\n\nMaps are classified by purpose: (1) Physical maps show natural features like mountains. rivers and plains; (2) Political maps show countries states and cities with boundaries; (3) Thematic maps focus on a specific theme like population climate or resources.. By scale: large-scale (detailed, small area) and small-scale (general, large area). Understanding map types helps us choose the right map for the right task.\n\n**Think of it like this:** Imagine physical map is like something you see every day. Just as everyday things have their own rules, physical map follows the rules of geography.  For example, A physical map of India shows the Himalayas and the Deccan Plateau..",
+          "Textbook explanation": "**Representation of Geographical Features (Maps)** is an important topic in Geography for Class 6. Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps focus on a specific theme like population, climate, or resources. By scale: large-scale (detailed, small area) and small-scale (general, large area). Understanding map types helps us choose the right map for the right task.\n\n\n**Key Concepts:**\n- physical map\n- political map\n- thematic map\n- scale\n- purpose\n\n\n**Examples:**\n- A physical map of India shows the Himalayas and the Deccan Plateau.\n- A thematic map of India showing rainfall distribution.\n\n\n**Experiment:** Find three different types of maps (physical, political, thematic) and compare what each shows about the same region.\n\n\n**Summary:** Representation of Geographical Features (Maps) introduces the concepts of physical map, political map, thematic map, scale, which are essential for understanding geography at the Class 6 level.",
+          "Simplified explanation": "Let's understand **Representation of Geographical Features (Maps)** in simple words:\n\nMaps are classified by purpose: (1) Physical maps show natural features like mountains. rivers and plains; (2) Political maps show countries states and cities with boundaries; (3) Thematic maps focus on a specific theme like population climate or resources.. By scale: large-scale (detailed, small area) and small-scale (general, large area). Understanding map types helps us choose the right map for the right task.\n\n**Think of it like this:** Imagine physical map is like something you see every day. Representation of Geographical Features (Maps) is like something you see and use every day.  For example, A physical map of India shows the Himalayas and the Deccan Plateau..\n\n**Why is this important?** Understanding Representation of Geographical Features (Maps) helps you make sense of the world and prepares you for bigger ideas in geography.",
           "Storytelling script": {
             "script_title": "The Story of Representation of Geographical Features (Maps)",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
-            "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 153,
-            "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
+            "estimated_total_duration_seconds": 175,
+            "estimated_word_count": 202,
+            "narration_style": "Conversational, warm, like a knowledgeable older sibling or favorite teacher. Pace: 130-150 wpm.",
+            "three_act_structure": {
+              "act_1_hook": "Scenes 1 — Grab attention, introduce the topic with curiosity",
+              "act_2_body": "Scenes 2 to N-1 — Explain concepts, definitions, examples, experiment",
+              "act_3_conclusion": "Final scene — Recap, celebrate learning, tease next topic"
+            },
             "voice_recommendations": {
-              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
+              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms. Smile while speaking to add warmth.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of physical map... Did you know? Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; ( Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, A physical map of India shows the Himalayas and the Deccan Plateau.. And did you know? A thematic map of India showing rainfall distribution..  Here's a fun experiment you can try! Find three different types of maps (physical, political, thematic) and compare what each shows about the same region. Wow! Today we discovered the amazing world of physical map. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Have you ever wondered about physical map? Well, today we're going on an adventure to discover the amazing world of Representation of Geographical Features (Maps)! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go! So, what exactly is physical map? Simply put, Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and citie Let me break it down for you... Now, you might be thinking — where do I see this in real life? Great question! Look no further than A physical map of India shows the Himalayas and the Deccan Plateau.. Another example is A thematic map of India showing rainfall distribution.. See? It's everywhere around you! Here's the fun part — you can try this yourself! Find three different types of maps (physical, political, thematic) and compare what each shows about the same region. Wow! What an amazing journey! Today we discovered the world of physical map. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
             "scenes": [
               {
                 "scene_number": 1,
-                "scene_title": "The Curious Beginning",
-                "setting": "A bright, welcoming classroom or outdoor setting that feels friendly and safe for young learners.",
+                "scene_title": "HOOK — The Curious Beginning",
+                "setting": "A bright, welcoming environment (classroom, garden, or home) that feels safe and friendly for young learners.",
                 "characters": [
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of physical map...",
-                "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
-                "duration_seconds": 30,
-                "tone": "Wonder and curiosity",
-                "background_music": "Light, playful instrumental — soft piano or music box quality"
+                "dialogue": "Have you ever wondered about physical map? Well, today we're going on an adventure to discover the amazing world of Representation of Geographical Features (Maps)! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go!",
+                "visual_direction": "Open with a vibrant animated title card. Show the narrator in a colorful environment. Use a 'zoom-in' effect on the topic name to create excitement.",
+                "duration_seconds": 25,
+                "tone": "Curious, energetic, inviting",
+                "background_music": "Light, playful instrumental — soft piano or music box quality",
+                "on_screen_text": "Today's Adventure: Representation of Geographical Features (Maps)"
               },
               {
                 "scene_number": 2,
-                "scene_title": "Discovering the Concept",
+                "scene_title": "BODY — Discovering the Concept",
                 "setting": "A magical learning space where concepts come to life visually.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; ( Let me tell you more...",
-                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
-                "duration_seconds": 45,
-                "tone": "Informative and engaging",
-                "background_music": "Continue light background, slightly more upbeat"
+                "dialogue": "So, what exactly is physical map? Simply put, Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and citie Let me break it down for you...",
+                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text. One shot per sentence for clarity.",
+                "duration_seconds": 40,
+                "tone": "Informative, engaging, clear",
+                "background_music": "Continue light background, slightly more upbeat",
+                "on_screen_text": "Key Idea: physical map"
               },
               {
                 "scene_number": 3,
-                "scene_title": "Seeing It in Real Life",
+                "scene_title": "BODY — Seeing It in Real Life",
                 "setting": "Real-world scenarios relevant to the topic.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, A physical map of India shows the Himalayas and the Deccan Plateau.. And did you know? A thematic map of India showing rainfall distribution.. ",
-                "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
-                "duration_seconds": 40,
-                "tone": "Relatable and practical",
-                "background_music": "Warm, reassuring melody"
+                "dialogue": "Now, you might be thinking — where do I see this in real life? Great question! Look no further than A physical map of India shows the Himalayas and the Deccan Plateau.. Another example is A thematic map of India showing rainfall distribution.. See? It's everywhere around you!",
+                "visual_direction": "Show 2-3 relatable real-world examples with illustrations or short clips. Use split-screen to compare. Add labels to each example.",
+                "duration_seconds": 35,
+                "tone": "Relatable, enthusiastic",
+                "background_music": "Warm, reassuring melody",
+                "on_screen_text": "Real-World Examples"
               },
               {
                 "scene_number": 4,
-                "scene_title": "Let's Try It Ourselves",
-                "setting": "A safe home or lab setting with simple materials.",
+                "scene_title": "BODY — Let's Try It Ourselves",
+                "setting": "A safe home or lab setting with simple, visible materials.",
                 "characters": [
                   "Narrator",
                   "Demonstrator (hands visible)"
                 ],
-                "dialogue": "Here's a fun experiment you can try! Find three different types of maps (physical, political, thematic) and compare what each shows about the same region.",
-                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add safety reminders on screen.",
-                "duration_seconds": 60,
-                "tone": "Exciting and hands-on",
-                "background_music": "Upbeat, encouraging tune"
+                "dialogue": "Here's the fun part — you can try this yourself! Find three different types of maps (physical, political, thematic) and compare what each shows about the same region.",
+                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add numbered steps and safety reminders on screen.",
+                "duration_seconds": 50,
+                "tone": "Exciting, hands-on, encouraging",
+                "background_music": "Upbeat, curious tune",
+                "on_screen_text": "Try This Experiment!"
               },
               {
                 "scene_number": 5,
-                "scene_title": "What We Learned Today",
+                "scene_title": "CONCLUSION — What We Learned Today",
                 "setting": "Return to the opening setting, now filled with visual summaries.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Wow! Today we discovered the amazing world of physical map. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
-                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a preview of the next topic.",
+                "dialogue": "Wow! What an amazing journey! Today we discovered the world of physical map. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
+                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a teaser for the next topic. Include a 'Well Done!' celebration graphic.",
                 "duration_seconds": 25,
-                "tone": "Encouraging and warm",
-                "background_music": "Gentle, uplifting conclusion melody"
+                "tone": "Encouraging, warm, celebratory",
+                "background_music": "Gentle, uplifting conclusion melody",
+                "on_screen_text": "Key Takeaway: physical map"
               }
             ],
             "production_notes": [
@@ -112,7 +123,9 @@
               "Use consistent character designs and color palette throughout the series.",
               "Add subtitles/captions for accessibility and reinforcement.",
               "Include a 2-second pause between scenes for visual transitions.",
-              "Ensure all scientific/technical terms are pronounced clearly and correctly."
+              "Ensure all scientific/technical terms are pronounced clearly and correctly.",
+              "Follow one-shot-per-sentence guideline for visual clarity.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Animated title card",
@@ -121,7 +134,8 @@
               "Real-world example illustrations",
               "Experiment demonstration footage or animation",
               "Summary/recap cards",
-              "Background music tracks (5 mood variations)"
+              "Background music tracks (5 mood variations)",
+              "End screen with 'Next Topic' teaser"
             ]
           },
           "Static video": {
@@ -197,7 +211,8 @@
               "Use smooth transitions between frames (fade or slide, not flashy).",
               "Ensure text is readable on small screens (mobile-first design).",
               "Add progress indicator (e.g., 'Slide 3 of 8').",
-              "Include end screen with 'Next Topic' preview and subscribe/call-to-action."
+              "Include end screen with 'Next Topic' preview and subscribe/call-to-action.",
+              "Avoid text-heavy scenes — match narration to visuals."
             ],
             "assets_to_prepare": [
               "Slide template (master design)",
@@ -211,7 +226,7 @@
           },
           "Audio narration": {
             "audio_title": "Audio Narration: Representation of Geographical Features (Maps)",
-            "audio_type": "Educational narration with music cues",
+            "audio_type": "Educational narration with music cues (podcast format)",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 60,
             "estimated_word_count": 126,
@@ -259,7 +274,7 @@
             "segments": [
               {
                 "segment": 1,
-                "cue": "[MUSIC FADE IN — light, playful]",
+                "cue": "[MUSIC FADE IN — light, playful — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Hello, young learners! Welcome back to our geography adventure. I'm so excited to explore something amazing with you today.",
                 "tone": "Warm, welcoming, energetic",
@@ -269,7 +284,7 @@
               },
               {
                 "segment": 2,
-                "cue": "[MUSIC FADE OUT]",
+                "cue": "[MUSIC FADE OUT — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Today, we're diving into a very important topic: Representation of Geographical Features (Maps). Are you ready? Let's begin!",
                 "tone": "Building anticipation",
@@ -279,7 +294,7 @@
               },
               {
                 "segment": 3,
-                "cue": "[MUSIC — very soft, under narration]",
+                "cue": "[MUSIC — very soft, under narration — -25dB]",
                 "speaker": "Narrator",
                 "text": "Now, let's see this in action. A physical map of India shows the Himalayas and the Deccan Plateau.. A thematic map of India showing rainfall distribution..",
                 "tone": "Conversational, relatable",
@@ -299,7 +314,7 @@
               },
               {
                 "segment": 5,
-                "cue": "[MUSIC FADE IN — uplifting]",
+                "cue": "[MUSIC FADE IN — uplifting — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Wow! You've done an amazing job learning about Representation of Geographical Features (Maps) today. Remember, geography is everywhere around us. Keep exploring, keep asking questions, and I'll see you in the next lesson. Bye!",
                 "tone": "Warm, encouraging, friendly farewell",
@@ -315,7 +330,8 @@
               "Ensure consistent volume across all segments.",
               "Add subtle reverb for a polished sound (not too much).",
               "Review for correct pronunciation of all technical terms before finalizing.",
-              "Include a 2-second silence at start and end for editing flexibility."
+              "Include a 2-second silence at start and end for editing flexibility.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Background music track 1 (light, playful) — intro",
@@ -361,8 +377,8 @@
                 "answer": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps focus on a specific theme like population, climate, o..."
               },
               {
-                "question": "Why is physical map important?",
-                "answer": "physical map is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
+                "question": " Why is physical map important to learn?",
+                "answer": "physical map is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
               },
               {
                 "question": "Where do we see physical map in everyday life?",
@@ -379,7 +395,7 @@
             ],
             "Question Bank": {
               "chapter": "Representation of Geographical Features (Maps)",
-              "total_questions": 10,
+              "total_questions": 11,
               "questions": {
                 "multiple_choice": [
                   {
@@ -391,42 +407,60 @@
                       "None of the above"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "What is the significance of physical map in geography?",
                     "options": [
                       "It is a fundamental concept that explains many phenomena related to physical map",
                       "It has no practical significance",
-                      "It is only theoretical",
+                      "It is only theoretical and never observed",
                       "It is unrelated to the subject"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Which of these is an example of physical map?",
+                    "options": [
+                      "A physical map of India shows the Himalayas and the Deccan Plateau.",
+                      "A completely unrelated phenomenon",
+                      "Something from a different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium",
+                    "bloom_level": "Apply"
                   }
                 ],
                 "true_false": [
                   {
                     "question": "physical map has no real-world applications. (True/False)",
                     "correct_answer": "False",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Understand"
                   }
                 ],
                 "short_answer": [
                   {
                     "question": "Define physical map in your own words.",
                     "expected_length": "2-3 sentences",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "List any three key features of physical map.",
                     "expected_length": "Bullet points",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "Explain the difference between two related concepts in this topic.",
                     "expected_length": "3-4 sentences",
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "long_answer": [
@@ -434,30 +468,34 @@
                     "question": "Explain Representation of Geographical Features (Maps) in detail with suitable examples.",
                     "expected_length": "150-200 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   },
                   {
                     "question": "Describe the importance of physical map in geography with real-life examples.",
                     "expected_length": "200-250 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
                   {
                     "question": "Using the example of 'A physical map of India shows the Himalayas and the Deccan Plateau.', explain how the concept of physical map applies.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Apply"
                   },
                   {
                     "question": "Think of a situation in your daily life where physical map is relevant. Describe it and explain the connection.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Create"
                   }
                 ]
               },
               "answer_key_available": true,
-              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields. Questions are aligned to Bloom's cognitive levels."
             },
             "Assessment Rubric": {
               "topic": "Representation of Geographical Features (Maps)",
@@ -518,10 +556,11 @@
                 "Application-based"
               ],
               "learning_objectives_assessed": [
-                "Define and explain the concept of physical map as it relates to Representation of Geographical Features (Maps) in geography.",
-                "Identify and describe the relationship between physical map and political map.",
-                "Apply the concept of physical map to explain real-world phenomena such as A physical map of India shows the Himalayas and the Deccan Plateau..",
-                "Compare different aspects of Representation of Geographical Features (Maps) and explain why this topic is important in the study of geography."
+                "Remember: Define physical map and identify its key characteristics in the context of Representation of Geographical Features (Maps).",
+                "Understand: Explain in your own words the relationship between physical map and political map.",
+                "Apply: Use the concept of physical map to explain the real-world example: A physical map of India shows the Himalayas and the Deccan Plateau..",
+                "Analyze: Compare and contrast physical map, political map, and thematic map to distinguish their unique features.",
+                "Create: Design or justify a real-life application of physical map and explain its importance in geography."
               ]
             }
           }
@@ -539,91 +578,102 @@
       "topics": [
         {
           "Learning objectives": [
-            "Define and explain the concept of settlement as it relates to Landforms in geography.",
-            "Identify and describe the relationship between settlement and agriculture.",
-            "Apply the concept of settlement to explain real-world phenomena such as The Himalayas feed major rivers like the Ganga and Indus, supporting millions..",
-            "Compare different aspects of Landforms and explain why this topic is important in the study of geography."
+            "Remember: Define settlement and identify its key characteristics in the context of Landforms.",
+            "Understand: Explain in your own words the relationship between settlement and agriculture.",
+            "Apply: Use the concept of settlement to explain the real-world example: The Himalayas feed major rivers like the Ganga and Indus, supporting millions..",
+            "Analyze: Compare and contrast settlement, agriculture, and mining to distinguish their unique features.",
+            "Create: Design or justify a real-life application of settlement and explain its importance in geography."
           ],
-          "Textbook explanation": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to fertile soil, easy transport, and farming. Valleys often host rivers and fertile land. Understanding this helps in planning settlements, agriculture, and infrastructure.\n\n**Key Concepts:**\n- settlement\n- agriculture\n- mining\n- tourism\n- transport\n\n**Examples:**\n- The Himalayas feed major rivers like the Ganga and Indus, supporting millions.\n- The Deccan Plateau's black soil is ideal for cotton.\n\n**Experiment:** Compare the population density and main occupations of a mountain region vs a plain region in India.",
-          "Simplified explanation": "Let's understand **Landforms** in simple words:\n\nLandforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to fertile soil, easy transport, and farming. Valleys often host rivers and fertile land. Understanding this helps in planning settlements, agriculture, and infrastructure.\n\n**Think of it like this:** Imagine settlement is like something you see every day. Just as everyday things have their own rules, settlement follows the rules of geography.  For example, The Himalayas feed major rivers like the Ganga and Indus, supporting millions..",
+          "Textbook explanation": "**Landforms** is an important topic in Geography for Class 6. Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to fertile soil, easy transport, and farming. Valleys often host rivers and fertile land. Understanding this helps in planning settlements, agriculture, and infrastructure.\n\n\n**Key Concepts:**\n- settlement\n- agriculture\n- mining\n- tourism\n- transport\n\n\n**Examples:**\n- The Himalayas feed major rivers like the Ganga and Indus, supporting millions.\n- The Deccan Plateau's black soil is ideal for cotton.\n\n\n**Experiment:** Compare the population density and main occupations of a mountain region vs a plain region in India.\n\n\n**Summary:** Landforms introduces the concepts of settlement, agriculture, mining, tourism, which are essential for understanding geography at the Class 6 level.",
+          "Simplified explanation": "Let's understand **Landforms** in simple words:\n\nLandforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to fertile soil, easy transport, and farming. Valleys often host rivers and fertile land. Understanding this helps in planning settlements, agriculture, and infrastructure.\n\n**Think of it like this:** Imagine settlement is like something you see every day. Landforms is like something you see and use every day.  For example, The Himalayas feed major rivers like the Ganga and Indus, supporting millions..\n\n**Why is this important?** Understanding Landforms helps you make sense of the world and prepares you for bigger ideas in geography.",
           "Storytelling script": {
             "script_title": "The Story of Landforms",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
-            "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 150,
-            "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
+            "estimated_total_duration_seconds": 175,
+            "estimated_word_count": 194,
+            "narration_style": "Conversational, warm, like a knowledgeable older sibling or favorite teacher. Pace: 130-150 wpm.",
+            "three_act_structure": {
+              "act_1_hook": "Scenes 1 — Grab attention, introduce the topic with curiosity",
+              "act_2_body": "Scenes 2 to N-1 — Explain concepts, definitions, examples, experiment",
+              "act_3_conclusion": "Final scene — Recap, celebrate learning, tease next topic"
+            },
             "voice_recommendations": {
-              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
+              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms. Smile while speaking to add warmth.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of settlement... Did you know? Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mine Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, The Himalayas feed major rivers like the Ganga and Indus, supporting millions.. And did you know? The Deccan Plateau's black soil is ideal for cotton..  Here's a fun experiment you can try! Compare the population density and main occupations of a mountain region vs a plain region in India. Wow! Today we discovered the amazing world of settlement. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Have you ever wondered about settlement? Well, today we're going on an adventure to discover the amazing world of Landforms! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go! So, what exactly is settlement? Simply put, Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build o Let me break it down for you... Now, you might be thinking — where do I see this in real life? Great question! Look no further than The Himalayas feed major rivers like the Ganga and Indus, supporting millions.. Another example is The Deccan Plateau's black soil is ideal for cotton.. See? It's everywhere around you! Here's the fun part — you can try this yourself! Compare the population density and main occupations of a mountain region vs a plain region in India. Wow! What an amazing journey! Today we discovered the world of settlement. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
             "scenes": [
               {
                 "scene_number": 1,
-                "scene_title": "The Curious Beginning",
-                "setting": "A bright, welcoming classroom or outdoor setting that feels friendly and safe for young learners.",
+                "scene_title": "HOOK — The Curious Beginning",
+                "setting": "A bright, welcoming environment (classroom, garden, or home) that feels safe and friendly for young learners.",
                 "characters": [
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of settlement...",
-                "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
-                "duration_seconds": 30,
-                "tone": "Wonder and curiosity",
-                "background_music": "Light, playful instrumental — soft piano or music box quality"
+                "dialogue": "Have you ever wondered about settlement? Well, today we're going on an adventure to discover the amazing world of Landforms! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go!",
+                "visual_direction": "Open with a vibrant animated title card. Show the narrator in a colorful environment. Use a 'zoom-in' effect on the topic name to create excitement.",
+                "duration_seconds": 25,
+                "tone": "Curious, energetic, inviting",
+                "background_music": "Light, playful instrumental — soft piano or music box quality",
+                "on_screen_text": "Today's Adventure: Landforms"
               },
               {
                 "scene_number": 2,
-                "scene_title": "Discovering the Concept",
+                "scene_title": "BODY — Discovering the Concept",
                 "setting": "A magical learning space where concepts come to life visually.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mine Let me tell you more...",
-                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
-                "duration_seconds": 45,
-                "tone": "Informative and engaging",
-                "background_music": "Continue light background, slightly more upbeat"
+                "dialogue": "So, what exactly is settlement? Simply put, Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build o Let me break it down for you...",
+                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text. One shot per sentence for clarity.",
+                "duration_seconds": 40,
+                "tone": "Informative, engaging, clear",
+                "background_music": "Continue light background, slightly more upbeat",
+                "on_screen_text": "Key Idea: settlement"
               },
               {
                 "scene_number": 3,
-                "scene_title": "Seeing It in Real Life",
+                "scene_title": "BODY — Seeing It in Real Life",
                 "setting": "Real-world scenarios relevant to the topic.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, The Himalayas feed major rivers like the Ganga and Indus, supporting millions.. And did you know? The Deccan Plateau's black soil is ideal for cotton.. ",
-                "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
-                "duration_seconds": 40,
-                "tone": "Relatable and practical",
-                "background_music": "Warm, reassuring melody"
+                "dialogue": "Now, you might be thinking — where do I see this in real life? Great question! Look no further than The Himalayas feed major rivers like the Ganga and Indus, supporting millions.. Another example is The Deccan Plateau's black soil is ideal for cotton.. See? It's everywhere around you!",
+                "visual_direction": "Show 2-3 relatable real-world examples with illustrations or short clips. Use split-screen to compare. Add labels to each example.",
+                "duration_seconds": 35,
+                "tone": "Relatable, enthusiastic",
+                "background_music": "Warm, reassuring melody",
+                "on_screen_text": "Real-World Examples"
               },
               {
                 "scene_number": 4,
-                "scene_title": "Let's Try It Ourselves",
-                "setting": "A safe home or lab setting with simple materials.",
+                "scene_title": "BODY — Let's Try It Ourselves",
+                "setting": "A safe home or lab setting with simple, visible materials.",
                 "characters": [
                   "Narrator",
                   "Demonstrator (hands visible)"
                 ],
-                "dialogue": "Here's a fun experiment you can try! Compare the population density and main occupations of a mountain region vs a plain region in India.",
-                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add safety reminders on screen.",
-                "duration_seconds": 60,
-                "tone": "Exciting and hands-on",
-                "background_music": "Upbeat, encouraging tune"
+                "dialogue": "Here's the fun part — you can try this yourself! Compare the population density and main occupations of a mountain region vs a plain region in India.",
+                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add numbered steps and safety reminders on screen.",
+                "duration_seconds": 50,
+                "tone": "Exciting, hands-on, encouraging",
+                "background_music": "Upbeat, curious tune",
+                "on_screen_text": "Try This Experiment!"
               },
               {
                 "scene_number": 5,
-                "scene_title": "What We Learned Today",
+                "scene_title": "CONCLUSION — What We Learned Today",
                 "setting": "Return to the opening setting, now filled with visual summaries.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Wow! Today we discovered the amazing world of settlement. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
-                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a preview of the next topic.",
+                "dialogue": "Wow! What an amazing journey! Today we discovered the world of settlement. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
+                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a teaser for the next topic. Include a 'Well Done!' celebration graphic.",
                 "duration_seconds": 25,
-                "tone": "Encouraging and warm",
-                "background_music": "Gentle, uplifting conclusion melody"
+                "tone": "Encouraging, warm, celebratory",
+                "background_music": "Gentle, uplifting conclusion melody",
+                "on_screen_text": "Key Takeaway: settlement"
               }
             ],
             "production_notes": [
@@ -631,7 +681,9 @@
               "Use consistent character designs and color palette throughout the series.",
               "Add subtitles/captions for accessibility and reinforcement.",
               "Include a 2-second pause between scenes for visual transitions.",
-              "Ensure all scientific/technical terms are pronounced clearly and correctly."
+              "Ensure all scientific/technical terms are pronounced clearly and correctly.",
+              "Follow one-shot-per-sentence guideline for visual clarity.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Animated title card",
@@ -640,7 +692,8 @@
               "Real-world example illustrations",
               "Experiment demonstration footage or animation",
               "Summary/recap cards",
-              "Background music tracks (5 mood variations)"
+              "Background music tracks (5 mood variations)",
+              "End screen with 'Next Topic' teaser"
             ]
           },
           "Static video": {
@@ -716,7 +769,8 @@
               "Use smooth transitions between frames (fade or slide, not flashy).",
               "Ensure text is readable on small screens (mobile-first design).",
               "Add progress indicator (e.g., 'Slide 3 of 8').",
-              "Include end screen with 'Next Topic' preview and subscribe/call-to-action."
+              "Include end screen with 'Next Topic' preview and subscribe/call-to-action.",
+              "Avoid text-heavy scenes — match narration to visuals."
             ],
             "assets_to_prepare": [
               "Slide template (master design)",
@@ -730,7 +784,7 @@
           },
           "Audio narration": {
             "audio_title": "Audio Narration: Landforms",
-            "audio_type": "Educational narration with music cues",
+            "audio_type": "Educational narration with music cues (podcast format)",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 60,
             "estimated_word_count": 118,
@@ -778,7 +832,7 @@
             "segments": [
               {
                 "segment": 1,
-                "cue": "[MUSIC FADE IN — light, playful]",
+                "cue": "[MUSIC FADE IN — light, playful — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Hello, young learners! Welcome back to our geography adventure. I'm so excited to explore something amazing with you today.",
                 "tone": "Warm, welcoming, energetic",
@@ -788,7 +842,7 @@
               },
               {
                 "segment": 2,
-                "cue": "[MUSIC FADE OUT]",
+                "cue": "[MUSIC FADE OUT — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Today, we're diving into a very important topic: Landforms. Are you ready? Let's begin!",
                 "tone": "Building anticipation",
@@ -798,7 +852,7 @@
               },
               {
                 "segment": 3,
-                "cue": "[MUSIC — very soft, under narration]",
+                "cue": "[MUSIC — very soft, under narration — -25dB]",
                 "speaker": "Narrator",
                 "text": "Now, let's see this in action. The Himalayas feed major rivers like the Ganga and Indus, supporting millions.. The Deccan Plateau's black soil is ideal for cotton..",
                 "tone": "Conversational, relatable",
@@ -818,7 +872,7 @@
               },
               {
                 "segment": 5,
-                "cue": "[MUSIC FADE IN — uplifting]",
+                "cue": "[MUSIC FADE IN — uplifting — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Wow! You've done an amazing job learning about Landforms today. Remember, geography is everywhere around us. Keep exploring, keep asking questions, and I'll see you in the next lesson. Bye!",
                 "tone": "Warm, encouraging, friendly farewell",
@@ -834,7 +888,8 @@
               "Ensure consistent volume across all segments.",
               "Add subtle reverb for a polished sound (not too much).",
               "Review for correct pronunciation of all technical terms before finalizing.",
-              "Include a 2-second silence at start and end for editing flexibility."
+              "Include a 2-second silence at start and end for editing flexibility.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Background music track 1 (light, playful) — intro",
@@ -880,8 +935,8 @@
                 "answer": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the..."
               },
               {
-                "question": "Why is settlement important?",
-                "answer": "settlement is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
+                "question": " Why is settlement important to learn?",
+                "answer": "settlement is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
               },
               {
                 "question": "Where do we see settlement in everyday life?",
@@ -898,7 +953,7 @@
             ],
             "Question Bank": {
               "chapter": "Landforms",
-              "total_questions": 10,
+              "total_questions": 11,
               "questions": {
                 "multiple_choice": [
                   {
@@ -910,42 +965,60 @@
                       "None of the above"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "What is the significance of settlement in geography?",
                     "options": [
                       "It is a fundamental concept that explains many phenomena related to settlement",
                       "It has no practical significance",
-                      "It is only theoretical",
+                      "It is only theoretical and never observed",
                       "It is unrelated to the subject"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Which of these is an example of settlement?",
+                    "options": [
+                      "The Himalayas feed major rivers like the Ganga and Indus, supporting millions.",
+                      "A completely unrelated phenomenon",
+                      "Something from a different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium",
+                    "bloom_level": "Apply"
                   }
                 ],
                 "true_false": [
                   {
                     "question": "settlement has no real-world applications. (True/False)",
                     "correct_answer": "False",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Understand"
                   }
                 ],
                 "short_answer": [
                   {
                     "question": "Define settlement in your own words.",
                     "expected_length": "2-3 sentences",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "List any three key features of settlement.",
                     "expected_length": "Bullet points",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "Explain the difference between two related concepts in this topic.",
                     "expected_length": "3-4 sentences",
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "long_answer": [
@@ -953,30 +1026,34 @@
                     "question": "Explain Landforms in detail with suitable examples.",
                     "expected_length": "150-200 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   },
                   {
                     "question": "Describe the importance of settlement in geography with real-life examples.",
                     "expected_length": "200-250 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
                   {
                     "question": "Using the example of 'The Himalayas feed major rivers like the Ganga and Indus, supporting millions.', explain how the concept of settlement applies.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Apply"
                   },
                   {
                     "question": "Think of a situation in your daily life where settlement is relevant. Describe it and explain the connection.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Create"
                   }
                 ]
               },
               "answer_key_available": true,
-              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields. Questions are aligned to Bloom's cognitive levels."
             },
             "Assessment Rubric": {
               "topic": "Landforms",
@@ -1037,10 +1114,11 @@
                 "Application-based"
               ],
               "learning_objectives_assessed": [
-                "Define and explain the concept of settlement as it relates to Landforms in geography.",
-                "Identify and describe the relationship between settlement and agriculture.",
-                "Apply the concept of settlement to explain real-world phenomena such as The Himalayas feed major rivers like the Ganga and Indus, supporting millions..",
-                "Compare different aspects of Landforms and explain why this topic is important in the study of geography."
+                "Remember: Define settlement and identify its key characteristics in the context of Landforms.",
+                "Understand: Explain in your own words the relationship between settlement and agriculture.",
+                "Apply: Use the concept of settlement to explain the real-world example: The Himalayas feed major rivers like the Ganga and Indus, supporting millions..",
+                "Analyze: Compare and contrast settlement, agriculture, and mining to distinguish their unique features.",
+                "Create: Design or justify a real-life application of settlement and explain its importance in geography."
               ]
             }
           }
@@ -1058,91 +1136,102 @@
       "topics": [
         {
           "Learning objectives": [
-            "Define and explain the concept of pollution as it relates to Water Bodies: Oceans, Seas, Lakes and Rivers in geography.",
-            "Identify and describe the relationship between pollution and overfishing.",
-            "Apply the concept of pollution to explain real-world phenomena such as The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific..",
-            "Compare different aspects of Water Bodies: Oceans, Seas, Lakes and Rivers and explain why this topic is important in the study of geography."
+            "Remember: Define pollution and identify its key characteristics in the context of Water Bodies: Oceans, Seas, Lakes and Rivers.",
+            "Understand: Explain in your own words the relationship between pollution and overfishing.",
+            "Apply: Use the concept of pollution to explain the real-world example: The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific..",
+            "Analyze: Compare and contrast pollution, overfishing, and marine resources to distinguish their unique features.",
+            "Create: Design or justify a real-life application of pollution and explain its importance in geography."
           ],
-          "Textbook explanation": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (coral reefs, mangroves) are essential. International efforts like the UN Convention on the Law of the Sea (UNCLOS) govern ocean use.\n\n**Key Concepts:**\n- pollution\n- overfishing\n- marine resources\n- conservation\n- UNCLOS\n\n**Examples:**\n- The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.\n- Coral reefs support 25% of marine life but are dying due to warming.\n\n**Experiment:** Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it.",
-          "Simplified explanation": "Let's understand **Water Bodies: Oceans, Seas, Lakes and Rivers** in simple words:\n\nOceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (coral reefs, mangroves) are essential. International efforts like the UN Convention on the Law of the Sea (UNCLOS) govern ocean use.\n\n**Think of it like this:** Imagine pollution is like something you see every day. Just as everyday things have their own rules, pollution follows the rules of geography.  For example, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific..",
+          "Textbook explanation": "**Water Bodies: Oceans, Seas, Lakes and Rivers** is an important topic in Geography for Class 6. Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (coral reefs, mangroves) are essential. International efforts like the UN Convention on the Law of the Sea (UNCLOS) govern ocean use.\n\n\n**Key Concepts:**\n- pollution\n- overfishing\n- marine resources\n- conservation\n- UNCLOS\n\n\n**Examples:**\n- The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.\n- Coral reefs support 25% of marine life but are dying due to warming.\n\n\n**Experiment:** Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it.\n\n\n**Summary:** Water Bodies: Oceans, Seas, Lakes and Rivers introduces the concepts of pollution, overfishing, marine resources, conservation, which are essential for understanding geography at the Class 6 level.",
+          "Simplified explanation": "Let's understand **Water Bodies: Oceans, Seas, Lakes and Rivers** in simple words:\n\nOceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (coral reefs, mangroves) are essential. International efforts like the UN Convention on the Law of the Sea (UNCLOS) govern ocean use.\n\n**Think of it like this:** Imagine pollution is like something you see every day. Water Bodies: Oceans, Seas, Lakes and Rivers is like something you see and use every day.  For example, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific..\n\n**Why is this important?** Understanding Water Bodies: Oceans, Seas, Lakes and Rivers helps you make sense of the world and prepares you for bigger ideas in geography.",
           "Storytelling script": {
             "script_title": "The Story of Water Bodies: Oceans, Seas, Lakes and Rivers",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
-            "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 152,
-            "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
+            "estimated_total_duration_seconds": 175,
+            "estimated_word_count": 202,
+            "narration_style": "Conversational, warm, like a knowledgeable older sibling or favorite teacher. Pace: 130-150 wpm.",
+            "three_act_structure": {
+              "act_1_hook": "Scenes 1 — Grab attention, introduce the topic with curiosity",
+              "act_2_body": "Scenes 2 to N-1 — Explain concepts, definitions, examples, experiment",
+              "act_3_conclusion": "Final scene — Recap, celebrate learning, tease next topic"
+            },
             "voice_recommendations": {
-              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
+              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms. Smile while speaking to add warmth.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of pollution... Did you know? Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals  Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.. And did you know? Coral reefs support 25% of marine life but are dying due to warming..  Here's a fun experiment you can try! Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it. Wow! Today we discovered the amazing world of pollution. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Have you ever wondered about pollution? Well, today we're going on an adventure to discover the amazing world of Water Bodies: Oceans, Seas, Lakes and Rivers! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go! So, what exactly is pollution? Simply put, Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil Let me break it down for you... Now, you might be thinking — where do I see this in real life? Great question! Look no further than The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.. Another example is Coral reefs support 25% of marine life but are dying due to warming.. See? It's everywhere around you! Here's the fun part — you can try this yourself! Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it. Wow! What an amazing journey! Today we discovered the world of pollution. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
             "scenes": [
               {
                 "scene_number": 1,
-                "scene_title": "The Curious Beginning",
-                "setting": "A bright, welcoming classroom or outdoor setting that feels friendly and safe for young learners.",
+                "scene_title": "HOOK — The Curious Beginning",
+                "setting": "A bright, welcoming environment (classroom, garden, or home) that feels safe and friendly for young learners.",
                 "characters": [
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of pollution...",
-                "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
-                "duration_seconds": 30,
-                "tone": "Wonder and curiosity",
-                "background_music": "Light, playful instrumental — soft piano or music box quality"
+                "dialogue": "Have you ever wondered about pollution? Well, today we're going on an adventure to discover the amazing world of Water Bodies: Oceans, Seas, Lakes and Rivers! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go!",
+                "visual_direction": "Open with a vibrant animated title card. Show the narrator in a colorful environment. Use a 'zoom-in' effect on the topic name to create excitement.",
+                "duration_seconds": 25,
+                "tone": "Curious, energetic, inviting",
+                "background_music": "Light, playful instrumental — soft piano or music box quality",
+                "on_screen_text": "Today's Adventure: Water Bodies: Oceans, Seas, Lakes and Rivers"
               },
               {
                 "scene_number": 2,
-                "scene_title": "Discovering the Concept",
+                "scene_title": "BODY — Discovering the Concept",
                 "setting": "A magical learning space where concepts come to life visually.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals  Let me tell you more...",
-                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
-                "duration_seconds": 45,
-                "tone": "Informative and engaging",
-                "background_music": "Continue light background, slightly more upbeat"
+                "dialogue": "So, what exactly is pollution? Simply put, Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil Let me break it down for you...",
+                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text. One shot per sentence for clarity.",
+                "duration_seconds": 40,
+                "tone": "Informative, engaging, clear",
+                "background_music": "Continue light background, slightly more upbeat",
+                "on_screen_text": "Key Idea: pollution"
               },
               {
                 "scene_number": 3,
-                "scene_title": "Seeing It in Real Life",
+                "scene_title": "BODY — Seeing It in Real Life",
                 "setting": "Real-world scenarios relevant to the topic.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.. And did you know? Coral reefs support 25% of marine life but are dying due to warming.. ",
-                "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
-                "duration_seconds": 40,
-                "tone": "Relatable and practical",
-                "background_music": "Warm, reassuring melody"
+                "dialogue": "Now, you might be thinking — where do I see this in real life? Great question! Look no further than The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.. Another example is Coral reefs support 25% of marine life but are dying due to warming.. See? It's everywhere around you!",
+                "visual_direction": "Show 2-3 relatable real-world examples with illustrations or short clips. Use split-screen to compare. Add labels to each example.",
+                "duration_seconds": 35,
+                "tone": "Relatable, enthusiastic",
+                "background_music": "Warm, reassuring melody",
+                "on_screen_text": "Real-World Examples"
               },
               {
                 "scene_number": 4,
-                "scene_title": "Let's Try It Ourselves",
-                "setting": "A safe home or lab setting with simple materials.",
+                "scene_title": "BODY — Let's Try It Ourselves",
+                "setting": "A safe home or lab setting with simple, visible materials.",
                 "characters": [
                   "Narrator",
                   "Demonstrator (hands visible)"
                 ],
-                "dialogue": "Here's a fun experiment you can try! Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it.",
-                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add safety reminders on screen.",
-                "duration_seconds": 60,
-                "tone": "Exciting and hands-on",
-                "background_music": "Upbeat, encouraging tune"
+                "dialogue": "Here's the fun part — you can try this yourself! Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it.",
+                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add numbered steps and safety reminders on screen.",
+                "duration_seconds": 50,
+                "tone": "Exciting, hands-on, encouraging",
+                "background_music": "Upbeat, curious tune",
+                "on_screen_text": "Try This Experiment!"
               },
               {
                 "scene_number": 5,
-                "scene_title": "What We Learned Today",
+                "scene_title": "CONCLUSION — What We Learned Today",
                 "setting": "Return to the opening setting, now filled with visual summaries.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Wow! Today we discovered the amazing world of pollution. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
-                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a preview of the next topic.",
+                "dialogue": "Wow! What an amazing journey! Today we discovered the world of pollution. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
+                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a teaser for the next topic. Include a 'Well Done!' celebration graphic.",
                 "duration_seconds": 25,
-                "tone": "Encouraging and warm",
-                "background_music": "Gentle, uplifting conclusion melody"
+                "tone": "Encouraging, warm, celebratory",
+                "background_music": "Gentle, uplifting conclusion melody",
+                "on_screen_text": "Key Takeaway: pollution"
               }
             ],
             "production_notes": [
@@ -1150,7 +1239,9 @@
               "Use consistent character designs and color palette throughout the series.",
               "Add subtitles/captions for accessibility and reinforcement.",
               "Include a 2-second pause between scenes for visual transitions.",
-              "Ensure all scientific/technical terms are pronounced clearly and correctly."
+              "Ensure all scientific/technical terms are pronounced clearly and correctly.",
+              "Follow one-shot-per-sentence guideline for visual clarity.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Animated title card",
@@ -1159,7 +1250,8 @@
               "Real-world example illustrations",
               "Experiment demonstration footage or animation",
               "Summary/recap cards",
-              "Background music tracks (5 mood variations)"
+              "Background music tracks (5 mood variations)",
+              "End screen with 'Next Topic' teaser"
             ]
           },
           "Static video": {
@@ -1235,7 +1327,8 @@
               "Use smooth transitions between frames (fade or slide, not flashy).",
               "Ensure text is readable on small screens (mobile-first design).",
               "Add progress indicator (e.g., 'Slide 3 of 8').",
-              "Include end screen with 'Next Topic' preview and subscribe/call-to-action."
+              "Include end screen with 'Next Topic' preview and subscribe/call-to-action.",
+              "Avoid text-heavy scenes — match narration to visuals."
             ],
             "assets_to_prepare": [
               "Slide template (master design)",
@@ -1249,7 +1342,7 @@
           },
           "Audio narration": {
             "audio_title": "Audio Narration: Water Bodies: Oceans, Seas, Lakes and Rivers",
-            "audio_type": "Educational narration with music cues",
+            "audio_type": "Educational narration with music cues (podcast format)",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 60,
             "estimated_word_count": 134,
@@ -1297,7 +1390,7 @@
             "segments": [
               {
                 "segment": 1,
-                "cue": "[MUSIC FADE IN — light, playful]",
+                "cue": "[MUSIC FADE IN — light, playful — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Hello, young learners! Welcome back to our geography adventure. I'm so excited to explore something amazing with you today.",
                 "tone": "Warm, welcoming, energetic",
@@ -1307,7 +1400,7 @@
               },
               {
                 "segment": 2,
-                "cue": "[MUSIC FADE OUT]",
+                "cue": "[MUSIC FADE OUT — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Today, we're diving into a very important topic: Water Bodies: Oceans, Seas, Lakes and Rivers. Are you ready? Let's begin!",
                 "tone": "Building anticipation",
@@ -1317,7 +1410,7 @@
               },
               {
                 "segment": 3,
-                "cue": "[MUSIC — very soft, under narration]",
+                "cue": "[MUSIC — very soft, under narration — -25dB]",
                 "speaker": "Narrator",
                 "text": "Now, let's see this in action. The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.. Coral reefs support 25% of marine life but are dying due to warming..",
                 "tone": "Conversational, relatable",
@@ -1337,7 +1430,7 @@
               },
               {
                 "segment": 5,
-                "cue": "[MUSIC FADE IN — uplifting]",
+                "cue": "[MUSIC FADE IN — uplifting — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Wow! You've done an amazing job learning about Water Bodies: Oceans, Seas, Lakes and Rivers today. Remember, geography is everywhere around us. Keep exploring, keep asking questions, and I'll see you in the next lesson. Bye!",
                 "tone": "Warm, encouraging, friendly farewell",
@@ -1353,7 +1446,8 @@
               "Ensure consistent volume across all segments.",
               "Add subtle reverb for a polished sound (not too much).",
               "Review for correct pronunciation of all technical terms before finalizing.",
-              "Include a 2-second silence at start and end for editing flexibility."
+              "Include a 2-second silence at start and end for editing flexibility.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Background music track 1 (light, playful) — intro",
@@ -1399,8 +1493,8 @@
                 "answer": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and ..."
               },
               {
-                "question": "Why is pollution important?",
-                "answer": "pollution is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
+                "question": " Why is pollution important to learn?",
+                "answer": "pollution is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
               },
               {
                 "question": "Where do we see pollution in everyday life?",
@@ -1417,7 +1511,7 @@
             ],
             "Question Bank": {
               "chapter": "Water Bodies: Oceans, Seas, Lakes and Rivers",
-              "total_questions": 10,
+              "total_questions": 11,
               "questions": {
                 "multiple_choice": [
                   {
@@ -1429,42 +1523,60 @@
                       "None of the above"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "What is the significance of pollution in geography?",
                     "options": [
                       "It is a fundamental concept that explains many phenomena related to pollution",
                       "It has no practical significance",
-                      "It is only theoretical",
+                      "It is only theoretical and never observed",
                       "It is unrelated to the subject"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Which of these is an example of pollution?",
+                    "options": [
+                      "The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.",
+                      "A completely unrelated phenomenon",
+                      "Something from a different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium",
+                    "bloom_level": "Apply"
                   }
                 ],
                 "true_false": [
                   {
                     "question": "pollution has no real-world applications. (True/False)",
                     "correct_answer": "False",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Understand"
                   }
                 ],
                 "short_answer": [
                   {
                     "question": "Define pollution in your own words.",
                     "expected_length": "2-3 sentences",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "List any three key features of pollution.",
                     "expected_length": "Bullet points",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "Explain the difference between two related concepts in this topic.",
                     "expected_length": "3-4 sentences",
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "long_answer": [
@@ -1472,30 +1584,34 @@
                     "question": "Explain Water Bodies: Oceans, Seas, Lakes and Rivers in detail with suitable examples.",
                     "expected_length": "150-200 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   },
                   {
                     "question": "Describe the importance of pollution in geography with real-life examples.",
                     "expected_length": "200-250 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
                   {
                     "question": "Using the example of 'The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.', explain how the concept of pollution applies.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Apply"
                   },
                   {
                     "question": "Think of a situation in your daily life where pollution is relevant. Describe it and explain the connection.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Create"
                   }
                 ]
               },
               "answer_key_available": true,
-              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields. Questions are aligned to Bloom's cognitive levels."
             },
             "Assessment Rubric": {
               "topic": "Water Bodies: Oceans, Seas, Lakes and Rivers",
@@ -1556,10 +1672,11 @@
                 "Application-based"
               ],
               "learning_objectives_assessed": [
-                "Define and explain the concept of pollution as it relates to Water Bodies: Oceans, Seas, Lakes and Rivers in geography.",
-                "Identify and describe the relationship between pollution and overfishing.",
-                "Apply the concept of pollution to explain real-world phenomena such as The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific..",
-                "Compare different aspects of Water Bodies: Oceans, Seas, Lakes and Rivers and explain why this topic is important in the study of geography."
+                "Remember: Define pollution and identify its key characteristics in the context of Water Bodies: Oceans, Seas, Lakes and Rivers.",
+                "Understand: Explain in your own words the relationship between pollution and overfishing.",
+                "Apply: Use the concept of pollution to explain the real-world example: The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific..",
+                "Analyze: Compare and contrast pollution, overfishing, and marine resources to distinguish their unique features.",
+                "Create: Design or justify a real-life application of pollution and explain its importance in geography."
               ]
             }
           }
@@ -1577,91 +1694,102 @@
       "topics": [
         {
           "Learning objectives": [
-            "Define and explain the concept of sustainable as it relates to Agriculture in geography.",
-            "Identify and describe the relationship between sustainable and organic farming.",
-            "Apply the concept of sustainable to explain real-world phenomena such as Organic farming avoids chemical fertilizers and pesticides..",
-            "Compare different aspects of Agriculture and explain why this topic is important in the study of geography."
+            "Remember: Define sustainable and identify its key characteristics in the context of Agriculture.",
+            "Understand: Explain in your own words the relationship between sustainable and organic farming.",
+            "Apply: Use the concept of sustainable to explain the real-world example: Organic farming avoids chemical fertilizers and pesticides..",
+            "Analyze: Compare and contrast sustainable, organic farming, and crop rotation to distinguish their unique features.",
+            "Create: Design or justify a real-life application of sustainable and explain its importance in geography."
           ],
-          "Textbook explanation": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to optimize inputs. Food security means all people have access to enough nutritious food. India promotes schemes like zero-budget natural farming and soil health cards.\n\n**Key Concepts:**\n- sustainable\n- organic farming\n- crop rotation\n- food security\n- precision agriculture\n\n**Examples:**\n- Organic farming avoids chemical fertilizers and pesticides.\n- Crop rotation (e.g., legumes after cereals) restores soil nitrogen.\n\n**Experiment:** Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables.",
-          "Simplified explanation": "Let's understand **Agriculture** in simple words:\n\nModern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to optimize inputs. Food security means all people have access to enough nutritious food. India promotes schemes like zero-budget natural farming and soil health cards.\n\n**Think of it like this:** Imagine sustainable is like something you see every day. Just as everyday things have their own rules, sustainable follows the rules of geography.  For example, Organic farming avoids chemical fertilizers and pesticides..",
+          "Textbook explanation": "**Agriculture** is an important topic in Geography for Class 6. Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to optimize inputs. Food security means all people have access to enough nutritious food. India promotes schemes like zero-budget natural farming and soil health cards.\n\n\n**Key Concepts:**\n- sustainable\n- organic farming\n- crop rotation\n- food security\n- precision agriculture\n\n\n**Examples:**\n- Organic farming avoids chemical fertilizers and pesticides.\n- Crop rotation (e.g., legumes after cereals) restores soil nitrogen.\n\n\n**Experiment:** Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables.\n\n\n**Summary:** Agriculture introduces the concepts of sustainable, organic farming, crop rotation, food security, which are essential for understanding geography at the Class 6 level.",
+          "Simplified explanation": "Let's understand **Agriculture** in simple words:\n\nModern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to optimize inputs. Food security means all people have access to enough nutritious food. India promotes schemes like zero-budget natural farming and soil health cards.\n\n**Think of it like this:** Imagine sustainable is like something you see every day. Agriculture is like something you see and use every day.  For example, Organic farming avoids chemical fertilizers and pesticides..\n\n**Why is this important?** Understanding Agriculture helps you make sense of the world and prepares you for bigger ideas in geography.",
           "Storytelling script": {
             "script_title": "The Story of Agriculture",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
-            "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 141,
-            "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
+            "estimated_total_duration_seconds": 175,
+            "estimated_word_count": 186,
+            "narration_style": "Conversational, warm, like a knowledgeable older sibling or favorite teacher. Pace: 130-150 wpm.",
+            "three_act_structure": {
+              "act_1_hook": "Scenes 1 — Grab attention, introduce the topic with curiosity",
+              "act_2_body": "Scenes 2 to N-1 — Explain concepts, definitions, examples, experiment",
+              "act_3_conclusion": "Final scene — Recap, celebrate learning, tease next topic"
+            },
             "voice_recommendations": {
-              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
+              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms. Smile while speaking to add warmth.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of sustainable... Did you know? Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservatio Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, Organic farming avoids chemical fertilizers and pesticides.. And did you know? Crop rotation (e.g., legumes after cereals) restores soil nitrogen..  Here's a fun experiment you can try! Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables. Wow! Today we discovered the amazing world of sustainable. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Have you ever wondered about sustainable? Well, today we're going on an adventure to discover the amazing world of Agriculture! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go! So, what exactly is sustainable? Simply put, Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farm Let me break it down for you... Now, you might be thinking — where do I see this in real life? Great question! Look no further than Organic farming avoids chemical fertilizers and pesticides.. Another example is Crop rotation (e.g., legumes after cereals) restores soil nitrogen.. See? It's everywhere around you! Here's the fun part — you can try this yourself! Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables. Wow! What an amazing journey! Today we discovered the world of sustainable. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
             "scenes": [
               {
                 "scene_number": 1,
-                "scene_title": "The Curious Beginning",
-                "setting": "A bright, welcoming classroom or outdoor setting that feels friendly and safe for young learners.",
+                "scene_title": "HOOK — The Curious Beginning",
+                "setting": "A bright, welcoming environment (classroom, garden, or home) that feels safe and friendly for young learners.",
                 "characters": [
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of sustainable...",
-                "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
-                "duration_seconds": 30,
-                "tone": "Wonder and curiosity",
-                "background_music": "Light, playful instrumental — soft piano or music box quality"
+                "dialogue": "Have you ever wondered about sustainable? Well, today we're going on an adventure to discover the amazing world of Agriculture! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go!",
+                "visual_direction": "Open with a vibrant animated title card. Show the narrator in a colorful environment. Use a 'zoom-in' effect on the topic name to create excitement.",
+                "duration_seconds": 25,
+                "tone": "Curious, energetic, inviting",
+                "background_music": "Light, playful instrumental — soft piano or music box quality",
+                "on_screen_text": "Today's Adventure: Agriculture"
               },
               {
                 "scene_number": 2,
-                "scene_title": "Discovering the Concept",
+                "scene_title": "BODY — Discovering the Concept",
                 "setting": "A magical learning space where concepts come to life visually.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservatio Let me tell you more...",
-                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
-                "duration_seconds": 45,
-                "tone": "Informative and engaging",
-                "background_music": "Continue light background, slightly more upbeat"
+                "dialogue": "So, what exactly is sustainable? Simply put, Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farm Let me break it down for you...",
+                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text. One shot per sentence for clarity.",
+                "duration_seconds": 40,
+                "tone": "Informative, engaging, clear",
+                "background_music": "Continue light background, slightly more upbeat",
+                "on_screen_text": "Key Idea: sustainable"
               },
               {
                 "scene_number": 3,
-                "scene_title": "Seeing It in Real Life",
+                "scene_title": "BODY — Seeing It in Real Life",
                 "setting": "Real-world scenarios relevant to the topic.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, Organic farming avoids chemical fertilizers and pesticides.. And did you know? Crop rotation (e.g., legumes after cereals) restores soil nitrogen.. ",
-                "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
-                "duration_seconds": 40,
-                "tone": "Relatable and practical",
-                "background_music": "Warm, reassuring melody"
+                "dialogue": "Now, you might be thinking — where do I see this in real life? Great question! Look no further than Organic farming avoids chemical fertilizers and pesticides.. Another example is Crop rotation (e.g., legumes after cereals) restores soil nitrogen.. See? It's everywhere around you!",
+                "visual_direction": "Show 2-3 relatable real-world examples with illustrations or short clips. Use split-screen to compare. Add labels to each example.",
+                "duration_seconds": 35,
+                "tone": "Relatable, enthusiastic",
+                "background_music": "Warm, reassuring melody",
+                "on_screen_text": "Real-World Examples"
               },
               {
                 "scene_number": 4,
-                "scene_title": "Let's Try It Ourselves",
-                "setting": "A safe home or lab setting with simple materials.",
+                "scene_title": "BODY — Let's Try It Ourselves",
+                "setting": "A safe home or lab setting with simple, visible materials.",
                 "characters": [
                   "Narrator",
                   "Demonstrator (hands visible)"
                 ],
-                "dialogue": "Here's a fun experiment you can try! Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables.",
-                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add safety reminders on screen.",
-                "duration_seconds": 60,
-                "tone": "Exciting and hands-on",
-                "background_music": "Upbeat, encouraging tune"
+                "dialogue": "Here's the fun part — you can try this yourself! Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables.",
+                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add numbered steps and safety reminders on screen.",
+                "duration_seconds": 50,
+                "tone": "Exciting, hands-on, encouraging",
+                "background_music": "Upbeat, curious tune",
+                "on_screen_text": "Try This Experiment!"
               },
               {
                 "scene_number": 5,
-                "scene_title": "What We Learned Today",
+                "scene_title": "CONCLUSION — What We Learned Today",
                 "setting": "Return to the opening setting, now filled with visual summaries.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Wow! Today we discovered the amazing world of sustainable. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
-                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a preview of the next topic.",
+                "dialogue": "Wow! What an amazing journey! Today we discovered the world of sustainable. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
+                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a teaser for the next topic. Include a 'Well Done!' celebration graphic.",
                 "duration_seconds": 25,
-                "tone": "Encouraging and warm",
-                "background_music": "Gentle, uplifting conclusion melody"
+                "tone": "Encouraging, warm, celebratory",
+                "background_music": "Gentle, uplifting conclusion melody",
+                "on_screen_text": "Key Takeaway: sustainable"
               }
             ],
             "production_notes": [
@@ -1669,7 +1797,9 @@
               "Use consistent character designs and color palette throughout the series.",
               "Add subtitles/captions for accessibility and reinforcement.",
               "Include a 2-second pause between scenes for visual transitions.",
-              "Ensure all scientific/technical terms are pronounced clearly and correctly."
+              "Ensure all scientific/technical terms are pronounced clearly and correctly.",
+              "Follow one-shot-per-sentence guideline for visual clarity.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Animated title card",
@@ -1678,7 +1808,8 @@
               "Real-world example illustrations",
               "Experiment demonstration footage or animation",
               "Summary/recap cards",
-              "Background music tracks (5 mood variations)"
+              "Background music tracks (5 mood variations)",
+              "End screen with 'Next Topic' teaser"
             ]
           },
           "Static video": {
@@ -1754,7 +1885,8 @@
               "Use smooth transitions between frames (fade or slide, not flashy).",
               "Ensure text is readable on small screens (mobile-first design).",
               "Add progress indicator (e.g., 'Slide 3 of 8').",
-              "Include end screen with 'Next Topic' preview and subscribe/call-to-action."
+              "Include end screen with 'Next Topic' preview and subscribe/call-to-action.",
+              "Avoid text-heavy scenes — match narration to visuals."
             ],
             "assets_to_prepare": [
               "Slide template (master design)",
@@ -1768,7 +1900,7 @@
           },
           "Audio narration": {
             "audio_title": "Audio Narration: Agriculture",
-            "audio_type": "Educational narration with music cues",
+            "audio_type": "Educational narration with music cues (podcast format)",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 60,
             "estimated_word_count": 113,
@@ -1816,7 +1948,7 @@
             "segments": [
               {
                 "segment": 1,
-                "cue": "[MUSIC FADE IN — light, playful]",
+                "cue": "[MUSIC FADE IN — light, playful — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Hello, young learners! Welcome back to our geography adventure. I'm so excited to explore something amazing with you today.",
                 "tone": "Warm, welcoming, energetic",
@@ -1826,7 +1958,7 @@
               },
               {
                 "segment": 2,
-                "cue": "[MUSIC FADE OUT]",
+                "cue": "[MUSIC FADE OUT — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Today, we're diving into a very important topic: Agriculture. Are you ready? Let's begin!",
                 "tone": "Building anticipation",
@@ -1836,7 +1968,7 @@
               },
               {
                 "segment": 3,
-                "cue": "[MUSIC — very soft, under narration]",
+                "cue": "[MUSIC — very soft, under narration — -25dB]",
                 "speaker": "Narrator",
                 "text": "Now, let's see this in action. Organic farming avoids chemical fertilizers and pesticides.. Crop rotation (e.g., legumes after cereals) restores soil nitrogen..",
                 "tone": "Conversational, relatable",
@@ -1856,7 +1988,7 @@
               },
               {
                 "segment": 5,
-                "cue": "[MUSIC FADE IN — uplifting]",
+                "cue": "[MUSIC FADE IN — uplifting — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Wow! You've done an amazing job learning about Agriculture today. Remember, geography is everywhere around us. Keep exploring, keep asking questions, and I'll see you in the next lesson. Bye!",
                 "tone": "Warm, encouraging, friendly farewell",
@@ -1872,7 +2004,8 @@
               "Ensure consistent volume across all segments.",
               "Add subtle reverb for a polished sound (not too much).",
               "Review for correct pronunciation of all technical terms before finalizing.",
-              "Include a 2-second silence at start and end for editing flexibility."
+              "Include a 2-second silence at start and end for editing flexibility.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Background music track 1 (light, playful) — intro",
@@ -1918,8 +2051,8 @@
                 "answer": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses tec..."
               },
               {
-                "question": "Why is sustainable important?",
-                "answer": "sustainable is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
+                "question": " Why is sustainable important to learn?",
+                "answer": "sustainable is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
               },
               {
                 "question": "Where do we see sustainable in everyday life?",
@@ -1936,7 +2069,7 @@
             ],
             "Question Bank": {
               "chapter": "Agriculture",
-              "total_questions": 10,
+              "total_questions": 11,
               "questions": {
                 "multiple_choice": [
                   {
@@ -1948,42 +2081,60 @@
                       "None of the above"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "What is the significance of sustainable in geography?",
                     "options": [
                       "It is a fundamental concept that explains many phenomena related to sustainable",
                       "It has no practical significance",
-                      "It is only theoretical",
+                      "It is only theoretical and never observed",
                       "It is unrelated to the subject"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Which of these is an example of sustainable?",
+                    "options": [
+                      "Organic farming avoids chemical fertilizers and pesticides.",
+                      "A completely unrelated phenomenon",
+                      "Something from a different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium",
+                    "bloom_level": "Apply"
                   }
                 ],
                 "true_false": [
                   {
                     "question": "sustainable has no real-world applications. (True/False)",
                     "correct_answer": "False",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Understand"
                   }
                 ],
                 "short_answer": [
                   {
                     "question": "Define sustainable in your own words.",
                     "expected_length": "2-3 sentences",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "List any three key features of sustainable.",
                     "expected_length": "Bullet points",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "Explain the difference between two related concepts in this topic.",
                     "expected_length": "3-4 sentences",
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "long_answer": [
@@ -1991,30 +2142,34 @@
                     "question": "Explain Agriculture in detail with suitable examples.",
                     "expected_length": "150-200 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   },
                   {
                     "question": "Describe the importance of sustainable in geography with real-life examples.",
                     "expected_length": "200-250 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
                   {
                     "question": "Using the example of 'Organic farming avoids chemical fertilizers and pesticides.', explain how the concept of sustainable applies.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Apply"
                   },
                   {
                     "question": "Think of a situation in your daily life where sustainable is relevant. Describe it and explain the connection.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Create"
                   }
                 ]
               },
               "answer_key_available": true,
-              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields. Questions are aligned to Bloom's cognitive levels."
             },
             "Assessment Rubric": {
               "topic": "Agriculture",
@@ -2075,10 +2230,11 @@
                 "Application-based"
               ],
               "learning_objectives_assessed": [
-                "Define and explain the concept of sustainable as it relates to Agriculture in geography.",
-                "Identify and describe the relationship between sustainable and organic farming.",
-                "Apply the concept of sustainable to explain real-world phenomena such as Organic farming avoids chemical fertilizers and pesticides..",
-                "Compare different aspects of Agriculture and explain why this topic is important in the study of geography."
+                "Remember: Define sustainable and identify its key characteristics in the context of Agriculture.",
+                "Understand: Explain in your own words the relationship between sustainable and organic farming.",
+                "Apply: Use the concept of sustainable to explain the real-world example: Organic farming avoids chemical fertilizers and pesticides..",
+                "Analyze: Compare and contrast sustainable, organic farming, and crop rotation to distinguish their unique features.",
+                "Create: Design or justify a real-life application of sustainable and explain its importance in geography."
               ]
             }
           }
@@ -2096,91 +2252,102 @@
       "topics": [
         {
           "Learning objectives": [
-            "Define and explain the concept of conservation as it relates to Minerals in geography.",
-            "Identify and describe the relationship between conservation and recycling.",
-            "Apply the concept of conservation to explain real-world phenomena such as Recycling aluminium saves 95% of the energy needed to make new aluminium..",
-            "Compare different aspects of Minerals and explain why this topic is important in the study of geography."
+            "Remember: Define conservation and identify its key characteristics in the context of Minerals.",
+            "Understand: Explain in your own words the relationship between conservation and recycling.",
+            "Apply: Use the concept of conservation to explain the real-world example: Recycling aluminium saves 95% of the energy needed to make new aluminium..",
+            "Analyze: Compare and contrast conservation, recycling, and renewable energy to distinguish their unique features.",
+            "Create: Design or justify a real-life application of conservation and explain its importance in geography."
           ],
-          "Textbook explanation": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power (National Solar Mission) and wind energy. Sustainable mining practices reduce environmental damage.\n\n**Key Concepts:**\n- conservation\n- recycling\n- renewable energy\n- solar\n- wind\n\n**Examples:**\n- Recycling aluminium saves 95% of the energy needed to make new aluminium.\n- India's target of 500 GW of non-fossil energy by 2030.\n\n**Experiment:** Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore.",
-          "Simplified explanation": "Let's understand **Minerals** in simple words:\n\nMineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power (National Solar Mission) and wind energy. Sustainable mining practices reduce environmental damage.\n\n**Think of it like this:** Imagine conservation is like something you see every day. Just as everyday things have their own rules, conservation follows the rules of geography.  For example, Recycling aluminium saves 95% of the energy needed to make new aluminium..",
+          "Textbook explanation": "**Minerals** is an important topic in Geography for Class 6. Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power (National Solar Mission) and wind energy. Sustainable mining practices reduce environmental damage.\n\n\n**Key Concepts:**\n- conservation\n- recycling\n- renewable energy\n- solar\n- wind\n\n\n**Examples:**\n- Recycling aluminium saves 95% of the energy needed to make new aluminium.\n- India's target of 500 GW of non-fossil energy by 2030.\n\n\n**Experiment:** Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore.\n\n\n**Summary:** Minerals introduces the concepts of conservation, recycling, renewable energy, solar, which are essential for understanding geography at the Class 6 level.",
+          "Simplified explanation": "Let's understand **Minerals** in simple words:\n\nMineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power (National Solar Mission) and wind energy. Sustainable mining practices reduce environmental damage.\n\n**Think of it like this:** Imagine conservation is like something you see every day. Minerals is like something you see and use every day.  For example, Recycling aluminium saves 95% of the energy needed to make new aluminium..\n\n**Why is this important?** Understanding Minerals helps you make sense of the world and prepares you for bigger ideas in geography.",
           "Storytelling script": {
             "script_title": "The Story of Minerals",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
-            "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 153,
-            "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
+            "estimated_total_duration_seconds": 175,
+            "estimated_word_count": 198,
+            "narration_style": "Conversational, warm, like a knowledgeable older sibling or favorite teacher. Pace: 130-150 wpm.",
+            "three_act_structure": {
+              "act_1_hook": "Scenes 1 — Grab attention, introduce the topic with curiosity",
+              "act_2_body": "Scenes 2 to N-1 — Explain concepts, definitions, examples, experiment",
+              "act_3_conclusion": "Final scene — Recap, celebrate learning, tease next topic"
+            },
             "voice_recommendations": {
-              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
+              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms. Smile while speaking to add warmth.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of conservation... Did you know? Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves  Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, Recycling aluminium saves 95% of the energy needed to make new aluminium.. And did you know? India's target of 500 GW of non-fossil energy by 2030..  Here's a fun experiment you can try! Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore. Wow! Today we discovered the amazing world of conservation. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Have you ever wondered about conservation? Well, today we're going on an adventure to discover the amazing world of Minerals! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go! So, what exactly is conservation? Simply put, Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conservin Let me break it down for you... Now, you might be thinking — where do I see this in real life? Great question! Look no further than Recycling aluminium saves 95% of the energy needed to make new aluminium.. Another example is India's target of 500 GW of non-fossil energy by 2030.. See? It's everywhere around you! Here's the fun part — you can try this yourself! Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore. Wow! What an amazing journey! Today we discovered the world of conservation. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
             "scenes": [
               {
                 "scene_number": 1,
-                "scene_title": "The Curious Beginning",
-                "setting": "A bright, welcoming classroom or outdoor setting that feels friendly and safe for young learners.",
+                "scene_title": "HOOK — The Curious Beginning",
+                "setting": "A bright, welcoming environment (classroom, garden, or home) that feels safe and friendly for young learners.",
                 "characters": [
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of conservation...",
-                "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
-                "duration_seconds": 30,
-                "tone": "Wonder and curiosity",
-                "background_music": "Light, playful instrumental — soft piano or music box quality"
+                "dialogue": "Have you ever wondered about conservation? Well, today we're going on an adventure to discover the amazing world of Minerals! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go!",
+                "visual_direction": "Open with a vibrant animated title card. Show the narrator in a colorful environment. Use a 'zoom-in' effect on the topic name to create excitement.",
+                "duration_seconds": 25,
+                "tone": "Curious, energetic, inviting",
+                "background_music": "Light, playful instrumental — soft piano or music box quality",
+                "on_screen_text": "Today's Adventure: Minerals"
               },
               {
                 "scene_number": 2,
-                "scene_title": "Discovering the Concept",
+                "scene_title": "BODY — Discovering the Concept",
                 "setting": "A magical learning space where concepts come to life visually.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves  Let me tell you more...",
-                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
-                "duration_seconds": 45,
-                "tone": "Informative and engaging",
-                "background_music": "Continue light background, slightly more upbeat"
+                "dialogue": "So, what exactly is conservation? Simply put, Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conservin Let me break it down for you...",
+                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text. One shot per sentence for clarity.",
+                "duration_seconds": 40,
+                "tone": "Informative, engaging, clear",
+                "background_music": "Continue light background, slightly more upbeat",
+                "on_screen_text": "Key Idea: conservation"
               },
               {
                 "scene_number": 3,
-                "scene_title": "Seeing It in Real Life",
+                "scene_title": "BODY — Seeing It in Real Life",
                 "setting": "Real-world scenarios relevant to the topic.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, Recycling aluminium saves 95% of the energy needed to make new aluminium.. And did you know? India's target of 500 GW of non-fossil energy by 2030.. ",
-                "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
-                "duration_seconds": 40,
-                "tone": "Relatable and practical",
-                "background_music": "Warm, reassuring melody"
+                "dialogue": "Now, you might be thinking — where do I see this in real life? Great question! Look no further than Recycling aluminium saves 95% of the energy needed to make new aluminium.. Another example is India's target of 500 GW of non-fossil energy by 2030.. See? It's everywhere around you!",
+                "visual_direction": "Show 2-3 relatable real-world examples with illustrations or short clips. Use split-screen to compare. Add labels to each example.",
+                "duration_seconds": 35,
+                "tone": "Relatable, enthusiastic",
+                "background_music": "Warm, reassuring melody",
+                "on_screen_text": "Real-World Examples"
               },
               {
                 "scene_number": 4,
-                "scene_title": "Let's Try It Ourselves",
-                "setting": "A safe home or lab setting with simple materials.",
+                "scene_title": "BODY — Let's Try It Ourselves",
+                "setting": "A safe home or lab setting with simple, visible materials.",
                 "characters": [
                   "Narrator",
                   "Demonstrator (hands visible)"
                 ],
-                "dialogue": "Here's a fun experiment you can try! Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore.",
-                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add safety reminders on screen.",
-                "duration_seconds": 60,
-                "tone": "Exciting and hands-on",
-                "background_music": "Upbeat, encouraging tune"
+                "dialogue": "Here's the fun part — you can try this yourself! Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore.",
+                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add numbered steps and safety reminders on screen.",
+                "duration_seconds": 50,
+                "tone": "Exciting, hands-on, encouraging",
+                "background_music": "Upbeat, curious tune",
+                "on_screen_text": "Try This Experiment!"
               },
               {
                 "scene_number": 5,
-                "scene_title": "What We Learned Today",
+                "scene_title": "CONCLUSION — What We Learned Today",
                 "setting": "Return to the opening setting, now filled with visual summaries.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Wow! Today we discovered the amazing world of conservation. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
-                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a preview of the next topic.",
+                "dialogue": "Wow! What an amazing journey! Today we discovered the world of conservation. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
+                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a teaser for the next topic. Include a 'Well Done!' celebration graphic.",
                 "duration_seconds": 25,
-                "tone": "Encouraging and warm",
-                "background_music": "Gentle, uplifting conclusion melody"
+                "tone": "Encouraging, warm, celebratory",
+                "background_music": "Gentle, uplifting conclusion melody",
+                "on_screen_text": "Key Takeaway: conservation"
               }
             ],
             "production_notes": [
@@ -2188,7 +2355,9 @@
               "Use consistent character designs and color palette throughout the series.",
               "Add subtitles/captions for accessibility and reinforcement.",
               "Include a 2-second pause between scenes for visual transitions.",
-              "Ensure all scientific/technical terms are pronounced clearly and correctly."
+              "Ensure all scientific/technical terms are pronounced clearly and correctly.",
+              "Follow one-shot-per-sentence guideline for visual clarity.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Animated title card",
@@ -2197,7 +2366,8 @@
               "Real-world example illustrations",
               "Experiment demonstration footage or animation",
               "Summary/recap cards",
-              "Background music tracks (5 mood variations)"
+              "Background music tracks (5 mood variations)",
+              "End screen with 'Next Topic' teaser"
             ]
           },
           "Static video": {
@@ -2273,7 +2443,8 @@
               "Use smooth transitions between frames (fade or slide, not flashy).",
               "Ensure text is readable on small screens (mobile-first design).",
               "Add progress indicator (e.g., 'Slide 3 of 8').",
-              "Include end screen with 'Next Topic' preview and subscribe/call-to-action."
+              "Include end screen with 'Next Topic' preview and subscribe/call-to-action.",
+              "Avoid text-heavy scenes — match narration to visuals."
             ],
             "assets_to_prepare": [
               "Slide template (master design)",
@@ -2287,7 +2458,7 @@
           },
           "Audio narration": {
             "audio_title": "Audio Narration: Minerals",
-            "audio_type": "Educational narration with music cues",
+            "audio_type": "Educational narration with music cues (podcast format)",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 60,
             "estimated_word_count": 122,
@@ -2335,7 +2506,7 @@
             "segments": [
               {
                 "segment": 1,
-                "cue": "[MUSIC FADE IN — light, playful]",
+                "cue": "[MUSIC FADE IN — light, playful — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Hello, young learners! Welcome back to our geography adventure. I'm so excited to explore something amazing with you today.",
                 "tone": "Warm, welcoming, energetic",
@@ -2345,7 +2516,7 @@
               },
               {
                 "segment": 2,
-                "cue": "[MUSIC FADE OUT]",
+                "cue": "[MUSIC FADE OUT — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Today, we're diving into a very important topic: Minerals. Are you ready? Let's begin!",
                 "tone": "Building anticipation",
@@ -2355,7 +2526,7 @@
               },
               {
                 "segment": 3,
-                "cue": "[MUSIC — very soft, under narration]",
+                "cue": "[MUSIC — very soft, under narration — -25dB]",
                 "speaker": "Narrator",
                 "text": "Now, let's see this in action. Recycling aluminium saves 95% of the energy needed to make new aluminium.. India's target of 500 GW of non-fossil energy by 2030..",
                 "tone": "Conversational, relatable",
@@ -2375,7 +2546,7 @@
               },
               {
                 "segment": 5,
-                "cue": "[MUSIC FADE IN — uplifting]",
+                "cue": "[MUSIC FADE IN — uplifting — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Wow! You've done an amazing job learning about Minerals today. Remember, geography is everywhere around us. Keep exploring, keep asking questions, and I'll see you in the next lesson. Bye!",
                 "tone": "Warm, encouraging, friendly farewell",
@@ -2391,7 +2562,8 @@
               "Ensure consistent volume across all segments.",
               "Add subtle reverb for a polished sound (not too much).",
               "Review for correct pronunciation of all technical terms before finalizing.",
-              "Include a 2-second silence at start and end for editing flexibility."
+              "Include a 2-second silence at start and end for editing flexibility.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Background music track 1 (light, playful) — intro",
@@ -2437,8 +2609,8 @@
                 "answer": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternativ..."
               },
               {
-                "question": "Why is conservation important?",
-                "answer": "conservation is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
+                "question": " Why is conservation important to learn?",
+                "answer": "conservation is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
               },
               {
                 "question": "Where do we see conservation in everyday life?",
@@ -2455,7 +2627,7 @@
             ],
             "Question Bank": {
               "chapter": "Minerals",
-              "total_questions": 10,
+              "total_questions": 11,
               "questions": {
                 "multiple_choice": [
                   {
@@ -2467,42 +2639,60 @@
                       "None of the above"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "What is the significance of conservation in geography?",
                     "options": [
                       "It is a fundamental concept that explains many phenomena related to conservation",
                       "It has no practical significance",
-                      "It is only theoretical",
+                      "It is only theoretical and never observed",
                       "It is unrelated to the subject"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Which of these is an example of conservation?",
+                    "options": [
+                      "Recycling aluminium saves 95% of the energy needed to make new aluminium.",
+                      "A completely unrelated phenomenon",
+                      "Something from a different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium",
+                    "bloom_level": "Apply"
                   }
                 ],
                 "true_false": [
                   {
                     "question": "conservation has no real-world applications. (True/False)",
                     "correct_answer": "False",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Understand"
                   }
                 ],
                 "short_answer": [
                   {
                     "question": "Define conservation in your own words.",
                     "expected_length": "2-3 sentences",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "List any three key features of conservation.",
                     "expected_length": "Bullet points",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "Explain the difference between two related concepts in this topic.",
                     "expected_length": "3-4 sentences",
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "long_answer": [
@@ -2510,30 +2700,34 @@
                     "question": "Explain Minerals in detail with suitable examples.",
                     "expected_length": "150-200 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   },
                   {
                     "question": "Describe the importance of conservation in geography with real-life examples.",
                     "expected_length": "200-250 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
                   {
                     "question": "Using the example of 'Recycling aluminium saves 95% of the energy needed to make new aluminium.', explain how the concept of conservation applies.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Apply"
                   },
                   {
                     "question": "Think of a situation in your daily life where conservation is relevant. Describe it and explain the connection.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Create"
                   }
                 ]
               },
               "answer_key_available": true,
-              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields. Questions are aligned to Bloom's cognitive levels."
             },
             "Assessment Rubric": {
               "topic": "Minerals",
@@ -2594,10 +2788,11 @@
                 "Application-based"
               ],
               "learning_objectives_assessed": [
-                "Define and explain the concept of conservation as it relates to Minerals in geography.",
-                "Identify and describe the relationship between conservation and recycling.",
-                "Apply the concept of conservation to explain real-world phenomena such as Recycling aluminium saves 95% of the energy needed to make new aluminium..",
-                "Compare different aspects of Minerals and explain why this topic is important in the study of geography."
+                "Remember: Define conservation and identify its key characteristics in the context of Minerals.",
+                "Understand: Explain in your own words the relationship between conservation and recycling.",
+                "Apply: Use the concept of conservation to explain the real-world example: Recycling aluminium saves 95% of the energy needed to make new aluminium..",
+                "Analyze: Compare and contrast conservation, recycling, and renewable energy to distinguish their unique features.",
+                "Create: Design or justify a real-life application of conservation and explain its importance in geography."
               ]
             }
           }
@@ -2615,91 +2810,102 @@
       "topics": [
         {
           "Learning objectives": [
-            "Define and explain the concept of biodiversity as it relates to Study of Continents: North America and South America in geography.",
-            "Identify and describe the relationship between biodiversity and deforestation.",
-            "Apply the concept of biodiversity to explain real-world phenomena such as The Amazon holds about 390 billion individual trees..",
-            "Compare different aspects of Study of Continents: North America and South America and explain why this topic is important in the study of geography."
+            "Remember: Define biodiversity and identify its key characteristics in the context of Study of Continents: North America and South America.",
+            "Understand: Explain in your own words the relationship between biodiversity and deforestation.",
+            "Apply: Use the concept of biodiversity to explain the real-world example: The Amazon holds about 390 billion individual trees..",
+            "Analyze: Compare and contrast biodiversity, deforestation, and carbon cycle to distinguish their unique features.",
+            "Create: Design or justify a real-life application of biodiversity and explain its importance in geography."
           ],
-          "Textbook explanation": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Threats: deforestation for agriculture, logging, mining, and fires. Conservation efforts aim to balance development with protecting this vital ecosystem.\n\n**Key Concepts:**\n- biodiversity\n- deforestation\n- carbon cycle\n- conservation\n- ecosystem\n\n**Examples:**\n- The Amazon holds about 390 billion individual trees.\n- Deforestation releases stored carbon, contributing to climate change.\n\n**Experiment:** Research the impact of deforestation on the Amazon and propose three ways to protect it.",
-          "Simplified explanation": "Let's understand **Study of Continents: North America and South America** in simple words:\n\nThe Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Threats: deforestation for agriculture, logging, mining, and fires. Conservation efforts aim to balance development with protecting this vital ecosystem.\n\n**Think of it like this:** Imagine biodiversity is like something you see every day. Just as everyday things have their own rules, biodiversity follows the rules of geography.  For example, The Amazon holds about 390 billion individual trees..",
+          "Textbook explanation": "**Study of Continents: North America and South America** is an important topic in Geography for Class 6. The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Threats: deforestation for agriculture, logging, mining, and fires. Conservation efforts aim to balance development with protecting this vital ecosystem.\n\n\n**Key Concepts:**\n- biodiversity\n- deforestation\n- carbon cycle\n- conservation\n- ecosystem\n\n\n**Examples:**\n- The Amazon holds about 390 billion individual trees.\n- Deforestation releases stored carbon, contributing to climate change.\n\n\n**Experiment:** Research the impact of deforestation on the Amazon and propose three ways to protect it.\n\n\n**Summary:** Study of Continents: North America and South America introduces the concepts of biodiversity, deforestation, carbon cycle, conservation, which are essential for understanding geography at the Class 6 level.",
+          "Simplified explanation": "Let's understand **Study of Continents: North America and South America** in simple words:\n\nThe Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Threats: deforestation for agriculture, logging, mining, and fires. Conservation efforts aim to balance development with protecting this vital ecosystem.\n\n**Think of it like this:** Imagine biodiversity is like something you see every day. Study of Continents: North America and South America is like something you see and use every day.  For example, The Amazon holds about 390 billion individual trees..\n\n**Why is this important?** Understanding Study of Continents: North America and South America helps you make sense of the world and prepares you for bigger ideas in geography.",
           "Storytelling script": {
             "script_title": "The Story of Study of Continents: North America and South America",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
-            "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 143,
-            "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
+            "estimated_total_duration_seconds": 175,
+            "estimated_word_count": 194,
+            "narration_style": "Conversational, warm, like a knowledgeable older sibling or favorite teacher. Pace: 130-150 wpm.",
+            "three_act_structure": {
+              "act_1_hook": "Scenes 1 — Grab attention, introduce the topic with curiosity",
+              "act_2_body": "Scenes 2 to N-1 — Explain concepts, definitions, examples, experiment",
+              "act_3_conclusion": "Final scene — Recap, celebrate learning, tease next topic"
+            },
             "voice_recommendations": {
-              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
+              "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms. Smile while speaking to add warmth.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of biodiversity... Did you know? The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, an Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, The Amazon holds about 390 billion individual trees.. And did you know? Deforestation releases stored carbon, contributing to climate change..  Here's a fun experiment you can try! Research the impact of deforestation on the Amazon and propose three ways to protect it. Wow! Today we discovered the amazing world of biodiversity. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Have you ever wondered about biodiversity? Well, today we're going on an adventure to discover the amazing world of Study of Continents: North America and South America! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go! So, what exactly is biodiversity? Simply put, The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, Let me break it down for you... Now, you might be thinking — where do I see this in real life? Great question! Look no further than The Amazon holds about 390 billion individual trees.. Another example is Deforestation releases stored carbon, contributing to climate change.. See? It's everywhere around you! Here's the fun part — you can try this yourself! Research the impact of deforestation on the Amazon and propose three ways to protect it. Wow! What an amazing journey! Today we discovered the world of biodiversity. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
             "scenes": [
               {
                 "scene_number": 1,
-                "scene_title": "The Curious Beginning",
-                "setting": "A bright, welcoming classroom or outdoor setting that feels friendly and safe for young learners.",
+                "scene_title": "HOOK — The Curious Beginning",
+                "setting": "A bright, welcoming environment (classroom, garden, or home) that feels safe and friendly for young learners.",
                 "characters": [
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of biodiversity...",
-                "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
-                "duration_seconds": 30,
-                "tone": "Wonder and curiosity",
-                "background_music": "Light, playful instrumental — soft piano or music box quality"
+                "dialogue": "Have you ever wondered about biodiversity? Well, today we're going on an adventure to discover the amazing world of Study of Continents: North America and South America! I'm your guide, and together we'll unlock some cool secrets about geography. Are you ready? Let's go!",
+                "visual_direction": "Open with a vibrant animated title card. Show the narrator in a colorful environment. Use a 'zoom-in' effect on the topic name to create excitement.",
+                "duration_seconds": 25,
+                "tone": "Curious, energetic, inviting",
+                "background_music": "Light, playful instrumental — soft piano or music box quality",
+                "on_screen_text": "Today's Adventure: Study of Continents: North America and South America"
               },
               {
                 "scene_number": 2,
-                "scene_title": "Discovering the Concept",
+                "scene_title": "BODY — Discovering the Concept",
                 "setting": "A magical learning space where concepts come to life visually.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, an Let me tell you more...",
-                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
-                "duration_seconds": 45,
-                "tone": "Informative and engaging",
-                "background_music": "Continue light background, slightly more upbeat"
+                "dialogue": "So, what exactly is biodiversity? Simply put, The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, Let me break it down for you...",
+                "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text. One shot per sentence for clarity.",
+                "duration_seconds": 40,
+                "tone": "Informative, engaging, clear",
+                "background_music": "Continue light background, slightly more upbeat",
+                "on_screen_text": "Key Idea: biodiversity"
               },
               {
                 "scene_number": 3,
-                "scene_title": "Seeing It in Real Life",
+                "scene_title": "BODY — Seeing It in Real Life",
                 "setting": "Real-world scenarios relevant to the topic.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, The Amazon holds about 390 billion individual trees.. And did you know? Deforestation releases stored carbon, contributing to climate change.. ",
-                "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
-                "duration_seconds": 40,
-                "tone": "Relatable and practical",
-                "background_music": "Warm, reassuring melody"
+                "dialogue": "Now, you might be thinking — where do I see this in real life? Great question! Look no further than The Amazon holds about 390 billion individual trees.. Another example is Deforestation releases stored carbon, contributing to climate change.. See? It's everywhere around you!",
+                "visual_direction": "Show 2-3 relatable real-world examples with illustrations or short clips. Use split-screen to compare. Add labels to each example.",
+                "duration_seconds": 35,
+                "tone": "Relatable, enthusiastic",
+                "background_music": "Warm, reassuring melody",
+                "on_screen_text": "Real-World Examples"
               },
               {
                 "scene_number": 4,
-                "scene_title": "Let's Try It Ourselves",
-                "setting": "A safe home or lab setting with simple materials.",
+                "scene_title": "BODY — Let's Try It Ourselves",
+                "setting": "A safe home or lab setting with simple, visible materials.",
                 "characters": [
                   "Narrator",
                   "Demonstrator (hands visible)"
                 ],
-                "dialogue": "Here's a fun experiment you can try! Research the impact of deforestation on the Amazon and propose three ways to protect it.",
-                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add safety reminders on screen.",
-                "duration_seconds": 60,
-                "tone": "Exciting and hands-on",
-                "background_music": "Upbeat, encouraging tune"
+                "dialogue": "Here's the fun part — you can try this yourself! Research the impact of deforestation on the Amazon and propose three ways to protect it.",
+                "visual_direction": "Step-by-step demonstration with clear close-ups of materials and actions. Add numbered steps and safety reminders on screen.",
+                "duration_seconds": 50,
+                "tone": "Exciting, hands-on, encouraging",
+                "background_music": "Upbeat, curious tune",
+                "on_screen_text": "Try This Experiment!"
               },
               {
                 "scene_number": 5,
-                "scene_title": "What We Learned Today",
+                "scene_title": "CONCLUSION — What We Learned Today",
                 "setting": "Return to the opening setting, now filled with visual summaries.",
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Wow! Today we discovered the amazing world of biodiversity. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
-                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a preview of the next topic.",
+                "dialogue": "Wow! What an amazing journey! Today we discovered the world of biodiversity. Remember, geography is all around us, and now you know a little more about how it works. Keep asking questions and stay curious — I'll see you in the next adventure! Bye!",
+                "visual_direction": "Recap key points with animated summary cards. End with a friendly sign-off and a teaser for the next topic. Include a 'Well Done!' celebration graphic.",
                 "duration_seconds": 25,
-                "tone": "Encouraging and warm",
-                "background_music": "Gentle, uplifting conclusion melody"
+                "tone": "Encouraging, warm, celebratory",
+                "background_music": "Gentle, uplifting conclusion melody",
+                "on_screen_text": "Key Takeaway: biodiversity"
               }
             ],
             "production_notes": [
@@ -2707,7 +2913,9 @@
               "Use consistent character designs and color palette throughout the series.",
               "Add subtitles/captions for accessibility and reinforcement.",
               "Include a 2-second pause between scenes for visual transitions.",
-              "Ensure all scientific/technical terms are pronounced clearly and correctly."
+              "Ensure all scientific/technical terms are pronounced clearly and correctly.",
+              "Follow one-shot-per-sentence guideline for visual clarity.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Animated title card",
@@ -2716,7 +2924,8 @@
               "Real-world example illustrations",
               "Experiment demonstration footage or animation",
               "Summary/recap cards",
-              "Background music tracks (5 mood variations)"
+              "Background music tracks (5 mood variations)",
+              "End screen with 'Next Topic' teaser"
             ]
           },
           "Static video": {
@@ -2792,7 +3001,8 @@
               "Use smooth transitions between frames (fade or slide, not flashy).",
               "Ensure text is readable on small screens (mobile-first design).",
               "Add progress indicator (e.g., 'Slide 3 of 8').",
-              "Include end screen with 'Next Topic' preview and subscribe/call-to-action."
+              "Include end screen with 'Next Topic' preview and subscribe/call-to-action.",
+              "Avoid text-heavy scenes — match narration to visuals."
             ],
             "assets_to_prepare": [
               "Slide template (master design)",
@@ -2806,7 +3016,7 @@
           },
           "Audio narration": {
             "audio_title": "Audio Narration: Study of Continents: North America and South America",
-            "audio_type": "Educational narration with music cues",
+            "audio_type": "Educational narration with music cues (podcast format)",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 60,
             "estimated_word_count": 125,
@@ -2854,7 +3064,7 @@
             "segments": [
               {
                 "segment": 1,
-                "cue": "[MUSIC FADE IN — light, playful]",
+                "cue": "[MUSIC FADE IN — light, playful — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Hello, young learners! Welcome back to our geography adventure. I'm so excited to explore something amazing with you today.",
                 "tone": "Warm, welcoming, energetic",
@@ -2864,7 +3074,7 @@
               },
               {
                 "segment": 2,
-                "cue": "[MUSIC FADE OUT]",
+                "cue": "[MUSIC FADE OUT — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Today, we're diving into a very important topic: Study of Continents: North America and South America. Are you ready? Let's begin!",
                 "tone": "Building anticipation",
@@ -2874,7 +3084,7 @@
               },
               {
                 "segment": 3,
-                "cue": "[MUSIC — very soft, under narration]",
+                "cue": "[MUSIC — very soft, under narration — -25dB]",
                 "speaker": "Narrator",
                 "text": "Now, let's see this in action. The Amazon holds about 390 billion individual trees.. Deforestation releases stored carbon, contributing to climate change..",
                 "tone": "Conversational, relatable",
@@ -2894,7 +3104,7 @@
               },
               {
                 "segment": 5,
-                "cue": "[MUSIC FADE IN — uplifting]",
+                "cue": "[MUSIC FADE IN — uplifting — 2s fade]",
                 "speaker": "Narrator",
                 "text": "Wow! You've done an amazing job learning about Study of Continents: North America and South America today. Remember, geography is everywhere around us. Keep exploring, keep asking questions, and I'll see you in the next lesson. Bye!",
                 "tone": "Warm, encouraging, friendly farewell",
@@ -2910,7 +3120,8 @@
               "Ensure consistent volume across all segments.",
               "Add subtle reverb for a polished sound (not too much).",
               "Review for correct pronunciation of all technical terms before finalizing.",
-              "Include a 2-second silence at start and end for editing flexibility."
+              "Include a 2-second silence at start and end for editing flexibility.",
+              "Read the script aloud before recording to catch tongue twisters and gauge timing."
             ],
             "assets_to_prepare": [
               "Background music track 1 (light, playful) — intro",
@@ -2956,8 +3167,8 @@
                 "answer": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycl..."
               },
               {
-                "question": "Why is biodiversity important?",
-                "answer": "biodiversity is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
+                "question": " Why is biodiversity important to learn?",
+                "answer": "biodiversity is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
               },
               {
                 "question": "Where do we see biodiversity in everyday life?",
@@ -2974,7 +3185,7 @@
             ],
             "Question Bank": {
               "chapter": "Study of Continents: North America and South America",
-              "total_questions": 10,
+              "total_questions": 11,
               "questions": {
                 "multiple_choice": [
                   {
@@ -2986,42 +3197,60 @@
                       "None of the above"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "What is the significance of biodiversity in geography?",
                     "options": [
                       "It is a fundamental concept that explains many phenomena related to biodiversity",
                       "It has no practical significance",
-                      "It is only theoretical",
+                      "It is only theoretical and never observed",
                       "It is unrelated to the subject"
                     ],
                     "correct_answer": 0,
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Understand"
+                  },
+                  {
+                    "question": "Which of these is an example of biodiversity?",
+                    "options": [
+                      "The Amazon holds about 390 billion individual trees.",
+                      "A completely unrelated phenomenon",
+                      "Something from a different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium",
+                    "bloom_level": "Apply"
                   }
                 ],
                 "true_false": [
                   {
                     "question": "biodiversity has no real-world applications. (True/False)",
                     "correct_answer": "False",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Understand"
                   }
                 ],
                 "short_answer": [
                   {
                     "question": "Define biodiversity in your own words.",
                     "expected_length": "2-3 sentences",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "List any three key features of biodiversity.",
                     "expected_length": "Bullet points",
-                    "difficulty": "easy"
+                    "difficulty": "easy",
+                    "bloom_level": "Remember"
                   },
                   {
                     "question": "Explain the difference between two related concepts in this topic.",
                     "expected_length": "3-4 sentences",
-                    "difficulty": "medium"
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "long_answer": [
@@ -3029,30 +3258,34 @@
                     "question": "Explain Study of Continents: North America and South America in detail with suitable examples.",
                     "expected_length": "150-200 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   },
                   {
                     "question": "Describe the importance of biodiversity in geography with real-life examples.",
                     "expected_length": "200-250 words",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Evaluate"
                   }
                 ],
                 "application": [
                   {
                     "question": "Using the example of 'The Amazon holds about 390 billion individual trees.', explain how the concept of biodiversity applies.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Apply"
                   },
                   {
                     "question": "Think of a situation in your daily life where biodiversity is relevant. Describe it and explain the connection.",
                     "difficulty": "hard",
-                    "marks": 5
+                    "marks": 5,
+                    "bloom_level": "Create"
                   }
                 ]
               },
               "answer_key_available": true,
-              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields. Questions are aligned to Bloom's cognitive levels."
             },
             "Assessment Rubric": {
               "topic": "Study of Continents: North America and South America",
@@ -3113,10 +3346,11 @@
                 "Application-based"
               ],
               "learning_objectives_assessed": [
-                "Define and explain the concept of biodiversity as it relates to Study of Continents: North America and South America in geography.",
-                "Identify and describe the relationship between biodiversity and deforestation.",
-                "Apply the concept of biodiversity to explain real-world phenomena such as The Amazon holds about 390 billion individual trees..",
-                "Compare different aspects of Study of Continents: North America and South America and explain why this topic is important in the study of geography."
+                "Remember: Define biodiversity and identify its key characteristics in the context of Study of Continents: North America and South America.",
+                "Understand: Explain in your own words the relationship between biodiversity and deforestation.",
+                "Apply: Use the concept of biodiversity to explain the real-world example: The Amazon holds about 390 billion individual trees..",
+                "Analyze: Compare and contrast biodiversity, deforestation, and carbon cycle to distinguish their unique features.",
+                "Create: Design or justify a real-life application of biodiversity and explain its importance in geography."
               ]
             }
           }
