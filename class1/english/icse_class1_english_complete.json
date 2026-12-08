@@ -1,0 +1,414 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 1,
+    "subject": "English",
+    "textbook": "ICSE Class 1 English (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 1 English dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "The Alphabet and Phonics",
+      "overview": "Capital and small letters A–Z, letter sounds and matching letters to pictures.",
+      "definitions": {
+        "Alphabet": "The 26 letters we use to write English.",
+        "Capital letter": "Big letter such as A, B, C.",
+        "Small letter": "Little letter such as a, b, c.",
+        "Phonics": "Linking letters with the sounds they make."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many letters are in the English alphabet?",
+          "answer": "26."
+        },
+        {
+          "question": "Write the small letter for G.",
+          "answer": "g."
+        },
+        {
+          "question": "Which letter comes after M?",
+          "answer": "N."
+        },
+        {
+          "question": "What sound does 'b' make in 'ball'?",
+          "answer": "The /b/ sound."
+        },
+        {
+          "question": "Which letter does 'apple' begin with?",
+          "answer": "A (a)."
+        }
+      ],
+      "key_facts": [
+        "We write a person's name with a capital letter."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "The Alphabet and Phonics",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'The Alphabet and Phonics': Play 'I spy': name objects in the room that begin with a given letter sound.",
+          "key_concepts": [
+            "Alphabet",
+            "Capital letter",
+            "Small letter",
+            "Phonics"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Play 'I spy': name objects in the room that begin with a given letter sound."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Vowels and Consonants",
+      "overview": "The five vowels a, e, i, o, u and the other 21 letters (consonants); simple three-letter words.",
+      "definitions": {
+        "Vowels": "The letters a, e, i, o, u.",
+        "Consonants": "All letters other than vowels.",
+        "CVC word": "A three-letter word like cat, pen, sun (consonant–vowel–consonant)."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name the five vowels.",
+          "answer": "a, e, i, o, u."
+        },
+        {
+          "question": "Is 'b' a vowel or consonant?",
+          "answer": "Consonant."
+        },
+        {
+          "question": "Fill the vowel: c_t (an animal).",
+          "answer": "cat."
+        },
+        {
+          "question": "Fill the vowel: s_n (shines in the sky).",
+          "answer": "sun."
+        },
+        {
+          "question": "How many consonants are there?",
+          "answer": "21."
+        }
+      ],
+      "key_facts": [
+        "Every English word has at least one vowel sound."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Vowels and Consonants",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Vowels and Consonants': Make word families with picture cards: cat, bat, hat, mat.",
+          "key_concepts": [
+            "Vowels",
+            "Consonants",
+            "CVC word"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make word families with picture cards: cat, bat, hat, mat."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Naming Words",
+      "overview": "Words that name people, animals, places and things.",
+      "definitions": {
+        "Naming word (noun)": "A word that names a person, animal, place or thing.",
+        "Person": "A man, woman, boy or girl, e.g. teacher.",
+        "Thing": "An object, e.g. bag, pencil."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Pick the naming word: The dog runs.",
+          "answer": "dog."
+        },
+        {
+          "question": "Name two things in your school bag.",
+          "answer": "Book and pencil (any two)."
+        },
+        {
+          "question": "Is 'park' a person, place or thing?",
+          "answer": "A place."
+        },
+        {
+          "question": "Give a naming word for an animal.",
+          "answer": "Cat (or any animal)."
+        }
+      ],
+      "key_facts": [
+        "Names of special people and places start with a capital letter: Riya, Delhi."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Naming Words",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Naming Words': Go on a classroom walk and list five naming words you can see.",
+          "key_concepts": [
+            "Naming word (noun)",
+            "Person",
+            "Thing"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Go on a classroom walk and list five naming words you can see."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "A and An",
+      "overview": "Using 'a' before consonant sounds and 'an' before vowel sounds.",
+      "definitions": {
+        "Article": "A small word used before a naming word: a, an, the."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Fill in: ___ apple.",
+          "answer": "an."
+        },
+        {
+          "question": "Fill in: ___ ball.",
+          "answer": "a."
+        },
+        {
+          "question": "Fill in: ___ umbrella.",
+          "answer": "an."
+        },
+        {
+          "question": "Fill in: ___ kite.",
+          "answer": "a."
+        },
+        {
+          "question": "Why do we say 'an egg'?",
+          "answer": "Because 'egg' begins with a vowel sound."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "A and An",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'A and An': Sort picture cards into an 'a' box and an 'an' box.",
+          "key_concepts": [
+            "Article"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Sort picture cards into an 'a' box and an 'an' box."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "One and Many",
+      "overview": "Singular and plural by adding -s and -es.",
+      "definitions": {
+        "One (singular)": "A word for one thing: cup.",
+        "Many (plural)": "A word for more than one: cups."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Plural of 'cat'?",
+          "answer": "cats."
+        },
+        {
+          "question": "Plural of 'box'?",
+          "answer": "boxes."
+        },
+        {
+          "question": "Plural of 'bus'?",
+          "answer": "buses."
+        },
+        {
+          "question": "Singular of 'pens'?",
+          "answer": "pen."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "One and Many",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'One and Many': Count objects on the table and say 'one pencil, three pencils'.",
+          "key_concepts": [
+            "One (singular)",
+            "Many (plural)"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Count objects on the table and say 'one pencil, three pencils'."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Action Words",
+      "overview": "Doing words such as run, jump, eat, read.",
+      "definitions": {
+        "Action word (verb)": "A word that tells what someone does."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Pick the action word: Birds fly.",
+          "answer": "fly."
+        },
+        {
+          "question": "What do you do with a book?",
+          "answer": "Read."
+        },
+        {
+          "question": "Give an action word for what we do in a pool.",
+          "answer": "Swim."
+        },
+        {
+          "question": "Is 'jump' a naming word or action word?",
+          "answer": "Action word."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Action Words",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Action Words': Play 'Simon says' with action words: clap, hop, sit.",
+          "key_concepts": [
+            "Action word (verb)"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Play 'Simon says' with action words: clap, hop, sit."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Describing Words and Opposites",
+      "overview": "Words telling how things look or feel (big, small, red) and simple opposites.",
+      "definitions": {
+        "Describing word (adjective)": "A word that tells about a naming word, e.g. tall tree.",
+        "Opposite": "A word with the reverse meaning, e.g. hot – cold."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Opposite of 'big'?",
+          "answer": "small."
+        },
+        {
+          "question": "Opposite of 'up'?",
+          "answer": "down."
+        },
+        {
+          "question": "Pick the describing word: a red ball.",
+          "answer": "red."
+        },
+        {
+          "question": "Opposite of 'happy'?",
+          "answer": "sad."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Describing Words and Opposites",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Describing Words and Opposites': Describe a fruit using colour, shape and taste words.",
+          "key_concepts": [
+            "Describing word (adjective)",
+            "Opposite"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Describe a fruit using colour, shape and taste words."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Making Sentences",
+      "overview": "Simple sentences, capital letter at the start and full stop at the end.",
+      "definitions": {
+        "Sentence": "A group of words that makes complete sense.",
+        "Full stop": "The dot (.) at the end of a telling sentence."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Correct: the cat is black",
+          "answer": "The cat is black."
+        },
+        {
+          "question": "Arrange: is / my / This / bag.",
+          "answer": "This is my bag."
+        },
+        {
+          "question": "What comes at the start of a sentence?",
+          "answer": "A capital letter."
+        },
+        {
+          "question": "What mark ends a question?",
+          "answer": "Question mark (?)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Making Sentences",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Making Sentences': Look at a picture and say three sentences about it.",
+          "key_concepts": [
+            "Sentence",
+            "Full stop"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Look at a picture and say three sentences about it."
+        }
+      ]
+    }
+  ]
+}

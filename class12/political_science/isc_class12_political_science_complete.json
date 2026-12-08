@@ -1,0 +1,273 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Political Science",
+    "textbook": "ISC Political Science Class XII (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ISC Class 12 Political Science dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Constitution and Federalism",
+      "overview": "Classification of constitutions; federal and unitary systems; features of Indian federalism.",
+      "definitions": {},
+      "key_concepts": {
+        "types": "Written/unwritten, rigid/flexible.",
+        "indian_federalism": "Federal with unitary bias: strong Centre, single citizenship, emergency provisions, all-India services."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is the Indian Constitution rigid or flexible?",
+          "answer": "A blend of both."
+        },
+        {
+          "question": "Give one unitary feature of India.",
+          "answer": "Single citizenship."
+        },
+        {
+          "question": "What are the three lists?",
+          "answer": "Union, State and Concurrent lists."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Federalism",
+          "sub_topic": "Cooperative federalism",
+          "detailed_content": "Bodies like the GST Council show Centre and states sharing decisions.",
+          "key_concepts": [
+            "GST Council"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Union Legislature",
+      "overview": "Composition, powers and functions of Parliament; law-making procedure; parliamentary committees.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Minimum age for Rajya Sabha?",
+          "answer": "30 years."
+        },
+        {
+          "question": "Who presides over a joint sitting?",
+          "answer": "Speaker of Lok Sabha."
+        },
+        {
+          "question": "What is a Money Bill?",
+          "answer": "Bill only on taxation/expenditure, introduced in Lok Sabha."
+        },
+        {
+          "question": "Name a financial committee.",
+          "answer": "Public Accounts Committee."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Parliament",
+          "sub_topic": "Decline of Parliament debate",
+          "detailed_content": "Frequent disruptions and fewer sitting days raise concerns about parliamentary effectiveness.",
+          "key_concepts": [
+            "accountability"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Union Executive",
+      "overview": "President, Vice-President, Prime Minister and Council of Ministers; emergency powers.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who elects the President?",
+          "answer": "Elected members of Parliament and state legislative assemblies."
+        },
+        {
+          "question": "Under which Article is national emergency declared?",
+          "answer": "Article 352."
+        },
+        {
+          "question": "Real executive head?",
+          "answer": "Prime Minister."
+        },
+        {
+          "question": "What is collective responsibility?",
+          "answer": "Ministers are jointly responsible to the Lok Sabha."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Executive",
+          "sub_topic": "Coalition governments",
+          "detailed_content": "Coalitions weaken PM dominance and increase bargaining among allies.",
+          "key_concepts": [
+            "coalition"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The Judiciary",
+      "overview": "Supreme Court and High Courts; judicial review, judicial activism, PIL.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is judicial review?",
+          "answer": "Power to declare laws unconstitutional."
+        },
+        {
+          "question": "What is PIL?",
+          "answer": "Litigation filed in public interest."
+        },
+        {
+          "question": "Retirement age of SC judges?",
+          "answer": "65 years."
+        },
+        {
+          "question": "Name a writ to produce a detained person.",
+          "answer": "Habeas corpus."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Judiciary",
+          "sub_topic": "Basic structure",
+          "detailed_content": "In Kesavananda Bharati (1973) the Court held Parliament cannot alter the Constitution's basic structure.",
+          "key_concepts": [
+            "basic structure"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Fundamental Rights and Directive Principles",
+      "overview": "Fundamental Rights, Directive Principles of State Policy, Fundamental Duties and their relationship.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which Article gives Right to Constitutional Remedies?",
+          "answer": "Article 32."
+        },
+        {
+          "question": "Are DPSPs justiciable?",
+          "answer": "No."
+        },
+        {
+          "question": "When were Fundamental Duties added?",
+          "answer": "42nd Amendment, 1976."
+        },
+        {
+          "question": "Give a Gandhian DPSP.",
+          "answer": "Organisation of village panchayats."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Rights",
+          "sub_topic": "Balancing",
+          "detailed_content": "Courts read FRs and DPSPs together — e.g. Right to Life includes right to education and a clean environment.",
+          "key_concepts": [
+            "harmonious construction"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Local Self-Government",
+      "overview": "73rd and 74th Amendments; Panchayati Raj and urban local bodies.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Three tiers of Panchayati Raj?",
+          "answer": "Gram, block (samiti) and district (zila parishad)."
+        },
+        {
+          "question": "Reservation for women?",
+          "answer": "At least one-third of seats."
+        },
+        {
+          "question": "Which amendment covers municipalities?",
+          "answer": "74th Amendment."
+        },
+        {
+          "question": "Who conducts local elections?",
+          "answer": "State Election Commission."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Local government",
+          "sub_topic": "Gram Sabha",
+          "detailed_content": "All adult voters of a village form the Gram Sabha, the base of grassroots democracy.",
+          "key_concepts": [
+            "Gram Sabha"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

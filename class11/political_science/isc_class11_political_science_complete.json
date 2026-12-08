@@ -1,0 +1,275 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Political Science",
+    "textbook": "ISC Political Science Class XI (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ISC Class 11 Political Science dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Introduction to Political Science",
+      "overview": "Meaning, nature and scope of political science; its relation with other social sciences.",
+      "definitions": {
+        "Political science": "Study of the state, government, power and political behaviour."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who is called the father of political science?",
+          "answer": "Aristotle."
+        },
+        {
+          "question": "Relation of political science with history?",
+          "answer": "History provides the material; political science analyses it."
+        },
+        {
+          "question": "Is political science a science?",
+          "answer": "It is a social science using systematic study, though less exact than natural sciences."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Basics",
+          "sub_topic": "Approaches",
+          "detailed_content": "Traditional (philosophical, historical) and modern (behavioural) approaches study politics differently.",
+          "key_concepts": [
+            "approaches"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The State",
+      "overview": "Meaning and essential elements of the state; distinction between state, government, society and nation.",
+      "definitions": {},
+      "key_concepts": {
+        "elements": "Population, territory, government and sovereignty.",
+        "distinction": "Government is the agency of the state; the state is permanent, governments change."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Four elements of a state?",
+          "answer": "Population, territory, government, sovereignty."
+        },
+        {
+          "question": "Is the UN a state?",
+          "answer": "No; it lacks sovereignty and territory."
+        },
+        {
+          "question": "Difference between state and government?",
+          "answer": "State is permanent and abstract; government is temporary and concrete."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "State",
+          "sub_topic": "Theories of origin",
+          "detailed_content": "Divine origin, force, social contract (Hobbes, Locke, Rousseau) and evolutionary theories explain the state's origin.",
+          "key_concepts": [
+            "social contract"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Sovereignty",
+      "overview": "Meaning, characteristics and kinds of sovereignty; Austin's theory and its criticism.",
+      "definitions": {
+        "Sovereignty": "Supreme power of the state over its people and territory, free from external control."
+      },
+      "key_concepts": {
+        "kinds": "Legal, political, popular, de jure and de facto sovereignty.",
+        "austin": "Sovereign is a determinate human superior whose command is law; criticised for ignoring custom and popular will."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who propounded the monistic theory of sovereignty?",
+          "answer": "John Austin."
+        },
+        {
+          "question": "What is popular sovereignty?",
+          "answer": "Supreme power rests with the people."
+        },
+        {
+          "question": "Characteristics of sovereignty?",
+          "answer": "Permanence, universality, indivisibility, absoluteness."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Sovereignty",
+          "sub_topic": "Globalisation",
+          "detailed_content": "International bodies and treaties limit states' freedom in practice, raising debates about sovereignty today.",
+          "key_concepts": [
+            "globalisation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Nation, Nationality and Citizenship",
+      "overview": "Concepts of nation and nationality; acquisition and loss of citizenship; rights and duties of citizens.",
+      "definitions": {},
+      "key_concepts": {
+        "citizenship": "Acquired by birth (jus soli, jus sanguinis) or naturalisation.",
+        "duties": "Obeying laws, paying taxes, voting, respecting others."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is jus sanguinis?",
+          "answer": "Citizenship by descent."
+        },
+        {
+          "question": "How can citizenship be lost?",
+          "answer": "By renunciation or deprivation."
+        },
+        {
+          "question": "Difference between nation and state?",
+          "answer": "Nation is a cultural-psychological unity; state is a political-legal entity."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Citizenship",
+          "sub_topic": "Good citizen",
+          "detailed_content": "Education, tolerance and civic participation make a good citizen.",
+          "key_concepts": [
+            "civic virtue"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Rights, Liberty, Equality and Justice",
+      "overview": "Theories of rights; kinds of liberty and equality; dimensions of justice.",
+      "definitions": {},
+      "key_concepts": {
+        "liberty": "Negative (absence of restraint) and positive (opportunity to develop).",
+        "equality": "Legal, political, social and economic equality.",
+        "justice": "Social, economic and political justice; Rawls' theory of justice."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is positive liberty?",
+          "answer": "Freedom to develop one's abilities with the state's help."
+        },
+        {
+          "question": "Who wrote 'A Theory of Justice'?",
+          "answer": "John Rawls."
+        },
+        {
+          "question": "Give an example of political equality.",
+          "answer": "Universal adult franchise."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Concepts",
+          "sub_topic": "Liberty and equality",
+          "detailed_content": "Some see them as conflicting; others argue equality of opportunity strengthens real liberty.",
+          "key_concepts": [
+            "debate"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Democracy, Elections and Political Parties",
+      "overview": "Forms of democracy; electoral systems; party systems and pressure groups.",
+      "definitions": {},
+      "key_concepts": {
+        "democracy": "Direct and representative; parliamentary and presidential.",
+        "electoral": "First-past-the-post and proportional representation.",
+        "parties": "One-party, two-party and multi-party systems."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Electoral system used for Lok Sabha?",
+          "answer": "First-past-the-post."
+        },
+        {
+          "question": "Give one merit of proportional representation.",
+          "answer": "Minorities get representation."
+        },
+        {
+          "question": "Function of political parties?",
+          "answer": "Contesting elections and forming government/opposition."
+        },
+        {
+          "question": "What is a pressure group?",
+          "answer": "Organised group influencing policy without contesting elections."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Democracy",
+          "sub_topic": "Election Commission",
+          "detailed_content": "An independent Election Commission conducts free and fair elections in India.",
+          "key_concepts": [
+            "ECI"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

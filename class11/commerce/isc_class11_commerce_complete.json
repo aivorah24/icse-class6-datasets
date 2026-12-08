@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Commerce",
+    "textbook": "ISC Commerce Class XI (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ISC Class 11 Commerce dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Business Environment and Nature of Business",
+      "overview": "Concept of business, its objectives, business environment — internal and external, economic and non-economic.",
+      "definitions": {
+        "Business": "Economic activity of producing and exchanging goods and services for profit.",
+        "Business environment": "All internal and external forces that affect a business."
+      },
+      "key_concepts": {
+        "objectives": "Economic (profit, growth), social, human and national objectives.",
+        "environment": "Economic, political, legal, social, technological and demographic factors."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "State one social objective of business.",
+          "answer": "Supplying quality goods at fair prices."
+        },
+        {
+          "question": "Give an example of a technological factor.",
+          "answer": "Digital payments."
+        },
+        {
+          "question": "Is profit the only objective of business?",
+          "answer": "No; social and human objectives also matter."
+        },
+        {
+          "question": "What is internal environment?",
+          "answer": "Factors within the firm such as policies and resources."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Business",
+          "sub_topic": "Corporate social responsibility",
+          "detailed_content": "Companies above certain thresholds must spend 2% of average net profit on CSR under the Companies Act 2013.",
+          "key_concepts": [
+            "CSR"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Forms of Business Organisation",
+      "overview": "Sole proprietorship, partnership, LLP, cooperative society, joint stock company and their features.",
+      "definitions": {},
+      "key_concepts": {
+        "sole": "Single owner, unlimited liability, easy formation.",
+        "partnership": "2 or more persons, profit sharing, unlimited liability (except LLP).",
+        "company": "Separate legal entity, limited liability, perpetual succession.",
+        "cooperative": "Voluntary association for mutual help, one member one vote."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which form has perpetual succession?",
+          "answer": "Joint stock company."
+        },
+        {
+          "question": "Liability of a sole trader?",
+          "answer": "Unlimited."
+        },
+        {
+          "question": "What is LLP?",
+          "answer": "Limited liability partnership — partners have limited liability."
+        },
+        {
+          "question": "Principle of a cooperative?",
+          "answer": "One member, one vote."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Forms",
+          "sub_topic": "Choosing a form",
+          "detailed_content": "Capital needs, liability, control and continuity decide the most suitable form.",
+          "key_concepts": [
+            "choice of form"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Business Services: Banking, Insurance, Communication and Transport",
+      "overview": "Types of banks and their functions, e-banking, principles of insurance, communication and transport services.",
+      "definitions": {},
+      "key_concepts": {
+        "banking": "Commercial banks accept deposits and give loans; RBI is the central bank.",
+        "insurance_principles": "Utmost good faith, insurable interest, indemnity, contribution, subrogation, proximate cause.",
+        "e_banking": "NEFT, RTGS, IMPS, UPI."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which principle does not apply to life insurance?",
+          "answer": "Indemnity."
+        },
+        {
+          "question": "Name India's central bank.",
+          "answer": "Reserve Bank of India."
+        },
+        {
+          "question": "What is UPI?",
+          "answer": "Unified Payments Interface for instant mobile transfers."
+        },
+        {
+          "question": "Give two functions of a commercial bank.",
+          "answer": "Accepting deposits and lending."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Services",
+          "sub_topic": "Financial inclusion",
+          "detailed_content": "Jan Dhan accounts, Aadhaar and mobile banking have widened access to banking.",
+          "key_concepts": [
+            "inclusion"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Trade: Internal and International",
+      "overview": "Wholesale and retail trade, types of retailers, e-commerce; international trade procedures.",
+      "definitions": {},
+      "key_concepts": {
+        "retail": "Itinerant (hawkers) and fixed-shop retailers (departmental stores, chain stores, supermarkets).",
+        "export_procedure": "Order, IEC, letter of credit, shipment, customs clearance, realisation of payment."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is a chain store?",
+          "answer": "Multiple shops owned by one organisation selling similar goods."
+        },
+        {
+          "question": "What is a letter of credit?",
+          "answer": "Bank's guarantee of payment to the exporter."
+        },
+        {
+          "question": "Give one advantage of e-commerce.",
+          "answer": "Convenience of 24×7 shopping."
+        },
+        {
+          "question": "Who is a wholesaler?",
+          "answer": "Trader who buys in bulk from producers and sells to retailers."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Trade",
+          "sub_topic": "Logistics",
+          "detailed_content": "Efficient warehousing and transport cut costs in both domestic and international trade.",
+          "key_concepts": [
+            "logistics"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Sources of Business Finance",
+      "overview": "Owner's and borrowed funds; shares, debentures, retained earnings, loans, trade credit.",
+      "definitions": {},
+      "key_concepts": {
+        "shares": "Equity shareholders are owners; preference shareholders get fixed dividend priority.",
+        "debentures": "Borrowed capital with fixed interest.",
+        "short_term": "Trade credit, bank overdraft, commercial paper."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who are the real owners of a company?",
+          "answer": "Equity shareholders."
+        },
+        {
+          "question": "Is debenture interest a charge on profit?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Give a short-term source of finance.",
+          "answer": "Trade credit."
+        },
+        {
+          "question": "What are retained earnings?",
+          "answer": "Profits ploughed back into the business."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Finance",
+          "sub_topic": "Capital structure",
+          "detailed_content": "Mix of equity and debt affects risk and returns of a firm.",
+          "key_concepts": [
+            "capital structure"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Social Responsibility and Business Ethics",
+      "overview": "Responsibility towards stakeholders, business ethics, consumer protection.",
+      "definitions": {},
+      "key_concepts": {
+        "stakeholders": "Owners, employees, consumers, government, community.",
+        "consumer_rights": "Right to safety, information, choice, being heard, redressal and consumer education."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name the Act protecting consumers.",
+          "answer": "Consumer Protection Act, 2019."
+        },
+        {
+          "question": "Give one consumer right.",
+          "answer": "Right to be informed."
+        },
+        {
+          "question": "What is business ethics?",
+          "answer": "Moral principles guiding business behaviour."
+        },
+        {
+          "question": "Responsibility towards employees?",
+          "answer": "Fair wages and safe working conditions."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Ethics",
+          "sub_topic": "Sustainable business",
+          "detailed_content": "Reducing waste and emissions balances profit with environmental responsibility.",
+          "key_concepts": [
+            "sustainability"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Geography",
+    "textbook": "ISC Geography Class XII (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 5,
+    "description": "ISC Class 12 Geography dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 5,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "India: Physical Setting and Climate",
+      "overview": "Location, physiographic divisions, drainage system and monsoon climate of India.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name two Himalayan rivers.",
+          "answer": "Ganga and Brahmaputra."
+        },
+        {
+          "question": "Why are peninsular rivers seasonal?",
+          "answer": "They depend on rainfall."
+        },
+        {
+          "question": "What is the 'burst of monsoon'?",
+          "answer": "Sudden onset of heavy rain in early June."
+        },
+        {
+          "question": "Highest peak in India?",
+          "answer": "Kangchenjunga."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "India",
+          "sub_topic": "Western Ghats",
+          "detailed_content": "The Ghats cause heavy orographic rain on the west coast and a rain shadow in the Deccan.",
+          "key_concepts": [
+            "rain shadow"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Natural Resources: Soil, Water, Forests, Minerals and Energy",
+      "overview": "Distribution and conservation of resources; water management; energy sources.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Soil good for cotton?",
+          "answer": "Black soil."
+        },
+        {
+          "question": "Name a multipurpose project.",
+          "answer": "Bhakra-Nangal."
+        },
+        {
+          "question": "Largest coal field?",
+          "answer": "Jharia."
+        },
+        {
+          "question": "Name a renewable energy source used widely in Rajasthan.",
+          "answer": "Solar energy."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Resources",
+          "sub_topic": "Rainwater harvesting",
+          "detailed_content": "Collecting rooftop rain recharges groundwater in cities.",
+          "key_concepts": [
+            "conservation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Agriculture in India",
+      "overview": "Types of farming, cropping patterns, major crops, Green Revolution and problems of agriculture.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Leading rice-producing state?",
+          "answer": "West Bengal."
+        },
+        {
+          "question": "What is the Green Revolution?",
+          "answer": "Use of HYV seeds, fertilisers and irrigation to raise yields."
+        },
+        {
+          "question": "Give one problem of Indian agriculture.",
+          "answer": "Small landholdings."
+        },
+        {
+          "question": "What is dryland farming?",
+          "answer": "Farming in low-rainfall areas without irrigation."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Agriculture",
+          "sub_topic": "Food security",
+          "detailed_content": "Buffer stocks and the Public Distribution System ensure food access.",
+          "key_concepts": [
+            "PDS"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Industries and Transport",
+      "overview": "Location factors and distribution of major industries; transport and communication networks.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why is Jamshedpur suited for steel?",
+          "answer": "Nearness to iron ore, coal and water."
+        },
+        {
+          "question": "Name an IT hub.",
+          "answer": "Bengaluru."
+        },
+        {
+          "question": "Longest national highway corridor programme?",
+          "answer": "Golden Quadrilateral."
+        },
+        {
+          "question": "Major port on the east coast?",
+          "answer": "Visakhapatnam."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Industry",
+          "sub_topic": "Industrial corridors",
+          "detailed_content": "Corridors like Delhi–Mumbai link industries with freight lines and ports.",
+          "key_concepts": [
+            "corridors"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Population and Regional Development",
+      "overview": "Population distribution, density, growth, migration, urbanisation; regional planning.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Most populous state?",
+          "answer": "Uttar Pradesh."
+        },
+        {
+          "question": "What is migration?",
+          "answer": "Movement of people from one place to another."
+        },
+        {
+          "question": "Name a cause of urbanisation.",
+          "answer": "Jobs in industries and services."
+        },
+        {
+          "question": "What is regional planning?",
+          "answer": "Planning to reduce imbalances between regions."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Population",
+          "sub_topic": "Demographic dividend",
+          "detailed_content": "A large working-age population can boost growth if educated and employed.",
+          "key_concepts": [
+            "dividend"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

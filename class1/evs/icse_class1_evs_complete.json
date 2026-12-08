@@ -1,0 +1,386 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 1,
+    "subject": "Environmental Studies (EVS)",
+    "textbook": "ICSE Class 1 EVS (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 1 Environmental Studies (EVS) dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Myself",
+      "overview": "My name, age, likes and what makes me special.",
+      "definitions": {
+        "Name": "What we are called.",
+        "Age": "How old we are."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is your name?",
+          "answer": "Children say their own name."
+        },
+        {
+          "question": "Name one thing you like to eat.",
+          "answer": "Any food they like."
+        },
+        {
+          "question": "Are all people the same?",
+          "answer": "No, everyone is special and different."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Myself",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Myself': Draw yourself and write two things you like.",
+          "key_concepts": [
+            "Name",
+            "Age"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw yourself and write two things you like."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "My Body and Sense Organs",
+      "overview": "External body parts and five sense organs.",
+      "definitions": {
+        "Sense organs": "Eyes, ears, nose, tongue and skin that help us know the world."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which organ helps us see?",
+          "answer": "Eyes."
+        },
+        {
+          "question": "Which organ helps us smell?",
+          "answer": "Nose."
+        },
+        {
+          "question": "We taste with our ___.",
+          "answer": "tongue."
+        },
+        {
+          "question": "How many sense organs do we have?",
+          "answer": "Five."
+        }
+      ],
+      "key_facts": [
+        "Skin is the largest organ of the body."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "My Body and Sense Organs",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'My Body and Sense Organs': Blindfold game: identify objects by touch and smell.",
+          "key_concepts": [
+            "Sense organs"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Blindfold game: identify objects by touch and smell."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "My Family",
+      "overview": "Members of a family, small and big families, helping at home.",
+      "definitions": {
+        "Family": "People who live together and care for each other.",
+        "Joint family": "A big family with grandparents, uncles and aunts."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who is your father's mother?",
+          "answer": "Grandmother (dadi)."
+        },
+        {
+          "question": "How can you help at home?",
+          "answer": "Keep toys in place, water plants."
+        },
+        {
+          "question": "What is a small family?",
+          "answer": "Parents and children."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "My Family",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'My Family': Make a family tree with photos or drawings.",
+          "key_concepts": [
+            "Family",
+            "Joint family"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a family tree with photos or drawings."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Food We Eat",
+      "overview": "Food from plants and animals, healthy and junk food, eating habits.",
+      "definitions": {
+        "Healthy food": "Food that helps us grow strong, e.g. fruits, milk.",
+        "Junk food": "Food with little goodness, e.g. chips."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a food we get from plants.",
+          "answer": "Rice (or fruits, vegetables)."
+        },
+        {
+          "question": "Name a food we get from animals.",
+          "answer": "Milk (or eggs)."
+        },
+        {
+          "question": "Should we wash hands before eating?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Is a burger every day healthy?",
+          "answer": "No."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Food We Eat",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Food We Eat': Sort food pictures into healthy and junk.",
+          "key_concepts": [
+            "Healthy food",
+            "Junk food"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Sort food pictures into healthy and junk."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Clothes and Houses",
+      "overview": "Clothes for different weather; types of houses.",
+      "definitions": {
+        "Woollen clothes": "Warm clothes for winter.",
+        "Raincoat": "Coat that keeps us dry in rain.",
+        "House": "A place where we live safely."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What do we wear in winter?",
+          "answer": "Woollen clothes."
+        },
+        {
+          "question": "What protects us in rain?",
+          "answer": "Raincoat or umbrella."
+        },
+        {
+          "question": "Name a house made of snow.",
+          "answer": "Igloo."
+        },
+        {
+          "question": "Why do we need a house?",
+          "answer": "For shelter and safety."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Clothes and Houses",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Clothes and Houses': Dress a paper doll for summer, winter and rain.",
+          "key_concepts": [
+            "Woollen clothes",
+            "Raincoat",
+            "House"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Dress a paper doll for summer, winter and rain."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Plants Around Us",
+      "overview": "Trees, shrubs, herbs; parts of a plant; why plants are useful.",
+      "definitions": {
+        "Tree": "A big, strong plant with a thick trunk.",
+        "Root": "Part of the plant under the soil."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name the part of a plant under the soil.",
+          "answer": "Root."
+        },
+        {
+          "question": "Give one use of plants.",
+          "answer": "They give us food (fruits, vegetables)."
+        },
+        {
+          "question": "What colour are most leaves?",
+          "answer": "Green."
+        },
+        {
+          "question": "Name a big tree.",
+          "answer": "Banyan."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Plants Around Us",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Plants Around Us': Plant a seed in a cup and watch it grow.",
+          "key_concepts": [
+            "Tree",
+            "Root"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Plant a seed in a cup and watch it grow."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Animals Around Us",
+      "overview": "Pet, farm and wild animals; their homes and sounds.",
+      "definitions": {
+        "Pet animal": "Animal kept at home, e.g. dog.",
+        "Wild animal": "Animal living in forests, e.g. tiger."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where does a lion live?",
+          "answer": "In a den (forest)."
+        },
+        {
+          "question": "Which animal gives us milk?",
+          "answer": "Cow."
+        },
+        {
+          "question": "What sound does a dog make?",
+          "answer": "Bark (woof)."
+        },
+        {
+          "question": "Name a pet animal.",
+          "answer": "Cat."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Animals Around Us",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Animals Around Us': Match animal pictures with their homes.",
+          "key_concepts": [
+            "Pet animal",
+            "Wild animal"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Match animal pictures with their homes."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Good Habits and Safety",
+      "overview": "Cleanliness, manners, road safety and safety at home.",
+      "definitions": {
+        "Good habit": "Something good we do every day, e.g. brushing teeth.",
+        "Zebra crossing": "Striped place on a road to cross safely."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many times should we brush our teeth?",
+          "answer": "Twice a day."
+        },
+        {
+          "question": "Where should we cross the road?",
+          "answer": "At the zebra crossing."
+        },
+        {
+          "question": "What do we say when someone helps us?",
+          "answer": "Thank you."
+        },
+        {
+          "question": "Should we play with fire?",
+          "answer": "No."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Good Habits and Safety",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Good Habits and Safety': Role-play crossing a road with traffic light cards.",
+          "key_concepts": [
+            "Good habit",
+            "Zebra crossing"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Role-play crossing a road with traffic light cards."
+        }
+      ]
+    }
+  ]
+}

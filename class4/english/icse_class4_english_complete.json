@@ -1,0 +1,382 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 4,
+    "subject": "English",
+    "textbook": "ICSE Class 4 English (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 4 English dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Nouns: Kinds, Number and Gender",
+      "overview": "Proper, common, collective and abstract nouns; irregular plurals; gender.",
+      "definitions": {
+        "Abstract noun": "Name of a quality or feeling, e.g. honesty, joy."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Abstract noun from 'brave'?",
+          "answer": "bravery."
+        },
+        {
+          "question": "Collective noun: a ___ of bees.",
+          "answer": "swarm."
+        },
+        {
+          "question": "Plural of 'ox'?",
+          "answer": "oxen."
+        },
+        {
+          "question": "Feminine of 'nephew'?",
+          "answer": "niece."
+        },
+        {
+          "question": "Kind of noun: 'kindness'?",
+          "answer": "Abstract."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Nouns: Kinds, Number and Gender",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Nouns: Kinds, Number and Gender': Find nouns in a newspaper headline and classify them.",
+          "key_concepts": [
+            "Abstract noun"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Find nouns in a newspaper headline and classify them."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Pronouns",
+      "overview": "Personal, possessive, reflexive and demonstrative pronouns.",
+      "definitions": {
+        "Reflexive pronoun": "Ends in -self/-selves: myself, themselves.",
+        "Demonstrative pronoun": "Points to things: this, that, these, those."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Fill: She hurt ___.",
+          "answer": "herself."
+        },
+        {
+          "question": "Fill: ___ are my shoes (near).",
+          "answer": "These."
+        },
+        {
+          "question": "Fill: We did it ___.",
+          "answer": "ourselves."
+        },
+        {
+          "question": "Possessive pronoun for 'you'?",
+          "answer": "yours."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Pronouns",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Pronouns': Write five sentences with reflexive pronouns.",
+          "key_concepts": [
+            "Reflexive pronoun",
+            "Demonstrative pronoun"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write five sentences with reflexive pronouns."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Verbs and Tenses",
+      "overview": "Main and helping verbs; simple and continuous tenses; irregular verbs.",
+      "definitions": {
+        "Continuous tense": "Shows an action going on: is playing, was playing."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Past continuous: They ___ (sleep).",
+          "answer": "were sleeping."
+        },
+        {
+          "question": "Past of 'write'?",
+          "answer": "wrote."
+        },
+        {
+          "question": "Helping verb in 'He has gone'?",
+          "answer": "has."
+        },
+        {
+          "question": "Future continuous: I ___ (travel) tomorrow.",
+          "answer": "will be travelling."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Verbs and Tenses",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Verbs and Tenses': Make a verb wheel: go – went – gone.",
+          "key_concepts": [
+            "Continuous tense"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a verb wheel: go – went – gone."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Adjectives and Degrees of Comparison",
+      "overview": "Kinds of adjectives and their degrees, including irregular forms.",
+      "definitions": {
+        "Positive degree": "Basic form: tall."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Superlative of 'bad'?",
+          "answer": "worst."
+        },
+        {
+          "question": "Comparative of 'little'?",
+          "answer": "less."
+        },
+        {
+          "question": "Fill: Mount Everest is the ___ (high) peak.",
+          "answer": "highest."
+        },
+        {
+          "question": "Kind of adjective: 'some milk'?",
+          "answer": "Quantity."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Adjectives and Degrees of Comparison",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Adjectives and Degrees of Comparison': Compare three cities using adjectives.",
+          "key_concepts": [
+            "Positive degree"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Compare three cities using adjectives."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Adverbs",
+      "overview": "Adverbs of manner, time, place and frequency.",
+      "definitions": {
+        "Adverb of frequency": "Tells how often: always, never, sometimes."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Kind of adverb: 'often'?",
+          "answer": "Frequency."
+        },
+        {
+          "question": "Adverb from 'careful'?",
+          "answer": "carefully."
+        },
+        {
+          "question": "Pick the adverb: She will come soon.",
+          "answer": "soon."
+        },
+        {
+          "question": "Kind: 'outside'?",
+          "answer": "Place."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Adverbs",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Adverbs': Describe your morning using adverbs of frequency.",
+          "key_concepts": [
+            "Adverb of frequency"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Describe your morning using adverbs of frequency."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Prepositions and Conjunctions",
+      "overview": "Prepositions of time, place, direction; conjunctions so, because, although, while.",
+      "definitions": {
+        "Preposition of time": "at, on, in for time: on Monday, in May."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Fill: The train arrives ___ 5 p.m.",
+          "answer": "at."
+        },
+        {
+          "question": "Fill: My birthday is ___ June.",
+          "answer": "in."
+        },
+        {
+          "question": "Join: It rained. We stayed home. (so)",
+          "answer": "It rained, so we stayed home."
+        },
+        {
+          "question": "Fill: He jumped ___ the river (direction).",
+          "answer": "into."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Prepositions and Conjunctions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Prepositions and Conjunctions': Draw a treasure map and write directions using prepositions.",
+          "key_concepts": [
+            "Preposition of time"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw a treasure map and write directions using prepositions."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Subject and Predicate; Kinds of Sentences",
+      "overview": "Parts of a sentence; assertive, interrogative, imperative, exclamatory sentences.",
+      "definitions": {
+        "Subject": "Who or what the sentence is about.",
+        "Predicate": "What is said about the subject."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Subject in 'The old man sat on the bench'?",
+          "answer": "The old man."
+        },
+        {
+          "question": "Predicate in 'Birds sing sweetly'?",
+          "answer": "sing sweetly."
+        },
+        {
+          "question": "Kind: 'How beautiful the sky is!'?",
+          "answer": "Exclamatory."
+        },
+        {
+          "question": "Make interrogative: She can swim.",
+          "answer": "Can she swim?"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Subject and Predicate; Kinds of Sentences",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Subject and Predicate; Kinds of Sentences': Split sentence strips into subject and predicate.",
+          "key_concepts": [
+            "Subject",
+            "Predicate"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Split sentence strips into subject and predicate."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Comprehension and Composition",
+      "overview": "Reading passages, answering questions; paragraph, story and letter writing.",
+      "definitions": {
+        "Comprehension": "Understanding what we read.",
+        "Story outline": "Main points used to build a story."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What should a story have?",
+          "answer": "Beginning, middle, end, characters and a moral (if needed)."
+        },
+        {
+          "question": "How do we answer comprehension questions?",
+          "answer": "Read carefully and answer in full sentences."
+        },
+        {
+          "question": "What is a title?",
+          "answer": "A short name that shows the main idea."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Comprehension and Composition",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Comprehension and Composition': Write a story from given outlines.",
+          "key_concepts": [
+            "Comprehension",
+            "Story outline"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write a story from given outlines."
+        }
+      ]
+    }
+  ]
+}

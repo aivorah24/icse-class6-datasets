@@ -1,0 +1,13 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment
+1,Number Systems,Numbers — Floating point,"Real numbers are stored as sign, exponent and mantissa (IEEE 754), giving a large range with limited precision.",IEEE 754,,,[]
+2,Encodings,Encoding — Indian scripts,ISCII and later Unicode support Devanagari and other Indian scripts on computers.,ISCII,,,[]
+3,Propositional Logic,Logic — Logical equivalence,"Two propositions are equivalent if their truth tables match, e.g. ¬(p ∧ q) ≡ ¬p ∨ ¬q.",De Morgan,,,[]
+4,Boolean Algebra and Logic Gates,Gates — Half adder,"A half adder adds two bits: Sum = A ⊕ B, Carry = AB.",adder,,,[]
+5,Objects and Classes in Java,OOP — Real-world modelling,"A Student class bundles name, roll and marks with methods like computeResult — mirroring real objects.",modelling,,,[]
+6,"Primitive Values, Wrapper Classes, Types and Casting",Types — Overflow,int ranges from −2³¹ to 2³¹ − 1; exceeding it wraps around silently.,overflow,,,[]
+7,"Variables, Expressions and Operators",Operators — Bitwise shifts,x << 1 doubles x; x >> 1 halves it (for positive integers).,shift,,,[]
+8,Statements and Scope,Control — Loop invariants,A loop invariant is a condition true before and after each iteration; it helps reason about correctness.,invariant,,,[]
+9,Methods and Constructors,Methods — Pure vs impure,Pure methods don't change object state; impure methods do (mutators).,side effects,,,[]
+10,Arrays and Strings,Arrays — 2D arrays,A matrix is stored as an array of arrays; row-major traversal uses nested loops.,matrix,,,[]
+11,Recursion,Recursion — Tracing,Draw a call tree or stack to trace recursive calls and returns.,call stack,,,[]
+12,Trends in Computing and Ethical Issues,Ethics — Digital footprint,Everything posted online leaves a trace; think before sharing.,privacy,,,[]

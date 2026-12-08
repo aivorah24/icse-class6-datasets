@@ -1,0 +1,343 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 4,
+    "subject": "Social Studies",
+    "textbook": "ICSE Class 4 Social Studies (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 7,
+    "description": "ICSE Class 4 Social Studies dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 7,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "India: Location and Physical Divisions",
+      "overview": "Location of India; Northern Mountains, Northern Plains, Thar Desert, Peninsular Plateau, Coastal Plains, Islands.",
+      "definitions": {
+        "Peninsula": "Land surrounded by water on three sides.",
+        "Plateau": "Raised flat land."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why is India called a peninsula (south part)?",
+          "answer": "Water on three sides."
+        },
+        {
+          "question": "Name the desert of India.",
+          "answer": "Thar."
+        },
+        {
+          "question": "Which plains are most fertile?",
+          "answer": "Northern Plains."
+        },
+        {
+          "question": "Name two island groups.",
+          "answer": "Andaman and Nicobar; Lakshadweep."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "India: Location and Physical Divisions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'India: Location and Physical Divisions': Make a salt-dough map of India's physical divisions.",
+          "key_concepts": [
+            "Peninsula",
+            "Plateau"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a salt-dough map of India's physical divisions."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Rivers of India",
+      "overview": "Himalayan and peninsular rivers; importance of rivers.",
+      "definitions": {
+        "Tributary": "Smaller river joining a bigger one.",
+        "Delta": "Land formed at a river mouth."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name two Himalayan rivers.",
+          "answer": "Ganga and Yamuna."
+        },
+        {
+          "question": "Name a west-flowing peninsular river.",
+          "answer": "Narmada."
+        },
+        {
+          "question": "Name a tributary of the Ganga.",
+          "answer": "Yamuna."
+        },
+        {
+          "question": "Largest delta in the world?",
+          "answer": "Sundarbans (Ganga–Brahmaputra)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Rivers of India",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Rivers of India': Trace India's major rivers on a map.",
+          "key_concepts": [
+            "Tributary",
+            "Delta"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Trace India's major rivers on a map."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Climate of India",
+      "overview": "Seasons, monsoon, factors affecting climate.",
+      "definitions": {
+        "Monsoon": "Seasonal winds bringing rain.",
+        "Climate": "Usual weather of a place over many years."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which winds bring rain to India?",
+          "answer": "South-west monsoon winds."
+        },
+        {
+          "question": "Wettest place in India?",
+          "answer": "Mawsynram (Meghalaya)."
+        },
+        {
+          "question": "Why is the desert dry?",
+          "answer": "It gets very little rain."
+        },
+        {
+          "question": "Name India's four seasons.",
+          "answer": "Winter, summer, rainy, autumn (retreating monsoon)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Climate of India",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Climate of India': Record rainfall news for a week.",
+          "key_concepts": [
+            "Monsoon",
+            "Climate"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Record rainfall news for a week."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Natural Resources",
+      "overview": "Soil, water, forests, minerals; conservation.",
+      "definitions": {
+        "Natural resource": "Useful thing from nature.",
+        "Renewable": "Can be replaced, e.g. sunlight."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a renewable resource.",
+          "answer": "Solar energy."
+        },
+        {
+          "question": "Name a non-renewable resource.",
+          "answer": "Coal."
+        },
+        {
+          "question": "Why save forests?",
+          "answer": "They give oxygen, wood and homes for animals."
+        },
+        {
+          "question": "Mineral used to make steel?",
+          "answer": "Iron ore."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Natural Resources",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Natural Resources': Make a poster on saving water.",
+          "key_concepts": [
+            "Natural resource",
+            "Renewable"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a poster on saving water."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Agriculture and Industries",
+      "overview": "Major crops, farming, important industries of India.",
+      "definitions": {
+        "Crop": "Plants grown by farmers.",
+        "Industry": "Work of making goods in factories."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Main crop of Punjab?",
+          "answer": "Wheat."
+        },
+        {
+          "question": "Where is tea grown?",
+          "answer": "Assam (Darjeeling, Nilgiris)."
+        },
+        {
+          "question": "Name a cotton textile centre.",
+          "answer": "Mumbai/Ahmedabad."
+        },
+        {
+          "question": "What is a cottage industry?",
+          "answer": "Small-scale work done at home."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Agriculture and Industries",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Agriculture and Industries': Trace a cotton shirt from field to shop.",
+          "key_concepts": [
+            "Crop",
+            "Industry"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Trace a cotton shirt from field to shop."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Our Government",
+      "overview": "Democracy, central, state and local governments; elections.",
+      "definitions": {
+        "Democracy": "Government of the people, by the people, for the people.",
+        "Election": "Choosing representatives by voting."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Voting age in India?",
+          "answer": "18 years."
+        },
+        {
+          "question": "Who heads the country?",
+          "answer": "The President."
+        },
+        {
+          "question": "Who heads the central government?",
+          "answer": "The Prime Minister."
+        },
+        {
+          "question": "Who heads a state government?",
+          "answer": "The Chief Minister."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Government",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Government': Hold a class monitor election.",
+          "key_concepts": [
+            "Democracy",
+            "Election"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Hold a class monitor election."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Our Heritage",
+      "overview": "Monuments, art forms, dances and great rulers.",
+      "definitions": {
+        "Heritage": "Things passed down from the past that we value."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who built the Taj Mahal?",
+          "answer": "Shah Jahan."
+        },
+        {
+          "question": "Classical dance of Kerala?",
+          "answer": "Kathakali (Mohiniyattam)."
+        },
+        {
+          "question": "Where is the Qutub Minar?",
+          "answer": "Delhi."
+        },
+        {
+          "question": "Classical dance of Tamil Nadu?",
+          "answer": "Bharatanatyam."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Heritage",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Heritage': Make a monument fact file.",
+          "key_concepts": [
+            "Heritage"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a monument fact file."
+        }
+      ]
+    }
+  ]
+}

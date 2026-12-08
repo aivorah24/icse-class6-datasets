@@ -1,0 +1,1143 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Biology",
+    "textbook": "ISC Biology Class XI (CISCE syllabus; Trueman / Nootan ISC texts)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 22,
+    "description": "ISC Class 11 Biology dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 22,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "The Living World and Taxonomy",
+      "overview": "Characteristics of life, biodiversity, taxonomic categories, binomial nomenclature and taxonomic aids.",
+      "definitions": {
+        "Taxonomy": "Science of identification, nomenclature and classification of organisms.",
+        "Binomial nomenclature": "Two-part scientific naming (genus + species) introduced by Linnaeus.",
+        "Taxon": "A group at any rank of classification.",
+        "Herbarium": "Collection of pressed, dried and labelled plant specimens."
+      },
+      "key_concepts": {
+        "hierarchy": "Kingdom → Phylum/Division → Class → Order → Family → Genus → Species.",
+        "aids": "Herbaria, botanical gardens, museums, zoological parks and keys."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who introduced binomial nomenclature?",
+          "answer": "Carolus Linnaeus."
+        },
+        {
+          "question": "Scientific name of man?",
+          "answer": "Homo sapiens."
+        },
+        {
+          "question": "What is a taxonomic key?",
+          "answer": "A tool using contrasting characters (couplets) to identify organisms."
+        },
+        {
+          "question": "Smallest unit of classification?",
+          "answer": "Species."
+        },
+        {
+          "question": "State one defining feature of life.",
+          "answer": "Metabolism (also cellular organisation, consciousness)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Taxonomy",
+          "sub_topic": "Rules of naming",
+          "detailed_content": "Genus is capitalised, species epithet in lower case, both italicised when printed (underlined separately when handwritten), followed by the author's abbreviated name.",
+          "key_concepts": [
+            "ICBN",
+            "ICZN"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Biological Classification",
+      "overview": "Five kingdom classification; Monera, Protista, Fungi, Plantae, Animalia; viruses, viroids and lichens.",
+      "definitions": {
+        "Five kingdom system": "Whittaker's (1969) classification based on cell type, organisation, nutrition and phylogeny.",
+        "Virus": "Non-cellular infectious nucleoprotein particle.",
+        "Lichen": "Symbiotic association of an alga and a fungus."
+      },
+      "key_concepts": {
+        "monera": "Prokaryotes — bacteria, cyanobacteria; archaebacteria live in extreme habitats.",
+        "fungi": "Heterotrophic, chitin cell walls; classes Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes.",
+        "protista": "Unicellular eukaryotes — diatoms, dinoflagellates, euglenoids, slime moulds, protozoans."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who proposed the five kingdom classification?",
+          "answer": "R.H. Whittaker."
+        },
+        {
+          "question": "Why are viruses not placed in any kingdom?",
+          "answer": "They are non-cellular and inert outside a host."
+        },
+        {
+          "question": "What is a viroid?",
+          "answer": "Free RNA infectious agent without a protein coat."
+        },
+        {
+          "question": "Name the fungal class of mushrooms.",
+          "answer": "Basidiomycetes."
+        },
+        {
+          "question": "Lichens indicate what?",
+          "answer": "Pollution-free air."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Classification",
+          "sub_topic": "Three-domain system",
+          "detailed_content": "Carl Woese grouped life into Bacteria, Archaea and Eukarya based on rRNA sequences.",
+          "key_concepts": [
+            "domains"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Plant Kingdom",
+      "overview": "Algae, bryophytes, pteridophytes, gymnosperms and angiosperms; plant life cycles and alternation of generations.",
+      "definitions": {},
+      "key_concepts": {
+        "algae": "Green (Chlorophyceae), brown (Phaeophyceae) and red (Rhodophyceae) algae differ in pigments and stored food.",
+        "bryophytes": "Amphibians of plant kingdom; dominant gametophyte.",
+        "pteridophytes": "First vascular plants; dominant sporophyte.",
+        "gymnosperms": "Naked seeds; e.g. Pinus, Cycas.",
+        "life_cycles": "Haplontic, diplontic and haplo-diplontic patterns."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why are bryophytes called amphibians of the plant kingdom?",
+          "answer": "They live on land but need water for fertilisation."
+        },
+        {
+          "question": "Name the first vascular plants.",
+          "answer": "Pteridophytes."
+        },
+        {
+          "question": "Stored food in red algae?",
+          "answer": "Floridean starch."
+        },
+        {
+          "question": "Example of a gymnosperm?",
+          "answer": "Pinus."
+        },
+        {
+          "question": "Which generation is dominant in angiosperms?",
+          "answer": "Sporophyte."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Plants",
+          "sub_topic": "Seed habit",
+          "detailed_content": "Heterospory in pteridophytes like Selaginella was a step towards seed formation in gymnosperms.",
+          "key_concepts": [
+            "heterospory"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Animal Kingdom",
+      "overview": "Basis of classification; non-chordate phyla and chordates.",
+      "definitions": {},
+      "key_concepts": {
+        "basis": "Levels of organisation, symmetry, germ layers, coelom, segmentation, notochord.",
+        "phyla": "Porifera, Cnidaria, Ctenophora, Platyhelminthes, Aschelminthes, Annelida, Arthropoda, Mollusca, Echinodermata, Hemichordata, Chordata.",
+        "chordates": "Notochord, dorsal hollow nerve cord, pharyngeal gill slits."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Largest animal phylum?",
+          "answer": "Arthropoda."
+        },
+        {
+          "question": "Which phylum has a water vascular system?",
+          "answer": "Echinodermata."
+        },
+        {
+          "question": "Animals with pseudocoelom?",
+          "answer": "Aschelminthes (roundworms)."
+        },
+        {
+          "question": "Example of a cnidarian?",
+          "answer": "Hydra."
+        },
+        {
+          "question": "Three chordate features?",
+          "answer": "Notochord, dorsal hollow nerve cord, pharyngeal gill slits."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Animals",
+          "sub_topic": "Coelom types",
+          "detailed_content": "Acoelomates (flatworms), pseudocoelomates (roundworms) and coelomates (annelids to chordates).",
+          "key_concepts": [
+            "coelom"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Morphology of Flowering Plants",
+      "overview": "Root, stem, leaf, inflorescence, flower, fruit and seed; modifications; description of families.",
+      "definitions": {
+        "Phyllotaxy": "Arrangement of leaves on a stem.",
+        "Placentation": "Arrangement of ovules within the ovary.",
+        "Aestivation": "Arrangement of sepals or petals in a bud."
+      },
+      "key_concepts": {
+        "modifications": "Roots for storage (carrot), support (prop roots of banyan), respiration (pneumatophores); stems as tendrils, thorns, tubers (potato).",
+        "families": "Fabaceae (pea), Solanaceae (potato, tomato), Liliaceae (lily)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is potato a root or stem?",
+          "answer": "Stem (it has nodes/eyes)."
+        },
+        {
+          "question": "What is a pneumatophore?",
+          "answer": "Breathing root of mangroves."
+        },
+        {
+          "question": "Placentation in pea?",
+          "answer": "Marginal."
+        },
+        {
+          "question": "Example of a racemose inflorescence?",
+          "answer": "Mustard."
+        },
+        {
+          "question": "Edible part of coconut?",
+          "answer": "Endosperm."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Morphology",
+          "sub_topic": "Floral formula",
+          "detailed_content": "Symbols show symmetry, sex, number of floral parts and ovary position — a compact way to describe a flower.",
+          "key_concepts": [
+            "floral formula"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Anatomy of Flowering Plants",
+      "overview": "Plant tissues, tissue systems, anatomy of dicot and monocot root, stem and leaf, secondary growth.",
+      "definitions": {
+        "Meristem": "Tissue of actively dividing cells.",
+        "Xylem": "Tissue conducting water and minerals.",
+        "Phloem": "Tissue conducting food.",
+        "Cambium": "Lateral meristem causing secondary growth."
+      },
+      "key_concepts": {
+        "tissue_systems": "Epidermal, ground and vascular.",
+        "dicot_vs_monocot": "Dicot stem has vascular bundles in a ring with cambium; monocot stem has scattered bundles without cambium.",
+        "annual_rings": "Spring and autumn wood form rings used to estimate age."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which tissue causes increase in girth?",
+          "answer": "Vascular cambium (lateral meristem)."
+        },
+        {
+          "question": "What is heartwood?",
+          "answer": "Dark, non-conducting central wood."
+        },
+        {
+          "question": "Why do monocots usually lack secondary growth?",
+          "answer": "They lack cambium."
+        },
+        {
+          "question": "Function of stomata?",
+          "answer": "Gas exchange and transpiration."
+        },
+        {
+          "question": "Name a simple permanent tissue.",
+          "answer": "Parenchyma."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Anatomy",
+          "sub_topic": "Dendrochronology",
+          "detailed_content": "Counting annual rings dates trees and records past climate.",
+          "key_concepts": [
+            "annual rings"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Structural Organisation in Animals",
+      "overview": "Animal tissues — epithelial, connective, muscular and neural; morphology and anatomy of earthworm, cockroach and frog.",
+      "definitions": {},
+      "key_concepts": {
+        "tissues": "Epithelial (covering), connective (support, blood), muscular (movement), neural (control).",
+        "cockroach": "Open circulatory system, Malpighian tubules for excretion.",
+        "frog": "Amphibian with three-chambered heart."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which tissue forms tendons?",
+          "answer": "Dense regular connective tissue."
+        },
+        {
+          "question": "Excretory organs of cockroach?",
+          "answer": "Malpighian tubules."
+        },
+        {
+          "question": "How many chambers in a frog's heart?",
+          "answer": "Three."
+        },
+        {
+          "question": "Which muscle is involuntary and striated?",
+          "answer": "Cardiac muscle."
+        },
+        {
+          "question": "Function of neurons?",
+          "answer": "Transmit impulses."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Tissues",
+          "sub_topic": "Blood as connective tissue",
+          "detailed_content": "Blood has a fluid matrix (plasma) and cells, and connects body parts by transport — so it is a connective tissue.",
+          "key_concepts": [
+            "connective tissue"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Cell: The Unit of Life",
+      "overview": "Cell theory, prokaryotic and eukaryotic cells, cell organelles and their functions.",
+      "definitions": {
+        "Cell theory": "All living organisms are made of cells, and new cells arise from pre-existing cells.",
+        "Ribosome": "Site of protein synthesis.",
+        "Mitochondrion": "Site of aerobic respiration; powerhouse."
+      },
+      "key_concepts": {
+        "prokaryote": "No nuclear membrane, 70S ribosomes, no membrane-bound organelles.",
+        "endomembrane": "ER, Golgi, lysosomes and vacuoles work together.",
+        "fluid_mosaic": "Singer and Nicolson's model of the plasma membrane."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who proposed that cells arise from pre-existing cells?",
+          "answer": "Rudolf Virchow."
+        },
+        {
+          "question": "Which organelle is called 'suicidal bag'?",
+          "answer": "Lysosome."
+        },
+        {
+          "question": "Which organelles have their own DNA?",
+          "answer": "Mitochondria and chloroplasts."
+        },
+        {
+          "question": "Ribosome type in prokaryotes?",
+          "answer": "70S."
+        },
+        {
+          "question": "Function of Golgi apparatus?",
+          "answer": "Packaging and secretion of materials."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Cell",
+          "sub_topic": "Endosymbiosis",
+          "detailed_content": "Mitochondria and chloroplasts probably arose from engulfed bacteria — they have their own DNA and 70S ribosomes.",
+          "key_concepts": [
+            "endosymbiont theory"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Biomolecules",
+      "overview": "Carbohydrates, proteins, lipids, nucleic acids and enzymes.",
+      "definitions": {
+        "Enzyme": "Biological catalyst, usually a protein.",
+        "Peptide bond": "Bond between amino acids.",
+        "Glycosidic bond": "Bond between monosaccharides."
+      },
+      "key_concepts": {
+        "protein_structure": "Primary, secondary, tertiary and quaternary levels.",
+        "enzyme_action": "Lock-and-key and induced-fit models; affected by temperature, pH, substrate concentration.",
+        "inhibition": "Competitive inhibitors resemble the substrate."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Monomer of proteins?",
+          "answer": "Amino acids."
+        },
+        {
+          "question": "Name a polysaccharide in plant cell walls.",
+          "answer": "Cellulose."
+        },
+        {
+          "question": "What is a cofactor?",
+          "answer": "Non-protein part needed for enzyme activity."
+        },
+        {
+          "question": "Effect of high temperature on enzymes?",
+          "answer": "Denaturation."
+        },
+        {
+          "question": "Sugar in DNA?",
+          "answer": "Deoxyribose."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Biomolecules",
+          "sub_topic": "Michaelis constant",
+          "detailed_content": "Km is the substrate concentration at half Vmax; a low Km means high affinity.",
+          "key_concepts": [
+            "enzyme kinetics"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Cell Cycle and Cell Division",
+      "overview": "Phases of the cell cycle, mitosis, meiosis and their significance.",
+      "definitions": {},
+      "key_concepts": {
+        "phases": "Interphase (G1, S, G2) and M phase.",
+        "mitosis": "Prophase, metaphase, anaphase, telophase; produces two identical diploid cells.",
+        "meiosis": "Two divisions producing four haploid cells; crossing over in pachytene creates variation."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "In which phase is DNA replicated?",
+          "answer": "S phase."
+        },
+        {
+          "question": "Significance of meiosis?",
+          "answer": "Maintains chromosome number and creates variation."
+        },
+        {
+          "question": "Where does crossing over occur?",
+          "answer": "Pachytene of prophase I."
+        },
+        {
+          "question": "Number of cells after meiosis?",
+          "answer": "Four."
+        },
+        {
+          "question": "What is G0?",
+          "answer": "A quiescent phase where cells stop dividing."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Cell division",
+          "sub_topic": "Cancer",
+          "detailed_content": "Loss of cell-cycle control causes uncontrolled division and tumours.",
+          "key_concepts": [
+            "cancer"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Transport in Plants",
+      "overview": "Diffusion, osmosis, water potential, ascent of sap, transpiration and phloem transport.",
+      "definitions": {
+        "Osmosis": "Movement of water through a semi-permeable membrane from higher to lower water potential.",
+        "Water potential": "Ψw = Ψs + Ψp.",
+        "Transpiration": "Loss of water vapour from aerial parts."
+      },
+      "key_concepts": {
+        "ascent": "Cohesion–tension–transpiration pull theory.",
+        "phloem": "Pressure flow (mass flow) hypothesis.",
+        "guttation": "Loss of liquid water through hydathodes."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Water potential of pure water?",
+          "answer": "Zero."
+        },
+        {
+          "question": "What is plasmolysis?",
+          "answer": "Shrinkage of protoplast in a hypertonic solution."
+        },
+        {
+          "question": "Name the theory of ascent of sap.",
+          "answer": "Cohesion–tension theory."
+        },
+        {
+          "question": "Why is transpiration a 'necessary evil'?",
+          "answer": "It causes water loss but helps cooling and mineral transport."
+        },
+        {
+          "question": "What does phloem transport?",
+          "answer": "Sucrose and organic food."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Transport",
+          "sub_topic": "Stomatal opening",
+          "detailed_content": "K⁺ influx into guard cells lowers water potential, water enters, cells swell and the pore opens.",
+          "key_concepts": [
+            "guard cells"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Mineral Nutrition",
+      "overview": "Essential elements, deficiency symptoms, nitrogen metabolism and hydroponics.",
+      "definitions": {},
+      "key_concepts": {
+        "macronutrients": "N, P, K, Ca, Mg, S, C, H, O.",
+        "micronutrients": "Fe, Mn, Cu, Mo, Zn, B, Cl, Ni.",
+        "nitrogen_fixation": "Rhizobium in legume nodules uses nitrogenase; leghaemoglobin protects it from oxygen."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is hydroponics?",
+          "answer": "Growing plants in nutrient solution without soil."
+        },
+        {
+          "question": "Deficiency of which element causes chlorosis?",
+          "answer": "N, Mg, Fe (among others)."
+        },
+        {
+          "question": "Name the enzyme fixing N₂.",
+          "answer": "Nitrogenase."
+        },
+        {
+          "question": "Colour of leghaemoglobin?",
+          "answer": "Pink."
+        },
+        {
+          "question": "Is iron a macronutrient?",
+          "answer": "No, a micronutrient."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Nutrition",
+          "sub_topic": "Nitrogen cycle",
+          "detailed_content": "Fixation, ammonification, nitrification and denitrification circulate nitrogen between air, soil and organisms.",
+          "key_concepts": [
+            "nitrogen cycle"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Photosynthesis in Higher Plants",
+      "overview": "Pigments, light reactions, photophosphorylation, Calvin cycle, C4 pathway, photorespiration and factors.",
+      "definitions": {},
+      "key_concepts": {
+        "light_reaction": "In thylakoids; water splits, O₂ released, ATP and NADPH formed.",
+        "calvin": "In stroma; RuBisCO fixes CO₂ into 3-PGA.",
+        "c4": "Kranz anatomy; PEP carboxylase fixes CO₂ into oxaloacetate; avoids photorespiration.",
+        "limiting_factors": "Blackman's law."
+      },
+      "formulas": {
+        "Overall": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Source of O₂ released?",
+          "answer": "Water."
+        },
+        {
+          "question": "First stable product of C3 cycle?",
+          "answer": "3-phosphoglyceric acid."
+        },
+        {
+          "question": "Example of a C4 plant?",
+          "answer": "Maize."
+        },
+        {
+          "question": "Where does the Calvin cycle occur?",
+          "answer": "Stroma."
+        },
+        {
+          "question": "What is photorespiration?",
+          "answer": "Oxygenation of RuBP by RuBisCO, wasting fixed carbon."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Photosynthesis",
+          "sub_topic": "Chemiosmosis",
+          "detailed_content": "Proton gradient across the thylakoid membrane drives ATP synthase.",
+          "key_concepts": [
+            "ATP synthase"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Show O₂ evolution by an aquatic plant under light."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Respiration in Plants",
+      "overview": "Glycolysis, fermentation, Krebs cycle, electron transport system, respiratory quotient.",
+      "definitions": {},
+      "key_concepts": {
+        "glycolysis": "Glucose → 2 pyruvate in the cytoplasm.",
+        "krebs": "Occurs in mitochondrial matrix.",
+        "ets": "Inner mitochondrial membrane; oxygen is the final electron acceptor."
+      },
+      "formulas": {
+        "RQ": "RQ = CO₂ evolved / O₂ consumed"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "RQ of carbohydrates?",
+          "answer": "1."
+        },
+        {
+          "question": "Where does glycolysis occur?",
+          "answer": "Cytoplasm."
+        },
+        {
+          "question": "Products of alcoholic fermentation?",
+          "answer": "Ethanol and CO₂."
+        },
+        {
+          "question": "Net ATP from glycolysis?",
+          "answer": "2 (plus 2 NADH)."
+        },
+        {
+          "question": "RQ of fats?",
+          "answer": "About 0.7."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Respiration",
+          "sub_topic": "Amphibolic pathway",
+          "detailed_content": "Respiration both breaks down and supplies intermediates for synthesis, so it is amphibolic.",
+          "key_concepts": [
+            "metabolism"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Plant Growth and Development",
+      "overview": "Growth phases, differentiation, plant growth regulators, photoperiodism and vernalisation.",
+      "definitions": {},
+      "key_concepts": {
+        "hormones": "Auxin (apical dominance), gibberellin (stem elongation), cytokinin (cell division), ethylene (fruit ripening), ABA (stress hormone).",
+        "photoperiodism": "Flowering response to day length.",
+        "vernalisation": "Cold treatment promoting flowering."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which hormone ripens fruits?",
+          "answer": "Ethylene."
+        },
+        {
+          "question": "Which hormone causes bolting?",
+          "answer": "Gibberellin."
+        },
+        {
+          "question": "Stress hormone?",
+          "answer": "Abscisic acid."
+        },
+        {
+          "question": "What is apical dominance?",
+          "answer": "Suppression of lateral buds by the apical bud via auxin."
+        },
+        {
+          "question": "Define vernalisation.",
+          "answer": "Promotion of flowering by low temperature."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Growth",
+          "sub_topic": "Agricultural uses",
+          "detailed_content": "Auxins are used as weedicides (2,4-D) and rooting hormones; gibberellins increase grape size.",
+          "key_concepts": [
+            "applications"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Digestion and Absorption",
+      "overview": "Human digestive system, digestive enzymes and absorption of nutrients.",
+      "definitions": {},
+      "key_concepts": {
+        "enzymes": "Salivary amylase (starch), pepsin (proteins), trypsin, lipase, intestinal enzymes.",
+        "absorption": "Villi in the small intestine absorb nutrients; fats enter lacteals."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which organ secretes bile?",
+          "answer": "Liver."
+        },
+        {
+          "question": "Function of HCl in stomach?",
+          "answer": "Activates pepsin and kills microbes."
+        },
+        {
+          "question": "Where is most absorption done?",
+          "answer": "Small intestine."
+        },
+        {
+          "question": "Disorder caused by protein deficiency in children?",
+          "answer": "Kwashiorkor."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Digestion",
+          "sub_topic": "Hormonal control",
+          "detailed_content": "Gastrin, secretin and CCK regulate secretion of digestive juices.",
+          "key_concepts": [
+            "GI hormones"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Breathing and Exchange of Gases",
+      "overview": "Respiratory organs, mechanism of breathing, lung volumes, gas transport and disorders.",
+      "definitions": {},
+      "key_concepts": {
+        "mechanism": "Diaphragm and intercostal muscles change thoracic volume.",
+        "transport": "O₂ mostly as oxyhaemoglobin; CO₂ mostly as bicarbonate.",
+        "disorders": "Asthma, emphysema, occupational lung disease."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Normal tidal volume?",
+          "answer": "About 500 mL."
+        },
+        {
+          "question": "Where does gas exchange occur?",
+          "answer": "Alveoli."
+        },
+        {
+          "question": "How is most CO₂ carried?",
+          "answer": "As bicarbonate ions in plasma."
+        },
+        {
+          "question": "What is vital capacity?",
+          "answer": "Maximum air breathed out after a maximum inspiration."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Respiration",
+          "sub_topic": "Oxygen dissociation curve",
+          "detailed_content": "Sigmoid curve; shifts right with high CO₂, low pH, high temperature (Bohr effect).",
+          "key_concepts": [
+            "Bohr effect"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Body Fluids and Circulation",
+      "overview": "Blood, lymph, blood groups, heart, cardiac cycle, ECG and circulatory disorders.",
+      "definitions": {},
+      "key_concepts": {
+        "blood_groups": "ABO and Rh systems; O⁻ is universal donor, AB⁺ universal recipient.",
+        "cardiac_cycle": "Atrial systole, ventricular systole and diastole (~0.8 s).",
+        "ecg": "P wave (atrial depolarisation), QRS (ventricular depolarisation), T (repolarisation)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Pacemaker of the heart?",
+          "answer": "SA node."
+        },
+        {
+          "question": "Universal donor blood group?",
+          "answer": "O negative."
+        },
+        {
+          "question": "Function of lymph?",
+          "answer": "Returns tissue fluid and transports fats; immunity."
+        },
+        {
+          "question": "What is hypertension?",
+          "answer": "Blood pressure persistently above 140/90 mmHg."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Circulation",
+          "sub_topic": "Double circulation",
+          "detailed_content": "Blood passes twice through the heart per cycle — pulmonary and systemic — keeping oxygenated and deoxygenated blood separate.",
+          "key_concepts": [
+            "double circulation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Excretory Products and their Elimination",
+      "overview": "Nephron structure, urine formation, regulation of kidney function, disorders and dialysis.",
+      "definitions": {},
+      "key_concepts": {
+        "urine_formation": "Glomerular filtration, tubular reabsorption and secretion.",
+        "regulation": "ADH, RAAS and ANF regulate kidney function.",
+        "counter_current": "Loop of Henle and vasa recta concentrate urine."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Functional unit of kidney?",
+          "answer": "Nephron."
+        },
+        {
+          "question": "Main nitrogenous waste in humans?",
+          "answer": "Urea."
+        },
+        {
+          "question": "What is dialysis?",
+          "answer": "Artificial removal of wastes from blood."
+        },
+        {
+          "question": "Hormone reducing urine output?",
+          "answer": "ADH (vasopressin)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Excretion",
+          "sub_topic": "Kidney stones",
+          "detailed_content": "Crystals of calcium oxalate may form stones; adequate water intake helps prevent them.",
+          "key_concepts": [
+            "renal calculi"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Locomotion and Movement",
+      "overview": "Types of movement, muscle structure, sliding filament theory, skeletal system, joints and disorders.",
+      "definitions": {},
+      "key_concepts": {
+        "sliding_filament": "Actin filaments slide over myosin using ATP and Ca²⁺, shortening the sarcomere.",
+        "joints": "Fibrous, cartilaginous, synovial (ball and socket, hinge, pivot).",
+        "disorders": "Arthritis, osteoporosis, myasthenia gravis."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Number of bones in adult human?",
+          "answer": "206."
+        },
+        {
+          "question": "Example of a ball-and-socket joint?",
+          "answer": "Shoulder joint."
+        },
+        {
+          "question": "Role of calcium in contraction?",
+          "answer": "Binds troponin to expose actin binding sites."
+        },
+        {
+          "question": "What is osteoporosis?",
+          "answer": "Decreased bone mass and fragility."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Movement",
+          "sub_topic": "Muscle fatigue",
+          "detailed_content": "Anaerobic respiration accumulates lactic acid during heavy exercise, causing fatigue.",
+          "key_concepts": [
+            "lactic acid"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Neural Control and Coordination",
+      "overview": "Neuron, nerve impulse, synapse, human brain, reflex action, eye and ear.",
+      "definitions": {},
+      "key_concepts": {
+        "impulse": "Resting potential (~−70 mV); depolarisation by Na⁺ influx; repolarisation by K⁺ efflux.",
+        "brain": "Forebrain (cerebrum, thalamus, hypothalamus), midbrain, hindbrain (cerebellum, medulla)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which part controls balance?",
+          "answer": "Cerebellum."
+        },
+        {
+          "question": "What is a reflex arc?",
+          "answer": "Pathway of a reflex: receptor → sensory neuron → CNS → motor neuron → effector."
+        },
+        {
+          "question": "Neurotransmitter at many synapses?",
+          "answer": "Acetylcholine."
+        },
+        {
+          "question": "Function of rods?",
+          "answer": "Dim-light vision."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Neural",
+          "sub_topic": "Myelination",
+          "detailed_content": "Myelin sheath speeds impulses by saltatory conduction between nodes of Ranvier.",
+          "key_concepts": [
+            "saltatory conduction"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Chemical Coordination and Integration",
+      "overview": "Endocrine glands, hormones and their functions, mechanism of hormone action.",
+      "definitions": {},
+      "key_concepts": {
+        "glands": "Pituitary (master gland), thyroid, parathyroid, adrenal, pancreas (islets), gonads, pineal, thymus.",
+        "disorders": "Diabetes mellitus (insulin), goitre (iodine), dwarfism and gigantism (GH)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which hormone lowers blood sugar?",
+          "answer": "Insulin."
+        },
+        {
+          "question": "Emergency hormone?",
+          "answer": "Adrenaline."
+        },
+        {
+          "question": "Deficiency of iodine causes?",
+          "answer": "Goitre."
+        },
+        {
+          "question": "Which gland is called the master gland?",
+          "answer": "Pituitary."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Hormones",
+          "sub_topic": "Second messengers",
+          "detailed_content": "Water-soluble hormones bind membrane receptors and act via cAMP; steroid hormones enter cells and act on genes.",
+          "key_concepts": [
+            "cAMP"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

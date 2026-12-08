@@ -1,0 +1,447 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 3,
+    "subject": "Mathematics",
+    "textbook": "ICSE Class 3 Mathematics (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 9,
+    "description": "ICSE Class 3 Mathematics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 9,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Numbers up to 10,000",
+      "overview": "4-digit numbers, place value, expanded form, comparison, forming numbers, Roman numerals I–XX.",
+      "definitions": {
+        "Successor": "Number that comes just after.",
+        "Predecessor": "Number that comes just before.",
+        "Roman numerals": "Ancient number symbols: I, V, X."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Place value of 7 in 4,732?",
+          "answer": "700."
+        },
+        {
+          "question": "Successor of 6,999?",
+          "answer": "7,000."
+        },
+        {
+          "question": "Write 14 in Roman numerals.",
+          "answer": "XIV."
+        },
+        {
+          "question": "Smallest 4-digit number using 3, 0, 5, 1?",
+          "answer": "1,035."
+        },
+        {
+          "question": "Expanded form of 8,406?",
+          "answer": "8000 + 400 + 6."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Numbers up to 10,000",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Numbers up to 10,000': Use a place-value chart with number cards.",
+          "key_concepts": [
+            "Successor",
+            "Predecessor",
+            "Roman numerals"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Use a place-value chart with number cards."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Addition and Subtraction",
+      "overview": "4-digit addition and subtraction with regrouping; word problems; estimation.",
+      "definitions": {
+        "Estimation": "Finding an approximate answer by rounding."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "3,456 + 2,789 = ?",
+          "answer": "6,245."
+        },
+        {
+          "question": "7,000 − 2,345 = ?",
+          "answer": "4,655."
+        },
+        {
+          "question": "Round 467 to the nearest ten.",
+          "answer": "470."
+        },
+        {
+          "question": "A library had 2,450 books and bought 375 more. Total?",
+          "answer": "2,825."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Addition and Subtraction",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Addition and Subtraction': Check subtraction answers by adding back.",
+          "key_concepts": [
+            "Estimation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Check subtraction answers by adding back."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Multiplication",
+      "overview": "Tables up to 12; multiplying 2- and 3-digit numbers by 1- and 2-digit numbers.",
+      "definitions": {
+        "Multiplicand": "Number being multiplied.",
+        "Multiplier": "Number by which we multiply."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "23 × 4 = ?",
+          "answer": "92."
+        },
+        {
+          "question": "125 × 8 = ?",
+          "answer": "1,000."
+        },
+        {
+          "question": "36 × 12 = ?",
+          "answer": "432."
+        },
+        {
+          "question": "A box has 24 crayons. How many in 6 boxes?",
+          "answer": "144."
+        }
+      ],
+      "key_facts": [
+        "Multiplication order does not change the product: 3 × 5 = 5 × 3."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Multiplication",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Multiplication': Make multiplication arrays with dots.",
+          "key_concepts": [
+            "Multiplicand",
+            "Multiplier"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make multiplication arrays with dots."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Division",
+      "overview": "Division facts, long division by 1-digit numbers, remainders, checking.",
+      "definitions": {
+        "Dividend": "Number being divided.",
+        "Divisor": "Number we divide by.",
+        "Quotient": "Answer of division.",
+        "Remainder": "What is left over."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "84 ÷ 4 = ?",
+          "answer": "21."
+        },
+        {
+          "question": "97 ÷ 5 = ?",
+          "answer": "19 remainder 2."
+        },
+        {
+          "question": "Check: Dividend = Divisor × Quotient + ?",
+          "answer": "Remainder."
+        },
+        {
+          "question": "Share 120 sweets among 6 children.",
+          "answer": "20 each."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Division",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Division': Divide a packet of biscuits equally and record leftovers.",
+          "key_concepts": [
+            "Dividend",
+            "Divisor",
+            "Quotient",
+            "Remainder"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Divide a packet of biscuits equally and record leftovers."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Fractions",
+      "overview": "Half, one-third, one-quarter; parts of a whole and of a collection; like fractions.",
+      "definitions": {
+        "Fraction": "Part of a whole.",
+        "Numerator": "Top number — parts taken.",
+        "Denominator": "Bottom number — equal parts in all."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Fraction for 1 of 4 equal parts?",
+          "answer": "1/4."
+        },
+        {
+          "question": "Half of 18?",
+          "answer": "9."
+        },
+        {
+          "question": "Denominator in 3/5?",
+          "answer": "5."
+        },
+        {
+          "question": "Which is bigger: 1/2 or 1/4?",
+          "answer": "1/2."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Fractions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Fractions': Fold paper into halves and quarters and shade parts.",
+          "key_concepts": [
+            "Fraction",
+            "Numerator",
+            "Denominator"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Fold paper into halves and quarters and shade parts."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Geometry",
+      "overview": "Lines, line segments, rays; 2D and 3D shapes; faces, edges, corners; circle parts.",
+      "definitions": {
+        "Line segment": "Part of a line with two end points.",
+        "Ray": "Has one end point and goes on in one direction.",
+        "Edge": "Where two faces meet."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many faces does a cube have?",
+          "answer": "6."
+        },
+        {
+          "question": "How many end points in a ray?",
+          "answer": "1."
+        },
+        {
+          "question": "Line through the centre of a circle touching both sides?",
+          "answer": "Diameter."
+        },
+        {
+          "question": "How many edges in a cuboid?",
+          "answer": "12."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Geometry",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Geometry': Make a cube from a paper net.",
+          "key_concepts": [
+            "Line segment",
+            "Ray",
+            "Edge"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a cube from a paper net."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Measurement",
+      "overview": "Length (m, cm), weight (kg, g), capacity (L, mL); conversions and problems.",
+      "definitions": {
+        "Gram (g)": "Small unit of weight.",
+        "Millilitre (mL)": "Small unit of capacity."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "1 kg = ___ g.",
+          "answer": "1,000."
+        },
+        {
+          "question": "2 L = ___ mL.",
+          "answer": "2,000."
+        },
+        {
+          "question": "3 m 20 cm = ___ cm.",
+          "answer": "320."
+        },
+        {
+          "question": "Unit for a medicine dose?",
+          "answer": "mL."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Measurement",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Measurement': Measure classroom length with a metre tape.",
+          "key_concepts": [
+            "Gram (g)",
+            "Millilitre (mL)"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Measure classroom length with a metre tape."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Time, Calendar and Money",
+      "overview": "Reading time to 5 minutes, a.m. and p.m.; calendar; bills and money problems.",
+      "definitions": {
+        "a.m.": "Time from midnight to noon.",
+        "p.m.": "Time from noon to midnight."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Days in a leap year?",
+          "answer": "366."
+        },
+        {
+          "question": "Is 9 at night a.m. or p.m.?",
+          "answer": "p.m."
+        },
+        {
+          "question": "₹250 + ₹175 = ?",
+          "answer": "₹425."
+        },
+        {
+          "question": "How many weeks in a year?",
+          "answer": "52 (and 1 or 2 days)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Time, Calendar and Money",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Time, Calendar and Money': Make a simple shopping bill.",
+          "key_concepts": [
+            "a.m.",
+            "p.m."
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a simple shopping bill."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Data Handling",
+      "overview": "Pictographs and bar graphs; reading and interpreting data.",
+      "definitions": {
+        "Bar graph": "Data shown with bars of different lengths."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What does a taller bar show?",
+          "answer": "A larger number."
+        },
+        {
+          "question": "If one picture = 5 books, 4 pictures = ?",
+          "answer": "20 books."
+        },
+        {
+          "question": "What is a survey?",
+          "answer": "Collecting information by asking people."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Data Handling",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Data Handling': Draw a bar graph of pets owned by classmates.",
+          "key_concepts": [
+            "Bar graph"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw a bar graph of pets owned by classmates."
+        }
+      ]
+    }
+  ]
+}

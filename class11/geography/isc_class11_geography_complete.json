@@ -1,0 +1,235 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Geography",
+    "textbook": "ISC Geography Class XI (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 5,
+    "description": "ISC Class 11 Geography dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 5,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "The Earth: Interior, Rocks and Plate Tectonics",
+      "overview": "Structure of the Earth's interior, types of rocks and rock cycle, continental drift and plate tectonics.",
+      "definitions": {},
+      "key_concepts": {
+        "interior": "Crust, mantle and core, identified by seismic waves.",
+        "rocks": "Igneous, sedimentary, metamorphic and the rock cycle.",
+        "plates": "Divergent, convergent and transform boundaries cause earthquakes, volcanoes and mountains."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who proposed continental drift?",
+          "answer": "Alfred Wegener."
+        },
+        {
+          "question": "Example of a metamorphic rock?",
+          "answer": "Marble."
+        },
+        {
+          "question": "Which waves cannot pass through liquids?",
+          "answer": "S-waves."
+        },
+        {
+          "question": "What forms fold mountains?",
+          "answer": "Convergence of plates."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Earth",
+          "sub_topic": "Himalayas",
+          "detailed_content": "The Himalayas formed by collision of the Indian and Eurasian plates and are still rising.",
+          "key_concepts": [
+            "collision"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Landforms: Endogenic and Exogenic Processes",
+      "overview": "Earthquakes and volcanoes; weathering, mass wasting, erosion and landforms of rivers, glaciers, wind and waves.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Landform made by river near its mouth?",
+          "answer": "Delta."
+        },
+        {
+          "question": "What is mass wasting?",
+          "answer": "Downslope movement of rock and soil under gravity."
+        },
+        {
+          "question": "Landform made by wind deposition?",
+          "answer": "Sand dune."
+        },
+        {
+          "question": "U-shaped valley is made by?",
+          "answer": "Glacier."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Landforms",
+          "sub_topic": "Karst topography",
+          "detailed_content": "Limestone dissolves to form caves, stalactites and sinkholes.",
+          "key_concepts": [
+            "karst"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Atmosphere and Climate",
+      "overview": "Composition and structure of the atmosphere, insolation, heat budget, pressure belts, winds, humidity and precipitation, climate classification.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Layer with the ozone layer?",
+          "answer": "Stratosphere."
+        },
+        {
+          "question": "What are trade winds?",
+          "answer": "Winds blowing from subtropical highs to the equatorial low."
+        },
+        {
+          "question": "Name a type of rainfall.",
+          "answer": "Orographic rainfall."
+        },
+        {
+          "question": "What is the heat budget?",
+          "answer": "Balance between incoming solar energy and outgoing radiation."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Climate",
+          "sub_topic": "Climate change",
+          "detailed_content": "Rising greenhouse gases raise temperatures, melt glaciers and intensify extreme weather.",
+          "key_concepts": [
+            "global warming"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Hydrosphere",
+      "overview": "Ocean relief, temperature and salinity, waves, tides and ocean currents.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What causes tides?",
+          "answer": "Gravitational pull of the Moon and Sun."
+        },
+        {
+          "question": "Name a warm current.",
+          "answer": "Gulf Stream."
+        },
+        {
+          "question": "Average ocean salinity?",
+          "answer": "About 35 parts per thousand."
+        },
+        {
+          "question": "What is a continental shelf?",
+          "answer": "Shallow submerged edge of a continent."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Oceans",
+          "sub_topic": "El Niño",
+          "detailed_content": "Warming of the eastern Pacific can weaken the Indian monsoon.",
+          "key_concepts": [
+            "El Niño"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Biosphere and Map Work",
+      "overview": "Ecosystems and biomes, biodiversity and conservation; map projections, scale and topographical sheets.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is a biome?",
+          "answer": "Large community of plants and animals in a climatic region."
+        },
+        {
+          "question": "What is a map projection?",
+          "answer": "Method of showing the curved Earth on a flat surface."
+        },
+        {
+          "question": "Name a method of showing relief.",
+          "answer": "Contours."
+        },
+        {
+          "question": "Example of in-situ conservation?",
+          "answer": "National park."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Maps",
+          "sub_topic": "GIS",
+          "detailed_content": "Geographic Information Systems combine maps and data for planning and disaster management.",
+          "key_concepts": [
+            "GIS"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

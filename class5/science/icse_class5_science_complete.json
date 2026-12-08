@@ -1,0 +1,388 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 5,
+    "subject": "Science",
+    "textbook": "ICSE Class 5 Science (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 5 Science dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Plants: Reproduction and Seed Dispersal",
+      "overview": "Germination, parts of a seed; dispersal by wind, water, animals and explosion.",
+      "definitions": {
+        "Germination": "Seed growing into a young plant.",
+        "Dispersal": "Spreading seeds away from the parent plant."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What does a seed need to germinate?",
+          "answer": "Water, air and warmth."
+        },
+        {
+          "question": "How are cotton seeds dispersed?",
+          "answer": "By wind."
+        },
+        {
+          "question": "How is a coconut dispersed?",
+          "answer": "By water."
+        },
+        {
+          "question": "Name a plant that grows from a stem cutting.",
+          "answer": "Rose (money plant)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Plants: Reproduction and Seed Dispersal",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Plants: Reproduction and Seed Dispersal': Germinate seeds and record growth daily.",
+          "key_concepts": [
+            "Germination",
+            "Dispersal"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Germinate seeds and record growth daily."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Animals: Reproduction and Adaptation",
+      "overview": "Egg-laying and young-bearing animals; life cycles of butterfly and frog.",
+      "definitions": {
+        "Metamorphosis": "Big changes in body form during the life cycle."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Stages of a butterfly's life cycle?",
+          "answer": "Egg, larva (caterpillar), pupa, adult."
+        },
+        {
+          "question": "Young one of a frog?",
+          "answer": "Tadpole."
+        },
+        {
+          "question": "Name an animal that lays eggs.",
+          "answer": "Hen (snake)."
+        },
+        {
+          "question": "Name a mammal.",
+          "answer": "Cow."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Animals: Reproduction and Adaptation",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Animals: Reproduction and Adaptation': Draw the frog's life cycle.",
+          "key_concepts": [
+            "Metamorphosis"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw the frog's life cycle."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Human Body: Skeletal and Nervous Systems",
+      "overview": "Bones, joints, muscles; brain, spinal cord, nerves, sense organs.",
+      "definitions": {
+        "Ball-and-socket joint": "Allows movement in all directions, e.g. shoulder.",
+        "Hinge joint": "Allows movement in one direction, e.g. knee."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which joint is at the elbow?",
+          "answer": "Hinge joint."
+        },
+        {
+          "question": "Largest bone?",
+          "answer": "Thigh bone (femur)."
+        },
+        {
+          "question": "What controls the body?",
+          "answer": "The brain."
+        },
+        {
+          "question": "What protects the spinal cord?",
+          "answer": "Backbone (vertebral column)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Human Body: Skeletal and Nervous Systems",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Human Body: Skeletal and Nervous Systems': Test reflexes with a ruler-drop game.",
+          "key_concepts": [
+            "Ball-and-socket joint",
+            "Hinge joint"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Test reflexes with a ruler-drop game."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Health, Diseases and Hygiene",
+      "overview": "Communicable diseases, germs, vaccination, deficiency diseases.",
+      "definitions": {
+        "Germs": "Tiny living things that can cause disease.",
+        "Deficiency disease": "Caused by lack of a nutrient."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Disease from lack of Vitamin C?",
+          "answer": "Scurvy."
+        },
+        {
+          "question": "Disease from lack of iodine?",
+          "answer": "Goitre."
+        },
+        {
+          "question": "Malaria spreads by?",
+          "answer": "Female Anopheles mosquito."
+        },
+        {
+          "question": "How does vaccination help?",
+          "answer": "Builds protection against diseases."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Health, Diseases and Hygiene",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Health, Diseases and Hygiene': Make a 'germs spread' glitter demonstration.",
+          "key_concepts": [
+            "Germs",
+            "Deficiency disease"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a 'germs spread' glitter demonstration."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Matter and Materials",
+      "overview": "Properties of materials; solutions; separation methods.",
+      "definitions": {
+        "Solution": "Mixture where a substance dissolves evenly, e.g. salt in water.",
+        "Filtration": "Separating insoluble solids using a filter."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How do we separate sand from water?",
+          "answer": "Filtration (or sedimentation and decantation)."
+        },
+        {
+          "question": "How do we get salt from salt water?",
+          "answer": "Evaporation."
+        },
+        {
+          "question": "Is oil soluble in water?",
+          "answer": "No."
+        },
+        {
+          "question": "Separating husk from grain by wind?",
+          "answer": "Winnowing."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Matter and Materials",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Matter and Materials': Separate a sand–salt mixture.",
+          "key_concepts": [
+            "Solution",
+            "Filtration"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Separate a sand–salt mixture."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Force, Energy and Simple Machines",
+      "overview": "Types of energy, energy changes; lever, pulley, wheel and axle, inclined plane, wedge, screw.",
+      "definitions": {
+        "Simple machine": "Device that makes work easier.",
+        "Lever": "Rod that turns on a fixed point (fulcrum)."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a simple machine used to lift water from a well.",
+          "answer": "Pulley."
+        },
+        {
+          "question": "A ramp is which simple machine?",
+          "answer": "Inclined plane."
+        },
+        {
+          "question": "Energy change in a torch?",
+          "answer": "Chemical → electrical → light."
+        },
+        {
+          "question": "Is a knife a wedge?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Force, Energy and Simple Machines",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Force, Energy and Simple Machines': Lift a book with a ruler lever and change the fulcrum position.",
+          "key_concepts": [
+            "Simple machine",
+            "Lever"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Lift a book with a ruler lever and change the fulcrum position."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Natural Resources and Pollution",
+      "overview": "Air, water, soil, forests; pollution and conservation.",
+      "definitions": {
+        "Pollution": "Making air, water or soil dirty and harmful."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a cause of air pollution.",
+          "answer": "Smoke from vehicles."
+        },
+        {
+          "question": "How can we reduce water pollution?",
+          "answer": "Not throwing waste into rivers."
+        },
+        {
+          "question": "Why plant trees?",
+          "answer": "Clean air and prevent soil erosion."
+        },
+        {
+          "question": "Name a fossil fuel.",
+          "answer": "Coal (petrol)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Natural Resources and Pollution",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Natural Resources and Pollution': Do a waste audit at home for a week.",
+          "key_concepts": [
+            "Pollution"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Do a waste audit at home for a week."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "The Solar System and the Moon",
+      "overview": "Sun, planets, moons; phases of the Moon; eclipses.",
+      "definitions": {
+        "Planet": "Large body orbiting the Sun.",
+        "Eclipse": "When one body blocks light to another."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Largest planet?",
+          "answer": "Jupiter."
+        },
+        {
+          "question": "Red planet?",
+          "answer": "Mars."
+        },
+        {
+          "question": "How many planets in the solar system?",
+          "answer": "Eight."
+        },
+        {
+          "question": "Why does the Moon seem to change shape?",
+          "answer": "We see different lit parts as it orbits Earth."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "The Solar System and the Moon",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'The Solar System and the Moon': Keep a Moon-phase diary for a month.",
+          "key_concepts": [
+            "Planet",
+            "Eclipse"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Keep a Moon-phase diary for a month."
+        }
+      ]
+    }
+  ]
+}

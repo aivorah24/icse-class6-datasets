@@ -1,0 +1,441 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 5,
+    "subject": "Mathematics",
+    "textbook": "ICSE Class 5 Mathematics (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 9,
+    "description": "ICSE Class 5 Mathematics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 9,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Large Numbers and Operations",
+      "overview": "Numbers up to 8 digits, Indian and International systems, estimation, BODMAS.",
+      "definitions": {
+        "Crore": "1,00,00,000.",
+        "Million": "10,00,000 in the International system.",
+        "BODMAS": "Order: Brackets, Of, Division, Multiplication, Addition, Subtraction."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "1 million = ___ lakh.",
+          "answer": "10."
+        },
+        {
+          "question": "Write 4,05,60,000 in the International system.",
+          "answer": "40,560,000."
+        },
+        {
+          "question": "Solve 18 − 3 × 4.",
+          "answer": "6."
+        },
+        {
+          "question": "Solve (6 + 4) × 3.",
+          "answer": "30."
+        },
+        {
+          "question": "Estimate 489 + 312 to the nearest hundred.",
+          "answer": "800."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Large Numbers and Operations",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Large Numbers and Operations': Find populations of Indian states and read them aloud.",
+          "key_concepts": [
+            "Crore",
+            "Million",
+            "BODMAS"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Find populations of Indian states and read them aloud."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "HCF and LCM",
+      "overview": "Prime factorisation; highest common factor and lowest common multiple; word problems.",
+      "definitions": {
+        "HCF": "Largest number that divides given numbers exactly.",
+        "LCM": "Smallest number that is a multiple of given numbers."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "HCF of 12 and 18?",
+          "answer": "6."
+        },
+        {
+          "question": "LCM of 4 and 6?",
+          "answer": "12."
+        },
+        {
+          "question": "Prime factors of 36?",
+          "answer": "2 × 2 × 3 × 3."
+        },
+        {
+          "question": "Bells ring every 6 and 8 minutes. When do they ring together again?",
+          "answer": "After 24 minutes."
+        },
+        {
+          "question": "HCF × LCM of two numbers = ?",
+          "answer": "Product of the numbers."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "HCF and LCM",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'HCF and LCM': Use factor trees to find HCF.",
+          "key_concepts": [
+            "HCF",
+            "LCM"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Use factor trees to find HCF."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Fractions",
+      "overview": "Comparing, adding, subtracting unlike fractions; multiplying and dividing fractions.",
+      "definitions": {
+        "Reciprocal": "Fraction turned upside down, e.g. 3/4 → 4/3."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "1/2 + 1/3 = ?",
+          "answer": "5/6."
+        },
+        {
+          "question": "3/4 − 1/6 = ?",
+          "answer": "7/12."
+        },
+        {
+          "question": "2/3 × 9 = ?",
+          "answer": "6."
+        },
+        {
+          "question": "3/5 ÷ 3/10 = ?",
+          "answer": "2."
+        },
+        {
+          "question": "Reciprocal of 7?",
+          "answer": "1/7."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Fractions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Fractions': Cook with measuring cups to use fractions.",
+          "key_concepts": [
+            "Reciprocal"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Cook with measuring cups to use fractions."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Decimals",
+      "overview": "Place value to thousandths; operations on decimals; conversions.",
+      "definitions": {
+        "Thousandth": "0.001."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "3.45 + 2.6 = ?",
+          "answer": "6.05."
+        },
+        {
+          "question": "5.2 × 3 = ?",
+          "answer": "15.6."
+        },
+        {
+          "question": "7.5 ÷ 5 = ?",
+          "answer": "1.5."
+        },
+        {
+          "question": "Write 3/4 as a decimal.",
+          "answer": "0.75."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Decimals",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Decimals': Compare prices of items with decimals.",
+          "key_concepts": [
+            "Thousandth"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Compare prices of items with decimals."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Percentage",
+      "overview": "Meaning of per cent; converting fractions and decimals; simple problems.",
+      "definitions": {
+        "Percentage": "Out of 100, symbol %."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "50% as a fraction?",
+          "answer": "1/2."
+        },
+        {
+          "question": "25% of 80?",
+          "answer": "20."
+        },
+        {
+          "question": "0.6 as a percentage?",
+          "answer": "60%."
+        },
+        {
+          "question": "Riya scored 45 out of 50. Percentage?",
+          "answer": "90%."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Percentage",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Percentage': Shade percentages on a 100-square grid.",
+          "key_concepts": [
+            "Percentage"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Shade percentages on a 100-square grid."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Geometry: Angles and Triangles",
+      "overview": "Measuring and drawing angles; types of triangles by sides and angles; angle sum.",
+      "definitions": {
+        "Equilateral triangle": "All sides equal.",
+        "Isosceles triangle": "Two sides equal.",
+        "Scalene triangle": "No sides equal."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Sum of angles of a triangle?",
+          "answer": "180°."
+        },
+        {
+          "question": "Two angles are 60° and 70°. Third?",
+          "answer": "50°."
+        },
+        {
+          "question": "Triangle with a 90° angle?",
+          "answer": "Right-angled triangle."
+        },
+        {
+          "question": "Each angle of an equilateral triangle?",
+          "answer": "60°."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Geometry: Angles and Triangles",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Geometry: Angles and Triangles': Tear corners of a paper triangle and fit them on a straight line.",
+          "key_concepts": [
+            "Equilateral triangle",
+            "Isosceles triangle",
+            "Scalene triangle"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Tear corners of a paper triangle and fit them on a straight line."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Perimeter, Area and Volume",
+      "overview": "Perimeter and area of rectangles and squares; volume of cubes and cuboids.",
+      "definitions": {
+        "Volume": "Space occupied by a solid.",
+        "Cubic unit": "Unit of volume, e.g. cm³."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Area of a square of side 9 cm?",
+          "answer": "81 sq cm."
+        },
+        {
+          "question": "Volume of a cuboid 5 × 4 × 3 cm?",
+          "answer": "60 cm³."
+        },
+        {
+          "question": "Volume of a cube of side 3 cm?",
+          "answer": "27 cm³."
+        },
+        {
+          "question": "Perimeter of a rectangle 12 m × 7 m?",
+          "answer": "38 m."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Perimeter, Area and Volume",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Perimeter, Area and Volume': Build cuboids with unit cubes and count them.",
+          "key_concepts": [
+            "Volume",
+            "Cubic unit"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Build cuboids with unit cubes and count them."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Measurement and Time",
+      "overview": "Unit conversions; time, speed and distance basics; calendar problems.",
+      "definitions": {
+        "Speed": "Distance covered in unit time."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "A car goes 120 km in 2 hours. Speed?",
+          "answer": "60 km/h."
+        },
+        {
+          "question": "4.5 km = ___ m.",
+          "answer": "4,500."
+        },
+        {
+          "question": "How many seconds in 5 minutes?",
+          "answer": "300."
+        },
+        {
+          "question": "Which year is a leap year: 2024 or 2026?",
+          "answer": "2024."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Measurement and Time",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Measurement and Time': Time your walk around the playground and work out speed.",
+          "key_concepts": [
+            "Speed"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Time your walk around the playground and work out speed."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Data Handling",
+      "overview": "Bar graphs, line graphs, pie charts (simple), mean of small data.",
+      "definitions": {
+        "Average (mean)": "Sum of values ÷ number of values."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Average of 4, 6, 8?",
+          "answer": "6."
+        },
+        {
+          "question": "Which graph shows change over time?",
+          "answer": "Line graph."
+        },
+        {
+          "question": "A full pie chart represents what percent?",
+          "answer": "100%."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Data Handling",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Data Handling': Record daily temperature and make a line graph.",
+          "key_concepts": [
+            "Average (mean)"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Record daily temperature and make a line graph."
+        }
+      ]
+    }
+  ]
+}

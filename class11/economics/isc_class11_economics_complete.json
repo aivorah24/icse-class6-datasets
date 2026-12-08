@@ -1,0 +1,425 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Economics",
+    "textbook": "ISC Economics Class XI (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ISC Class 11 Economics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Basic Concepts of Economics",
+      "overview": "Meaning of economics, central problems, production possibility curve, opportunity cost, microeconomics and macroeconomics.",
+      "definitions": {
+        "Scarcity": "Limited resources relative to unlimited wants.",
+        "Opportunity cost": "Value of the next best alternative foregone.",
+        "PPC": "Curve showing maximum combinations of two goods producible with given resources and technology."
+      },
+      "key_concepts": {
+        "central_problems": "What to produce, how to produce and for whom to produce.",
+        "ppc_shape": "PPC is concave due to increasing marginal opportunity cost.",
+        "micro_macro": "Micro studies individual units; macro studies the economy as a whole."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why does an economic problem arise?",
+          "answer": "Because resources are scarce and have alternative uses."
+        },
+        {
+          "question": "What does a point inside the PPC show?",
+          "answer": "Under-utilisation of resources."
+        },
+        {
+          "question": "What shifts the PPC outward?",
+          "answer": "Growth in resources or technology."
+        },
+        {
+          "question": "Give an example of a macro variable.",
+          "answer": "National income."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Basics",
+          "sub_topic": "Positive vs normative",
+          "detailed_content": "Positive economics describes 'what is'; normative economics suggests 'what ought to be'.",
+          "key_concepts": [
+            "positive",
+            "normative"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Theory of Demand",
+      "overview": "Demand, law of demand, demand curve, determinants, movement vs shift, elasticity of demand.",
+      "definitions": {
+        "Demand": "Quantity a consumer is willing and able to buy at a given price and time.",
+        "Price elasticity": "% change in quantity demanded / % change in price."
+      },
+      "key_concepts": {
+        "law": "Other things equal, quantity demanded falls as price rises.",
+        "exceptions": "Giffen goods, Veblen goods, expectation of price rise.",
+        "determinants": "Price, income, prices of related goods, tastes, expectations.",
+        "elasticity_factors": "Availability of substitutes, nature of good, proportion of income, time period."
+      },
+      "formulas": {
+        "Percentage method": "Ed = (ΔQ/Q) ÷ (ΔP/P)",
+        "Total outlay": "Elastic if expenditure rises when price falls"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Elasticity",
+          "question": "Price falls from ₹10 to ₹8 and demand rises from 100 to 150 units. Find Ed.",
+          "answer": "(50/100) ÷ (2/10) = 2.5 (elastic)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "What causes a movement along the demand curve?",
+          "answer": "Change in the good's own price."
+        },
+        {
+          "question": "What is a Giffen good?",
+          "answer": "An inferior good whose demand rises with price."
+        },
+        {
+          "question": "Elasticity of demand for salt?",
+          "answer": "Inelastic."
+        },
+        {
+          "question": "Effect of a rise in income on an inferior good?",
+          "answer": "Demand falls."
+        },
+        {
+          "question": "Are tea and coffee complements or substitutes?",
+          "answer": "Substitutes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Demand",
+          "sub_topic": "Cross elasticity",
+          "detailed_content": "Positive cross elasticity means substitutes; negative means complements.",
+          "key_concepts": [
+            "cross elasticity"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Theory of Supply",
+      "overview": "Supply, law of supply, determinants, movement vs shift, elasticity of supply.",
+      "definitions": {
+        "Supply": "Quantity a producer is willing to offer at a given price and time.",
+        "Elasticity of supply": "% change in quantity supplied / % change in price."
+      },
+      "key_concepts": {
+        "law": "Other things equal, quantity supplied rises with price.",
+        "determinants": "Price, input costs, technology, taxes and subsidies, prices of other goods, goals of firm."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Effect of better technology on supply?",
+          "answer": "Supply curve shifts right."
+        },
+        {
+          "question": "Is supply of perishable goods elastic in the short run?",
+          "answer": "No, inelastic."
+        },
+        {
+          "question": "What does a vertical supply curve show?",
+          "answer": "Perfectly inelastic supply."
+        },
+        {
+          "question": "Effect of a tax on supply?",
+          "answer": "Supply decreases (shifts left)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Supply",
+          "sub_topic": "Market equilibrium",
+          "detailed_content": "Equilibrium price is where demand equals supply; shortages push prices up and surpluses push them down.",
+          "key_concepts": [
+            "equilibrium"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Indian Economy: Features and Planning",
+      "overview": "Features of the Indian economy at independence, economic planning, Five-Year Plans and NITI Aayog.",
+      "definitions": {},
+      "key_concepts": {
+        "colonial_legacy": "Stagnant agriculture, de-industrialisation, poor infrastructure, high poverty.",
+        "planning_goals": "Growth, modernisation, self-reliance and equity.",
+        "niti": "NITI Aayog replaced the Planning Commission in 2015."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "When did the First Five-Year Plan begin?",
+          "answer": "1951."
+        },
+        {
+          "question": "What replaced the Planning Commission?",
+          "answer": "NITI Aayog."
+        },
+        {
+          "question": "State one goal of planning.",
+          "answer": "Self-reliance."
+        },
+        {
+          "question": "Feature of Indian economy at independence?",
+          "answer": "Dependence on agriculture."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Planning",
+          "sub_topic": "Mixed economy",
+          "detailed_content": "India adopted a mixed economy with public and private sectors coexisting.",
+          "key_concepts": [
+            "mixed economy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Economic Reforms since 1991 (LPG)",
+      "overview": "Liberalisation, privatisation, globalisation; impact of reforms; GST and demonetisation (overview).",
+      "definitions": {},
+      "key_concepts": {
+        "causes": "Balance-of-payments crisis, high fiscal deficit, inflation.",
+        "measures": "Delicensing, reduced tariffs, disinvestment, FDI liberalisation, financial sector reforms."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What does LPG stand for?",
+          "answer": "Liberalisation, privatisation, globalisation."
+        },
+        {
+          "question": "Why were reforms introduced in 1991?",
+          "answer": "Due to a balance-of-payments crisis."
+        },
+        {
+          "question": "What is disinvestment?",
+          "answer": "Selling government equity in public sector enterprises."
+        },
+        {
+          "question": "State one effect of globalisation.",
+          "answer": "Increased foreign investment and trade."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Reforms",
+          "sub_topic": "Critique",
+          "detailed_content": "Reforms raised growth but critics point to agrarian distress and widening inequality.",
+          "key_concepts": [
+            "growth",
+            "inequality"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Poverty, Unemployment and Human Capital",
+      "overview": "Measures of poverty, causes, poverty alleviation programmes; types of unemployment; human capital formation.",
+      "definitions": {
+        "Poverty line": "Minimum income/consumption needed for basic needs.",
+        "Disguised unemployment": "More people working than needed; marginal productivity zero.",
+        "Human capital": "Stock of skills, education and health of people."
+      },
+      "key_concepts": {
+        "programmes": "MGNREGA, PMAY, NRLM.",
+        "unemployment_types": "Disguised, seasonal, structural, frictional, educated unemployment."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which type of unemployment is common in agriculture?",
+          "answer": "Disguised and seasonal."
+        },
+        {
+          "question": "Name a rural employment scheme.",
+          "answer": "MGNREGA."
+        },
+        {
+          "question": "How does education build human capital?",
+          "answer": "It improves skills and productivity."
+        },
+        {
+          "question": "What is absolute poverty?",
+          "answer": "Inability to meet basic needs."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Development",
+          "sub_topic": "HDI",
+          "detailed_content": "The Human Development Index combines life expectancy, education and income.",
+          "key_concepts": [
+            "HDI"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Statistics: Collection and Presentation of Data",
+      "overview": "Primary and secondary data, sampling, classification, tables and diagrams.",
+      "definitions": {
+        "Primary data": "Data collected first-hand.",
+        "Secondary data": "Data already collected by others.",
+        "Sampling": "Selecting a part of the population for study."
+      },
+      "key_concepts": {
+        "methods": "Census and sample methods; random and non-random sampling.",
+        "presentation": "Tables, bar diagrams, pie charts, histograms, frequency polygons, ogives."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Give one source of secondary data.",
+          "answer": "Census of India reports."
+        },
+        {
+          "question": "What is a random sample?",
+          "answer": "Each item has an equal chance of selection."
+        },
+        {
+          "question": "Name a diagram for parts of a whole.",
+          "answer": "Pie chart."
+        },
+        {
+          "question": "What is an exclusive class interval?",
+          "answer": "Upper limit excluded from the class."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Statistics",
+          "sub_topic": "Sampling errors",
+          "detailed_content": "Sampling errors arise because a sample is not the whole population; larger samples reduce them.",
+          "key_concepts": [
+            "errors"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Statistics: Measures of Central Tendency and Dispersion",
+      "overview": "Mean, median, mode; range, quartile deviation, mean deviation, standard deviation; correlation and index numbers.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Mean": "x̄ = Σfx/Σf",
+        "SD": "σ = √(Σf(x − x̄)²/Σf)",
+        "Coefficient of variation": "σ/x̄ × 100",
+        "Karl Pearson": "r = Σdxdy/√(Σdx²Σdy²)",
+        "Laspeyres index": "Σp₁q₀/Σp₀q₀ × 100"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which average is best for qualitative data?",
+          "answer": "Median (or mode)."
+        },
+        {
+          "question": "Range of r?",
+          "answer": "−1 to +1."
+        },
+        {
+          "question": "What does r = 0 indicate?",
+          "answer": "No linear correlation."
+        },
+        {
+          "question": "Use of consumer price index?",
+          "answer": "Measuring inflation and adjusting wages."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Statistics",
+          "sub_topic": "Index numbers",
+          "detailed_content": "Index numbers compare changes over time; WPI and CPI track inflation in India.",
+          "key_concepts": [
+            "CPI",
+            "WPI"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

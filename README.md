@@ -1,6 +1,68 @@
 # icse-class6-history-civics
 Enriched RAG datasets for ICSE Classes 6–10 subjects. Each subject folder contains a complete chapter-level JSON dataset plus two RAG-ready CSV files (`rag.csv` and `enriched_rag.csv`) in a consistent schema.
 
+## Primary Classes (1–5)
+
+Classes 1–2 study English, Hindi, Mathematics, EVS, Computer and General Knowledge. Classes 3–5 study English, Hindi, Mathematics, Science, Social Studies, Computer and General Knowledge. CISCE gives a framework rather than fixed textbooks for these years, so chapters follow the common ICSE primary sequence. All content is original; rebuild with `python build_class<N>.py`, which uses `primary_common.py`.
+
+### Class 1 Subjects
+
+| Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
+|---------|--------|----------|---------------|------------------|---------|
+| Computer | `class1/computer/` | 6 | `icse_class1_computer_complete.json` | `icse_class1_computer_enriched_rag.csv` | `icse_class1_computer_rag.csv` |
+| English | `class1/english/` | 8 | `icse_class1_english_complete.json` | `icse_class1_english_enriched_rag.csv` | `icse_class1_english_rag.csv` |
+| Environmental Studies (EVS) | `class1/evs/` | 8 | `icse_class1_evs_complete.json` | `icse_class1_evs_enriched_rag.csv` | `icse_class1_evs_rag.csv` |
+| General Knowledge | `class1/general_knowledge/` | 6 | `icse_class1_general_knowledge_complete.json` | `icse_class1_general_knowledge_enriched_rag.csv` | `icse_class1_general_knowledge_rag.csv` |
+| Hindi | `class1/hindi/` | 6 | `icse_class1_hindi_complete.json` | `icse_class1_hindi_enriched_rag.csv` | `icse_class1_hindi_rag.csv` |
+| Mathematics | `class1/mathematics/` | 7 | `icse_class1_mathematics_complete.json` | `icse_class1_mathematics_enriched_rag.csv` | `icse_class1_mathematics_rag.csv` |
+
+### Class 2 Subjects
+
+| Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
+|---------|--------|----------|---------------|------------------|---------|
+| Computer | `class2/computer/` | 6 | `icse_class2_computer_complete.json` | `icse_class2_computer_enriched_rag.csv` | `icse_class2_computer_rag.csv` |
+| English | `class2/english/` | 8 | `icse_class2_english_complete.json` | `icse_class2_english_enriched_rag.csv` | `icse_class2_english_rag.csv` |
+| Environmental Studies (EVS) | `class2/evs/` | 8 | `icse_class2_evs_complete.json` | `icse_class2_evs_enriched_rag.csv` | `icse_class2_evs_rag.csv` |
+| General Knowledge | `class2/general_knowledge/` | 6 | `icse_class2_general_knowledge_complete.json` | `icse_class2_general_knowledge_enriched_rag.csv` | `icse_class2_general_knowledge_rag.csv` |
+| Hindi | `class2/hindi/` | 6 | `icse_class2_hindi_complete.json` | `icse_class2_hindi_enriched_rag.csv` | `icse_class2_hindi_rag.csv` |
+| Mathematics | `class2/mathematics/` | 8 | `icse_class2_mathematics_complete.json` | `icse_class2_mathematics_enriched_rag.csv` | `icse_class2_mathematics_rag.csv` |
+
+### Class 3 Subjects
+
+| Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
+|---------|--------|----------|---------------|------------------|---------|
+| Computer | `class3/computer/` | 6 | `icse_class3_computer_complete.json` | `icse_class3_computer_enriched_rag.csv` | `icse_class3_computer_rag.csv` |
+| English | `class3/english/` | 8 | `icse_class3_english_complete.json` | `icse_class3_english_enriched_rag.csv` | `icse_class3_english_rag.csv` |
+| General Knowledge | `class3/general_knowledge/` | 6 | `icse_class3_general_knowledge_complete.json` | `icse_class3_general_knowledge_enriched_rag.csv` | `icse_class3_general_knowledge_rag.csv` |
+| Hindi | `class3/hindi/` | 6 | `icse_class3_hindi_complete.json` | `icse_class3_hindi_enriched_rag.csv` | `icse_class3_hindi_rag.csv` |
+| Mathematics | `class3/mathematics/` | 9 | `icse_class3_mathematics_complete.json` | `icse_class3_mathematics_enriched_rag.csv` | `icse_class3_mathematics_rag.csv` |
+| Science | `class3/science/` | 8 | `icse_class3_science_complete.json` | `icse_class3_science_enriched_rag.csv` | `icse_class3_science_rag.csv` |
+| Social Studies | `class3/social_studies/` | 7 | `icse_class3_social_studies_complete.json` | `icse_class3_social_studies_enriched_rag.csv` | `icse_class3_social_studies_rag.csv` |
+
+### Class 4 Subjects
+
+| Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
+|---------|--------|----------|---------------|------------------|---------|
+| Computer | `class4/computer/` | 6 | `icse_class4_computer_complete.json` | `icse_class4_computer_enriched_rag.csv` | `icse_class4_computer_rag.csv` |
+| English | `class4/english/` | 8 | `icse_class4_english_complete.json` | `icse_class4_english_enriched_rag.csv` | `icse_class4_english_rag.csv` |
+| General Knowledge | `class4/general_knowledge/` | 6 | `icse_class4_general_knowledge_complete.json` | `icse_class4_general_knowledge_enriched_rag.csv` | `icse_class4_general_knowledge_rag.csv` |
+| Hindi | `class4/hindi/` | 6 | `icse_class4_hindi_complete.json` | `icse_class4_hindi_enriched_rag.csv` | `icse_class4_hindi_rag.csv` |
+| Mathematics | `class4/mathematics/` | 9 | `icse_class4_mathematics_complete.json` | `icse_class4_mathematics_enriched_rag.csv` | `icse_class4_mathematics_rag.csv` |
+| Science | `class4/science/` | 8 | `icse_class4_science_complete.json` | `icse_class4_science_enriched_rag.csv` | `icse_class4_science_rag.csv` |
+| Social Studies | `class4/social_studies/` | 7 | `icse_class4_social_studies_complete.json` | `icse_class4_social_studies_enriched_rag.csv` | `icse_class4_social_studies_rag.csv` |
+
+### Class 5 Subjects
+
+| Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
+|---------|--------|----------|---------------|------------------|---------|
+| Computer | `class5/computer/` | 6 | `icse_class5_computer_complete.json` | `icse_class5_computer_enriched_rag.csv` | `icse_class5_computer_rag.csv` |
+| English | `class5/english/` | 8 | `icse_class5_english_complete.json` | `icse_class5_english_enriched_rag.csv` | `icse_class5_english_rag.csv` |
+| General Knowledge | `class5/general_knowledge/` | 6 | `icse_class5_general_knowledge_complete.json` | `icse_class5_general_knowledge_enriched_rag.csv` | `icse_class5_general_knowledge_rag.csv` |
+| Hindi | `class5/hindi/` | 6 | `icse_class5_hindi_complete.json` | `icse_class5_hindi_enriched_rag.csv` | `icse_class5_hindi_rag.csv` |
+| Mathematics | `class5/mathematics/` | 9 | `icse_class5_mathematics_complete.json` | `icse_class5_mathematics_enriched_rag.csv` | `icse_class5_mathematics_rag.csv` |
+| Science | `class5/science/` | 8 | `icse_class5_science_complete.json` | `icse_class5_science_enriched_rag.csv` | `icse_class5_science_rag.csv` |
+| Social Studies | `class5/social_studies/` | 7 | `icse_class5_social_studies_complete.json` | `icse_class5_social_studies_enriched_rag.csv` | `icse_class5_social_studies_rag.csv` |
+
 ## Subjects
 
 | Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
@@ -21,15 +83,17 @@ Enriched RAG datasets for ICSE Classes 6–10 subjects. Each subject folder cont
 
 | Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
 |---------|--------|----------|---------------|------------------|---------|
+| Biology | `class7/biology/` | 7 | `icse_class7_biology_complete.json` | `icse_class7_biology_enriched_rag.csv` | `icse_class7_biology_rag.csv` |
 | Chemistry | `class7/chemistry/` | 7 | `icse_class7_chemistry_complete.json` | `icse_class7_chemistry_enriched_rag.csv` | `icse_class7_chemistry_rag.csv` |
-| Computer Applications | `class7/computer_applications/` | 7 | `icse_class7_computer_applications_complete.json` | `icse_class7_computer_applications_enriched_rag.csv` | `icse_class7_computer_applications_rag.csv` |
-| English | `class7/english/` | 7 | `icse_class7_english_complete.json` | `icse_class7_english_enriched_rag.csv` | `icse_class7_english_rag.csv` |
+| Computer Applications | `class7/computer_applications/` | 8 | `icse_class7_computer_applications_complete.json` | `icse_class7_computer_applications_enriched_rag.csv` | `icse_class7_computer_applications_rag.csv` |
+| English | `class7/english/` | 10 | `icse_class7_english_complete.json` | `icse_class7_english_enriched_rag.csv` | `icse_class7_english_rag.csv` |
 | General Knowledge | `class7/general_knowledge/` | 9 | `icse_class7_general_knowledge_complete.json` | `icse_class7_general_knowledge_enriched_rag.csv` | `icse_class7_general_knowledge_rag.csv` |
 | Geography | `class7/geography/` | 6 | `icse_class7_geography_complete.json` | `icse_class7_geography_enriched_rag.csv` | `icse_class7_geography_rag.csv` |
-| Hindi | `class7/hindi/` | 7 | `icse_class7_hindi_complete.json` | `icse_class7_hindi_enriched_rag.csv` | `icse_class7_hindi_rag.csv` |
-| Mathematics | `class7/mathematics/` | 7 | `icse_class7_mathematics_complete.json` | `icse_class7_mathematics_enriched_rag.csv` | `icse_class7_mathematics_rag.csv` |
+| Hindi | `class7/hindi/` | 8 | `icse_class7_hindi_complete.json` | `icse_class7_hindi_enriched_rag.csv` | `icse_class7_hindi_rag.csv` |
+| History and Civics | `class7/history_civics/` | 10 | `icse_class7_history_civics_complete.json` | `icse_class7_history_civics_enriched_rag.csv` | `icse_class7_history_civics_rag.csv` |
+| Mathematics | `class7/mathematics/` | 22 | `icse_class7_mathematics_complete.json` | `icse_class7_mathematics_enriched_rag.csv` | `icse_class7_mathematics_rag.csv` |
 | Physics | `class7/physics/` | 7 | `icse_class7_physics_complete.json` | `icse_class7_physics_enriched_rag.csv` | `icse_class7_physics_rag.csv` |
-| Sanskrit | `class7/sanskrit/` | 7 | `icse_class7_sanskrit_complete.json` | `icse_class7_sanskrit_enriched_rag.csv` | `icse_class7_sanskrit_rag.csv` |
+| Sanskrit | `class7/sanskrit/` | 12 | `icse_class7_sanskrit_complete.json` | `icse_class7_sanskrit_enriched_rag.csv` | `icse_class7_sanskrit_rag.csv` |
 
 ### Class 8 Subjects
 
@@ -63,7 +127,7 @@ Enriched RAG datasets for ICSE Classes 6–10 subjects. Each subject folder cont
 | Physics | `class9/physics/` | 10 | `icse_class9_physics_complete.json` | `icse_class9_physics_enriched_rag.csv` | `icse_class9_physics_rag.csv` |
 | Sanskrit | `class9/sanskrit/` | 12 | `icse_class9_sanskrit_complete.json` | `icse_class9_sanskrit_enriched_rag.csv` | `icse_class9_sanskrit_rag.csv` |
 
-### Class 10 Subjects
+### Class 10 Subjects (ICSE)
 
 | Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
 |---------|--------|----------|---------------|------------------|---------|
@@ -71,6 +135,56 @@ Enriched RAG datasets for ICSE Classes 6–10 subjects. Each subject folder cont
 | Chemistry | `class10/chemistry/` | 12 | `icse_class10_chemistry_complete.json` | `icse_class10_chemistry_enriched_rag.csv` | `icse_class10_chemistry_rag.csv` |
 | Computer Applications | `class10/computer_applications/` | 12 | `icse_class10_computer_applications_complete.json` | `icse_class10_computer_applications_enriched_rag.csv` | `icse_class10_computer_applications_rag.csv` |
 | English Language | `class10/english/` | 16 | `icse_class10_english_complete.json` | `icse_class10_english_enriched_rag.csv` | `icse_class10_english_rag.csv` |
+| English Literature | `class10/english_literature/` | 15 | `icse_class10_english_literature_complete.json` | `icse_class10_english_literature_enriched_rag.csv` | `icse_class10_english_literature_rag.csv` |
+| Geography | `class10/geography/` | 11 | `icse_class10_geography_complete.json` | `icse_class10_geography_enriched_rag.csv` | `icse_class10_geography_rag.csv` |
+| Hindi | `class10/hindi/` | 12 | `icse_class10_hindi_complete.json` | `icse_class10_hindi_enriched_rag.csv` | `icse_class10_hindi_rag.csv` |
+| History and Civics | `class10/history_civics/` | 18 | `icse_class10_history_civics_complete.json` | `icse_class10_history_civics_enriched_rag.csv` | `icse_class10_history_civics_rag.csv` |
+| Mathematics | `class10/mathematics/` | 25 | `icse_class10_mathematics_complete.json` | `icse_class10_mathematics_enriched_rag.csv` | `icse_class10_mathematics_rag.csv` |
+| Physics | `class10/physics/` | 12 | `icse_class10_physics_complete.json` | `icse_class10_physics_enriched_rag.csv` | `icse_class10_physics_rag.csv` |
+| Sanskrit | `class10/sanskrit/` | 7 | `icse_class10_sanskrit_complete.json` | `icse_class10_sanskrit_enriched_rag.csv` | `icse_class10_sanskrit_rag.csv` |
+
+### Class 11 Subjects (ISC)
+
+| Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
+|---------|--------|----------|---------------|------------------|---------|
+| Accounts | `class11/accounts/` | 8 | `isc_class11_accounts_complete.json` | `isc_class11_accounts_enriched_rag.csv` | `isc_class11_accounts_rag.csv` |
+| Biology | `class11/biology/` | 22 | `isc_class11_biology_complete.json` | `isc_class11_biology_enriched_rag.csv` | `isc_class11_biology_rag.csv` |
+| Chemistry | `class11/chemistry/` | 14 | `isc_class11_chemistry_complete.json` | `isc_class11_chemistry_enriched_rag.csv` | `isc_class11_chemistry_rag.csv` |
+| Commerce | `class11/commerce/` | 6 | `isc_class11_commerce_complete.json` | `isc_class11_commerce_enriched_rag.csv` | `isc_class11_commerce_rag.csv` |
+| Computer Science | `class11/computer_science/` | 12 | `isc_class11_computer_science_complete.json` | `isc_class11_computer_science_enriched_rag.csv` | `isc_class11_computer_science_rag.csv` |
+| Economics | `class11/economics/` | 8 | `isc_class11_economics_complete.json` | `isc_class11_economics_enriched_rag.csv` | `isc_class11_economics_rag.csv` |
+| English | `class11/english/` | 8 | `isc_class11_english_complete.json` | `isc_class11_english_enriched_rag.csv` | `isc_class11_english_rag.csv` |
+| Geography | `class11/geography/` | 5 | `isc_class11_geography_complete.json` | `isc_class11_geography_enriched_rag.csv` | `isc_class11_geography_rag.csv` |
+| Hindi | `class11/hindi/` | 6 | `isc_class11_hindi_complete.json` | `isc_class11_hindi_enriched_rag.csv` | `isc_class11_hindi_rag.csv` |
+| History | `class11/history/` | 6 | `isc_class11_history_complete.json` | `isc_class11_history_enriched_rag.csv` | `isc_class11_history_rag.csv` |
+| Mathematics | `class11/mathematics/` | 17 | `isc_class11_mathematics_complete.json` | `isc_class11_mathematics_enriched_rag.csv` | `isc_class11_mathematics_rag.csv` |
+| Physics | `class11/physics/` | 15 | `isc_class11_physics_complete.json` | `isc_class11_physics_enriched_rag.csv` | `isc_class11_physics_rag.csv` |
+| Political Science | `class11/political_science/` | 6 | `isc_class11_political_science_complete.json` | `isc_class11_political_science_enriched_rag.csv` | `isc_class11_political_science_rag.csv` |
+
+### Class 12 Subjects (ISC)
+
+| Subject | Folder | Chapters | Complete JSON | Enriched RAG CSV | RAG CSV |
+|---------|--------|----------|---------------|------------------|---------|
+| Accounts | `class12/accounts/` | 6 | `isc_class12_accounts_complete.json` | `isc_class12_accounts_enriched_rag.csv` | `isc_class12_accounts_rag.csv` |
+| Biology | `class12/biology/` | 9 | `isc_class12_biology_complete.json` | `isc_class12_biology_enriched_rag.csv` | `isc_class12_biology_rag.csv` |
+| Chemistry | `class12/chemistry/` | 12 | `isc_class12_chemistry_complete.json` | `isc_class12_chemistry_enriched_rag.csv` | `isc_class12_chemistry_rag.csv` |
+| Commerce | `class12/commerce/` | 6 | `isc_class12_commerce_complete.json` | `isc_class12_commerce_enriched_rag.csv` | `isc_class12_commerce_rag.csv` |
+| Computer Science | `class12/computer_science/` | 8 | `isc_class12_computer_science_complete.json` | `isc_class12_computer_science_enriched_rag.csv` | `isc_class12_computer_science_rag.csv` |
+| Economics | `class12/economics/` | 7 | `isc_class12_economics_complete.json` | `isc_class12_economics_enriched_rag.csv` | `isc_class12_economics_rag.csv` |
+| English | `class12/english/` | 8 | `isc_class12_english_complete.json` | `isc_class12_english_enriched_rag.csv` | `isc_class12_english_rag.csv` |
+| Geography | `class12/geography/` | 5 | `isc_class12_geography_complete.json` | `isc_class12_geography_enriched_rag.csv` | `isc_class12_geography_rag.csv` |
+| Hindi | `class12/hindi/` | 6 | `isc_class12_hindi_complete.json` | `isc_class12_hindi_enriched_rag.csv` | `isc_class12_hindi_rag.csv` |
+| History | `class12/history/` | 5 | `isc_class12_history_complete.json` | `isc_class12_history_enriched_rag.csv` | `isc_class12_history_rag.csv` |
+| Mathematics | `class12/mathematics/` | 13 | `isc_class12_mathematics_complete.json` | `isc_class12_mathematics_enriched_rag.csv` | `isc_class12_mathematics_rag.csv` |
+| Physics | `class12/physics/` | 12 | `isc_class12_physics_complete.json` | `isc_class12_physics_enriched_rag.csv` | `isc_class12_physics_rag.csv` |
+| Political Science | `class12/political_science/` | 6 | `isc_class12_political_science_complete.json` | `isc_class12_political_science_enriched_rag.csv` | `isc_class12_political_science_rag.csv` |
+
+### Notes on the Class 10–12 data
+
+- Class 11 and 12 follow the ISC (CISCE) syllabus, so their files use the `isc_` prefix and `"board": "ISC"`.
+- Chapters follow the CISCE syllabus and the chapter order of the commonly used textbooks (Selina Concise, Morning Star, Treasure Chest, Sahitya Sagar, Nootan and similar ISC texts).
+- The definitions, explanations, worked examples and practice questions are original study material written to the syllabus. They do not copy textbook text or textbook exercises.
+- To rebuild a subject, run `python build_class<N>_<subject>.py`. These scripts use the shared writer in `dataset_common.py`; ISC English also uses `isc_english_common.py`.
 
 ## Data Format
 

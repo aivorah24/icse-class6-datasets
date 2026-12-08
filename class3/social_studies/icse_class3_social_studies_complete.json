@@ -1,0 +1,337 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 3,
+    "subject": "Social Studies",
+    "textbook": "ICSE Class 3 Social Studies (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 7,
+    "description": "ICSE Class 3 Social Studies dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 7,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Our Earth and the Globe",
+      "overview": "Shape of the Earth, globe, land and water, continents and oceans.",
+      "definitions": {
+        "Globe": "Model of the Earth.",
+        "Continent": "Very large landmass."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Shape of the Earth?",
+          "answer": "Nearly round (sphere)."
+        },
+        {
+          "question": "How many continents?",
+          "answer": "Seven."
+        },
+        {
+          "question": "Largest ocean?",
+          "answer": "Pacific Ocean."
+        },
+        {
+          "question": "Which covers more Earth: land or water?",
+          "answer": "Water."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Earth and the Globe",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Earth and the Globe': Find India on a globe.",
+          "key_concepts": [
+            "Globe",
+            "Continent"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Find India on a globe."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Directions and Maps",
+      "overview": "Four main directions, using the Sun, simple maps and symbols.",
+      "definitions": {
+        "Map": "Drawing of a place on paper.",
+        "Directions": "North, south, east, west."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where does the Sun rise?",
+          "answer": "East."
+        },
+        {
+          "question": "Opposite of north?",
+          "answer": "South."
+        },
+        {
+          "question": "What do map symbols show?",
+          "answer": "Places and things like roads, rivers."
+        },
+        {
+          "question": "Name a tool that shows directions.",
+          "answer": "Compass."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Directions and Maps",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Directions and Maps': Draw a map of your classroom with symbols.",
+          "key_concepts": [
+            "Map",
+            "Directions"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw a map of your classroom with symbols."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Our Country India",
+      "overview": "States, capital, neighbours, national symbols.",
+      "definitions": {
+        "State": "Part of a country with its own government.",
+        "Neighbour country": "Country next to ours."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Capital of India?",
+          "answer": "New Delhi."
+        },
+        {
+          "question": "Name two neighbours of India.",
+          "answer": "Nepal and Bhutan (also Pakistan, China, Bangladesh, Myanmar)."
+        },
+        {
+          "question": "How many states in India?",
+          "answer": "28."
+        },
+        {
+          "question": "Name your state's capital.",
+          "answer": "Answer depends on the child's state."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Country India",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Country India': Colour your state on an outline map.",
+          "key_concepts": [
+            "State",
+            "Neighbour country"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Colour your state on an outline map."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Landforms and Water Bodies",
+      "overview": "Mountains, plains, plateaus, deserts, islands; rivers, lakes, seas.",
+      "definitions": {
+        "Plain": "Large flat land.",
+        "Island": "Land surrounded by water."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Highest mountain range of India?",
+          "answer": "Himalayas."
+        },
+        {
+          "question": "Name a desert in India.",
+          "answer": "Thar Desert."
+        },
+        {
+          "question": "Name an Indian island group.",
+          "answer": "Andaman and Nicobar Islands."
+        },
+        {
+          "question": "Longest river of India?",
+          "answer": "Ganga."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Landforms and Water Bodies",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Landforms and Water Bodies': Make clay models of a mountain and plateau.",
+          "key_concepts": [
+            "Plain",
+            "Island"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make clay models of a mountain and plateau."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Food, Clothes and Festivals of India",
+      "overview": "Regional food, dresses and festivals — unity in diversity.",
+      "definitions": {
+        "Unity in diversity": "Many cultures living together as one nation."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Staple food of Punjab?",
+          "answer": "Wheat (roti)."
+        },
+        {
+          "question": "Staple food of Kerala?",
+          "answer": "Rice."
+        },
+        {
+          "question": "Harvest festival of Tamil Nadu?",
+          "answer": "Pongal."
+        },
+        {
+          "question": "Traditional dress of Kerala women?",
+          "answer": "Mundu/set saree."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Food, Clothes and Festivals of India",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Food, Clothes and Festivals of India': Hold a class 'food of India' fair.",
+          "key_concepts": [
+            "Unity in diversity"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Hold a class 'food of India' fair."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Transport and Communication",
+      "overview": "Means of transport and communication, old and new.",
+      "definitions": {
+        "Mass communication": "Sending a message to many people at once, e.g. TV."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a means of mass communication.",
+          "answer": "Television (newspaper)."
+        },
+        {
+          "question": "Which transport runs on tracks?",
+          "answer": "Train."
+        },
+        {
+          "question": "How did people send messages long ago?",
+          "answer": "Pigeons and messengers."
+        },
+        {
+          "question": "What is e-mail?",
+          "answer": "Electronic mail sent over the internet."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Transport and Communication",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Transport and Communication': Compare a letter and an e-mail.",
+          "key_concepts": [
+            "Mass communication"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Compare a letter and an e-mail."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Our Local Government and Helpers",
+      "overview": "Panchayat, municipality, their work; community helpers and services.",
+      "definitions": {
+        "Panchayat": "Village government.",
+        "Municipality": "City/town government."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who heads a panchayat?",
+          "answer": "Sarpanch."
+        },
+        {
+          "question": "Name one service of the municipality.",
+          "answer": "Garbage collection (water supply)."
+        },
+        {
+          "question": "Why do we pay taxes?",
+          "answer": "To pay for public services."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Local Government and Helpers",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Local Government and Helpers': List services your area gets from the local body.",
+          "key_concepts": [
+            "Panchayat",
+            "Municipality"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "List services your area gets from the local body."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Mathematics",
+    "textbook": "ISC Mathematics Class XII (CISCE syllabus; ML Aggarwal / OP Malhotra ISC texts)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 13,
+    "description": "ISC Class 12 Mathematics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 13,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Relations and Functions",
+      "overview": "Types of relations (reflexive, symmetric, transitive, equivalence), types of functions, composition and invertible functions.",
+      "definitions": {
+        "Equivalence relation": "A relation that is reflexive, symmetric and transitive.",
+        "One-one function": "Distinct inputs give distinct outputs.",
+        "Onto function": "Every element of the codomain has a pre-image."
+      },
+      "key_concepts": {
+        "invertible": "A function is invertible iff it is a bijection."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is f(x) = 2x + 3 on R one-one and onto?",
+          "answer": "Yes, it is a bijection."
+        },
+        {
+          "question": "Find f⁻¹ for f(x) = 2x + 3.",
+          "answer": "(x − 3)/2."
+        },
+        {
+          "question": "Is 'is parallel to' an equivalence relation on lines?",
+          "answer": "Yes (taking a line parallel to itself)."
+        },
+        {
+          "question": "Find gof if f(x) = x², g(x) = x + 1.",
+          "answer": "x² + 1."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Functions",
+          "sub_topic": "Binary operations",
+          "detailed_content": "A binary operation * on A maps A × A → A; e.g. addition on N is commutative and associative.",
+          "key_concepts": [
+            "binary operation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Inverse Trigonometric Functions",
+      "overview": "Domains and principal value branches, properties and identities.",
+      "definitions": {},
+      "key_concepts": {
+        "principal": "sin⁻¹: [−π/2, π/2]; cos⁻¹: [0, π]; tan⁻¹: (−π/2, π/2).",
+        "identities": "sin⁻¹x + cos⁻¹x = π/2; tan⁻¹x + tan⁻¹y = tan⁻¹[(x + y)/(1 − xy)] (xy < 1)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Value of sin⁻¹(1/2)?",
+          "answer": "π/6."
+        },
+        {
+          "question": "Value of cos⁻¹(−1/2)?",
+          "answer": "2π/3."
+        },
+        {
+          "question": "Simplify tan⁻¹1 + tan⁻¹(1/2) + tan⁻¹(1/3).",
+          "answer": "π/2."
+        },
+        {
+          "question": "Domain of sin⁻¹x?",
+          "answer": "[−1, 1]."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Inverse trig",
+          "sub_topic": "Principal branch",
+          "detailed_content": "Restricting the domain makes trig functions one-one so inverses exist.",
+          "key_concepts": [
+            "branch"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Matrices and Determinants",
+      "overview": "Matrix algebra, transpose, symmetric and skew-symmetric matrices, determinants and properties, adjoint, inverse, solving linear equations.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Inverse": "A⁻¹ = adj A / |A|",
+        "Cramer's/matrix method": "X = A⁻¹B",
+        "Area of triangle": "½|x₁(y₂ − y₃) + x₂(y₃ − y₁) + x₃(y₁ − y₂)|"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Inverse",
+          "question": "Find inverse of [[2, 1],[5, 3]].",
+          "answer": "|A| = 1; A⁻¹ = [[3, −1],[−5, 2]]."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "When is a matrix singular?",
+          "answer": "When |A| = 0."
+        },
+        {
+          "question": "Every square matrix = symmetric + ?",
+          "answer": "Skew-symmetric."
+        },
+        {
+          "question": "|kA| for a 3×3 matrix?",
+          "answer": "k³|A|."
+        },
+        {
+          "question": "If |A| = 0 and adj A·B ≠ 0, the system is?",
+          "answer": "Inconsistent."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Matrices",
+          "sub_topic": "Cayley–Hamilton",
+          "detailed_content": "Every square matrix satisfies its characteristic equation; useful to find A⁻¹.",
+          "key_concepts": [
+            "Cayley–Hamilton"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Continuity and Differentiability",
+      "overview": "Continuity, differentiability, chain rule, implicit, logarithmic and parametric differentiation, second derivatives, Rolle's and Mean Value theorems.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Chain rule": "dy/dx = (dy/du)(du/dx)",
+        "Parametric": "dy/dx = (dy/dt)/(dx/dt)",
+        "MVT": "f′(c) = [f(b) − f(a)]/(b − a)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Log differentiation",
+          "question": "Differentiate xˣ.",
+          "answer": "y = xˣ → ln y = x ln x → y′ = xˣ(1 + ln x)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Is |x| differentiable at 0?",
+          "answer": "No (continuous but not differentiable)."
+        },
+        {
+          "question": "d/dx sin(x²)?",
+          "answer": "2x cos(x²)."
+        },
+        {
+          "question": "d/dx eˣ ln x?",
+          "answer": "eˣ(ln x + 1/x)."
+        },
+        {
+          "question": "State Rolle's theorem condition f(a) = ?",
+          "answer": "f(b)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Calculus",
+          "sub_topic": "Differentiability implies continuity",
+          "detailed_content": "Every differentiable function is continuous, but not conversely.",
+          "key_concepts": [
+            "continuity"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Applications of Derivatives",
+      "overview": "Rate of change, increasing/decreasing functions, tangents and normals, approximations, maxima and minima.",
+      "definitions": {},
+      "key_concepts": {
+        "tests": "First derivative test and second derivative test (f″ < 0 → max, f″ > 0 → min)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Maxima",
+          "question": "Find two numbers with sum 20 and maximum product.",
+          "answer": "x(20 − x) is max at x = 10: 10 and 10."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Slope of tangent to y = x³ at x = 2?",
+          "answer": "12."
+        },
+        {
+          "question": "Is f(x) = eˣ increasing?",
+          "answer": "Yes, everywhere."
+        },
+        {
+          "question": "Rate of change of area of circle w.r.t. r at r = 3?",
+          "answer": "6π."
+        },
+        {
+          "question": "Condition for local maximum?",
+          "answer": "f′ = 0 and f″ < 0."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Applications",
+          "sub_topic": "Optimisation",
+          "detailed_content": "Box design, cost minimisation and profit maximisation use derivatives.",
+          "key_concepts": [
+            "optimisation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Integrals",
+      "overview": "Indefinite integrals by substitution, partial fractions and parts; definite integrals and properties.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "By parts": "∫u v dx = u∫v dx − ∫(u′∫v dx)dx",
+        "Property": "∫₀ᵃ f(x)dx = ∫₀ᵃ f(a − x)dx",
+        "Standard": "∫dx/(x² + a²) = (1/a)tan⁻¹(x/a) + C"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Parts",
+          "question": "∫x eˣ dx.",
+          "answer": "x eˣ − eˣ + C."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "∫cos x dx?",
+          "answer": "sin x + C."
+        },
+        {
+          "question": "∫₀^(π/2) sin x dx?",
+          "answer": "1."
+        },
+        {
+          "question": "∫dx/x?",
+          "answer": "ln|x| + C."
+        },
+        {
+          "question": "∫₋ₐᵃ f(x) dx for odd f?",
+          "answer": "0."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Integration",
+          "sub_topic": "LIATE",
+          "detailed_content": "In integration by parts choose u in order Log, Inverse trig, Algebraic, Trig, Exponential.",
+          "key_concepts": [
+            "LIATE"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Applications of Integrals",
+      "overview": "Area under curves and between curves.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Area under y = x² from 0 to 3?",
+          "answer": "9."
+        },
+        {
+          "question": "Area of circle x² + y² = a² by integration?",
+          "answer": "πa²."
+        },
+        {
+          "question": "Area between y = x and y = x² (0 to 1)?",
+          "answer": "1/6."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Area",
+          "sub_topic": "Choosing strips",
+          "detailed_content": "Use vertical strips when curves are functions of x, horizontal strips when easier in y.",
+          "key_concepts": [
+            "strips"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Differential Equations",
+      "overview": "Order and degree, formation, variable separable, homogeneous and linear first-order equations.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Linear DE": "dy/dx + Py = Q, IF = e^(∫P dx)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Separable",
+          "question": "Solve dy/dx = y.",
+          "answer": "ln y = x + C → y = Ae^x."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Order of d²y/dx² + y = 0?",
+          "answer": "2."
+        },
+        {
+          "question": "IF of dy/dx + y/x = x²?",
+          "answer": "x."
+        },
+        {
+          "question": "What is a homogeneous DE?",
+          "answer": "dy/dx = f(y/x)."
+        },
+        {
+          "question": "Degree of (y″)³ + y′ = 0?",
+          "answer": "3."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "DE",
+          "sub_topic": "Growth and decay",
+          "detailed_content": "dN/dt = kN models population growth and radioactive decay.",
+          "key_concepts": [
+            "exponential model"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Probability",
+      "overview": "Conditional probability, multiplication theorem, independent events, total probability, Bayes' theorem, random variables, binomial distribution.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Conditional": "P(A|B) = P(A ∩ B)/P(B)",
+        "Bayes": "P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ)/ΣP(Eⱼ)P(A|Eⱼ)",
+        "Binomial": "P(X = r) = nCr pʳ qⁿ⁻ʳ",
+        "Mean of binomial": "np"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Binomial",
+          "question": "P(exactly 2 heads in 4 tosses)?",
+          "answer": "⁴C₂/16 = 6/16 = 3/8."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "If A and B are independent, P(A ∩ B)?",
+          "answer": "P(A)P(B)."
+        },
+        {
+          "question": "Variance of binomial?",
+          "answer": "npq."
+        },
+        {
+          "question": "Sum of probabilities of a random variable?",
+          "answer": "1."
+        },
+        {
+          "question": "Bayes' theorem finds what?",
+          "answer": "Posterior probabilities of causes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Probability",
+          "sub_topic": "Medical testing",
+          "detailed_content": "Bayes' theorem shows a positive test for a rare disease may still mean low probability of disease.",
+          "key_concepts": [
+            "Bayes"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Vectors (Section B)",
+      "overview": "Vector algebra, scalar and vector products, scalar triple product, applications.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Projection": "a·b/|b|",
+        "Area of parallelogram": "|a × b|",
+        "Scalar triple product": "[a b c] = a·(b × c)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Condition for coplanar vectors?",
+          "answer": "[a b c] = 0."
+        },
+        {
+          "question": "Angle between i + j and i − j?",
+          "answer": "90°."
+        },
+        {
+          "question": "|i × j|?",
+          "answer": "1."
+        },
+        {
+          "question": "Volume of parallelepiped?",
+          "answer": "|[a b c]|."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Vectors",
+          "sub_topic": "Work and torque",
+          "detailed_content": "Work = F·d (dot), torque = r × F (cross).",
+          "key_concepts": [
+            "applications"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Three-Dimensional Geometry (Section B)",
+      "overview": "Direction cosines and ratios, lines and planes, angle between lines/planes, distance of a point from a plane, shortest distance between skew lines.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Line": "(x − x₁)/a = (y − y₁)/b = (z − z₁)/c",
+        "Plane": "ax + by + cz + d = 0",
+        "Distance point–plane": "|ax₁ + by₁ + cz₁ + d|/√(a² + b² + c²)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Sum of squares of direction cosines?",
+          "answer": "1."
+        },
+        {
+          "question": "Distance of origin from 2x + y − 2z = 6?",
+          "answer": "2."
+        },
+        {
+          "question": "Condition for perpendicular lines?",
+          "answer": "a₁a₂ + b₁b₂ + c₁c₂ = 0."
+        },
+        {
+          "question": "Equation of xy-plane?",
+          "answer": "z = 0."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "3D",
+          "sub_topic": "Skew lines",
+          "detailed_content": "Non-parallel, non-intersecting lines; shortest distance = |(b₁ × b₂)·(a₂ − a₁)|/|b₁ × b₂|.",
+          "key_concepts": [
+            "skew lines"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Application of Calculus in Commerce and Economics (Section C)",
+      "overview": "Cost, revenue, profit, average and marginal functions, break-even point.",
+      "definitions": {
+        "Marginal cost": "dC/dx — cost of producing one more unit.",
+        "Break-even point": "Output where revenue equals cost."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "If C(x) = 2x² + 5x + 100, find MC.",
+          "answer": "4x + 5."
+        },
+        {
+          "question": "Profit function?",
+          "answer": "P = R − C."
+        },
+        {
+          "question": "Condition for maximum profit?",
+          "answer": "MR = MC and slope condition (P″ < 0)."
+        },
+        {
+          "question": "Average cost?",
+          "answer": "C(x)/x."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Commerce maths",
+          "sub_topic": "Elasticity",
+          "detailed_content": "Price elasticity of demand η = −(p/x)(dx/dp) links calculus to economics.",
+          "key_concepts": [
+            "elasticity"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Linear Regression and Linear Programming (Section C)",
+      "overview": "Lines of regression, regression coefficients; formulating and solving LPP graphically.",
+      "definitions": {},
+      "key_concepts": {
+        "lpp": "Optimal value of a linear objective occurs at a corner point of the feasible region."
+      },
+      "formulas": {
+        "Regression y on x": "y − ȳ = b_yx(x − x̄)",
+        "Correlation": "r = ±√(b_yx b_xy)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where do the two regression lines meet?",
+          "answer": "At (x̄, ȳ)."
+        },
+        {
+          "question": "If b_yx = 0.8 and b_xy = 0.45, find r.",
+          "answer": "0.6."
+        },
+        {
+          "question": "What is a feasible region?",
+          "answer": "Set of points satisfying all constraints."
+        },
+        {
+          "question": "Can an LPP be unbounded?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "LPP",
+          "sub_topic": "Diet problem",
+          "detailed_content": "Choose foods to meet nutrition at minimum cost — a classic LPP.",
+          "key_concepts": [
+            "optimisation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

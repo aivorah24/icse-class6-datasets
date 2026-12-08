@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 5,
+    "subject": "Computer",
+    "textbook": "ICSE Class 5 Computer Studies (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 5 Computer dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Computer Memory and Storage",
+      "overview": "Bits, bytes, KB, MB, GB; RAM, ROM; storage devices.",
+      "definitions": {
+        "Byte": "8 bits.",
+        "RAM": "Temporary working memory.",
+        "ROM": "Permanent read-only memory."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "1 KB = ___ bytes.",
+          "answer": "1024."
+        },
+        {
+          "question": "Is RAM temporary?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Which memory keeps start-up instructions?",
+          "answer": "ROM."
+        },
+        {
+          "question": "Name a large storage unit.",
+          "answer": "Gigabyte (terabyte)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Computer Memory and Storage",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Computer Memory and Storage': Check storage size of a pen drive.",
+          "key_concepts": [
+            "Byte",
+            "RAM",
+            "ROM"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Check storage size of a pen drive."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Windows: Files and Folders",
+      "overview": "Creating, renaming, copying, moving and deleting files; File Explorer.",
+      "definitions": {
+        "File Explorer": "Program to manage files and folders."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Shortcut to rename?",
+          "answer": "F2."
+        },
+        {
+          "question": "How do we move a file?",
+          "answer": "Cut (Ctrl + X) and paste (Ctrl + V)."
+        },
+        {
+          "question": "Can we restore deleted files?",
+          "answer": "Yes, from the Recycle Bin."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Windows: Files and Folders",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Windows: Files and Folders': Organise a messy folder into subfolders.",
+          "key_concepts": [
+            "File Explorer"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Organise a messy folder into subfolders."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "MS Word: Tables and Pictures",
+      "overview": "Inserting tables, pictures, shapes, page borders; printing.",
+      "definitions": {
+        "Table": "Rows and columns of cells."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How to insert a table?",
+          "answer": "Insert → Table."
+        },
+        {
+          "question": "Shortcut to print?",
+          "answer": "Ctrl + P."
+        },
+        {
+          "question": "How to add a picture?",
+          "answer": "Insert → Pictures."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "MS Word: Tables and Pictures",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'MS Word: Tables and Pictures': Make your class timetable as a table.",
+          "key_concepts": [
+            "Table"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make your class timetable as a table."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Introduction to PowerPoint",
+      "overview": "Slides, layouts, themes, transitions and slide show.",
+      "definitions": {
+        "Slide": "One page of a presentation.",
+        "Transition": "Effect between slides."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Key to start a slide show?",
+          "answer": "F5."
+        },
+        {
+          "question": "What is a theme?",
+          "answer": "Ready-made design for slides."
+        },
+        {
+          "question": "How to add a new slide?",
+          "answer": "Home → New Slide (Ctrl + M)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Introduction to PowerPoint",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Introduction to PowerPoint': Make a 4-slide presentation on your favourite animal.",
+          "key_concepts": [
+            "Slide",
+            "Transition"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a 4-slide presentation on your favourite animal."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Scratch Programming",
+      "overview": "Sprites, stage, blocks; motion, looks, events, loops.",
+      "definitions": {
+        "Loop": "Repeating a set of instructions.",
+        "Event": "Something that starts a script, e.g. green flag clicked."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Block that repeats forever?",
+          "answer": "Forever block."
+        },
+        {
+          "question": "Which block starts a script?",
+          "answer": "When green flag clicked."
+        },
+        {
+          "question": "What is the stage?",
+          "answer": "Background where sprites act."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Scratch Programming",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Scratch Programming': Animate a cat to walk and say hello.",
+          "key_concepts": [
+            "Loop",
+            "Event"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Animate a cat to walk and say hello."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Internet, E-mail and Cyber Safety",
+      "overview": "Search engines, e-mail parts, netiquette, cyber bullying.",
+      "definitions": {
+        "Search engine": "Website to find information, e.g. Google.",
+        "Cyber bullying": "Hurting someone using digital devices."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Parts of an e-mail address?",
+          "answer": "Username, @, domain (e.g. name@example.com)."
+        },
+        {
+          "question": "What is CC in e-mail?",
+          "answer": "Carbon copy — sends a copy to others."
+        },
+        {
+          "question": "What to do about cyber bullying?",
+          "answer": "Do not reply; tell a trusted adult."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Internet, E-mail and Cyber Safety",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Internet, E-mail and Cyber Safety': Search for three facts and note the websites used.",
+          "key_concepts": [
+            "Search engine",
+            "Cyber bullying"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Search for three facts and note the websites used."
+        }
+      ]
+    }
+  ]
+}

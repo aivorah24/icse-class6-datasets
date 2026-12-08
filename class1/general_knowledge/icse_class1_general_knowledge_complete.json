@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 1,
+    "subject": "General Knowledge",
+    "textbook": "ICSE Class 1 General Knowledge",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 1 General Knowledge dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Animals and Their Young Ones",
+      "overview": "Names of baby animals and their sounds.",
+      "definitions": {
+        "Young one": "A baby animal."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Young one of a cow?",
+          "answer": "Calf."
+        },
+        {
+          "question": "Young one of a dog?",
+          "answer": "Puppy."
+        },
+        {
+          "question": "Young one of a cat?",
+          "answer": "Kitten."
+        },
+        {
+          "question": "Young one of a hen?",
+          "answer": "Chick."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Animals and Their Young Ones",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Animals and Their Young Ones': Play a matching game of animals and babies.",
+          "key_concepts": [
+            "Young one"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Play a matching game of animals and babies."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Fruits and Vegetables",
+      "overview": "Common fruits and vegetables and their colours.",
+      "definitions": {
+        "Fruit": "Sweet part of a plant we eat, e.g. mango.",
+        "Vegetable": "Plant part we cook and eat, e.g. potato."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "King of fruits?",
+          "answer": "Mango."
+        },
+        {
+          "question": "Which vegetable grows under the ground?",
+          "answer": "Potato (or carrot)."
+        },
+        {
+          "question": "Colour of a banana?",
+          "answer": "Yellow."
+        },
+        {
+          "question": "Name a red fruit.",
+          "answer": "Apple."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Fruits and Vegetables",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Fruits and Vegetables': Make a fruit salad and name each fruit.",
+          "key_concepts": [
+            "Fruit",
+            "Vegetable"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a fruit salad and name each fruit."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Colours and Shapes Around Us",
+      "overview": "Colours of things in nature and shapes in daily objects.",
+      "definitions": {
+        "Rainbow": "Seven colours seen in the sky after rain."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many colours are in a rainbow?",
+          "answer": "Seven."
+        },
+        {
+          "question": "Colour of the sky on a clear day?",
+          "answer": "Blue."
+        },
+        {
+          "question": "Shape of a wheel?",
+          "answer": "Circle."
+        },
+        {
+          "question": "Colour of grass?",
+          "answer": "Green."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Colours and Shapes Around Us",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Colours and Shapes Around Us': Find five round things in the classroom.",
+          "key_concepts": [
+            "Rainbow"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Find five round things in the classroom."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Our National Symbols",
+      "overview": "National flag, bird, animal, flower and fruit of India.",
+      "definitions": {
+        "National symbol": "Something that stands for our country."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "National bird of India?",
+          "answer": "Peacock."
+        },
+        {
+          "question": "National animal of India?",
+          "answer": "Tiger."
+        },
+        {
+          "question": "National flower?",
+          "answer": "Lotus."
+        },
+        {
+          "question": "How many colours are in our flag?",
+          "answer": "Three, with a navy-blue wheel."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our National Symbols",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our National Symbols': Colour the Indian flag.",
+          "key_concepts": [
+            "National symbol"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Colour the Indian flag."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Community Helpers",
+      "overview": "People who help us: doctor, teacher, postman, farmer, police.",
+      "definitions": {
+        "Community helper": "A person who works for others."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who treats us when we are ill?",
+          "answer": "Doctor."
+        },
+        {
+          "question": "Who grows our food?",
+          "answer": "Farmer."
+        },
+        {
+          "question": "Who delivers letters?",
+          "answer": "Postman."
+        },
+        {
+          "question": "Who teaches us?",
+          "answer": "Teacher."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Community Helpers",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Community Helpers': Dress up as a community helper and tell what you do.",
+          "key_concepts": [
+            "Community helper"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Dress up as a community helper and tell what you do."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Festivals of India",
+      "overview": "Diwali, Holi, Eid, Christmas, Gurpurab and how we celebrate.",
+      "definitions": {
+        "Festival": "A happy day we celebrate together."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Festival of lights?",
+          "answer": "Diwali."
+        },
+        {
+          "question": "Festival of colours?",
+          "answer": "Holi."
+        },
+        {
+          "question": "When is Christmas?",
+          "answer": "25 December."
+        },
+        {
+          "question": "What do we share on Eid?",
+          "answer": "Sweets like seviyan."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Festivals of India",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Festivals of India': Make a greeting card for a festival.",
+          "key_concepts": [
+            "Festival"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a greeting card for a festival."
+        }
+      ]
+    }
+  ]
+}

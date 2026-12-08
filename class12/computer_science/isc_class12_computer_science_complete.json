@@ -1,0 +1,406 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Computer Science",
+    "textbook": "ISC Computer Science Class XII (CISCE syllabus; Java)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ISC Class 12 Computer Science dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Boolean Algebra",
+      "overview": "Propositional logic, Boolean laws, canonical SOP and POS forms, Karnaugh maps (3 and 4 variables).",
+      "definitions": {
+        "Minterm": "Product term containing every variable once.",
+        "Maxterm": "Sum term containing every variable once.",
+        "K-map": "Grid of cells representing minterms for simplification."
+      },
+      "key_concepts": {
+        "grouping": "Group 1s (SOP) or 0s (POS) in powers of 2 — octets, quads, pairs; wrap-around allowed.",
+        "duality": "Swap + and ·, 0 and 1 to get the dual."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "K-map",
+          "question": "Simplify F(A,B,C) = Σ(0, 2, 4, 6).",
+          "answer": "All cells with C = 0 → F = C′."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Canonical SOP has which terms?",
+          "answer": "Minterms."
+        },
+        {
+          "question": "Dual of A + 0 = A?",
+          "answer": "A · 1 = A."
+        },
+        {
+          "question": "Simplify A + A′B.",
+          "answer": "A + B."
+        },
+        {
+          "question": "Cells in a 4-variable K-map?",
+          "answer": "16."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Boolean",
+          "sub_topic": "Don't care conditions",
+          "detailed_content": "Don't-care cells (X) can be treated as 1 or 0 to form larger groups.",
+          "key_concepts": [
+            "don't care"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Computer Hardware: Logic Circuits",
+      "overview": "Half and full adders, encoders, decoders, multiplexers.",
+      "definitions": {},
+      "key_concepts": {
+        "full_adder": "Sum = A ⊕ B ⊕ C; Carry = AB + BC + CA.",
+        "decoder": "n inputs → 2ⁿ outputs.",
+        "multiplexer": "Selects one of many inputs using select lines."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Outputs of a 3-to-8 decoder?",
+          "answer": "8."
+        },
+        {
+          "question": "Use of a multiplexer?",
+          "answer": "Data selection/routing."
+        },
+        {
+          "question": "How many half adders make a full adder?",
+          "answer": "Two (plus an OR gate)."
+        },
+        {
+          "question": "What is an encoder?",
+          "answer": "Converts 2ⁿ inputs into n-bit code."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Circuits",
+          "sub_topic": "Octal to binary encoder",
+          "detailed_content": "Eight input lines produce a 3-bit code identifying the active input.",
+          "key_concepts": [
+            "encoder"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Arrays, Strings and Algorithms",
+      "overview": "Arrays (1D/2D), strings, searching and sorting algorithms and their complexity.",
+      "definitions": {},
+      "key_concepts": {
+        "complexity": "Linear search O(n), binary search O(log n), bubble/selection/insertion O(n²).",
+        "matrix": "Matrix operations with nested loops; transpose and multiplication."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Best case of insertion sort?",
+          "answer": "O(n) when already sorted."
+        },
+        {
+          "question": "Condition for binary search?",
+          "answer": "Sorted array."
+        },
+        {
+          "question": "Output of \"COMPUTER\".substring(3, 6)?",
+          "answer": "\"PUT\"."
+        },
+        {
+          "question": "What is Big-O?",
+          "answer": "Upper bound on growth of running time."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Algorithms",
+          "sub_topic": "Time vs space",
+          "detailed_content": "Some faster algorithms use more memory — choose based on constraints.",
+          "key_concepts": [
+            "trade-off"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Recursion",
+      "overview": "Recursive functions on numbers, strings and arrays; tracing recursion.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Recursion",
+          "question": "Write a recursive method to reverse a string.",
+          "answer": "String rev(String s) { return s.isEmpty() ? s : rev(s.substring(1)) + s.charAt(0); }"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Output of f(4) where f(n) = n == 0 ? 0 : n + f(n − 1)?",
+          "answer": "10."
+        },
+        {
+          "question": "What is tail recursion?",
+          "answer": "Recursive call is the last operation."
+        },
+        {
+          "question": "Recursion uses which data structure internally?",
+          "answer": "Stack."
+        },
+        {
+          "question": "GCD recursively?",
+          "answer": "gcd(a, b) = b == 0 ? a : gcd(b, a % b)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Recursion",
+          "sub_topic": "Tower of Hanoi",
+          "detailed_content": "Moving n disks needs 2ⁿ − 1 moves using recursion.",
+          "key_concepts": [
+            "Hanoi"
+          ],
+          "formulas": [
+            "2ⁿ − 1"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Inheritance, Interfaces and Polymorphism",
+      "overview": "Inheritance, super keyword, method overriding, abstract classes, interfaces and dynamic binding.",
+      "definitions": {},
+      "key_concepts": {
+        "overriding": "Subclass method with same signature replaces superclass behaviour; resolved at run time.",
+        "abstract": "Abstract classes cannot be instantiated; interfaces declare methods for implementing classes.",
+        "access": "private, default, protected, public."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Keyword to call parent constructor?",
+          "answer": "super."
+        },
+        {
+          "question": "Can Java support multiple inheritance of classes?",
+          "answer": "No, only via interfaces."
+        },
+        {
+          "question": "Difference between overloading and overriding?",
+          "answer": "Overloading: same name, different parameters (compile time); overriding: same signature in subclass (run time)."
+        },
+        {
+          "question": "Can an abstract class have constructors?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "OOP",
+          "sub_topic": "Dynamic dispatch",
+          "detailed_content": "A superclass reference calls the overriding subclass method at run time.",
+          "key_concepts": [
+            "polymorphism"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Data Structures",
+      "overview": "Stacks, queues (simple, circular, deque), linked lists and binary trees; infix, prefix, postfix conversions.",
+      "definitions": {},
+      "key_concepts": {
+        "stack": "LIFO — push, pop; used in recursion and expression evaluation.",
+        "queue": "FIFO — enqueue, dequeue.",
+        "trees": "Binary tree traversals: preorder, inorder, postorder; BST inorder gives sorted order."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Postfix",
+          "question": "Convert (A + B) * C to postfix.",
+          "answer": "A B + C *."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "What is overflow in a stack?",
+          "answer": "Pushing onto a full stack."
+        },
+        {
+          "question": "Inorder of a BST gives?",
+          "answer": "Sorted order."
+        },
+        {
+          "question": "Advantage of circular queue?",
+          "answer": "Reuses empty space."
+        },
+        {
+          "question": "Degree of a leaf node?",
+          "answer": "0."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Data structures",
+          "sub_topic": "Linked list vs array",
+          "detailed_content": "Linked lists grow dynamically and insert easily; arrays allow random access.",
+          "key_concepts": [
+            "comparison"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Complexity and Big O Notation",
+      "overview": "Analysis of algorithms, best/average/worst case, common complexities.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Complexity of nested loops each up to n?",
+          "answer": "O(n²)."
+        },
+        {
+          "question": "Which grows faster: O(n log n) or O(n²)?",
+          "answer": "O(n²)."
+        },
+        {
+          "question": "Worst case of linear search?",
+          "answer": "O(n)."
+        },
+        {
+          "question": "What is constant time?",
+          "answer": "O(1)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Complexity",
+          "sub_topic": "Dominant term",
+          "detailed_content": "Drop constants and lower-order terms: 3n² + 5n + 2 is O(n²).",
+          "key_concepts": [
+            "asymptotic"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Computer Networks and Cyber Ethics",
+      "overview": "Network types and topologies, protocols, IP addressing, security threats and cyber laws.",
+      "definitions": {},
+      "key_concepts": {
+        "topologies": "Bus, star, ring, mesh, tree.",
+        "protocols": "TCP/IP, HTTP, FTP, SMTP.",
+        "security": "Firewalls, encryption, antivirus; threats such as malware and phishing."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What does HTTP stand for?",
+          "answer": "HyperText Transfer Protocol."
+        },
+        {
+          "question": "Which topology uses a central hub?",
+          "answer": "Star."
+        },
+        {
+          "question": "What is encryption?",
+          "answer": "Converting data to unreadable form without a key."
+        },
+        {
+          "question": "Name India's cyber law.",
+          "answer": "IT Act, 2000."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Networks",
+          "sub_topic": "HTTPS",
+          "detailed_content": "HTTPS uses TLS to encrypt traffic between browser and server.",
+          "key_concepts": [
+            "TLS"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

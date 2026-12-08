@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 5,
+    "subject": "General Knowledge",
+    "textbook": "ICSE Class 5 General Knowledge",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 5 General Knowledge dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "World Geography Facts",
+      "overview": "Continents, oceans, countries, capitals.",
+      "definitions": {
+        "Capital": "Main city where a country's government is."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Capital of Japan?",
+          "answer": "Tokyo."
+        },
+        {
+          "question": "Smallest continent?",
+          "answer": "Australia."
+        },
+        {
+          "question": "Largest country by area?",
+          "answer": "Russia."
+        },
+        {
+          "question": "Largest desert (hot)?",
+          "answer": "Sahara."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "World Geography Facts",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'World Geography Facts': Make a capitals quiz.",
+          "key_concepts": [
+            "Capital"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a capitals quiz."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Indian History Snapshots",
+      "overview": "Ancient, medieval and modern India facts.",
+      "definitions": {
+        "Dynasty": "Line of rulers from one family."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who founded the Maurya Empire?",
+          "answer": "Chandragupta Maurya."
+        },
+        {
+          "question": "Who built the Red Fort?",
+          "answer": "Shah Jahan."
+        },
+        {
+          "question": "First woman Prime Minister of India?",
+          "answer": "Indira Gandhi."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Indian History Snapshots",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Indian History Snapshots': Make a history timeline card.",
+          "key_concepts": [
+            "Dynasty"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a history timeline card."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Science and Technology",
+      "overview": "Discoveries, scientists and modern technology.",
+      "definitions": {
+        "Artificial intelligence": "Computers doing tasks that need human-like thinking."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who discovered penicillin?",
+          "answer": "Alexander Fleming."
+        },
+        {
+          "question": "Who proposed the theory of relativity?",
+          "answer": "Albert Einstein."
+        },
+        {
+          "question": "Indian Nobel winner in physics (1930)?",
+          "answer": "C.V. Raman."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Science and Technology",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Science and Technology': Present a modern invention.",
+          "key_concepts": [
+            "Artificial intelligence"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Present a modern invention."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Awards and Honours",
+      "overview": "Bharat Ratna, Padma awards, Nobel Prize, sports awards.",
+      "definitions": {
+        "Bharat Ratna": "India's highest civilian award."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "India's highest civilian award?",
+          "answer": "Bharat Ratna."
+        },
+        {
+          "question": "Highest sports award in India?",
+          "answer": "Major Dhyan Chand Khel Ratna."
+        },
+        {
+          "question": "First Indian Nobel laureate?",
+          "answer": "Rabindranath Tagore."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Awards and Honours",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Awards and Honours': Make an awards chart.",
+          "key_concepts": [
+            "Bharat Ratna"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make an awards chart."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Environment and Wildlife",
+      "overview": "National parks, endangered animals, conservation projects.",
+      "definitions": {
+        "Endangered": "At risk of disappearing."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where is Kaziranga National Park?",
+          "answer": "Assam."
+        },
+        {
+          "question": "Project to save tigers?",
+          "answer": "Project Tiger (1973)."
+        },
+        {
+          "question": "Animal famous in Gir forest?",
+          "answer": "Asiatic lion."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Environment and Wildlife",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Environment and Wildlife': Adopt an endangered animal for a class project.",
+          "key_concepts": [
+            "Endangered"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Adopt an endangered animal for a class project."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Brain Teasers",
+      "overview": "Number and word puzzles, analogies.",
+      "definitions": {
+        "Analogy": "Comparison showing a relationship."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Bird : Fly :: Fish : ?",
+          "answer": "Swim."
+        },
+        {
+          "question": "Next: 1, 4, 9, 16, __",
+          "answer": "25."
+        },
+        {
+          "question": "Odd one out: Mercury, Venus, Moon, Mars.",
+          "answer": "Moon."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Brain Teasers",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Brain Teasers': Create your own analogy puzzle.",
+          "key_concepts": [
+            "Analogy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Create your own analogy puzzle."
+        }
+      ]
+    }
+  ]
+}

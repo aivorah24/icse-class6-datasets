@@ -1,0 +1,9 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment
+1,Boolean Algebra,Boolean — Don't care conditions,Don't-care cells (X) can be treated as 1 or 0 to form larger groups.,don't care,,,[]
+2,Computer Hardware: Logic Circuits,Circuits — Octal to binary encoder,Eight input lines produce a 3-bit code identifying the active input.,encoder,,,[]
+3,"Arrays, Strings and Algorithms",Algorithms — Time vs space,Some faster algorithms use more memory — choose based on constraints.,trade-off,,,[]
+4,Recursion,Recursion — Tower of Hanoi,Moving n disks needs 2ⁿ − 1 moves using recursion.,Hanoi,2ⁿ − 1,,[]
+5,"Inheritance, Interfaces and Polymorphism",OOP — Dynamic dispatch,A superclass reference calls the overriding subclass method at run time.,polymorphism,,,[]
+6,Data Structures,Data structures — Linked list vs array,Linked lists grow dynamically and insert easily; arrays allow random access.,comparison,,,[]
+7,Complexity and Big O Notation,Complexity — Dominant term,Drop constants and lower-order terms: 3n² + 5n + 2 is O(n²).,asymptotic,,,[]
+8,Computer Networks and Cyber Ethics,Networks — HTTPS,HTTPS uses TLS to encrypt traffic between browser and server.,TLS,,,[]

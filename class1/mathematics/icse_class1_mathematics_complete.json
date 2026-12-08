@@ -1,0 +1,367 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 1,
+    "subject": "Mathematics",
+    "textbook": "ICSE Class 1 Mathematics (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 7,
+    "description": "ICSE Class 1 Mathematics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 7,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Numbers 1 to 100",
+      "overview": "Counting, reading and writing numbers up to 100; number names up to 20.",
+      "definitions": {
+        "Number": "A symbol that tells how many.",
+        "Number name": "A number written in words, e.g. 5 = five.",
+        "Zero": "The number for nothing, written 0."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Write 15 in words.",
+          "answer": "fifteen."
+        },
+        {
+          "question": "What comes after 39?",
+          "answer": "40."
+        },
+        {
+          "question": "Count by tens: 10, 20, __, 40.",
+          "answer": "30."
+        },
+        {
+          "question": "Write 'twelve' in numerals.",
+          "answer": "12."
+        },
+        {
+          "question": "What comes before 70?",
+          "answer": "69."
+        }
+      ],
+      "key_facts": [
+        "After 99 comes 100."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Numbers 1 to 100",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Numbers 1 to 100': Count objects (beads, sticks) and group them in tens.",
+          "key_concepts": [
+            "Number",
+            "Number name",
+            "Zero"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Count objects (beads, sticks) and group them in tens."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Before, After, Between and Comparing",
+      "overview": "Order of numbers, bigger/smaller, using >, < and =.",
+      "definitions": {
+        "Greater than (>)": "Shows a bigger number on the left.",
+        "Less than (<)": "Shows a smaller number on the left."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Number between 23 and 25?",
+          "answer": "24."
+        },
+        {
+          "question": "Which is bigger, 18 or 81?",
+          "answer": "81."
+        },
+        {
+          "question": "Put > or <: 7 __ 9.",
+          "answer": "<."
+        },
+        {
+          "question": "Arrange 5, 2, 8 from smallest.",
+          "answer": "2, 5, 8."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Before, After, Between and Comparing",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Before, After, Between and Comparing': Line up children with number cards in order.",
+          "key_concepts": [
+            "Greater than (>)",
+            "Less than (<)"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Line up children with number cards in order."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Addition",
+      "overview": "Adding numbers up to 20 using objects, number line and facts.",
+      "definitions": {
+        "Addition": "Putting together to find how many in all.",
+        "Sum": "The answer in addition.",
+        "Plus sign (+)": "Shows addition."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "4 + 3 = ?",
+          "answer": "7."
+        },
+        {
+          "question": "9 + 6 = ?",
+          "answer": "15."
+        },
+        {
+          "question": "Riya has 5 balloons and gets 2 more. How many now?",
+          "answer": "7."
+        },
+        {
+          "question": "0 + 8 = ?",
+          "answer": "8."
+        },
+        {
+          "question": "10 + 10 = ?",
+          "answer": "20."
+        }
+      ],
+      "key_facts": [
+        "Adding zero does not change a number."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Addition",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Addition': Use a number line on the floor and hop forward to add.",
+          "key_concepts": [
+            "Addition",
+            "Sum",
+            "Plus sign (+)"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Use a number line on the floor and hop forward to add."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Subtraction",
+      "overview": "Taking away from numbers up to 20.",
+      "definitions": {
+        "Subtraction": "Taking away to find how many are left.",
+        "Difference": "The answer in subtraction.",
+        "Minus sign (−)": "Shows subtraction."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "9 − 4 = ?",
+          "answer": "5."
+        },
+        {
+          "question": "15 − 5 = ?",
+          "answer": "10."
+        },
+        {
+          "question": "There were 8 birds; 3 flew away. How many are left?",
+          "answer": "5."
+        },
+        {
+          "question": "7 − 7 = ?",
+          "answer": "0."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Subtraction",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Subtraction': Take away counters from a group and count what is left.",
+          "key_concepts": [
+            "Subtraction",
+            "Difference",
+            "Minus sign (−)"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Take away counters from a group and count what is left."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Shapes and Patterns",
+      "overview": "Circle, square, triangle, rectangle; solid shapes; simple patterns.",
+      "definitions": {
+        "Circle": "A round shape.",
+        "Triangle": "A shape with 3 sides and 3 corners.",
+        "Square": "A shape with 4 equal sides.",
+        "Pattern": "Things repeating in an order."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many sides does a triangle have?",
+          "answer": "3."
+        },
+        {
+          "question": "Which shape is a coin?",
+          "answer": "Circle."
+        },
+        {
+          "question": "Complete: ○ △ ○ △ ○ __",
+          "answer": "△."
+        },
+        {
+          "question": "Name a shape with 4 equal sides.",
+          "answer": "Square."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Shapes and Patterns",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Shapes and Patterns': Make a shape collage using paper cut-outs.",
+          "key_concepts": [
+            "Circle",
+            "Triangle",
+            "Square",
+            "Pattern"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a shape collage using paper cut-outs."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Measurement",
+      "overview": "Comparing long/short, tall/short, heavy/light, more/less.",
+      "definitions": {
+        "Long": "Having more length.",
+        "Heavy": "Having more weight."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which is heavier: an elephant or a cat?",
+          "answer": "An elephant."
+        },
+        {
+          "question": "Which is longer: a pencil or a ruler?",
+          "answer": "Usually a ruler."
+        },
+        {
+          "question": "Which holds more: a bucket or a cup?",
+          "answer": "A bucket."
+        },
+        {
+          "question": "Who is taller: you or your father?",
+          "answer": "Usually father."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Measurement",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Measurement': Measure the table using hand spans.",
+          "key_concepts": [
+            "Long",
+            "Heavy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Measure the table using hand spans."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Time and Money",
+      "overview": "Days of the week, morning/evening, reading o'clock; Indian coins and notes.",
+      "definitions": {
+        "Clock": "Shows the time.",
+        "Rupee (₹)": "Money used in India."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many days are in a week?",
+          "answer": "7."
+        },
+        {
+          "question": "Which day comes after Monday?",
+          "answer": "Tuesday."
+        },
+        {
+          "question": "When do we see the Sun rise?",
+          "answer": "In the morning."
+        },
+        {
+          "question": "Two ₹5 coins make how many rupees?",
+          "answer": "₹10."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Time and Money",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Time and Money': Play shop with toy coins and price tags.",
+          "key_concepts": [
+            "Clock",
+            "Rupee (₹)"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Play shop with toy coins and price tags."
+        }
+      ]
+    }
+  ]
+}

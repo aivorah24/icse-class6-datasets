@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 3,
+    "subject": "Computer",
+    "textbook": "ICSE Class 3 Computer Studies (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 3 Computer dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Computer: Uses and Features",
+      "overview": "Speed, accuracy, storage, no tiredness; computers in daily life.",
+      "definitions": {
+        "Accuracy": "Being correct without mistakes.",
+        "Storage": "Keeping information to use later."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name two features of a computer.",
+          "answer": "Speed and accuracy."
+        },
+        {
+          "question": "Does a computer have feelings?",
+          "answer": "No."
+        },
+        {
+          "question": "Where are computers used for booking tickets?",
+          "answer": "Railway stations, airports."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Computer: Uses and Features",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Computer: Uses and Features': Make a poster: 'Computers around us'.",
+          "key_concepts": [
+            "Accuracy",
+            "Storage"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a poster: 'Computers around us'."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Input and Output Devices",
+      "overview": "Keyboard, mouse, scanner, microphone; monitor, printer, speakers.",
+      "definitions": {
+        "Input device": "Gives information to the computer.",
+        "Output device": "Shows the result."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is a printer input or output?",
+          "answer": "Output."
+        },
+        {
+          "question": "Name an input device for sound.",
+          "answer": "Microphone."
+        },
+        {
+          "question": "Is a scanner input or output?",
+          "answer": "Input."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Input and Output Devices",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Input and Output Devices': Sort device cards into input and output.",
+          "key_concepts": [
+            "Input device",
+            "Output device"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Sort device cards into input and output."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Storage Devices",
+      "overview": "Hard disk, pen drive, CD/DVD, memory card.",
+      "definitions": {
+        "Pen drive": "Small portable storage device."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a portable storage device.",
+          "answer": "Pen drive."
+        },
+        {
+          "question": "Where is data stored inside a computer?",
+          "answer": "Hard disk."
+        },
+        {
+          "question": "Which storage is used in mobile phones?",
+          "answer": "Memory card / internal storage."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Storage Devices",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Storage Devices': Save a drawing to a folder and open it again.",
+          "key_concepts": [
+            "Pen drive"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Save a drawing to a folder and open it again."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The Keyboard: Special Keys",
+      "overview": "Shift, Ctrl, Alt, Tab, Delete, function keys and typing practice.",
+      "definitions": {
+        "Shift key": "Types a capital letter or upper symbol when held.",
+        "Delete key": "Erases the letter to the right."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which key types the symbol @?",
+          "answer": "Shift + 2."
+        },
+        {
+          "question": "Difference between Backspace and Delete?",
+          "answer": "Backspace erases left; Delete erases right."
+        },
+        {
+          "question": "What do F1–F12 keys do?",
+          "answer": "Special functions (e.g. F1 for help)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "The Keyboard: Special Keys",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'The Keyboard: Special Keys': Typing practice with home-row keys.",
+          "key_concepts": [
+            "Shift key",
+            "Delete key"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Typing practice with home-row keys."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "More with Paint",
+      "overview": "Text tool, selection, copy-paste, resizing and saving drawings.",
+      "definitions": {
+        "Copy": "Make a duplicate.",
+        "Paste": "Place the copied item."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Shortcut to copy?",
+          "answer": "Ctrl + C."
+        },
+        {
+          "question": "Shortcut to paste?",
+          "answer": "Ctrl + V."
+        },
+        {
+          "question": "How do we add words to a drawing?",
+          "answer": "Use the text tool (A)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "More with Paint",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'More with Paint': Make a birthday card in Paint.",
+          "key_concepts": [
+            "Copy",
+            "Paste"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a birthday card in Paint."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Introduction to Word Processing",
+      "overview": "Typing, editing, bold, italic, underline, saving a document.",
+      "definitions": {
+        "Word processor": "Program to type and edit text, e.g. MS Word."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Shortcut for bold?",
+          "answer": "Ctrl + B."
+        },
+        {
+          "question": "What does the Save option do?",
+          "answer": "Stores the document."
+        },
+        {
+          "question": "How do we underline text?",
+          "answer": "Select it and press Ctrl + U."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Introduction to Word Processing",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Introduction to Word Processing': Type and format a short poem.",
+          "key_concepts": [
+            "Word processor"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Type and format a short poem."
+        }
+      ]
+    }
+  ]
+}

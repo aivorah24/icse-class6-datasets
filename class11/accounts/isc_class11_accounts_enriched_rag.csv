@@ -1,0 +1,9 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment
+1,Introduction to Accounting,Accounting — Accounting standards,Ind AS and AS issued by ICAI ensure uniformity and comparability of financial statements.,standards,,,[]
+2,Accounting Equation and Rules of Debit and Credit,Rules — Double entry,"Every debit has an equal credit, so total debits always equal total credits.",double entry,,,[]
+3,Journal and Ledger,Recording — Compound entry,"When several accounts are affected, one compound entry records all debits and credits together.",compound entry,,,[]
+4,Subsidiary Books and Cash Book,Cash book — Discount columns,Discount allowed is recorded on the debit side and discount received on the credit side of the triple column cash book.,discount,,,[]
+5,Bank Reconciliation Statement,BRS — Detecting fraud,Regular reconciliation detects errors and unauthorised transactions early.,internal control,,,[]
+6,Trial Balance and Rectification of Errors,Errors — Rectifying entries,"Rectify by passing an entry that reverses the wrong effect and records the right one, through suspense if one side only was wrong.",rectification,,,[]
+7,"Depreciation, Provisions and Reserves",Depreciation — Choosing a method,WDV suits assets losing value faster early (vehicles); SLM suits assets with uniform use.,method choice,,,[]
+8,Financial Statements of a Sole Proprietor,Final accounts — Marshalling,Assets and liabilities can be arranged in order of liquidity or permanence in the balance sheet.,marshalling,,,[]

@@ -1,0 +1,523 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 7,
+    "subject": "History and Civics",
+    "textbook": "Total History & Civics - Morning Star (ICSE Class 7 syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 10,
+    "description": "ICSE Class 7 History and Civics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 10,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Medieval Europe: Christianity and the Church",
+      "overview": "Rise of Christianity, the role of the Church and monasteries, and feudalism in medieval Europe.",
+      "definitions": {
+        "Medieval period": "Roughly the period from the 5th to the 15th century in Europe.",
+        "Feudalism": "System in which land was given by the king to nobles in return for military service.",
+        "Monastery": "Place where monks lived, prayed and preserved learning.",
+        "Pope": "Head of the Roman Catholic Church."
+      },
+      "key_concepts": {
+        "church_role": "The Church controlled education, charity and much land; monasteries copied books and ran schools and hospitals.",
+        "feudal_pyramid": "King → nobles (lords) → knights → serfs (peasants)."
+      },
+      "formulas": {},
+      "notable_figures": [
+        "Jesus Christ – founder of Christianity.",
+        "St Benedict – founded Benedictine monasteries."
+      ],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who was at the bottom of the feudal system?",
+          "answer": "Serfs (peasants)."
+        },
+        {
+          "question": "Name one function of monasteries.",
+          "answer": "Preserving and copying books."
+        },
+        {
+          "question": "Who was the head of the Church?",
+          "answer": "The Pope."
+        },
+        {
+          "question": "Why was the Church powerful?",
+          "answer": "It owned land, collected taxes and influenced kings and people."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Medieval Europe",
+          "sub_topic": "Life of a serf",
+          "detailed_content": "Serfs worked on the lord's land, paid dues and could not leave the manor without permission.",
+          "key_concepts": [
+            "serfdom"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Rise and Spread of Islam",
+      "overview": "Life and teachings of Prophet Muhammad, the Caliphate and the spread of Islam.",
+      "definitions": {
+        "Islam": "Religion founded by Prophet Muhammad in Arabia in the 7th century.",
+        "Hijrat": "Migration of the Prophet from Mecca to Medina in 622 CE, marking the start of the Islamic calendar.",
+        "Caliph": "Successor of the Prophet as leader of the Muslim community.",
+        "Quran": "Holy book of Islam."
+      },
+      "key_concepts": {
+        "teachings": "Belief in one God (Allah), equality and brotherhood; five pillars — faith, prayer, charity, fasting, pilgrimage."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "When did Hijrat take place?",
+          "answer": "622 CE."
+        },
+        {
+          "question": "Name the holy book of Islam.",
+          "answer": "The Quran."
+        },
+        {
+          "question": "What is a Caliph?",
+          "answer": "Successor of the Prophet."
+        },
+        {
+          "question": "Name two of the five pillars of Islam.",
+          "answer": "Prayer (namaz) and fasting (roza)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Islam",
+          "sub_topic": "Contributions of the Arabs",
+          "detailed_content": "Arab scholars preserved Greek learning and advanced mathematics, astronomy and medicine; Arabic numerals reached Europe through them.",
+          "key_concepts": [
+            "Arab learning"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Crusades",
+      "overview": "Causes, course and effects of the Crusades.",
+      "definitions": {
+        "Crusades": "Series of religious wars (1096–1291) between European Christians and Muslims for control of Jerusalem."
+      },
+      "key_concepts": {
+        "causes": "Control of the Holy Land (Jerusalem), the Pope's call, desire for land and trade.",
+        "effects": "Growth of trade and towns, decline of feudalism, exchange of ideas between East and West."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why were the Crusades fought?",
+          "answer": "For control of Jerusalem, the Holy Land."
+        },
+        {
+          "question": "State one effect of the Crusades.",
+          "answer": "Growth of trade between Europe and Asia."
+        },
+        {
+          "question": "How did the Crusades weaken feudalism?",
+          "answer": "Many lords died or sold land to pay for the wars."
+        },
+        {
+          "question": "Who called for the first Crusade?",
+          "answer": "Pope Urban II."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Crusades",
+          "sub_topic": "Cultural exchange",
+          "detailed_content": "Europeans learned about spices, paper, new foods and Arab knowledge — this helped bring the Renaissance.",
+          "key_concepts": [
+            "exchange"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The Delhi Sultanate",
+      "overview": "Establishment and dynasties of the Delhi Sultanate; important rulers and their policies.",
+      "definitions": {
+        "Sultanate": "Kingdom ruled by a Sultan.",
+        "Iqta": "Land assigned to officers in place of salary."
+      },
+      "key_concepts": {
+        "dynasties": "Slave (Mamluk), Khalji, Tughlaq, Sayyid and Lodi dynasties (1206–1526).",
+        "rulers": "Qutb-ud-din Aibak began the Qutb Minar; Iltutmish consolidated the state; Razia Sultan was the first woman ruler; Alauddin Khalji controlled markets; Muhammad bin Tughlaq shifted the capital and issued token currency."
+      },
+      "formulas": {},
+      "notable_figures": [
+        "Razia Sultan – first and only woman ruler of the Delhi Sultanate.",
+        "Alauddin Khalji – introduced market control.",
+        "Muhammad bin Tughlaq – known for ambitious experiments."
+      ],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who founded the Delhi Sultanate?",
+          "answer": "Qutb-ud-din Aibak."
+        },
+        {
+          "question": "Name the last dynasty of the Sultanate.",
+          "answer": "Lodi dynasty."
+        },
+        {
+          "question": "What was token currency?",
+          "answer": "Copper/brass coins given the value of silver coins by Muhammad bin Tughlaq."
+        },
+        {
+          "question": "Who was the first woman ruler of Delhi?",
+          "answer": "Razia Sultan."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Sultanate",
+          "sub_topic": "Market reforms",
+          "detailed_content": "Alauddin Khalji fixed prices of grain and goods and punished cheating traders so his large army could be paid low salaries.",
+          "key_concepts": [
+            "price control"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The Vijayanagar and Bahmani Kingdoms",
+      "overview": "Rise, rulers, administration and culture of Vijayanagar and the Bahmani kingdom.",
+      "definitions": {},
+      "key_concepts": {
+        "vijayanagar": "Founded in 1336 by Harihara and Bukka; greatest ruler Krishnadeva Raya; capital Hampi.",
+        "bahmani": "Founded in 1347 by Alauddin Bahman Shah; minister Mahmud Gawan; later split into five Deccan sultanates.",
+        "battle": "Battle of Talikota (1565) led to the decline of Vijayanagar."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who founded Vijayanagar?",
+          "answer": "Harihara and Bukka."
+        },
+        {
+          "question": "Name the capital of Vijayanagar.",
+          "answer": "Hampi."
+        },
+        {
+          "question": "Which battle ended Vijayanagar's power?",
+          "answer": "Battle of Talikota, 1565."
+        },
+        {
+          "question": "Who was Mahmud Gawan?",
+          "answer": "Minister of the Bahmani kingdom known for reforms."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Deccan",
+          "sub_topic": "Hampi today",
+          "detailed_content": "The ruins of Hampi are a UNESCO World Heritage Site showing temples, markets and water systems.",
+          "key_concepts": [
+            "heritage"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The Mughal Empire",
+      "overview": "Babur to Aurangzeb; administration, Akbar's policies, art and architecture; decline.",
+      "definitions": {
+        "Mansabdari system": "Akbar's system of ranks for officers based on number of soldiers.",
+        "Din-i-Ilahi": "Akbar's path combining good ideas of different religions.",
+        "Sulh-i-kul": "Policy of peace with all."
+      },
+      "key_concepts": {
+        "rulers": "Babur (Panipat 1526), Humayun, Akbar, Jahangir, Shah Jahan, Aurangzeb.",
+        "architecture": "Taj Mahal, Red Fort, Fatehpur Sikri, Buland Darwaza.",
+        "decline": "Weak successors, Aurangzeb's policies, revolts and foreign invasions."
+      },
+      "formulas": {},
+      "notable_figures": [
+        "Akbar – greatest Mughal ruler, followed religious tolerance.",
+        "Shah Jahan – built the Taj Mahal."
+      ],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who founded the Mughal Empire?",
+          "answer": "Babur."
+        },
+        {
+          "question": "Name the battle of 1526.",
+          "answer": "First Battle of Panipat."
+        },
+        {
+          "question": "What was the mansabdari system?",
+          "answer": "A system of ranking officers by the number of soldiers they kept."
+        },
+        {
+          "question": "Who built the Taj Mahal?",
+          "answer": "Shah Jahan."
+        },
+        {
+          "question": "Give one cause of Mughal decline.",
+          "answer": "Weak later rulers."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Mughals",
+          "sub_topic": "Akbar's tolerance",
+          "detailed_content": "Akbar abolished the pilgrim tax and jizya, held debates in the Ibadat Khana and married Rajput princesses, uniting his empire.",
+          "key_concepts": [
+            "tolerance"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Composite Culture: Bhakti and Sufi Movements",
+      "overview": "Bhakti and Sufi saints and their teachings; growth of a shared culture.",
+      "definitions": {},
+      "key_concepts": {
+        "bhakti": "Devotion to one God, equality, rejection of rituals and caste; saints like Kabir, Guru Nanak, Mirabai, Tulsidas.",
+        "sufi": "Islamic mystics teaching love of God and humanity; saints like Khwaja Moinuddin Chishti, Nizamuddin Auliya."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name two Bhakti saints.",
+          "answer": "Kabir and Mirabai."
+        },
+        {
+          "question": "Who founded Sikhism?",
+          "answer": "Guru Nanak."
+        },
+        {
+          "question": "What did Sufi saints teach?",
+          "answer": "Love of God and service to humanity."
+        },
+        {
+          "question": "Where is Moinuddin Chishti's dargah?",
+          "answer": "Ajmer."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Culture",
+          "sub_topic": "Shared heritage",
+          "detailed_content": "Music (qawwali, bhajans), languages (Urdu) and architecture show the blending of traditions.",
+          "key_concepts": [
+            "composite culture"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "The Rise of the Marathas",
+      "overview": "Shivaji's rise, administration and the Maratha power.",
+      "definitions": {},
+      "key_concepts": {
+        "shivaji": "Founded the Maratha kingdom; crowned in 1674; used guerrilla warfare and hill forts.",
+        "administration": "Ashtapradhan (council of eight ministers); chauth and sardeshmukhi taxes."
+      },
+      "formulas": {},
+      "notable_figures": [
+        "Chhatrapati Shivaji – founder of the Maratha kingdom.",
+        "Jijabai – Shivaji's mother who inspired him."
+      ],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "When was Shivaji crowned?",
+          "answer": "1674."
+        },
+        {
+          "question": "What was the Ashtapradhan?",
+          "answer": "Council of eight ministers."
+        },
+        {
+          "question": "What is guerrilla warfare?",
+          "answer": "Surprise attacks by small, fast-moving groups."
+        },
+        {
+          "question": "Name a Maratha tax.",
+          "answer": "Chauth."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Marathas",
+          "sub_topic": "Naval power",
+          "detailed_content": "Shivaji built a navy and sea forts like Sindhudurg to protect the coast.",
+          "key_concepts": [
+            "navy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Our Constitution",
+      "overview": "Civics: making of the Constitution, Preamble and salient features.",
+      "definitions": {
+        "Constitution": "Document containing the basic laws and principles of governance of a country.",
+        "Preamble": "Introduction to the Constitution stating its aims.",
+        "Constituent Assembly": "Body that framed the Indian Constitution."
+      },
+      "key_concepts": {
+        "features": "Written and lengthy, sovereign socialist secular democratic republic, parliamentary system, federal structure, fundamental rights and duties, independent judiciary."
+      },
+      "formulas": {},
+      "notable_figures": [
+        "Dr B.R. Ambedkar – Chairman of the Drafting Committee.",
+        "Dr Rajendra Prasad – President of the Constituent Assembly."
+      ],
+      "important_events": [
+        "26 November 1949: Constitution adopted.",
+        "26 January 1950: Constitution came into force (Republic Day)."
+      ],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who chaired the Drafting Committee?",
+          "answer": "Dr B.R. Ambedkar."
+        },
+        {
+          "question": "When did the Constitution come into force?",
+          "answer": "26 January 1950."
+        },
+        {
+          "question": "What does 'secular' mean?",
+          "answer": "The state has no official religion and treats all religions equally."
+        },
+        {
+          "question": "What is the Preamble?",
+          "answer": "The introduction stating the Constitution's aims."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Constitution",
+          "sub_topic": "Republic",
+          "detailed_content": "India is a republic because the head of state, the President, is elected, not hereditary.",
+          "key_concepts": [
+            "republic"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Fundamental Rights, Duties and Directive Principles",
+      "overview": "Civics: the six Fundamental Rights, Fundamental Duties and Directive Principles of State Policy.",
+      "definitions": {},
+      "key_concepts": {
+        "rights": "Right to equality, freedom, against exploitation, freedom of religion, cultural and educational rights, constitutional remedies.",
+        "duties": "Respect the Constitution, flag and anthem; protect the environment; promote harmony.",
+        "dpsp": "Guidelines for the government to promote welfare, e.g. free education, equal pay for equal work."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many Fundamental Rights are there?",
+          "answer": "Six."
+        },
+        {
+          "question": "Which right did Dr Ambedkar call the heart of the Constitution?",
+          "answer": "Right to constitutional remedies."
+        },
+        {
+          "question": "Give one Fundamental Duty.",
+          "answer": "To protect the natural environment."
+        },
+        {
+          "question": "Are Directive Principles enforceable in court?",
+          "answer": "No."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Rights",
+          "sub_topic": "Right to Education",
+          "detailed_content": "The 86th Amendment made free and compulsory education for children aged 6–14 a Fundamental Right.",
+          "key_concepts": [
+            "RTE"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

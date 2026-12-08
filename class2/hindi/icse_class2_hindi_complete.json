@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 2,
+    "subject": "Hindi",
+    "textbook": "ICSE Class 2 Hindi (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 2 Hindi dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "वर्णमाला की पुनरावृत्ति",
+      "overview": "स्वर और व्यंजन पहचानना, लिखना और शब्द बनाना।",
+      "definitions": {
+        "स्वर": "अ से औ तक के वर्ण।",
+        "व्यंजन": "क से ज्ञ तक के वर्ण।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "हिंदी में कितने स्वर पढ़ते हैं?",
+          "answer": "11 (अं, अः सहित 13)।"
+        },
+        {
+          "question": "'ज्ञ' किस प्रकार का वर्ण है?",
+          "answer": "संयुक्त व्यंजन।"
+        },
+        {
+          "question": "'ख' से एक शब्द?",
+          "answer": "खरगोश।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "वर्णमाला की पुनरावृत्ति",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'वर्णमाला की पुनरावृत्ति': वर्णमाला-चार्ट से शब्द-खोज खेल।",
+          "key_concepts": [
+            "स्वर",
+            "व्यंजन"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "वर्णमाला-चार्ट से शब्द-खोज खेल।"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "मात्राएँ",
+      "overview": "आ, इ, ई, उ, ऊ, ए, ऐ, ओ, औ की मात्राएँ और उनसे शब्द।",
+      "definitions": {
+        "मात्रा": "स्वर का चिह्न।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'ू' मात्रा वाला शब्द?",
+          "answer": "फूल।"
+        },
+        {
+          "question": "'े' मात्रा वाला शब्द?",
+          "answer": "सेब।"
+        },
+        {
+          "question": "'ौ' मात्रा वाला शब्द?",
+          "answer": "मौसम।"
+        },
+        {
+          "question": "'ी' मात्रा वाला शब्द?",
+          "answer": "मछली।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "मात्राएँ",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'मात्राएँ': मात्रा-कार्ड और व्यंजन-कार्ड जोड़कर शब्द बनाएँ।",
+          "key_concepts": [
+            "मात्रा"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "मात्रा-कार्ड और व्यंजन-कार्ड जोड़कर शब्द बनाएँ।"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "संज्ञा (नाम वाले शब्द)",
+      "overview": "व्यक्ति, वस्तु, स्थान और जानवरों के नाम।",
+      "definitions": {
+        "संज्ञा": "किसी व्यक्ति, वस्तु, स्थान या प्राणी का नाम।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'मोहन बाज़ार गया' में संज्ञा शब्द?",
+          "answer": "मोहन, बाज़ार।"
+        },
+        {
+          "question": "किसी जानवर का नाम?",
+          "answer": "हाथी।"
+        },
+        {
+          "question": "किसी स्थान का नाम?",
+          "answer": "दिल्ली।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "संज्ञा (नाम वाले शब्द)",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'संज्ञा (नाम वाले शब्द)': कक्षा में दिखने वाली पाँच चीज़ों के नाम लिखें।",
+          "key_concepts": [
+            "संज्ञा"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "कक्षा में दिखने वाली पाँच चीज़ों के नाम लिखें।"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "लिंग और वचन",
+      "overview": "पुल्लिंग-स्त्रीलिंग; एकवचन-बहुवचन।",
+      "definitions": {
+        "पुल्लिंग": "पुरुष जाति का बोध।",
+        "स्त्रीलिंग": "स्त्री जाति का बोध।",
+        "बहुवचन": "एक से अधिक का बोध।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'लड़का' का स्त्रीलिंग?",
+          "answer": "लड़की।"
+        },
+        {
+          "question": "'घोड़ा' का स्त्रीलिंग?",
+          "answer": "घोड़ी।"
+        },
+        {
+          "question": "'किताब' का बहुवचन?",
+          "answer": "किताबें।"
+        },
+        {
+          "question": "'कमरा' का बहुवचन?",
+          "answer": "कमरे।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "लिंग और वचन",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'लिंग और वचन': जोड़ी मिलाओ खेल: राजा-रानी, मोर-मोरनी।",
+          "key_concepts": [
+            "पुल्लिंग",
+            "स्त्रीलिंग",
+            "बहुवचन"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "जोड़ी मिलाओ खेल: राजा-रानी, मोर-मोरनी।"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "विलोम शब्द",
+      "overview": "उलटे अर्थ वाले शब्द।",
+      "definitions": {
+        "विलोम": "उल्टा अर्थ बताने वाला शब्द।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'दिन' का विलोम?",
+          "answer": "रात।"
+        },
+        {
+          "question": "'ऊपर' का विलोम?",
+          "answer": "नीचे।"
+        },
+        {
+          "question": "'अच्छा' का विलोम?",
+          "answer": "बुरा।"
+        },
+        {
+          "question": "'आना' का विलोम?",
+          "answer": "जाना।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "विलोम शब्द",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'विलोम शब्द': विलोम शब्दों की अंत्याक्षरी खेलें।",
+          "key_concepts": [
+            "विलोम"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "विलोम शब्दों की अंत्याक्षरी खेलें।"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "गिनती और चित्र-वर्णन",
+      "overview": "1 से 50 तक गिनती; चित्र देखकर वाक्य बनाना।",
+      "definitions": {
+        "चित्र-वर्णन": "चित्र देखकर उसके बारे में वाक्य लिखना।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'पच्चीस' को अंकों में लिखिए।",
+          "answer": "25।"
+        },
+        {
+          "question": "'40' को शब्दों में लिखिए।",
+          "answer": "चालीस।"
+        },
+        {
+          "question": "बगीचे के चित्र पर एक वाक्य लिखिए।",
+          "answer": "बगीचे में सुंदर फूल खिले हैं।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "गिनती और चित्र-वर्णन",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'गिनती और चित्र-वर्णन': अपनी पसंद का चित्र देखकर पाँच वाक्य बोलें।",
+          "key_concepts": [
+            "चित्र-वर्णन"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "अपनी पसंद का चित्र देखकर पाँच वाक्य बोलें।"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 1,
+    "subject": "Hindi",
+    "textbook": "ICSE Class 1 Hindi (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 1 Hindi dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "स्वर (Vowels)",
+      "overview": "हिंदी वर्णमाला के स्वर: अ, आ, इ, ई, उ, ऊ, ऋ, ए, ऐ, ओ, औ (अं, अः भी पढ़ाए जाते हैं)।",
+      "definitions": {
+        "स्वर": "वे वर्ण जो अपने-आप बोले जाते हैं।",
+        "वर्णमाला": "वर्णों का क्रमबद्ध समूह।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "पहला स्वर कौन-सा है?",
+          "answer": "अ।"
+        },
+        {
+          "question": "'आम' किस स्वर से शुरू होता है?",
+          "answer": "आ।"
+        },
+        {
+          "question": "'ई' से एक शब्द बताइए।",
+          "answer": "ईख।"
+        },
+        {
+          "question": "'उल्लू' किस स्वर से शुरू होता है?",
+          "answer": "उ।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "स्वर (Vowels)",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'स्वर (Vowels)': स्वर-कार्ड और चित्र मिलाने का खेल खेलें।",
+          "key_concepts": [
+            "स्वर",
+            "वर्णमाला"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "स्वर-कार्ड और चित्र मिलाने का खेल खेलें।"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "व्यंजन (Consonants)",
+      "overview": "क से ज्ञ तक व्यंजन और उनसे बने सरल शब्द।",
+      "definitions": {
+        "व्यंजन": "वे वर्ण जो स्वर की सहायता से बोले जाते हैं।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'क' से एक शब्द बताइए।",
+          "answer": "कमल।"
+        },
+        {
+          "question": "'म' से शुरू होने वाला फल?",
+          "answer": "मौसमी (या मटर — सब्ज़ी)।"
+        },
+        {
+          "question": "'ग' के बाद कौन-सा व्यंजन आता है?",
+          "answer": "घ।"
+        },
+        {
+          "question": "'प' से एक शब्द बताइए।",
+          "answer": "पतंग।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "व्यंजन (Consonants)",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'व्यंजन (Consonants)': रेत या आटे पर उँगली से व्यंजन लिखें।",
+          "key_concepts": [
+            "व्यंजन"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "रेत या आटे पर उँगली से व्यंजन लिखें।"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "बिना मात्रा के शब्द",
+      "overview": "दो और तीन अक्षर वाले शब्द जैसे जल, कमल, नमक।",
+      "definitions": {
+        "शब्द": "अक्षरों का सार्थक मेल।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "दो अक्षर का शब्द बताइए।",
+          "answer": "जल।"
+        },
+        {
+          "question": "तीन अक्षर का शब्द बताइए।",
+          "answer": "कमल।"
+        },
+        {
+          "question": "'न-म-क' जोड़कर क्या बना?",
+          "answer": "नमक।"
+        },
+        {
+          "question": "'घर' में कितने अक्षर हैं?",
+          "answer": "दो।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "बिना मात्रा के शब्द",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'बिना मात्रा के शब्द': अक्षर-कार्ड जोड़कर नए शब्द बनाएँ।",
+          "key_concepts": [
+            "शब्द"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "अक्षर-कार्ड जोड़कर नए शब्द बनाएँ।"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "आ और इ की मात्रा",
+      "overview": "'ा' और 'ि' मात्राओं से शब्द: नाना, दादा, दिन, किताब।",
+      "definitions": {
+        "मात्रा": "स्वर का चिह्न जो व्यंजन के साथ लगता है।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'क' + 'ा' = ?",
+          "answer": "का।"
+        },
+        {
+          "question": "'ि' मात्रा वाला एक शब्द?",
+          "answer": "दिन।"
+        },
+        {
+          "question": "'नाना' में कौन-सी मात्रा है?",
+          "answer": "आ की मात्रा (ा)।"
+        },
+        {
+          "question": "'म' + 'ि' = ?",
+          "answer": "मि।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "आ और इ की मात्रा",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'आ और इ की मात्रा': मात्रा लगाकर अपने परिवार के सदस्यों के नाम लिखें।",
+          "key_concepts": [
+            "मात्रा"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "मात्रा लगाकर अपने परिवार के सदस्यों के नाम लिखें।"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "गिनती और रंग",
+      "overview": "हिंदी में 1 से 20 तक गिनती तथा रंगों के नाम।",
+      "definitions": {
+        "गिनती": "संख्याएँ क्रम से बोलना।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'पाँच' को अंकों में लिखिए।",
+          "answer": "5।"
+        },
+        {
+          "question": "तोते का रंग क्या है?",
+          "answer": "हरा।"
+        },
+        {
+          "question": "'दस' के बाद कौन-सी संख्या आती है?",
+          "answer": "ग्यारह।"
+        },
+        {
+          "question": "दूध का रंग?",
+          "answer": "सफ़ेद।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "गिनती और रंग",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'गिनती और रंग': कक्षा की चीज़ें गिनकर हिंदी में बोलें।",
+          "key_concepts": [
+            "गिनती"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "कक्षा की चीज़ें गिनकर हिंदी में बोलें।"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "छोटी कविताएँ और कहानियाँ",
+      "overview": "सरल बाल-कविताएँ और कहानियाँ सुनना, दोहराना और प्रश्नों के उत्तर देना।",
+      "definitions": {
+        "कविता": "लय में लिखी रचना।",
+        "कहानी": "घटनाओं का क्रम से वर्णन।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "कविता को कैसे पढ़ते हैं?",
+          "answer": "लय और भाव के साथ।"
+        },
+        {
+          "question": "कहानी से हमें क्या मिलता है?",
+          "answer": "आनंद और सीख।"
+        },
+        {
+          "question": "अपनी पसंद का एक जानवर बताइए।",
+          "answer": "हाथी (कोई भी)।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "छोटी कविताएँ और कहानियाँ",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'छोटी कविताएँ और कहानियाँ': कहानी सुनकर उसका एक चित्र बनाएँ।",
+          "key_concepts": [
+            "कविता",
+            "कहानी"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "कहानी सुनकर उसका एक चित्र बनाएँ।"
+        }
+      ]
+    }
+  ]
+}

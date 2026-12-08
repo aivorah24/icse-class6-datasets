@@ -1,0 +1,1082 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Physics",
+    "textbook": "ISC Physics Class XI (CISCE syllabus; Nootan / S. Chand ISC texts)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 15,
+    "description": "ISC Class 11 Physics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 15,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Units, Dimensions and Measurement",
+      "overview": "SI units, dimensional analysis and its uses, significant figures and errors in measurement.",
+      "definitions": {
+        "Physical quantity": "A quantity that can be measured, e.g. length, mass, time.",
+        "Fundamental units": "Units of the seven base quantities: m, kg, s, A, K, mol, cd.",
+        "Dimensions": "Powers to which base quantities are raised to represent a derived quantity.",
+        "Significant figures": "Reliable digits plus the first uncertain digit in a measurement.",
+        "Absolute error": "Magnitude of difference between measured value and true (mean) value.",
+        "Relative error": "Ratio of mean absolute error to the mean value."
+      },
+      "key_concepts": {
+        "uses_of_dimensions": "Check correctness of equations (homogeneity), convert units, derive relations between quantities.",
+        "limitations": "Dimensionless constants cannot be found; fails for sums/trigonometric/exponential relations.",
+        "error_propagation": "For Z = A × B or A/B, relative errors add; for Z = Aⁿ, relative error is n times."
+      },
+      "formulas": {
+        "Error in product": "ΔZ/Z = ΔA/A + ΔB/B",
+        "Error in power": "ΔZ/Z = n ΔA/A",
+        "Unit conversion": "n₂ = n₁ [M₁/M₂]ᵃ [L₁/L₂]ᵇ [T₁/T₂]ᶜ"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Dimensional analysis",
+          "question": "Derive the time period of a pendulum T ∝ lᵃ gᵇ.",
+          "answer": "[T] = [L]ᵃ [LT⁻²]ᵇ → a + b = 0, −2b = 1 → b = −½, a = ½ → T = k√(l/g)."
+        },
+        {
+          "topic": "Error",
+          "question": "The radius of a sphere is measured with 2% error. Find the error in volume.",
+          "answer": "V ∝ r³ → 3 × 2% = 6%."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Write the dimensions of force.",
+          "answer": "[MLT⁻²]."
+        },
+        {
+          "question": "How many significant figures in 0.004020?",
+          "answer": "Four."
+        },
+        {
+          "question": "Check v = u + at dimensionally.",
+          "answer": "Each term has [LT⁻¹]; the equation is homogeneous."
+        },
+        {
+          "question": "Convert 1 N into dyne.",
+          "answer": "1 N = 10⁵ dyne."
+        },
+        {
+          "question": "Name two dimensionless quantities.",
+          "answer": "Strain and refractive index."
+        }
+      ],
+      "key_facts": [
+        "1 light year ≈ 9.46 × 10¹⁵ m.",
+        "The SI unit of luminous intensity is the candela."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Measurement",
+          "sub_topic": "Vernier and screw gauge",
+          "detailed_content": "A vernier calliper has least count = 1 MSD − 1 VSD (usually 0.01 cm); a screw gauge has least count = pitch/number of circular divisions (usually 0.001 cm). Zero error must be subtracted.",
+          "key_concepts": [
+            "least count",
+            "zero error"
+          ],
+          "formulas": [
+            "LC = pitch / n"
+          ],
+          "examples": [],
+          "experiment": "Measure the diameter of a wire with a screw gauge and correct for zero error."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Vectors",
+      "overview": "Scalars and vectors, addition and resolution, scalar and vector products.",
+      "definitions": {
+        "Vector": "Quantity with magnitude and direction obeying vector addition laws.",
+        "Unit vector": "Vector of magnitude one showing direction.",
+        "Resultant": "Single vector equivalent to two or more vectors."
+      },
+      "key_concepts": {
+        "triangle_law": "If two vectors are represented by two sides of a triangle taken in order, the third side in reverse order gives the resultant.",
+        "resolution": "A vector A at angle θ to x-axis has components A cos θ and A sin θ.",
+        "products": "Dot product gives a scalar (work); cross product gives a vector perpendicular to both (torque)."
+      },
+      "formulas": {
+        "Resultant": "R = √(A² + B² + 2AB cos θ)",
+        "Direction": "tan α = B sin θ / (A + B cos θ)",
+        "Dot product": "A·B = AB cos θ",
+        "Cross product": "|A × B| = AB sin θ"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Resultant",
+          "question": "Two forces 3 N and 4 N act at 90°. Find the resultant.",
+          "answer": "√(9 + 16) = 5 N at tan⁻¹(4/3) to the 3 N force."
+        },
+        {
+          "topic": "Dot product",
+          "question": "Find A·B for A = 2i + 3j, B = 4i − j.",
+          "answer": "8 − 3 = 5."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Is time a vector?",
+          "answer": "No, it is a scalar."
+        },
+        {
+          "question": "When is A·B = 0 for non-zero vectors?",
+          "answer": "When they are perpendicular."
+        },
+        {
+          "question": "Find |i × j|.",
+          "answer": "1 (i × j = k)."
+        },
+        {
+          "question": "Maximum and minimum resultant of 5 N and 8 N?",
+          "answer": "13 N and 3 N."
+        },
+        {
+          "question": "Give an example of a vector product in physics.",
+          "answer": "Torque τ = r × F."
+        }
+      ],
+      "key_facts": [
+        "Vector addition is commutative and associative."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Vectors",
+          "sub_topic": "Relative velocity",
+          "detailed_content": "Velocity of A relative to B is v_A − v_B; rain appearing slanted to a moving person is an application.",
+          "key_concepts": [
+            "relative velocity"
+          ],
+          "formulas": [
+            "v_AB = v_A − v_B"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Motion in One Dimension",
+      "overview": "Displacement, velocity, acceleration, equations of motion, graphs and free fall.",
+      "definitions": {
+        "Displacement": "Shortest directed distance between initial and final positions.",
+        "Instantaneous velocity": "dx/dt.",
+        "Acceleration": "Rate of change of velocity, dv/dt."
+      },
+      "key_concepts": {
+        "graphs": "Slope of x–t graph = velocity; slope of v–t graph = acceleration; area under v–t graph = displacement.",
+        "free_fall": "Bodies fall with g ≈ 9.8 m s⁻² ignoring air resistance."
+      },
+      "formulas": {
+        "First equation": "v = u + at",
+        "Second equation": "s = ut + ½at²",
+        "Third equation": "v² = u² + 2as",
+        "nth second": "sₙ = u + a(2n − 1)/2"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Kinematics",
+          "question": "A car accelerates from rest at 2 m s⁻² for 10 s. Find distance.",
+          "answer": "s = ½ × 2 × 100 = 100 m."
+        },
+        {
+          "topic": "Vertical throw",
+          "question": "A ball is thrown up at 20 m s⁻¹. Find maximum height (g = 10).",
+          "answer": "h = u²/2g = 400/20 = 20 m."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Can speed be negative?",
+          "answer": "No."
+        },
+        {
+          "question": "A body covers equal distances in equal times along a straight line. What is its acceleration?",
+          "answer": "Zero."
+        },
+        {
+          "question": "Distance in 3rd second for a body from rest with a = 4 m s⁻²?",
+          "answer": "s₃ = 0 + 4 × 5/2 = 10 m."
+        },
+        {
+          "question": "What does the area under a v–t graph give?",
+          "answer": "Displacement."
+        },
+        {
+          "question": "Time to reach top for u = 30 m s⁻¹ (g = 10)?",
+          "answer": "3 s."
+        }
+      ],
+      "key_facts": [
+        "Galileo showed that all bodies fall with the same acceleration in vacuum."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Kinematics",
+          "sub_topic": "Calculus approach",
+          "detailed_content": "Velocity is the derivative of position; integrating acceleration gives velocity. Equations of motion follow by integrating a constant acceleration.",
+          "key_concepts": [
+            "calculus"
+          ],
+          "formulas": [
+            "v = ∫a dt"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Motion in a Plane",
+      "overview": "Projectile motion and uniform circular motion.",
+      "definitions": {
+        "Projectile": "A body thrown into the air moving under gravity alone.",
+        "Range": "Horizontal distance covered by a projectile.",
+        "Angular velocity": "Rate of change of angular displacement, ω = dθ/dt."
+      },
+      "key_concepts": {
+        "independence": "Horizontal and vertical motions are independent; horizontal velocity stays constant.",
+        "max_range": "Range is maximum at 45°; angles θ and 90° − θ give equal range.",
+        "centripetal": "In uniform circular motion acceleration v²/r points to the centre."
+      },
+      "formulas": {
+        "Time of flight": "T = 2u sin θ / g",
+        "Max height": "H = u² sin²θ / 2g",
+        "Range": "R = u² sin 2θ / g",
+        "Centripetal acceleration": "a = v²/r = ω²r",
+        "Trajectory": "y = x tan θ − gx²/(2u² cos²θ)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Projectile",
+          "question": "A ball is thrown at 20 m s⁻¹ at 30°. Find range (g = 10).",
+          "answer": "R = 400 × sin 60°/10 = 34.6 m."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "At what angle is range maximum?",
+          "answer": "45°."
+        },
+        {
+          "question": "What is the shape of a projectile's path?",
+          "answer": "A parabola."
+        },
+        {
+          "question": "Velocity at the highest point?",
+          "answer": "u cos θ, horizontal."
+        },
+        {
+          "question": "Find centripetal acceleration for v = 10 m s⁻¹, r = 5 m.",
+          "answer": "20 m s⁻²."
+        },
+        {
+          "question": "Relation between v and ω?",
+          "answer": "v = ωr."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Projectiles",
+          "sub_topic": "Horizontal projection",
+          "detailed_content": "A body thrown horizontally from height h takes t = √(2h/g) to land and travels R = u√(2h/g).",
+          "key_concepts": [
+            "horizontal projection"
+          ],
+          "formulas": [
+            "R = u√(2h/g)"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Laws of Motion",
+      "overview": "Newton's laws, momentum, impulse, conservation of momentum, friction and dynamics of circular motion.",
+      "definitions": {
+        "Inertia": "Tendency of a body to resist change in its state.",
+        "Momentum": "p = mv.",
+        "Impulse": "Product of force and time = change in momentum.",
+        "Friction": "Force opposing relative motion between surfaces in contact.",
+        "Angle of repose": "Angle of an incline at which a body just begins to slide."
+      },
+      "key_concepts": {
+        "second_law": "F = dp/dt = ma for constant mass.",
+        "third_law": "Action and reaction are equal, opposite and act on different bodies.",
+        "conservation": "Total momentum of an isolated system remains constant.",
+        "friction_laws": "Limiting friction ∝ normal reaction; independent of area; μ_k < μ_s.",
+        "banking": "Roads are banked so that the normal reaction's horizontal component provides centripetal force."
+      },
+      "formulas": {
+        "Force": "F = ma",
+        "Impulse": "J = FΔt = Δp",
+        "Friction": "f = μN",
+        "Angle of repose": "μ = tan θ",
+        "Banking": "tan θ = v²/rg"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Recoil",
+          "question": "A 4 kg gun fires a 20 g bullet at 400 m s⁻¹. Find recoil velocity.",
+          "answer": "4v = 0.02 × 400 → v = 2 m s⁻¹ backwards."
+        },
+        {
+          "topic": "Lift",
+          "question": "Apparent weight of a 50 kg man in a lift accelerating up at 2 m s⁻² (g = 10)?",
+          "answer": "m(g + a) = 600 N."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Why does a cricketer move his hands back while catching?",
+          "answer": "To increase time of impact, reducing force."
+        },
+        {
+          "question": "State Newton's first law.",
+          "answer": "A body continues in rest or uniform motion unless acted on by an external force."
+        },
+        {
+          "question": "Why is it easier to pull a roller than push it?",
+          "answer": "Pulling reduces the normal reaction and hence friction."
+        },
+        {
+          "question": "What is the apparent weight in free fall?",
+          "answer": "Zero."
+        },
+        {
+          "question": "Find μ if a block just slides at 30°.",
+          "answer": "tan 30° ≈ 0.577."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Dynamics",
+          "sub_topic": "Free-body diagrams",
+          "detailed_content": "Draw each body separately with all forces on it, choose axes, and apply ΣF = ma along each axis — the key method for pulley and incline problems.",
+          "key_concepts": [
+            "FBD"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Work, Energy and Power",
+      "overview": "Work by constant and variable forces, kinetic and potential energy, work–energy theorem, conservation of energy, collisions, power.",
+      "definitions": {
+        "Work–energy theorem": "Net work done on a body equals the change in its kinetic energy.",
+        "Conservative force": "Force whose work is independent of path, e.g. gravity.",
+        "Elastic collision": "Collision in which kinetic energy is conserved."
+      },
+      "key_concepts": {
+        "spring": "Potential energy stored in a spring is ½kx².",
+        "collisions": "Momentum is conserved in all collisions; kinetic energy only in elastic ones.",
+        "coefficient_of_restitution": "e = relative speed of separation / approach."
+      },
+      "formulas": {
+        "Work": "W = ∫F·ds",
+        "Spring PE": "U = ½kx²",
+        "Power": "P = F·v",
+        "1D elastic": "v₁ = [(m₁ − m₂)u₁ + 2m₂u₂]/(m₁ + m₂)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Spring",
+          "question": "A spring of k = 200 N m⁻¹ is compressed 0.1 m. Find stored energy.",
+          "answer": "½ × 200 × 0.01 = 1 J."
+        },
+        {
+          "topic": "Collision",
+          "question": "Equal masses collide elastically, one at rest. What happens?",
+          "answer": "They exchange velocities."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Is friction conservative?",
+          "answer": "No."
+        },
+        {
+          "question": "What is the work done by centripetal force?",
+          "answer": "Zero."
+        },
+        {
+          "question": "Define power and its unit.",
+          "answer": "Rate of doing work; watt."
+        },
+        {
+          "question": "In a perfectly inelastic collision what happens to the bodies?",
+          "answer": "They stick together."
+        },
+        {
+          "question": "State the work–energy theorem.",
+          "answer": "W_net = ΔK."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Energy",
+          "sub_topic": "Vertical circle",
+          "detailed_content": "For a body on a string to complete a vertical circle, speed at the bottom must be at least √(5gr) and at the top at least √(gr).",
+          "key_concepts": [
+            "vertical circle"
+          ],
+          "formulas": [
+            "v_bottom ≥ √(5gr)"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "System of Particles and Rotational Motion",
+      "overview": "Centre of mass, torque, angular momentum, moment of inertia, theorems, rolling motion.",
+      "definitions": {
+        "Centre of mass": "Point where the whole mass of a system may be considered concentrated.",
+        "Moment of inertia": "Rotational inertia, I = Σmr².",
+        "Radius of gyration": "k such that I = Mk².",
+        "Angular momentum": "L = r × p = Iω."
+      },
+      "key_concepts": {
+        "parallel_axis": "I = I_cm + Md².",
+        "perpendicular_axis": "For a lamina, I_z = I_x + I_y.",
+        "conservation_L": "If net external torque is zero, angular momentum is constant (e.g. a diver curling up spins faster).",
+        "rolling": "Rolling without slipping: v = Rω; KE = ½mv²(1 + k²/R²)."
+      },
+      "formulas": {
+        "Torque": "τ = r × F = Iα",
+        "Rotational KE": "K = ½Iω²",
+        "Ring": "I = MR²",
+        "Disc": "I = ½MR²",
+        "Solid sphere": "I = 2/5 MR²",
+        "Rod (centre)": "I = ML²/12"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "MI",
+          "question": "Find I of a disc (M = 2 kg, R = 0.5 m) about its axis.",
+          "answer": "½ × 2 × 0.25 = 0.25 kg m²."
+        },
+        {
+          "topic": "Rolling",
+          "question": "Which reaches the bottom of an incline first: a ring or a disc?",
+          "answer": "The disc, since its k²/R² (½) is less than the ring's (1)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "State the law of conservation of angular momentum.",
+          "answer": "In the absence of external torque, total angular momentum stays constant."
+        },
+        {
+          "question": "Why does a ballet dancer pull arms in?",
+          "answer": "To reduce I and increase ω."
+        },
+        {
+          "question": "Write the parallel axis theorem.",
+          "answer": "I = I_cm + Md²."
+        },
+        {
+          "question": "Unit of moment of inertia?",
+          "answer": "kg m²."
+        },
+        {
+          "question": "Relation between torque and angular momentum?",
+          "answer": "τ = dL/dt."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Rotation",
+          "sub_topic": "Analogy table",
+          "detailed_content": "Mass ↔ moment of inertia, force ↔ torque, linear momentum ↔ angular momentum, F = ma ↔ τ = Iα — helping transfer ideas from linear to rotational motion.",
+          "key_concepts": [
+            "analogy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Gravitation",
+      "overview": "Universal law of gravitation, g and its variation, gravitational potential, escape velocity, satellites and Kepler's laws.",
+      "definitions": {
+        "Gravitational constant": "G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+        "Escape velocity": "Minimum velocity to escape Earth's gravity.",
+        "Orbital velocity": "Speed needed to orbit at a given height.",
+        "Geostationary satellite": "Satellite with a 24-hour period above the equator."
+      },
+      "key_concepts": {
+        "variation_g": "g decreases with height and with depth; it is maximum at the poles.",
+        "kepler": "Orbits are ellipses (1), equal areas in equal times (2), T² ∝ r³ (3).",
+        "weightlessness": "Astronauts in orbit are in free fall, so they feel weightless."
+      },
+      "formulas": {
+        "Newton's law": "F = Gm₁m₂/r²",
+        "g": "g = GM/R²",
+        "Height": "g_h ≈ g(1 − 2h/R)",
+        "Depth": "g_d = g(1 − d/R)",
+        "Escape velocity": "vₑ = √(2gR) ≈ 11.2 km s⁻¹",
+        "Orbital velocity": "v₀ = √(GM/r)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Escape velocity",
+          "question": "Relate escape and orbital velocity near the surface.",
+          "answer": "vₑ = √2 v₀."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Where is g zero?",
+          "answer": "At the centre of the Earth."
+        },
+        {
+          "question": "State Kepler's third law.",
+          "answer": "T² ∝ r³."
+        },
+        {
+          "question": "Why is the Moon without atmosphere?",
+          "answer": "Its escape velocity is low, so gas molecules escape."
+        },
+        {
+          "question": "Height of a geostationary satellite?",
+          "answer": "About 36,000 km."
+        },
+        {
+          "question": "Does escape velocity depend on the mass of the body?",
+          "answer": "No."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Satellites",
+          "sub_topic": "Uses",
+          "detailed_content": "Geostationary satellites relay TV and weather data; polar satellites map Earth and monitor resources.",
+          "key_concepts": [
+            "satellites"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Mechanical Properties of Solids",
+      "overview": "Elasticity, stress, strain, Hooke's law, moduli, stress–strain curve.",
+      "definitions": {
+        "Stress": "Restoring force per unit area.",
+        "Strain": "Change in dimension per unit original dimension.",
+        "Elastic limit": "Maximum stress up to which a body regains its shape.",
+        "Young's modulus": "Ratio of longitudinal stress to longitudinal strain.",
+        "Poisson's ratio": "Ratio of lateral strain to longitudinal strain."
+      },
+      "key_concepts": {
+        "hooke": "Within the elastic limit, stress ∝ strain.",
+        "curve": "Proportional limit, elastic limit, yield point, ultimate stress, fracture point.",
+        "applications": "Steel is used in construction for high Y; beams have I-section for strength."
+      },
+      "formulas": {
+        "Young's modulus": "Y = (F/A)/(Δl/l)",
+        "Bulk modulus": "B = −ΔP/(ΔV/V)",
+        "Elastic PE": "U = ½ × stress × strain × volume"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Elongation",
+          "question": "A 2 m wire of area 10⁻⁶ m² stretches under 100 N. Y = 2 × 10¹¹ Pa. Find Δl.",
+          "answer": "Δl = Fl/AY = 100 × 2/(10⁻⁶ × 2 × 10¹¹) = 1 mm."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Which is more elastic: steel or rubber?",
+          "answer": "Steel."
+        },
+        {
+          "question": "Unit of stress?",
+          "answer": "N m⁻² (Pa)."
+        },
+        {
+          "question": "Strain has what unit?",
+          "answer": "None."
+        },
+        {
+          "question": "State Hooke's law.",
+          "answer": "Stress is proportional to strain within the elastic limit."
+        },
+        {
+          "question": "Why are bridges designed with allowance for elasticity?",
+          "answer": "To prevent permanent deformation under loads."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Elasticity",
+          "sub_topic": "Searle's apparatus",
+          "detailed_content": "Measures Young's modulus by loading a wire and reading extension with a spirit level and micrometer, comparing with a reference wire.",
+          "key_concepts": [
+            "Young's modulus"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Determine Y of a wire using Searle's method."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Mechanical Properties of Fluids",
+      "overview": "Pressure, Pascal's law, buoyancy, viscosity, Stokes' law, Bernoulli's principle, surface tension and capillarity.",
+      "definitions": {
+        "Viscosity": "Internal friction in a fluid opposing relative motion of layers.",
+        "Terminal velocity": "Constant velocity reached when weight is balanced by buoyancy and viscous drag.",
+        "Surface tension": "Force per unit length acting on a line on the liquid surface.",
+        "Angle of contact": "Angle between the liquid surface and solid at the point of contact inside the liquid."
+      },
+      "key_concepts": {
+        "pascal": "Pressure applied to an enclosed fluid is transmitted equally in all directions — hydraulic lift.",
+        "bernoulli": "Along a streamline, P + ½ρv² + ρgh is constant.",
+        "capillarity": "Liquids rise in narrow tubes if angle of contact is acute (water) and fall if obtuse (mercury)."
+      },
+      "formulas": {
+        "Pressure": "P = P₀ + ρgh",
+        "Stokes' law": "F = 6πηrv",
+        "Terminal velocity": "v = 2r²(ρ − σ)g / 9η",
+        "Continuity": "A₁v₁ = A₂v₂",
+        "Capillary rise": "h = 2T cos θ / rρg",
+        "Excess pressure (drop)": "ΔP = 2T/r"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Continuity",
+          "question": "Water flows at 2 m s⁻¹ in a pipe that narrows to half the area. Find new speed.",
+          "answer": "4 m s⁻¹."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Why does an aeroplane get lift?",
+          "answer": "Faster air above the wing lowers pressure (Bernoulli)."
+        },
+        {
+          "question": "Why are raindrops spherical?",
+          "answer": "Surface tension minimises surface area."
+        },
+        {
+          "question": "SI unit of viscosity?",
+          "answer": "Pa s."
+        },
+        {
+          "question": "Does mercury rise in a glass capillary?",
+          "answer": "No, it is depressed."
+        },
+        {
+          "question": "State Pascal's law.",
+          "answer": "Pressure in an enclosed fluid is transmitted undiminished in all directions."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Fluids",
+          "sub_topic": "Detergents",
+          "detailed_content": "Detergents reduce surface tension so water spreads and penetrates fabric fibres, lifting dirt.",
+          "key_concepts": [
+            "surface tension"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Thermal Properties of Matter",
+      "overview": "Temperature scales, thermal expansion, calorimetry, change of state, heat transfer and Newton's law of cooling.",
+      "definitions": {
+        "Coefficient of linear expansion": "Increase in length per unit length per degree rise.",
+        "Thermal conductivity": "Rate of heat flow per unit area per unit temperature gradient.",
+        "Black body": "An ideal body that absorbs all radiation falling on it."
+      },
+      "key_concepts": {
+        "expansion_relation": "β = 2α and γ = 3α for isotropic solids.",
+        "anomalous_water": "Water contracts from 0 to 4 °C, so lakes freeze from the top.",
+        "modes": "Conduction, convection and radiation.",
+        "laws_radiation": "Stefan's law E = σT⁴; Wien's law λ_max T = constant."
+      },
+      "formulas": {
+        "Linear expansion": "Δl = lαΔT",
+        "Conduction": "Q/t = kA(T₁ − T₂)/x",
+        "Stefan's law": "E = σT⁴",
+        "Wien's law": "λ_m T = b",
+        "Newton's cooling": "dT/dt = −k(T − T₀)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Expansion",
+          "question": "A 1 m steel rod (α = 1.2 × 10⁻⁵ K⁻¹) is heated by 50 K. Find Δl.",
+          "answer": "1 × 1.2 × 10⁻⁵ × 50 = 0.6 mm."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Why are gaps left in railway tracks?",
+          "answer": "To allow thermal expansion."
+        },
+        {
+          "question": "Why does a black body appear black?",
+          "answer": "It absorbs all radiation."
+        },
+        {
+          "question": "State Newton's law of cooling.",
+          "answer": "Rate of cooling is proportional to the excess temperature over surroundings."
+        },
+        {
+          "question": "Convert 98.6 °F to °C.",
+          "answer": "37 °C."
+        },
+        {
+          "question": "Why do fish survive in frozen lakes?",
+          "answer": "Water at the bottom stays at 4 °C due to anomalous expansion."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Heat",
+          "sub_topic": "Greenhouse effect",
+          "detailed_content": "Sunlight (short wavelength) passes through the atmosphere; Earth radiates infrared which CO₂ and water vapour trap, warming the planet.",
+          "key_concepts": [
+            "infrared"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Thermodynamics",
+      "overview": "Zeroth and first laws, internal energy, thermodynamic processes, second law, heat engines and refrigerators.",
+      "definitions": {
+        "Internal energy": "Total kinetic and potential energy of molecules of a system.",
+        "Isothermal process": "Process at constant temperature.",
+        "Adiabatic process": "Process with no heat exchange.",
+        "Heat engine": "Device converting heat into work in a cycle.",
+        "Carnot engine": "Ideal reversible engine working between two temperatures."
+      },
+      "key_concepts": {
+        "zeroth": "Two systems in thermal equilibrium with a third are in equilibrium with each other — basis of temperature.",
+        "first_law": "ΔQ = ΔU + ΔW — conservation of energy.",
+        "second_law": "Kelvin–Planck: no engine can convert all heat into work. Clausius: heat cannot flow from cold to hot by itself."
+      },
+      "formulas": {
+        "First law": "ΔQ = ΔU + PΔV",
+        "Isothermal work": "W = nRT ln(V₂/V₁)",
+        "Adiabatic": "PV^γ = constant",
+        "Efficiency": "η = 1 − T₂/T₁",
+        "Cp − Cv": "Cp − Cv = R"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Carnot",
+          "question": "Find efficiency of a Carnot engine between 500 K and 300 K.",
+          "answer": "1 − 300/500 = 40%."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Can a Carnot engine have 100% efficiency?",
+          "answer": "Only if the sink is at 0 K, which is impossible."
+        },
+        {
+          "question": "In an isothermal expansion what is ΔU for an ideal gas?",
+          "answer": "Zero."
+        },
+        {
+          "question": "State the first law.",
+          "answer": "Heat supplied = increase in internal energy + work done by the system."
+        },
+        {
+          "question": "What is COP of a refrigerator?",
+          "answer": "Heat removed from cold body ÷ work done."
+        },
+        {
+          "question": "Why does a gas cool on adiabatic expansion?",
+          "answer": "It does work using its internal energy."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Thermodynamics",
+          "sub_topic": "Entropy idea",
+          "detailed_content": "Natural processes increase disorder (entropy) of the universe; this explains why heat flows from hot to cold.",
+          "key_concepts": [
+            "entropy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Kinetic Theory of Gases",
+      "overview": "Assumptions, pressure of an ideal gas, kinetic interpretation of temperature, degrees of freedom, equipartition, mean free path.",
+      "definitions": {
+        "Ideal gas": "A gas obeying PV = nRT at all conditions.",
+        "RMS speed": "Square root of mean of squares of molecular speeds.",
+        "Degrees of freedom": "Independent ways a molecule can store energy.",
+        "Mean free path": "Average distance between successive collisions."
+      },
+      "key_concepts": {
+        "temperature": "Average KE of a molecule is (3/2)kT; temperature measures molecular motion.",
+        "equipartition": "Each degree of freedom has ½kT energy.",
+        "gamma": "γ = 5/3 for monatomic and 7/5 for diatomic gases."
+      },
+      "formulas": {
+        "Pressure": "P = ⅓ρv²_rms",
+        "RMS speed": "v_rms = √(3RT/M)",
+        "Mean KE": "E = (3/2)kT",
+        "Ideal gas": "PV = nRT"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "RMS speed",
+          "question": "Find v_rms of oxygen at 300 K (M = 0.032 kg mol⁻¹).",
+          "answer": "√(3 × 8.31 × 300/0.032) ≈ 483 m s⁻¹."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "On what does average KE of a gas molecule depend?",
+          "answer": "Only on absolute temperature."
+        },
+        {
+          "question": "Degrees of freedom of a diatomic molecule (room temperature)?",
+          "answer": "Five."
+        },
+        {
+          "question": "Why do real gases deviate at high pressure?",
+          "answer": "Molecular volume and attractions become significant."
+        },
+        {
+          "question": "Value of Boltzmann constant?",
+          "answer": "1.38 × 10⁻²³ J K⁻¹."
+        },
+        {
+          "question": "If T doubles, v_rms becomes?",
+          "answer": "√2 times."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Kinetic theory",
+          "sub_topic": "Brownian motion",
+          "detailed_content": "Random zig-zag motion of pollen in water results from uneven molecular bombardment — evidence for molecules.",
+          "key_concepts": [
+            "Brownian motion"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Oscillations",
+      "overview": "Periodic motion, SHM, energy in SHM, simple pendulum, spring–mass system, damped and forced oscillations.",
+      "definitions": {
+        "SHM": "Motion in which restoring acceleration is proportional to displacement and directed towards the mean position.",
+        "Amplitude": "Maximum displacement from mean position.",
+        "Phase": "State of motion of an oscillating particle at an instant."
+      },
+      "key_concepts": {
+        "energy": "Total energy ½kA² is constant; KE max at mean, PE max at extremes.",
+        "pendulum": "Period depends on length and g, not on mass or (small) amplitude.",
+        "resonance": "Large amplitude when driving frequency equals natural frequency."
+      },
+      "formulas": {
+        "Displacement": "x = A sin(ωt + φ)",
+        "Acceleration": "a = −ω²x",
+        "Velocity": "v = ω√(A² − x²)",
+        "Spring": "T = 2π√(m/k)",
+        "Pendulum": "T = 2π√(l/g)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Pendulum",
+          "question": "Find the length of a seconds pendulum (T = 2 s, g = 9.8).",
+          "answer": "l = gT²/4π² ≈ 0.993 m."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Where is velocity maximum in SHM?",
+          "answer": "At the mean position."
+        },
+        {
+          "question": "What is the period of a pendulum in a freely falling lift?",
+          "answer": "Infinite (it does not oscillate)."
+        },
+        {
+          "question": "If mass on a spring is quadrupled, period becomes?",
+          "answer": "Double."
+        },
+        {
+          "question": "Define damped oscillations.",
+          "answer": "Oscillations whose amplitude decreases due to resistive forces."
+        },
+        {
+          "question": "Is uniform circular motion SHM?",
+          "answer": "No, but its projection on a diameter is SHM."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "SHM",
+          "sub_topic": "Springs in combination",
+          "detailed_content": "Springs in series: 1/k = 1/k₁ + 1/k₂; in parallel: k = k₁ + k₂ — changing the period accordingly.",
+          "key_concepts": [
+            "spring constant"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Waves",
+      "overview": "Transverse and longitudinal waves, wave equation, speed of sound, superposition, stationary waves, beats and Doppler effect.",
+      "definitions": {
+        "Wave": "A disturbance transferring energy without transfer of matter.",
+        "Stationary wave": "Wave pattern formed by superposition of two identical waves travelling in opposite directions.",
+        "Beats": "Periodic variation in loudness when two waves of slightly different frequencies superpose."
+      },
+      "key_concepts": {
+        "speed_sound": "Newton's formula √(P/ρ) gave low values; Laplace's correction √(γP/ρ) agrees with experiment.",
+        "strings": "A string fixed at both ends supports all harmonics.",
+        "pipes": "Open pipe: all harmonics; closed pipe: only odd harmonics.",
+        "doppler": "Apparent frequency increases as source and observer approach."
+      },
+      "formulas": {
+        "Wave speed": "v = fλ",
+        "Speed in string": "v = √(T/μ)",
+        "String harmonics": "fₙ = nv/2L",
+        "Closed pipe": "fₙ = (2n − 1)v/4L",
+        "Beat frequency": "f_b = |f₁ − f₂|",
+        "Doppler": "f′ = f (v + v₀)/(v − vₛ)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Beats",
+          "question": "Tuning forks of 256 and 260 Hz sound together. Find beats per second.",
+          "answer": "4."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Is sound in air transverse or longitudinal?",
+          "answer": "Longitudinal."
+        },
+        {
+          "question": "Which harmonics are absent in a closed pipe?",
+          "answer": "Even harmonics."
+        },
+        {
+          "question": "What happens to speed of sound with temperature?",
+          "answer": "It increases (v ∝ √T)."
+        },
+        {
+          "question": "Define node.",
+          "answer": "A point of zero displacement in a stationary wave."
+        },
+        {
+          "question": "Give an application of Doppler effect.",
+          "answer": "Radar speed guns."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Waves",
+          "sub_topic": "Musical instruments",
+          "detailed_content": "Strings (guitar) use transverse stationary waves; flutes use air columns. Pitch is changed by length, tension or pressing holes.",
+          "key_concepts": [
+            "harmonics"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Find the speed of sound using a resonance tube."
+        }
+      ]
+    }
+  ]
+}

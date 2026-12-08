@@ -1,0 +1,993 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Mathematics",
+    "textbook": "ISC Mathematics Class XI (CISCE syllabus; ML Aggarwal / OP Malhotra ISC texts)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 17,
+    "description": "ISC Class 11 Mathematics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 17,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Sets",
+      "overview": "Sets, subsets, power set, operations, Venn diagrams and practical problems.",
+      "definitions": {
+        "Set": "A well-defined collection of objects.",
+        "Power set": "Set of all subsets of a set.",
+        "Complement": "A′ = U − A.",
+        "Disjoint sets": "Sets with no common element."
+      },
+      "key_concepts": {
+        "de_morgan": "(A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′.",
+        "counting": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)."
+      },
+      "formulas": {
+        "Power set size": "n(P(A)) = 2ⁿ",
+        "Union": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Venn",
+          "question": "In a class of 40, 25 like tea, 20 like coffee and 10 like both. How many like neither?",
+          "answer": "25 + 20 − 10 = 35 like at least one → 5 like neither."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Number of subsets of {a, b, c}?",
+          "answer": "8."
+        },
+        {
+          "question": "Is the empty set a subset of every set?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Write A − B for A = {1,2,3,4}, B = {3,4,5}.",
+          "answer": "{1, 2}."
+        },
+        {
+          "question": "State De Morgan's law for union.",
+          "answer": "(A ∪ B)′ = A′ ∩ B′."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Sets",
+          "sub_topic": "Three-set problems",
+          "detailed_content": "n(A ∪ B ∪ C) = Σn(A) − Σn(A ∩ B) + n(A ∩ B ∩ C); draw a Venn diagram starting from the centre.",
+          "key_concepts": [
+            "inclusion–exclusion"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Relations and Functions",
+      "overview": "Cartesian product, relations, functions, domain, range and types of functions; graphs of standard functions.",
+      "definitions": {
+        "Relation": "A subset of A × B.",
+        "Function": "A relation in which every element of the domain has exactly one image.",
+        "Domain": "Set of inputs for which a function is defined.",
+        "Range": "Set of actual outputs."
+      },
+      "key_concepts": {
+        "types": "Identity, constant, polynomial, rational, modulus, signum and greatest-integer functions.",
+        "count": "Number of relations from A to B is 2^(mn)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Domain of f(x) = 1/(x − 2)?",
+          "answer": "R − {2}."
+        },
+        {
+          "question": "Range of f(x) = x²?",
+          "answer": "[0, ∞)."
+        },
+        {
+          "question": "Is {(1,2),(1,3)} a function?",
+          "answer": "No; 1 has two images."
+        },
+        {
+          "question": "Value of [−2.3] (greatest integer)?",
+          "answer": "−3."
+        },
+        {
+          "question": "Find n(A × B) if n(A) = 3, n(B) = 4.",
+          "answer": "12."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Functions",
+          "sub_topic": "Vertical line test",
+          "detailed_content": "A graph represents a function if every vertical line meets it at most once.",
+          "key_concepts": [
+            "graph"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Trigonometric Functions",
+      "overview": "Radian measure, trigonometric functions of any angle, identities, compound and multiple angles, trigonometric equations.",
+      "definitions": {
+        "Radian": "Angle subtended at the centre by an arc equal to the radius.",
+        "Principal solution": "Solution of a trigonometric equation in [0, 2π)."
+      },
+      "key_concepts": {
+        "conversion": "π radians = 180°.",
+        "signs": "ASTC: all positive in I, sin in II, tan in III, cos in IV quadrant.",
+        "general_solution": "sin x = sin α ⇒ x = nπ + (−1)ⁿα; cos x = cos α ⇒ x = 2nπ ± α; tan x = tan α ⇒ x = nπ + α."
+      },
+      "formulas": {
+        "sin(A ± B)": "sin A cos B ± cos A sin B",
+        "cos(A ± B)": "cos A cos B ∓ sin A sin B",
+        "Double angle": "sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A",
+        "Triple angle": "sin 3A = 3 sin A − 4 sin³A",
+        "Arc length": "l = rθ"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Compound angle",
+          "question": "Find sin 75°.",
+          "answer": "sin(45° + 30°) = (√6 + √2)/4."
+        },
+        {
+          "topic": "Equation",
+          "question": "Solve sin x = ½.",
+          "answer": "x = nπ + (−1)ⁿ π/6."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Convert 135° to radians.",
+          "answer": "3π/4."
+        },
+        {
+          "question": "Value of cos 15°?",
+          "answer": "(√6 + √2)/4."
+        },
+        {
+          "question": "Prove sin 2A = 2 tan A/(1 + tan²A).",
+          "answer": "Divide 2 sin A cos A by sin²A + cos²A and divide numerator and denominator by cos²A."
+        },
+        {
+          "question": "Sign of tan 200°?",
+          "answer": "Positive (III quadrant)."
+        },
+        {
+          "question": "Solve cos x = 0.",
+          "answer": "x = (2n + 1)π/2."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Trigonometry",
+          "sub_topic": "Properties of triangles",
+          "detailed_content": "Sine rule a/sin A = b/sin B = c/sin C and cosine rule a² = b² + c² − 2bc cos A solve any triangle.",
+          "key_concepts": [
+            "sine rule"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Principle of Mathematical Induction",
+      "overview": "Proving statements for all natural numbers by induction.",
+      "definitions": {},
+      "key_concepts": {
+        "steps": "(1) Prove P(1) true. (2) Assume P(k) true. (3) Prove P(k + 1) true using it."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Induction",
+          "question": "Prove 1 + 2 + … + n = n(n + 1)/2.",
+          "answer": "P(1): 1 = 1. Assume true for k; add (k + 1): k(k+1)/2 + (k+1) = (k+1)(k+2)/2. Hence true for all n."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "What are the two main steps of induction?",
+          "answer": "Base case and inductive step."
+        },
+        {
+          "question": "Prove 2ⁿ > n for all n.",
+          "answer": "True for n = 1; if 2ᵏ > k then 2ᵏ⁺¹ > 2k ≥ k + 1."
+        },
+        {
+          "question": "Prove 3ⁿ − 1 is divisible by 2.",
+          "answer": "3 − 1 = 2; 3ᵏ⁺¹ − 1 = 3(3ᵏ − 1) + 2, divisible by 2."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Induction",
+          "sub_topic": "Domino analogy",
+          "detailed_content": "If the first domino falls and each falling domino knocks the next, all fall — the logic of induction.",
+          "key_concepts": [
+            "proof"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Complex Numbers and Quadratic Equations",
+      "overview": "Algebra of complex numbers, modulus, argument, polar form, square roots, cube roots of unity and quadratic equations with complex roots.",
+      "definitions": {
+        "Complex number": "z = a + ib, where i² = −1.",
+        "Modulus": "|z| = √(a² + b²).",
+        "Argument": "Angle θ with tan θ = b/a in the correct quadrant.",
+        "Conjugate": "z̄ = a − ib."
+      },
+      "key_concepts": {
+        "polar": "z = r(cos θ + i sin θ).",
+        "cube_roots": "1, ω, ω² with 1 + ω + ω² = 0 and ω³ = 1.",
+        "quadratic": "Roots are complex conjugates when D < 0 (real coefficients)."
+      },
+      "formulas": {
+        "Product modulus": "|z₁z₂| = |z₁||z₂|",
+        "Powers of i": "i⁴ = 1"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Division",
+          "question": "Express (3 + 2i)/(1 − i) in a + ib form.",
+          "answer": "Multiply by (1 + i): (3 + 3i + 2i − 2)/2 = (1 + 5i)/2."
+        },
+        {
+          "topic": "Equation",
+          "question": "Solve x² + x + 1 = 0.",
+          "answer": "x = (−1 ± i√3)/2."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Value of i¹⁰³?",
+          "answer": "i³ = −i."
+        },
+        {
+          "question": "Find |3 − 4i|.",
+          "answer": "5."
+        },
+        {
+          "question": "Find the argument of 1 + i.",
+          "answer": "π/4."
+        },
+        {
+          "question": "Square root of −16?",
+          "answer": "±4i."
+        },
+        {
+          "question": "Value of 1 + ω + ω²?",
+          "answer": "0."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Complex numbers",
+          "sub_topic": "Argand plane",
+          "detailed_content": "Complex numbers are points (a, b); multiplication by i rotates a point by 90° anticlockwise.",
+          "key_concepts": [
+            "rotation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Linear Inequalities",
+      "overview": "Solving linear inequalities in one and two variables, graphical solution.",
+      "definitions": {},
+      "key_concepts": {
+        "rules": "Multiplying by a negative number reverses the inequality.",
+        "graphical": "Each inequality in two variables represents a half-plane; the common region gives the solution."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Solve 3x − 5 < 7.",
+          "answer": "x < 4."
+        },
+        {
+          "question": "Solve |x − 2| ≤ 3.",
+          "answer": "−1 ≤ x ≤ 5."
+        },
+        {
+          "question": "Which half-plane does x + y ≤ 4 include?",
+          "answer": "The side containing the origin."
+        },
+        {
+          "question": "Solve −2x ≥ 6.",
+          "answer": "x ≤ −3."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Inequalities",
+          "sub_topic": "Modulus inequalities",
+          "detailed_content": "|x| < a ⇔ −a < x < a; |x| > a ⇔ x < −a or x > a.",
+          "key_concepts": [
+            "modulus"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Permutations and Combinations",
+      "overview": "Fundamental principle of counting, factorials, permutations, combinations and their applications.",
+      "definitions": {
+        "Permutation": "An arrangement of objects in a definite order.",
+        "Combination": "A selection of objects without regard to order."
+      },
+      "key_concepts": {
+        "fpc": "If one task can be done in m ways and another in n ways, both can be done in mn ways.",
+        "repeated": "Permutations of n objects with p alike: n!/p!.",
+        "circular": "(n − 1)! circular arrangements."
+      },
+      "formulas": {
+        "nPr": "n!/(n − r)!",
+        "nCr": "n!/[r!(n − r)!]",
+        "Pascal": "nCr + nC(r−1) = (n+1)Cr"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Words",
+          "question": "How many arrangements of the letters of BALLOON?",
+          "answer": "7!/(2!2!) = 1260."
+        },
+        {
+          "topic": "Committee",
+          "question": "Choose 3 from 7.",
+          "answer": "⁷C₃ = 35."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Value of ⁵P₂?",
+          "answer": "20."
+        },
+        {
+          "question": "Value of ⁸C₆?",
+          "answer": "28."
+        },
+        {
+          "question": "Number of ways 5 people can sit at a round table?",
+          "answer": "24."
+        },
+        {
+          "question": "How many diagonals in a hexagon?",
+          "answer": "⁶C₂ − 6 = 9."
+        },
+        {
+          "question": "How many 3-digit numbers can be formed from 1–5 without repetition?",
+          "answer": "60."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Counting",
+          "sub_topic": "Selection vs arrangement",
+          "detailed_content": "Ask: does order matter? Team selection → combination; arranging digits → permutation.",
+          "key_concepts": [
+            "order"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Binomial Theorem",
+      "overview": "Binomial expansion for positive integral index, general and middle terms.",
+      "definitions": {},
+      "key_concepts": {
+        "general_term": "T(r+1) = nCr a^(n−r) b^r.",
+        "middle_term": "n even: one middle term (n/2 + 1)th; n odd: two middle terms.",
+        "sum": "Sum of binomial coefficients = 2ⁿ."
+      },
+      "formulas": {
+        "Expansion": "(a + b)ⁿ = Σ nCr a^(n−r) bʳ"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Coefficient",
+          "question": "Find the coefficient of x³ in (1 + x)⁶.",
+          "answer": "⁶C₃ = 20."
+        },
+        {
+          "topic": "Middle term",
+          "question": "Middle term of (x + 1/x)⁸.",
+          "answer": "T₅ = ⁸C₄ = 70."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Number of terms in (a + b)¹⁰?",
+          "answer": "11."
+        },
+        {
+          "question": "Expand (1 + x)³.",
+          "answer": "1 + 3x + 3x² + x³."
+        },
+        {
+          "question": "Term independent of x in (x + 1/x)⁶?",
+          "answer": "⁶C₃ = 20."
+        },
+        {
+          "question": "Compute 99² using binomial.",
+          "answer": "(100 − 1)² = 9801."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Binomial",
+          "sub_topic": "Pascal's triangle",
+          "detailed_content": "Each entry is the sum of the two above; row n gives coefficients of (a + b)ⁿ.",
+          "key_concepts": [
+            "Pascal's triangle"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Sequences and Series",
+      "overview": "AP, GP, AM, GM, relation between them, sums of special series.",
+      "definitions": {},
+      "key_concepts": {
+        "am_gm": "For positive numbers, AM ≥ GM.",
+        "special_sums": "Σn = n(n+1)/2; Σn² = n(n+1)(2n+1)/6; Σn³ = [n(n+1)/2]²."
+      },
+      "formulas": {
+        "AP nth term": "a + (n − 1)d",
+        "GP sum": "a(rⁿ − 1)/(r − 1)",
+        "Infinite GP": "a/(1 − r)",
+        "AM, GM": "A = (a + b)/2, G = √(ab)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Special series",
+          "question": "Sum 1² + 2² + … + 10².",
+          "answer": "10 × 11 × 21/6 = 385."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Insert 3 AMs between 2 and 18.",
+          "answer": "6, 10, 14."
+        },
+        {
+          "question": "Sum 1 + 3 + 9 + … to 6 terms.",
+          "answer": "(3⁶ − 1)/2 = 364."
+        },
+        {
+          "question": "AM and GM of 4 and 16?",
+          "answer": "10 and 8."
+        },
+        {
+          "question": "Find the 10th term of 2, 5, 8, …",
+          "answer": "29."
+        },
+        {
+          "question": "Sum to infinity 3 + 1 + 1/3 + …",
+          "answer": "4.5."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Series",
+          "sub_topic": "Method of differences",
+          "detailed_content": "Sum series whose terms differ in AP by expressing the nth term as a polynomial in n and using standard sums.",
+          "key_concepts": [
+            "series"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Straight Lines",
+      "overview": "Slope, forms of the equation of a line, angle between lines, distance of a point from a line.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Slope–intercept": "y = mx + c",
+        "Intercept form": "x/a + y/b = 1",
+        "Normal form": "x cos α + y sin α = p",
+        "Angle between lines": "tan θ = |(m₁ − m₂)/(1 + m₁m₂)|",
+        "Distance from point": "|ax₁ + by₁ + c|/√(a² + b²)",
+        "Parallel lines distance": "|c₁ − c₂|/√(a² + b²)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Distance",
+          "question": "Distance of (1, 2) from 3x + 4y − 1 = 0.",
+          "answer": "|3 + 8 − 1|/5 = 2."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Equation of a line with intercepts 2 and 3?",
+          "answer": "x/2 + y/3 = 1 or 3x + 2y = 6."
+        },
+        {
+          "question": "Angle between y = x and y = −x?",
+          "answer": "90°."
+        },
+        {
+          "question": "Slope of 2x − 5y + 3 = 0?",
+          "answer": "2/5."
+        },
+        {
+          "question": "Distance between 3x + 4y = 5 and 3x + 4y = 15?",
+          "answer": "2."
+        },
+        {
+          "question": "Condition for perpendicular lines?",
+          "answer": "m₁m₂ = −1."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Lines",
+          "sub_topic": "Family of lines",
+          "detailed_content": "L₁ + λL₂ = 0 represents all lines through the intersection of L₁ = 0 and L₂ = 0.",
+          "key_concepts": [
+            "family of lines"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Circles",
+      "overview": "Standard and general equations, centre and radius, circle through three points.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Standard": "(x − h)² + (y − k)² = r²",
+        "General": "x² + y² + 2gx + 2fy + c = 0, centre (−g, −f), r = √(g² + f² − c)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Centre and radius",
+          "question": "Find centre and radius of x² + y² − 4x + 6y − 3 = 0.",
+          "answer": "Centre (2, −3), r = √(4 + 9 + 3) = 4."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Equation of circle centre (0,0), r = 5?",
+          "answer": "x² + y² = 25."
+        },
+        {
+          "question": "When does the general equation represent a point circle?",
+          "answer": "When g² + f² − c = 0."
+        },
+        {
+          "question": "Is (1, 1) inside x² + y² = 4?",
+          "answer": "Yes, 1 + 1 < 4."
+        },
+        {
+          "question": "Equation of circle with diameter ends (0,0) and (4,0)?",
+          "answer": "x² + y² − 4x = 0."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Circles",
+          "sub_topic": "Tangent condition",
+          "detailed_content": "y = mx + c touches x² + y² = a² if c² = a²(1 + m²).",
+          "key_concepts": [
+            "tangency"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Conic Sections",
+      "overview": "Parabola, ellipse and hyperbola: standard forms, focus, directrix, eccentricity and latus rectum.",
+      "definitions": {
+        "Conic": "Locus of a point whose distance from a fixed point (focus) bears a constant ratio e to its distance from a fixed line (directrix).",
+        "Eccentricity": "e = 1 parabola, e < 1 ellipse, e > 1 hyperbola."
+      },
+      "key_concepts": {},
+      "formulas": {
+        "Parabola": "y² = 4ax; focus (a, 0); directrix x = −a; LR = 4a",
+        "Ellipse": "x²/a² + y²/b² = 1; b² = a²(1 − e²); LR = 2b²/a",
+        "Hyperbola": "x²/a² − y²/b² = 1; b² = a²(e² − 1)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Parabola",
+          "question": "Find focus and directrix of y² = 12x.",
+          "answer": "a = 3 → focus (3, 0), directrix x = −3."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Eccentricity of a circle?",
+          "answer": "0."
+        },
+        {
+          "question": "Length of latus rectum of y² = 8x?",
+          "answer": "8."
+        },
+        {
+          "question": "Eccentricity of x²/25 + y²/9 = 1?",
+          "answer": "e = 4/5."
+        },
+        {
+          "question": "Which conic is a satellite dish?",
+          "answer": "Parabola (paraboloid)."
+        },
+        {
+          "question": "For a rectangular hyperbola e = ?",
+          "answer": "√2."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Conics",
+          "sub_topic": "Real-world conics",
+          "detailed_content": "Planets move in ellipses, headlights use parabolic reflectors, and hyperbolic paths appear in navigation systems.",
+          "key_concepts": [
+            "applications"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Introduction to Three-Dimensional Geometry",
+      "overview": "Coordinate axes and planes, distance and section formula in 3D.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Distance": "√[(x₂ − x₁)² + (y₂ − y₁)² + (z₂ − z₁)²]",
+        "Section": "((mx₂ + nx₁)/(m + n), …)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Distance from origin to (2, 3, 6)?",
+          "answer": "7."
+        },
+        {
+          "question": "In which octant is (−1, 2, −3)?",
+          "answer": "Sixth (x −, y +, z −)."
+        },
+        {
+          "question": "Midpoint of (1,2,3) and (3,4,5)?",
+          "answer": "(2, 3, 4)."
+        },
+        {
+          "question": "Equation of xy-plane?",
+          "answer": "z = 0."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "3D geometry",
+          "sub_topic": "Collinearity",
+          "detailed_content": "Three points are collinear if the sum of two distances equals the third.",
+          "key_concepts": [
+            "collinearity"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Limits and Derivatives",
+      "overview": "Concept of limit, standard limits, derivative from first principles, rules of differentiation.",
+      "definitions": {
+        "Limit": "Value a function approaches as x approaches a point.",
+        "Derivative": "f′(x) = lim(h→0) [f(x + h) − f(x)]/h."
+      },
+      "key_concepts": {},
+      "formulas": {
+        "Standard limits": "lim sin x/x = 1; lim (xⁿ − aⁿ)/(x − a) = naⁿ⁻¹; lim (eˣ − 1)/x = 1",
+        "Power rule": "d/dx xⁿ = nxⁿ⁻¹",
+        "Product rule": "(uv)′ = u′v + uv′",
+        "Quotient rule": "(u/v)′ = (u′v − uv′)/v²"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Limit",
+          "question": "Evaluate lim(x→2) (x² − 4)/(x − 2).",
+          "answer": "lim (x + 2) = 4."
+        },
+        {
+          "topic": "Derivative",
+          "question": "Differentiate x² sin x.",
+          "answer": "2x sin x + x² cos x."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "lim(x→0) sin 3x / x?",
+          "answer": "3."
+        },
+        {
+          "question": "d/dx (5x³)?",
+          "answer": "15x²."
+        },
+        {
+          "question": "Derivative of cos x?",
+          "answer": "−sin x."
+        },
+        {
+          "question": "Find f′(x) of 1/x from first principles.",
+          "answer": "[1/(x + h) − 1/x]/h = −1/[x(x + h)] → −1/x²."
+        },
+        {
+          "question": "lim(x→3) (x³ − 27)/(x − 3)?",
+          "answer": "27."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Calculus",
+          "sub_topic": "Derivative as rate",
+          "detailed_content": "The derivative gives instantaneous rate of change — velocity is the derivative of displacement.",
+          "key_concepts": [
+            "rate of change"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Statistics",
+      "overview": "Measures of dispersion: range, mean deviation, variance and standard deviation; coefficient of variation.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Variance": "σ² = Σ(x − x̄)²/n",
+        "SD shortcut": "σ = √(Σx²/n − x̄²)",
+        "Coefficient of variation": "CV = σ/x̄ × 100"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "SD",
+          "question": "Find SD of 2, 4, 6, 8.",
+          "answer": "Mean 5; deviations² = 9, 1, 1, 9 → σ² = 5 → σ = √5 ≈ 2.24."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Which series is more consistent: CV 12% or CV 20%?",
+          "answer": "CV 12%."
+        },
+        {
+          "question": "If every value increases by 5, what happens to SD?",
+          "answer": "Unchanged."
+        },
+        {
+          "question": "If every value doubles, SD?",
+          "answer": "Doubles."
+        },
+        {
+          "question": "Range of 3, 9, 7, 15?",
+          "answer": "12."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Statistics",
+          "sub_topic": "Correlation (ISC)",
+          "detailed_content": "Karl Pearson's coefficient r measures linear relation between two variables, −1 ≤ r ≤ 1.",
+          "key_concepts": [
+            "correlation"
+          ],
+          "formulas": [
+            "r = cov(x,y)/(σx σy)"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Probability",
+      "overview": "Random experiments, sample space, events, axiomatic probability, addition theorem.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Addition theorem": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
+        "Complement": "P(A′) = 1 − P(A)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Cards",
+          "question": "Probability of a king or a heart from a pack?",
+          "answer": "4/52 + 13/52 − 1/52 = 16/52 = 4/13."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "P(at least one head) with 3 coins?",
+          "answer": "7/8."
+        },
+        {
+          "question": "Are 'getting even' and 'getting odd' on a die mutually exclusive?",
+          "answer": "Yes."
+        },
+        {
+          "question": "P(sum 8) with two dice?",
+          "answer": "5/36."
+        },
+        {
+          "question": "If P(A) = 0.4, P(B) = 0.5, P(A ∩ B) = 0.2, find P(A ∪ B).",
+          "answer": "0.7."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Probability",
+          "sub_topic": "Odds",
+          "detailed_content": "Odds in favour = favourable : unfavourable; P = a/(a + b) for odds a : b.",
+          "key_concepts": [
+            "odds"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Mathematical Reasoning",
+      "overview": "Statements, negation, compound statements, connectives, implications and validity.",
+      "definitions": {
+        "Statement": "A sentence that is either true or false, not both.",
+        "Contrapositive": "Of p → q is ~q → ~p.",
+        "Converse": "Of p → q is q → p."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Negate: 'All students are present'.",
+          "answer": "Some student is not present."
+        },
+        {
+          "question": "Is 'Close the door' a statement?",
+          "answer": "No."
+        },
+        {
+          "question": "Write the contrapositive of 'If it rains, the ground is wet'.",
+          "answer": "If the ground is not wet, it did not rain."
+        },
+        {
+          "question": "Is a conditional equivalent to its contrapositive?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Reasoning",
+          "sub_topic": "Truth tables",
+          "detailed_content": "Tabulating truth values verifies equivalences like p → q ≡ ~p ∨ q.",
+          "key_concepts": [
+            "truth table"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

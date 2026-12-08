@@ -1,0 +1,392 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 2,
+    "subject": "English",
+    "textbook": "ICSE Class 2 English (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 2 English dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Nouns: Common and Proper",
+      "overview": "Naming words; common nouns (girl, city) and proper nouns (Meera, Mumbai).",
+      "definitions": {
+        "Noun": "A naming word.",
+        "Common noun": "General name, e.g. river.",
+        "Proper noun": "Special name, e.g. Ganga; begins with a capital letter."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is 'Delhi' a common or proper noun?",
+          "answer": "Proper noun."
+        },
+        {
+          "question": "Give a common noun for 'Sunday'.",
+          "answer": "day."
+        },
+        {
+          "question": "Underline the nouns: Raju plays with a ball.",
+          "answer": "Raju, ball."
+        },
+        {
+          "question": "Why does 'India' start with a capital?",
+          "answer": "It is a proper noun."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Nouns: Common and Proper",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Nouns: Common and Proper': Write five proper nouns from your own life (friends, city, pet).",
+          "key_concepts": [
+            "Noun",
+            "Common noun",
+            "Proper noun"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write five proper nouns from your own life (friends, city, pet)."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Singular and Plural",
+      "overview": "Plurals with -s, -es, -ies and special words (child – children).",
+      "definitions": {
+        "Singular": "One thing.",
+        "Plural": "More than one."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Plural of 'baby'?",
+          "answer": "babies."
+        },
+        {
+          "question": "Plural of 'child'?",
+          "answer": "children."
+        },
+        {
+          "question": "Plural of 'tooth'?",
+          "answer": "teeth."
+        },
+        {
+          "question": "Plural of 'glass'?",
+          "answer": "glasses."
+        },
+        {
+          "question": "Plural of 'mouse'?",
+          "answer": "mice."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Singular and Plural",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Singular and Plural': Make a 'one and many' flip book.",
+          "key_concepts": [
+            "Singular",
+            "Plural"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a 'one and many' flip book."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Gender",
+      "overview": "Masculine and feminine words: king – queen, boy – girl.",
+      "definitions": {
+        "Masculine": "Word for male.",
+        "Feminine": "Word for female."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Feminine of 'lion'?",
+          "answer": "lioness."
+        },
+        {
+          "question": "Masculine of 'mother'?",
+          "answer": "father."
+        },
+        {
+          "question": "Feminine of 'prince'?",
+          "answer": "princess."
+        },
+        {
+          "question": "Masculine of 'hen'?",
+          "answer": "cock (rooster)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Gender",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Gender': Pair up gender word cards.",
+          "key_concepts": [
+            "Masculine",
+            "Feminine"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Pair up gender word cards."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Pronouns",
+      "overview": "Words used instead of nouns: I, we, you, he, she, it, they.",
+      "definitions": {
+        "Pronoun": "A word used in place of a noun."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Replace the noun: Rita is kind. ___ is kind.",
+          "answer": "She."
+        },
+        {
+          "question": "Pronoun for 'the books'?",
+          "answer": "They."
+        },
+        {
+          "question": "Pronoun for 'the dog'?",
+          "answer": "It."
+        },
+        {
+          "question": "Pronoun for yourself?",
+          "answer": "I."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Pronouns",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Pronouns': Retell a short story using pronouns instead of names.",
+          "key_concepts": [
+            "Pronoun"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Retell a short story using pronouns instead of names."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Verbs and Is/Am/Are",
+      "overview": "Action words and using is, am, are correctly.",
+      "definitions": {
+        "Verb": "An action word.",
+        "Helping word": "is, am, are help other words."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Fill: I ___ happy.",
+          "answer": "am."
+        },
+        {
+          "question": "Fill: They ___ playing.",
+          "answer": "are."
+        },
+        {
+          "question": "Fill: She ___ singing.",
+          "answer": "is."
+        },
+        {
+          "question": "Pick the verb: The baby cries.",
+          "answer": "cries."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Verbs and Is/Am/Are",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Verbs and Is/Am/Are': Mime an action; classmates guess the verb.",
+          "key_concepts": [
+            "Verb",
+            "Helping word"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Mime an action; classmates guess the verb."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Adjectives",
+      "overview": "Describing words for colour, size, shape, number and feelings.",
+      "definitions": {
+        "Adjective": "A word that describes a noun."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Pick the adjective: a tall building.",
+          "answer": "tall."
+        },
+        {
+          "question": "Describe an elephant with one word.",
+          "answer": "big (huge)."
+        },
+        {
+          "question": "Pick the adjective: three mangoes.",
+          "answer": "three."
+        },
+        {
+          "question": "Describe ice.",
+          "answer": "cold."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Adjectives",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Adjectives': Describe your favourite toy using four adjectives.",
+          "key_concepts": [
+            "Adjective"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Describe your favourite toy using four adjectives."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Prepositions",
+      "overview": "Position words: in, on, under, behind, near, between.",
+      "definitions": {
+        "Preposition": "A word that shows where something is."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "The cat is ___ the table (below).",
+          "answer": "under."
+        },
+        {
+          "question": "The book is ___ the bag (inside).",
+          "answer": "in."
+        },
+        {
+          "question": "The cup is ___ the table (top).",
+          "answer": "on."
+        },
+        {
+          "question": "The ball is ___ the two chairs.",
+          "answer": "between."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Prepositions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Prepositions': Hide a toy and describe where it is.",
+          "key_concepts": [
+            "Preposition"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Hide a toy and describe where it is."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Sentences and Punctuation",
+      "overview": "Telling and asking sentences; capital letters, full stop, question mark.",
+      "definitions": {
+        "Telling sentence": "Gives information and ends with a full stop.",
+        "Asking sentence": "Asks a question and ends with a question mark."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Punctuate: where do you live",
+          "answer": "Where do you live?"
+        },
+        {
+          "question": "Is 'I like mangoes.' telling or asking?",
+          "answer": "Telling."
+        },
+        {
+          "question": "Make a question with 'what'.",
+          "answer": "What is your name?"
+        },
+        {
+          "question": "Which letter is always capital: the word 'I'?",
+          "answer": "Yes, 'I' is always capital."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Sentences and Punctuation",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Sentences and Punctuation': Write three questions to ask a friend.",
+          "key_concepts": [
+            "Telling sentence",
+            "Asking sentence"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write three questions to ask a friend."
+        }
+      ]
+    }
+  ]
+}

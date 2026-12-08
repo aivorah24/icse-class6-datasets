@@ -1,0 +1,376 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 5,
+    "subject": "English",
+    "textbook": "ICSE Class 5 English (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 5 English dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Nouns and Pronouns",
+      "overview": "Kinds of nouns including abstract and collective; countable/uncountable; kinds of pronouns.",
+      "definitions": {
+        "Uncountable noun": "Cannot be counted, e.g. water, sugar.",
+        "Relative pronoun": "Joins clauses: who, which, that."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is 'rice' countable?",
+          "answer": "No, uncountable."
+        },
+        {
+          "question": "Fill: The boy ___ won is my friend.",
+          "answer": "who."
+        },
+        {
+          "question": "Abstract noun from 'wise'?",
+          "answer": "wisdom."
+        },
+        {
+          "question": "Collective noun: a ___ of ships.",
+          "answer": "fleet."
+        },
+        {
+          "question": "Fill: The pen ___ I lost was blue.",
+          "answer": "which/that."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Nouns and Pronouns",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Nouns and Pronouns': Write a riddle using relative pronouns.",
+          "key_concepts": [
+            "Uncountable noun",
+            "Relative pronoun"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write a riddle using relative pronouns."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Verbs: Tenses",
+      "overview": "Simple, continuous and perfect forms of present, past and future tense.",
+      "definitions": {
+        "Perfect tense": "Shows a completed action: has eaten, had eaten, will have eaten."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Present perfect: She ___ (finish) her work.",
+          "answer": "has finished."
+        },
+        {
+          "question": "Past perfect: The train ___ (leave) before we came.",
+          "answer": "had left."
+        },
+        {
+          "question": "Past participle of 'see'?",
+          "answer": "seen."
+        },
+        {
+          "question": "Tense of 'I will be waiting'?",
+          "answer": "Future continuous."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Verbs: Tenses",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Verbs: Tenses': Make a tense table for five verbs.",
+          "key_concepts": [
+            "Perfect tense"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a tense table for five verbs."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Subject–Verb Agreement",
+      "overview": "Matching verbs with singular and plural subjects.",
+      "definitions": {
+        "Agreement": "Verb form matches the subject's number."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Fill: Each of the boys ___ a book. (has/have)",
+          "answer": "has."
+        },
+        {
+          "question": "Fill: The children ___ playing. (is/are)",
+          "answer": "are."
+        },
+        {
+          "question": "Fill: Neither Ram nor Shyam ___ late. (was/were)",
+          "answer": "was."
+        },
+        {
+          "question": "Fill: Bread and butter ___ my breakfast. (is/are)",
+          "answer": "is."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Subject–Verb Agreement",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Subject–Verb Agreement': Correct agreement errors in sample sentences.",
+          "key_concepts": [
+            "Agreement"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Correct agreement errors in sample sentences."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Adjectives and Adverbs",
+      "overview": "Order of adjectives; degrees; kinds of adverbs and their degrees.",
+      "definitions": {
+        "Order of adjectives": "Usually opinion–size–age–colour–noun, e.g. a lovely big old red bus."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Correct order: a (wooden, small) box.",
+          "answer": "a small wooden box."
+        },
+        {
+          "question": "Comparative of 'fast' (adverb)?",
+          "answer": "faster."
+        },
+        {
+          "question": "Superlative of 'well'?",
+          "answer": "best."
+        },
+        {
+          "question": "Adverb from 'happy'?",
+          "answer": "happily."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Adjectives and Adverbs",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Adjectives and Adverbs': Describe a picture using three adjectives in the right order.",
+          "key_concepts": [
+            "Order of adjectives"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Describe a picture using three adjectives in the right order."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Prepositions, Conjunctions and Interjections",
+      "overview": "Prepositions with verbs; coordinating/subordinating conjunctions; interjections.",
+      "definitions": {
+        "Interjection": "Word showing sudden feeling: Hurray! Alas!"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Fill: He is afraid ___ dogs.",
+          "answer": "of."
+        },
+        {
+          "question": "Join with 'although': He was ill. He came to school.",
+          "answer": "Although he was ill, he came to school."
+        },
+        {
+          "question": "Pick the interjection: Wow! What a goal!",
+          "answer": "Wow."
+        },
+        {
+          "question": "Fill: She is good ___ painting.",
+          "answer": "at."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Prepositions, Conjunctions and Interjections",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Prepositions, Conjunctions and Interjections': Write a comic strip using interjections.",
+          "key_concepts": [
+            "Interjection"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write a comic strip using interjections."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Active and Passive Voice",
+      "overview": "Changing simple sentences from active to passive and back.",
+      "definitions": {
+        "Active voice": "Subject does the action.",
+        "Passive voice": "Subject receives the action."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Passive: Ravi wrote a letter.",
+          "answer": "A letter was written by Ravi."
+        },
+        {
+          "question": "Active: The song was sung by Meera.",
+          "answer": "Meera sang the song."
+        },
+        {
+          "question": "Passive: The cat chases the mouse.",
+          "answer": "The mouse is chased by the cat."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Active and Passive Voice",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Active and Passive Voice': Change five news-style sentences into passive voice.",
+          "key_concepts": [
+            "Active voice",
+            "Passive voice"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Change five news-style sentences into passive voice."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Direct and Indirect Speech",
+      "overview": "Reporting statements and questions.",
+      "definitions": {
+        "Direct speech": "Exact words in quotation marks.",
+        "Indirect speech": "Reporting words without quotation marks."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Indirect: He said, \"I am tired.\"",
+          "answer": "He said that he was tired."
+        },
+        {
+          "question": "Indirect: She said to me, \"Where do you live?\"",
+          "answer": "She asked me where I lived."
+        },
+        {
+          "question": "Direct: Mother told me to sit down.",
+          "answer": "Mother said to me, \"Sit down.\""
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Direct and Indirect Speech",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Direct and Indirect Speech': Interview a friend and report their answers.",
+          "key_concepts": [
+            "Direct speech",
+            "Indirect speech"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Interview a friend and report their answers."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Composition",
+      "overview": "Paragraphs, stories, formal and informal letters, notices and diary entries.",
+      "definitions": {
+        "Formal letter": "Letter to an official such as a principal.",
+        "Notice": "Short public announcement."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What does a notice include?",
+          "answer": "Title, date, details and name of issuer."
+        },
+        {
+          "question": "Subject line belongs in which letter?",
+          "answer": "Formal letter."
+        },
+        {
+          "question": "What is a diary entry?",
+          "answer": "Personal record of a day's events and feelings."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Composition",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Composition': Write a notice for a school book fair.",
+          "key_concepts": [
+            "Formal letter",
+            "Notice"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write a notice for a school book fair."
+        }
+      ]
+    }
+  ]
+}

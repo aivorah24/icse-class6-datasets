@@ -1,0 +1,390 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 2,
+    "subject": "Environmental Studies (EVS)",
+    "textbook": "ICSE Class 2 EVS (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 2 Environmental Studies (EVS) dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Our Body and Health",
+      "overview": "Body parts, internal organs (heart, lungs, stomach), healthy habits.",
+      "definitions": {
+        "Heart": "Pumps blood.",
+        "Lungs": "Help us breathe."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which organ pumps blood?",
+          "answer": "Heart."
+        },
+        {
+          "question": "Which organ helps us breathe?",
+          "answer": "Lungs."
+        },
+        {
+          "question": "Name a healthy habit.",
+          "answer": "Exercising daily."
+        },
+        {
+          "question": "Why should we sleep well?",
+          "answer": "To rest and grow."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Body and Health",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Body and Health': Feel your heartbeat after jumping 20 times.",
+          "key_concepts": [
+            "Heart",
+            "Lungs"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Feel your heartbeat after jumping 20 times."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Food and Nutrition",
+      "overview": "Energy-giving, body-building and protective foods; balanced diet.",
+      "definitions": {
+        "Balanced diet": "Food with all nutrients in the right amount."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name an energy-giving food.",
+          "answer": "Rice (or roti)."
+        },
+        {
+          "question": "Name a body-building food.",
+          "answer": "Pulses (dal) or eggs."
+        },
+        {
+          "question": "Name a protective food.",
+          "answer": "Fruits and vegetables."
+        },
+        {
+          "question": "Why drink water?",
+          "answer": "It keeps the body healthy."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Food and Nutrition",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Food and Nutrition': Plan a balanced lunch plate.",
+          "key_concepts": [
+            "Balanced diet"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Plan a balanced lunch plate."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Plants",
+      "overview": "Types of plants, parts and their uses, what plants need to grow.",
+      "definitions": {
+        "Shrub": "Small bushy plant.",
+        "Herb": "Small soft plant.",
+        "Creeper": "Plant that spreads on the ground."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What do plants need to grow?",
+          "answer": "Sunlight, water, air and soil."
+        },
+        {
+          "question": "Name a creeper.",
+          "answer": "Pumpkin plant."
+        },
+        {
+          "question": "Which part makes food?",
+          "answer": "Leaf."
+        },
+        {
+          "question": "Name a medicinal plant.",
+          "answer": "Tulsi (neem)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Plants",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Plants': Grow moong seeds on wet cotton.",
+          "key_concepts": [
+            "Shrub",
+            "Herb",
+            "Creeper"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Grow moong seeds on wet cotton."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Animals",
+      "overview": "Animals and their food, homes, movement; useful animals.",
+      "definitions": {
+        "Herbivore": "Eats plants.",
+        "Carnivore": "Eats meat.",
+        "Omnivore": "Eats both."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is a cow a herbivore?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Name a carnivore.",
+          "answer": "Lion."
+        },
+        {
+          "question": "Which animal gives us wool?",
+          "answer": "Sheep."
+        },
+        {
+          "question": "How does a snake move?",
+          "answer": "It crawls."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Animals",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Animals': Make a chart of animals and what they eat.",
+          "key_concepts": [
+            "Herbivore",
+            "Carnivore",
+            "Omnivore"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a chart of animals and what they eat."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Water and Air",
+      "overview": "Sources and uses of water, saving water; air around us and its uses.",
+      "definitions": {
+        "Source": "Place from where we get something."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name two sources of water.",
+          "answer": "Rivers and rain (wells)."
+        },
+        {
+          "question": "Give one way to save water.",
+          "answer": "Close the tap while brushing."
+        },
+        {
+          "question": "Can we see air?",
+          "answer": "No, but we can feel it."
+        },
+        {
+          "question": "Why do we need air?",
+          "answer": "To breathe."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Water and Air",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Water and Air': Show air takes space by blowing up a balloon.",
+          "key_concepts": [
+            "Source"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Show air takes space by blowing up a balloon."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Weather and Seasons",
+      "overview": "Summer, winter, rainy season and how we adapt.",
+      "definitions": {
+        "Weather": "How hot, cold, windy or rainy it is.",
+        "Season": "A part of the year with a certain weather."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which season is hottest?",
+          "answer": "Summer."
+        },
+        {
+          "question": "What do we use in rain?",
+          "answer": "Umbrella."
+        },
+        {
+          "question": "Which season needs woollens?",
+          "answer": "Winter."
+        },
+        {
+          "question": "Name a summer fruit.",
+          "answer": "Mango."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Weather and Seasons",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Weather and Seasons': Keep a weather chart for one week.",
+          "key_concepts": [
+            "Weather",
+            "Season"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Keep a weather chart for one week."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Our Neighbourhood and Helpers",
+      "overview": "Places like school, hospital, market, post office; community helpers.",
+      "definitions": {
+        "Neighbourhood": "Area around our home."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where do we buy vegetables?",
+          "answer": "Market."
+        },
+        {
+          "question": "Where do we post letters?",
+          "answer": "Post office."
+        },
+        {
+          "question": "Who puts out fires?",
+          "answer": "Firefighter."
+        },
+        {
+          "question": "Name a place to borrow books.",
+          "answer": "Library."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Neighbourhood and Helpers",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Neighbourhood and Helpers': Draw a map of your neighbourhood.",
+          "key_concepts": [
+            "Neighbourhood"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw a map of your neighbourhood."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Transport and Communication",
+      "overview": "Land, water and air transport; ways to send messages.",
+      "definitions": {
+        "Transport": "Ways to move people and goods.",
+        "Communication": "Sharing messages."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a water transport.",
+          "answer": "Ship (boat)."
+        },
+        {
+          "question": "Fastest transport?",
+          "answer": "Aeroplane."
+        },
+        {
+          "question": "Name a way to talk to someone far away.",
+          "answer": "Mobile phone."
+        },
+        {
+          "question": "Is a bicycle land transport?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Transport and Communication",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Transport and Communication': Sort toy vehicles into land, water and air.",
+          "key_concepts": [
+            "Transport",
+            "Communication"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Sort toy vehicles into land, water and air."
+        }
+      ]
+    }
+  ]
+}

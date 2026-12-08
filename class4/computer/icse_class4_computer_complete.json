@@ -1,0 +1,278 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 4,
+    "subject": "Computer",
+    "textbook": "ICSE Class 4 Computer Studies (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 4 Computer dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "History of Computers",
+      "overview": "Abacus, Napier's bones, Pascaline, Babbage's machine to modern computers; generations.",
+      "definitions": {
+        "Abacus": "Ancient counting frame.",
+        "Charles Babbage": "Father of the computer."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who is the father of computers?",
+          "answer": "Charles Babbage."
+        },
+        {
+          "question": "Earliest counting device?",
+          "answer": "Abacus."
+        },
+        {
+          "question": "Who made the Pascaline?",
+          "answer": "Blaise Pascal."
+        },
+        {
+          "question": "What did first-generation computers use?",
+          "answer": "Vacuum tubes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "History of Computers",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'History of Computers': Make a timeline of computing devices.",
+          "key_concepts": [
+            "Abacus",
+            "Charles Babbage"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a timeline of computing devices."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Hardware and Software",
+      "overview": "Difference; system and application software.",
+      "definitions": {
+        "Hardware": "Physical parts we can touch.",
+        "Software": "Programs that tell the computer what to do.",
+        "Operating system": "Software that runs the computer, e.g. Windows."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is MS Word hardware or software?",
+          "answer": "Software."
+        },
+        {
+          "question": "Name an operating system.",
+          "answer": "Windows (Linux, macOS)."
+        },
+        {
+          "question": "Is the keyboard hardware?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Hardware and Software",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Hardware and Software': List hardware and software in the computer lab.",
+          "key_concepts": [
+            "Hardware",
+            "Software",
+            "Operating system"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "List hardware and software in the computer lab."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Windows Basics",
+      "overview": "Desktop, icons, taskbar, Start menu, windows, folders and files.",
+      "definitions": {
+        "Icon": "Small picture for a program or file.",
+        "Folder": "Container for files."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where is the Start button?",
+          "answer": "On the taskbar (bottom-left or centre)."
+        },
+        {
+          "question": "How do we create a folder?",
+          "answer": "Right-click → New → Folder."
+        },
+        {
+          "question": "Where do deleted files go?",
+          "answer": "Recycle Bin."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Windows Basics",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Windows Basics': Create a folder with your name and save work in it.",
+          "key_concepts": [
+            "Icon",
+            "Folder"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Create a folder with your name and save work in it."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "MS Word: Formatting",
+      "overview": "Fonts, size, colour, alignment, bullets, spell check.",
+      "definitions": {
+        "Alignment": "Position of text: left, centre, right, justify."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Shortcut to centre text?",
+          "answer": "Ctrl + E."
+        },
+        {
+          "question": "How do we change font size?",
+          "answer": "Use the Font Size box on the Home tab."
+        },
+        {
+          "question": "What does spell check do?",
+          "answer": "Finds spelling mistakes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "MS Word: Formatting",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'MS Word: Formatting': Make a formatted invitation card.",
+          "key_concepts": [
+            "Alignment"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a formatted invitation card."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Introduction to Logo/Scratch",
+      "overview": "Simple instructions to draw shapes (Logo) or animate sprites (Scratch).",
+      "definitions": {
+        "Sprite": "Character in Scratch.",
+        "Command": "An instruction to the computer."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Logo command to move forward 50 steps?",
+          "answer": "FD 50."
+        },
+        {
+          "question": "Logo command to turn right 90?",
+          "answer": "RT 90."
+        },
+        {
+          "question": "What is a sprite?",
+          "answer": "A character in Scratch."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Introduction to Logo/Scratch",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Introduction to Logo/Scratch': Draw a square in Logo with REPEAT 4 [FD 50 RT 90].",
+          "key_concepts": [
+            "Sprite",
+            "Command"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw a square in Logo with REPEAT 4 [FD 50 RT 90]."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Internet and Safety",
+      "overview": "What the internet is, browsers, safe surfing rules.",
+      "definitions": {
+        "Internet": "Network linking computers worldwide.",
+        "Browser": "Program to open websites."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a web browser.",
+          "answer": "Chrome (Edge, Firefox)."
+        },
+        {
+          "question": "Should we share passwords?",
+          "answer": "No."
+        },
+        {
+          "question": "Whom should you tell about a scary message online?",
+          "answer": "A parent or teacher."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Internet and Safety",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Internet and Safety': Make an internet safety poster.",
+          "key_concepts": [
+            "Internet",
+            "Browser"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make an internet safety poster."
+        }
+      ]
+    }
+  ]
+}

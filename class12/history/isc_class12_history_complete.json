@@ -1,0 +1,250 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "History",
+    "textbook": "ISC History Class XII (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 5,
+    "description": "ISC Class 12 History dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 5,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Constitutional Developments (1909–1935)",
+      "overview": "Morley–Minto reforms, Montagu–Chelmsford reforms, Simon Commission, Round Table Conferences and Government of India Act 1935.",
+      "definitions": {},
+      "key_concepts": {
+        "1909": "Separate electorates for Muslims.",
+        "1919": "Dyarchy in provinces.",
+        "1935": "Provincial autonomy, proposed federation, bicameral legislature."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What was dyarchy?",
+          "answer": "Division of provincial subjects into reserved and transferred."
+        },
+        {
+          "question": "Why was the Simon Commission boycotted?",
+          "answer": "It had no Indian member."
+        },
+        {
+          "question": "Key feature of the 1935 Act?",
+          "answer": "Provincial autonomy."
+        },
+        {
+          "question": "Which Act introduced separate electorates?",
+          "answer": "Indian Councils Act 1909."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Constitution",
+          "sub_topic": "Legacy of 1935",
+          "detailed_content": "Much of India's Constitution's administrative framework drew on the 1935 Act.",
+          "key_concepts": [
+            "continuity"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Indian National Movement (1916–1947)",
+      "overview": "Lucknow Pact, Gandhian movements, revolutionary nationalism, Cripps and Cabinet Missions, independence and partition.",
+      "definitions": {},
+      "key_concepts": {
+        "movements": "Non-Cooperation (1920), Civil Disobedience (1930), Quit India (1942).",
+        "revolutionaries": "Bhagat Singh, Chandrashekhar Azad and the HSRA.",
+        "partition": "Mountbatten Plan (3 June 1947) and Indian Independence Act."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who formed the HSRA?",
+          "answer": "Bhagat Singh, Chandrashekhar Azad and others."
+        },
+        {
+          "question": "What did the Cripps Mission offer?",
+          "answer": "Dominion status after the war."
+        },
+        {
+          "question": "When was Quit India launched?",
+          "answer": "August 1942."
+        },
+        {
+          "question": "Date of independence?",
+          "answer": "15 August 1947."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Nationalism",
+          "sub_topic": "Role of women",
+          "detailed_content": "Women like Sarojini Naidu and Aruna Asaf Ali led protests and picketing, widening the movement.",
+          "key_concepts": [
+            "participation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Post-Independence India (1947–1966)",
+      "overview": "Integration of princely states, linguistic reorganisation, Nehru's planning and foreign policy, wars with China (1962) and Pakistan (1965).",
+      "definitions": {},
+      "key_concepts": {
+        "integration": "Sardar Patel and V.P. Menon integrated princely states; Hyderabad, Junagadh and Kashmir were special cases.",
+        "states": "States Reorganisation Act 1956 on linguistic lines.",
+        "foreign_policy": "Non-alignment and Panchsheel."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who integrated the princely states?",
+          "answer": "Sardar Vallabhbhai Patel."
+        },
+        {
+          "question": "When were states reorganised linguistically?",
+          "answer": "1956."
+        },
+        {
+          "question": "What is Panchsheel?",
+          "answer": "Five principles of peaceful coexistence (India–China, 1954)."
+        },
+        {
+          "question": "Which agreement ended the 1965 war?",
+          "answer": "Tashkent Agreement."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Nation-building",
+          "sub_topic": "Planning",
+          "detailed_content": "Five-Year Plans emphasised heavy industry and public sector under the Mahalanobis model.",
+          "key_concepts": [
+            "planning"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "World War II and Decolonisation",
+      "overview": "Causes and consequences of World War II; decolonisation in Asia and Africa.",
+      "definitions": {},
+      "key_concepts": {
+        "causes": "Versailles treaty, appeasement, dictatorships, failure of the League.",
+        "decolonisation": "Weakened European powers, nationalist movements and UN pressure led to independence of many nations."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Immediate cause of WWII?",
+          "answer": "German invasion of Poland (1939)."
+        },
+        {
+          "question": "Name two countries decolonised after WWII.",
+          "answer": "India and Indonesia."
+        },
+        {
+          "question": "What was appeasement?",
+          "answer": "Conceding to Hitler to avoid war."
+        },
+        {
+          "question": "Which organisation replaced the League?",
+          "answer": "United Nations."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "World",
+          "sub_topic": "Ghana",
+          "detailed_content": "Ghana (1957) under Kwame Nkrumah was the first sub-Saharan African colony to win independence.",
+          "key_concepts": [
+            "Africa"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The Cold War and the Contemporary World",
+      "overview": "Origins and phases of the Cold War, NATO and Warsaw Pact, Cuban missile crisis, end of the Cold War; Arab–Israeli conflict; civil rights movement in the USA.",
+      "definitions": {},
+      "key_concepts": {
+        "cold_war": "Ideological rivalry between USA and USSR without direct war; arms race and proxy wars.",
+        "end": "Gorbachev's reforms, fall of the Berlin Wall (1989), dissolution of USSR (1991).",
+        "civil_rights": "Martin Luther King Jr led non-violent protests against segregation."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What was the Cuban missile crisis?",
+          "answer": "1962 standoff over Soviet missiles in Cuba."
+        },
+        {
+          "question": "When did the Berlin Wall fall?",
+          "answer": "1989."
+        },
+        {
+          "question": "Name Gorbachev's reform policies.",
+          "answer": "Glasnost and perestroika."
+        },
+        {
+          "question": "Who led the Montgomery bus boycott?",
+          "answer": "Martin Luther King Jr."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Cold War",
+          "sub_topic": "Non-alignment",
+          "detailed_content": "Newly independent nations like India stayed out of blocs through the Non-Aligned Movement.",
+          "key_concepts": [
+            "NAM"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

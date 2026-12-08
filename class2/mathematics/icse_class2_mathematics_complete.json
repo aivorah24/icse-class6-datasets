@@ -1,0 +1,396 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 2,
+    "subject": "Mathematics",
+    "textbook": "ICSE Class 2 Mathematics (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 2 Mathematics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Numbers up to 1000",
+      "overview": "Reading, writing, place value (hundreds, tens, ones), expanded form, comparing and ordering.",
+      "definitions": {
+        "Place value": "Value of a digit by its place.",
+        "Expanded form": "Writing a number as a sum of place values, e.g. 345 = 300 + 40 + 5."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Place value of 6 in 462?",
+          "answer": "60."
+        },
+        {
+          "question": "Write 703 in words.",
+          "answer": "seven hundred three."
+        },
+        {
+          "question": "Expanded form of 528?",
+          "answer": "500 + 20 + 8."
+        },
+        {
+          "question": "Largest 3-digit number?",
+          "answer": "999."
+        },
+        {
+          "question": "Which is greater: 409 or 490?",
+          "answer": "490."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Numbers up to 1000",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Numbers up to 1000': Build numbers with bundles of 100, 10 and single sticks.",
+          "key_concepts": [
+            "Place value",
+            "Expanded form"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Build numbers with bundles of 100, 10 and single sticks."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Addition and Subtraction",
+      "overview": "Adding and subtracting 2- and 3-digit numbers with and without carrying/borrowing; word problems.",
+      "definitions": {
+        "Carrying": "Moving extra tens or hundreds to the next place while adding.",
+        "Borrowing": "Taking 1 from the next place while subtracting."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "356 + 127 = ?",
+          "answer": "483."
+        },
+        {
+          "question": "502 − 168 = ?",
+          "answer": "334."
+        },
+        {
+          "question": "A shop had 250 pens and sold 95. How many are left?",
+          "answer": "155."
+        },
+        {
+          "question": "48 + 39 = ?",
+          "answer": "87."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Addition and Subtraction",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Addition and Subtraction': Use a pretend shop to add and subtract prices.",
+          "key_concepts": [
+            "Carrying",
+            "Borrowing"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Use a pretend shop to add and subtract prices."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Multiplication",
+      "overview": "Multiplication as repeated addition; tables of 2 to 10.",
+      "definitions": {
+        "Multiplication": "Adding the same number again and again.",
+        "Product": "Answer of multiplication."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "4 × 5 = ?",
+          "answer": "20."
+        },
+        {
+          "question": "7 × 6 = ?",
+          "answer": "42."
+        },
+        {
+          "question": "Write 3 + 3 + 3 + 3 as multiplication.",
+          "answer": "4 × 3 = 12."
+        },
+        {
+          "question": "One bicycle has 2 wheels. How many wheels on 9 bicycles?",
+          "answer": "18."
+        }
+      ],
+      "key_facts": [
+        "Any number × 0 = 0; any number × 1 = the same number."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Multiplication",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Multiplication': Skip-count on a hopscotch grid.",
+          "key_concepts": [
+            "Multiplication",
+            "Product"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Skip-count on a hopscotch grid."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Division (Sharing Equally)",
+      "overview": "Equal sharing and grouping; division as repeated subtraction.",
+      "definitions": {
+        "Division": "Sharing equally into groups."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "12 ÷ 3 = ?",
+          "answer": "4."
+        },
+        {
+          "question": "Share 20 sweets equally among 5 children.",
+          "answer": "4 each."
+        },
+        {
+          "question": "How many groups of 2 in 10?",
+          "answer": "5."
+        },
+        {
+          "question": "18 ÷ 6 = ?",
+          "answer": "3."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Division (Sharing Equally)",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Division (Sharing Equally)': Share counters equally on plates.",
+          "key_concepts": [
+            "Division"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Share counters equally on plates."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Shapes and Geometry",
+      "overview": "2D and 3D shapes; straight and curved lines; sides and corners.",
+      "definitions": {
+        "Cube": "A solid with 6 square faces, like dice.",
+        "Cylinder": "A solid like a can.",
+        "Sphere": "A solid like a ball."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Shape of a dice?",
+          "answer": "Cube."
+        },
+        {
+          "question": "Shape of a football?",
+          "answer": "Sphere."
+        },
+        {
+          "question": "How many corners does a rectangle have?",
+          "answer": "4."
+        },
+        {
+          "question": "Name a curved line object.",
+          "answer": "Bangle."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Shapes and Geometry",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Shapes and Geometry': Collect objects at home that are cubes, cylinders and spheres.",
+          "key_concepts": [
+            "Cube",
+            "Cylinder",
+            "Sphere"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Collect objects at home that are cubes, cylinders and spheres."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Measurement",
+      "overview": "Length in cm and m, weight in kg and g, capacity in litres.",
+      "definitions": {
+        "Centimetre (cm)": "Small unit of length.",
+        "Kilogram (kg)": "Unit of weight.",
+        "Litre (L)": "Unit of liquid."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "1 m = ___ cm.",
+          "answer": "100."
+        },
+        {
+          "question": "Unit to measure milk?",
+          "answer": "Litre."
+        },
+        {
+          "question": "Unit to measure your weight?",
+          "answer": "Kilogram."
+        },
+        {
+          "question": "Which is longer: 1 m or 50 cm?",
+          "answer": "1 m."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Measurement",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Measurement': Measure your pencil and notebook with a ruler.",
+          "key_concepts": [
+            "Centimetre (cm)",
+            "Kilogram (kg)",
+            "Litre (L)"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Measure your pencil and notebook with a ruler."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Time, Calendar and Money",
+      "overview": "Reading time to half and quarter hours; months; rupees and paise.",
+      "definitions": {
+        "Hour": "60 minutes.",
+        "Calendar": "Chart showing days, weeks and months."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many months in a year?",
+          "answer": "12."
+        },
+        {
+          "question": "Minutes in an hour?",
+          "answer": "60."
+        },
+        {
+          "question": "₹100 note = how many ₹10 notes?",
+          "answer": "10."
+        },
+        {
+          "question": "Which month has 28 or 29 days?",
+          "answer": "February."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Time, Calendar and Money",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Time, Calendar and Money': Make a paper clock and show different times.",
+          "key_concepts": [
+            "Hour",
+            "Calendar"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a paper clock and show different times."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Data Handling",
+      "overview": "Collecting information, tally marks and picture graphs.",
+      "definitions": {
+        "Tally mark": "A stroke used for counting; every fifth crosses four.",
+        "Pictograph": "Data shown with pictures."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many does a tally of four strokes crossed by a fifth show?",
+          "answer": "5."
+        },
+        {
+          "question": "What is a pictograph?",
+          "answer": "A graph using pictures."
+        },
+        {
+          "question": "Why collect data?",
+          "answer": "To find and compare information."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Data Handling",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Data Handling': Survey favourite fruits in class and make a tally chart.",
+          "key_concepts": [
+            "Tally mark",
+            "Pictograph"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Survey favourite fruits in class and make a tally chart."
+        }
+      ]
+    }
+  ]
+}

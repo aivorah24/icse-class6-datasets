@@ -1,0 +1,278 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Commerce",
+    "textbook": "ISC Commerce Class XII (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ISC Class 12 Commerce dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Management: Nature, Principles and Functions",
+      "overview": "Meaning, levels and functions of management; Fayol's principles and Taylor's scientific management.",
+      "definitions": {},
+      "key_concepts": {
+        "functions": "Planning, organising, staffing, directing and controlling.",
+        "fayol": "14 principles including division of work, unity of command, scalar chain, esprit de corps.",
+        "taylor": "Science not rule of thumb, harmony, cooperation, functional foremanship."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who is the father of scientific management?",
+          "answer": "F.W. Taylor."
+        },
+        {
+          "question": "Name one Fayol principle.",
+          "answer": "Unity of command."
+        },
+        {
+          "question": "Which function compares actual with standard?",
+          "answer": "Controlling."
+        },
+        {
+          "question": "Levels of management?",
+          "answer": "Top, middle and lower."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Management",
+          "sub_topic": "Coordination",
+          "detailed_content": "Coordination is the essence of management, binding all functions.",
+          "key_concepts": [
+            "coordination"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Human Resource Management",
+      "overview": "Recruitment, selection, training, compensation and performance appraisal.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Internal source of recruitment?",
+          "answer": "Promotion/transfer."
+        },
+        {
+          "question": "Purpose of training?",
+          "answer": "Improve skills and efficiency."
+        },
+        {
+          "question": "What is induction?",
+          "answer": "Introducing a new employee to the job and organisation."
+        },
+        {
+          "question": "Name an appraisal method.",
+          "answer": "360-degree feedback."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "HRM",
+          "sub_topic": "Motivation",
+          "detailed_content": "Maslow's hierarchy: physiological, safety, social, esteem, self-actualisation.",
+          "key_concepts": [
+            "Maslow"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Business Communication",
+      "overview": "Process, types, barriers and ways to improve communication.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a formal channel.",
+          "answer": "Downward communication from manager to staff."
+        },
+        {
+          "question": "What is grapevine?",
+          "answer": "Informal communication."
+        },
+        {
+          "question": "Give a semantic barrier.",
+          "answer": "Poorly expressed message."
+        },
+        {
+          "question": "How to improve communication?",
+          "answer": "Clarify ideas and seek feedback."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Communication",
+          "sub_topic": "Digital tools",
+          "detailed_content": "Email, video meetings and collaboration apps speed business communication.",
+          "key_concepts": [
+            "digital"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Marketing",
+      "overview": "Marketing concept, marketing mix (4Ps), branding, packaging, pricing, promotion and advertising.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What are the 4Ps?",
+          "answer": "Product, price, place, promotion."
+        },
+        {
+          "question": "Function of packaging?",
+          "answer": "Protection and promotion."
+        },
+        {
+          "question": "Give an advantage of advertising.",
+          "answer": "Reaches a large audience."
+        },
+        {
+          "question": "What is a brand?",
+          "answer": "Name/symbol identifying a seller's product."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Marketing",
+          "sub_topic": "Digital marketing",
+          "detailed_content": "Search, social media and influencer marketing target customers precisely.",
+          "key_concepts": [
+            "digital marketing"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Financial Management and Stock Exchange",
+      "overview": "Financial decisions, capital structure, working capital, stock exchange and SEBI.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name the three financial decisions.",
+          "answer": "Investment, financing and dividend decisions."
+        },
+        {
+          "question": "Regulator of Indian securities market?",
+          "answer": "SEBI."
+        },
+        {
+          "question": "What is working capital?",
+          "answer": "Current assets minus current liabilities."
+        },
+        {
+          "question": "Name an Indian stock exchange.",
+          "answer": "NSE / BSE."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Finance",
+          "sub_topic": "Dematerialisation",
+          "detailed_content": "Shares held electronically in demat accounts reduce risk of loss and forgery.",
+          "key_concepts": [
+            "demat"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Consumer Protection",
+      "overview": "Consumer rights and responsibilities, Consumer Protection Act 2019, redressal machinery.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Three tiers of redressal?",
+          "answer": "District, State and National Commissions."
+        },
+        {
+          "question": "One consumer responsibility?",
+          "answer": "Ask for a bill."
+        },
+        {
+          "question": "What is the CCPA?",
+          "answer": "Central Consumer Protection Authority."
+        },
+        {
+          "question": "Give a consumer right.",
+          "answer": "Right to safety."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Consumers",
+          "sub_topic": "E-commerce rules",
+          "detailed_content": "Online sellers must display return policies and grievance officers under consumer law.",
+          "key_concepts": [
+            "e-commerce"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

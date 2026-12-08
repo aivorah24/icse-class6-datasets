@@ -1,0 +1,639 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Physics",
+    "textbook": "ISC Physics Class XII (CISCE syllabus; Nootan / S. Chand ISC texts)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 12,
+    "description": "ISC Class 12 Physics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 12,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Electric Charges and Fields",
+      "overview": "Coulomb's law, electric field, field lines, dipole, electric flux and Gauss's theorem with applications.",
+      "definitions": {
+        "Electric field": "Force per unit positive test charge.",
+        "Electric dipole": "Pair of equal and opposite charges separated by a small distance.",
+        "Electric flux": "Number of field lines through a surface, φ = E·A."
+      },
+      "key_concepts": {
+        "quantisation": "Charge exists in integral multiples of e.",
+        "gauss": "Total flux through a closed surface = q_enclosed/ε₀.",
+        "applications": "Field of infinite line charge λ/2πε₀r, infinite sheet σ/2ε₀, outside a shell q/4πε₀r²."
+      },
+      "formulas": {
+        "Coulomb's law": "F = q₁q₂/(4πε₀r²)",
+        "Dipole moment": "p = q × 2a",
+        "Axial field": "E = 2kp/r³",
+        "Equatorial field": "E = kp/r³",
+        "Torque on dipole": "τ = pE sin θ"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Coulomb",
+          "question": "Force between 2 μC and 3 μC 0.3 m apart?",
+          "answer": "9 × 10⁹ × 6 × 10⁻¹²/0.09 = 0.6 N."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Field inside a charged conducting shell?",
+          "answer": "Zero."
+        },
+        {
+          "question": "Can field lines cross?",
+          "answer": "No."
+        },
+        {
+          "question": "Unit of electric flux?",
+          "answer": "N m² C⁻¹."
+        },
+        {
+          "question": "Torque on a dipole when parallel to field?",
+          "answer": "Zero."
+        },
+        {
+          "question": "State Gauss's theorem.",
+          "answer": "Flux through a closed surface is q/ε₀."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Electrostatics",
+          "sub_topic": "Electrostatic shielding",
+          "detailed_content": "Sensitive instruments are enclosed in metal boxes because the field inside a conductor cavity is zero.",
+          "key_concepts": [
+            "shielding"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Electrostatic Potential and Capacitance",
+      "overview": "Potential, potential energy, equipotential surfaces, capacitors, combinations, dielectrics and energy stored.",
+      "definitions": {
+        "Electric potential": "Work done per unit charge to bring it from infinity.",
+        "Capacitance": "C = Q/V.",
+        "Dielectric": "Insulator that reduces the field when placed in a capacitor."
+      },
+      "key_concepts": {},
+      "formulas": {
+        "Point charge potential": "V = kq/r",
+        "Parallel plate": "C = ε₀KA/d",
+        "Series": "1/C = Σ1/Cᵢ",
+        "Parallel": "C = ΣCᵢ",
+        "Energy": "U = ½CV² = Q²/2C"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Energy",
+          "question": "Energy stored in a 10 μF capacitor at 100 V?",
+          "answer": "½ × 10⁻⁵ × 10⁴ = 0.05 J."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Work done moving charge on an equipotential surface?",
+          "answer": "Zero."
+        },
+        {
+          "question": "Effect of a dielectric on capacitance?",
+          "answer": "Increases by K times."
+        },
+        {
+          "question": "Two 4 μF in series?",
+          "answer": "2 μF."
+        },
+        {
+          "question": "Unit of capacitance?",
+          "answer": "Farad."
+        },
+        {
+          "question": "Relation between E and V?",
+          "answer": "E = −dV/dr."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Capacitors",
+          "sub_topic": "Uses",
+          "detailed_content": "Capacitors smooth power supplies, store energy for camera flashes and tune radio circuits.",
+          "key_concepts": [
+            "applications"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Current Electricity",
+      "overview": "Drift velocity, Ohm's law, resistivity, cells, Kirchhoff's laws, Wheatstone bridge, metre bridge and potentiometer.",
+      "definitions": {},
+      "key_concepts": {
+        "kirchhoff": "Junction rule (charge conservation) and loop rule (energy conservation).",
+        "potentiometer_advantage": "Draws no current at balance, so measures emf accurately."
+      },
+      "formulas": {
+        "Drift velocity": "I = neAv_d",
+        "Resistivity–temperature": "ρ_T = ρ₀(1 + αΔT)",
+        "Wheatstone balance": "P/Q = R/S",
+        "Potentiometer comparison": "E₁/E₂ = l₁/l₂",
+        "Internal resistance": "r = R(l₁ − l₂)/l₂"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why is a potentiometer better than a voltmeter for emf?",
+          "answer": "It draws no current at balance."
+        },
+        {
+          "question": "State Kirchhoff's junction rule.",
+          "answer": "Sum of currents entering = sum leaving."
+        },
+        {
+          "question": "Order of drift velocity?",
+          "answer": "About 10⁻⁴ m s⁻¹."
+        },
+        {
+          "question": "What is a balanced Wheatstone bridge?",
+          "answer": "No current through the galvanometer when P/Q = R/S."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Circuits",
+          "sub_topic": "Metre bridge",
+          "detailed_content": "Unknown resistance S = R(100 − l)/l at balance length l.",
+          "key_concepts": [
+            "metre bridge"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Find the resistance of a wire using a metre bridge."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Moving Charges and Magnetism",
+      "overview": "Biot–Savart law, Ampère's law, force on moving charges and conductors, cyclotron, galvanometer.",
+      "definitions": {},
+      "key_concepts": {
+        "galvanometer_conversion": "Shunt in parallel → ammeter; high resistance in series → voltmeter."
+      },
+      "formulas": {
+        "Biot–Savart": "dB = (μ₀/4π) I dl sin θ / r²",
+        "Long wire": "B = μ₀I/2πr",
+        "Circular loop centre": "B = μ₀I/2R",
+        "Solenoid": "B = μ₀nI",
+        "Lorentz force": "F = q(v × B)",
+        "Force between wires": "F/l = μ₀I₁I₂/2πd"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Force on a charge moving parallel to B?",
+          "answer": "Zero."
+        },
+        {
+          "question": "How is a galvanometer converted to an ammeter?",
+          "answer": "Connect a low shunt resistance in parallel."
+        },
+        {
+          "question": "Do parallel currents attract or repel?",
+          "answer": "Attract."
+        },
+        {
+          "question": "Path of a charge perpendicular to uniform B?",
+          "answer": "Circle."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Magnetism",
+          "sub_topic": "Cyclotron",
+          "detailed_content": "A cyclotron accelerates ions using an alternating field between dees inside a magnetic field; frequency f = qB/2πm.",
+          "key_concepts": [
+            "cyclotron"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Magnetism and Matter",
+      "overview": "Bar magnet, Earth's magnetism, magnetic properties of materials — dia, para and ferromagnetism; hysteresis.",
+      "definitions": {},
+      "key_concepts": {
+        "materials": "Diamagnetic (weakly repelled, bismuth), paramagnetic (weakly attracted, aluminium), ferromagnetic (strongly attracted, iron).",
+        "earth": "Elements: declination, dip, horizontal component.",
+        "curie": "Ferromagnets become paramagnetic above Curie temperature."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is water diamagnetic?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Angle of dip at magnetic poles?",
+          "answer": "90°."
+        },
+        {
+          "question": "Material for permanent magnets?",
+          "answer": "High retentivity and coercivity, e.g. steel/alnico."
+        },
+        {
+          "question": "What is hysteresis?",
+          "answer": "Lag of magnetisation behind magnetising field."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Magnetism",
+          "sub_topic": "Electromagnet core",
+          "detailed_content": "Soft iron has low coercivity and small hysteresis loss — ideal for transformer cores.",
+          "key_concepts": [
+            "soft iron"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Electromagnetic Induction and Alternating Current",
+      "overview": "Faraday's laws, Lenz's law, self and mutual induction, AC circuits, LCR resonance, power factor, transformer and AC generator.",
+      "definitions": {},
+      "key_concepts": {
+        "eddy": "Eddy currents are reduced with laminated cores; used in induction furnaces and brakes.",
+        "wattless": "Current in a pure L or C circuit consumes no average power."
+      },
+      "formulas": {
+        "Faraday": "e = −dφ/dt",
+        "Motional emf": "e = Bvl",
+        "RMS": "I_rms = I₀/√2",
+        "Impedance": "Z = √(R² + (X_L − X_C)²)",
+        "Resonance": "f = 1/(2π√(LC))",
+        "Power": "P = V_rms I_rms cos φ"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "State Lenz's law.",
+          "answer": "Induced current opposes the change causing it."
+        },
+        {
+          "question": "Power factor at resonance?",
+          "answer": "1."
+        },
+        {
+          "question": "Why are transformer cores laminated?",
+          "answer": "To reduce eddy currents."
+        },
+        {
+          "question": "Unit of inductance?",
+          "answer": "Henry."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "AC",
+          "sub_topic": "Quality factor",
+          "detailed_content": "Q = ω₀L/R measures sharpness of resonance in an LCR circuit — important for tuning radios.",
+          "key_concepts": [
+            "Q factor"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Electromagnetic Waves",
+      "overview": "Displacement current, properties of EM waves and the electromagnetic spectrum.",
+      "definitions": {},
+      "key_concepts": {
+        "displacement_current": "Maxwell added I_d = ε₀ dφ_E/dt to make Ampère's law consistent.",
+        "properties": "Transverse, travel at c = 1/√(μ₀ε₀), E and B in phase and perpendicular."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Speed of EM waves in vacuum?",
+          "answer": "3 × 10⁸ m s⁻¹."
+        },
+        {
+          "question": "Which EM waves are used in radar?",
+          "answer": "Microwaves."
+        },
+        {
+          "question": "Who introduced displacement current?",
+          "answer": "Maxwell."
+        },
+        {
+          "question": "Order the EM spectrum by wavelength, shortest first.",
+          "answer": "γ, X, UV, visible, IR, microwave, radio."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "EM waves",
+          "sub_topic": "Uses",
+          "detailed_content": "UV sterilises, IR in remote controls, X-rays in medical imaging.",
+          "key_concepts": [
+            "spectrum"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Ray Optics and Optical Instruments",
+      "overview": "Reflection and refraction, lenses, lensmaker's formula, prism, microscope and telescope.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Mirror formula": "1/v + 1/u = 1/f",
+        "Lensmaker": "1/f = (μ − 1)(1/R₁ − 1/R₂)",
+        "Prism": "μ = sin((A + δm)/2)/sin(A/2)",
+        "Microscope magnification": "m ≈ (L/f_o)(D/f_e)",
+        "Telescope": "m = f_o/f_e"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why is a convex mirror used as a rear-view mirror?",
+          "answer": "Wider field of view, erect diminished image."
+        },
+        {
+          "question": "Power of two thin lenses in contact?",
+          "answer": "P = P₁ + P₂."
+        },
+        {
+          "question": "For high magnification of telescope?",
+          "answer": "Large f_o, small f_e."
+        },
+        {
+          "question": "Condition for minimum deviation?",
+          "answer": "Ray passes symmetrically through the prism."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Optics",
+          "sub_topic": "Reflecting telescopes",
+          "detailed_content": "Mirrors avoid chromatic aberration and can be made very large.",
+          "key_concepts": [
+            "telescope"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Wave Optics",
+      "overview": "Huygens' principle, interference (Young's double slit), diffraction and polarisation.",
+      "definitions": {},
+      "key_concepts": {
+        "coherence": "Sustained interference needs coherent sources.",
+        "polarisation": "Shows light is transverse."
+      },
+      "formulas": {
+        "Fringe width": "β = λD/d",
+        "Single slit minima": "a sin θ = nλ",
+        "Brewster's law": "μ = tan i_p",
+        "Malus' law": "I = I₀cos²θ"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Effect of immersing YDSE in water?",
+          "answer": "Fringe width decreases."
+        },
+        {
+          "question": "What proves the transverse nature of light?",
+          "answer": "Polarisation."
+        },
+        {
+          "question": "State Malus' law.",
+          "answer": "I = I₀cos²θ."
+        },
+        {
+          "question": "Are two bulbs coherent?",
+          "answer": "No."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Wave optics",
+          "sub_topic": "Polaroids",
+          "detailed_content": "Polaroid sunglasses cut glare from reflecting surfaces.",
+          "key_concepts": [
+            "polaroid"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Dual Nature of Radiation and Matter",
+      "overview": "Photoelectric effect, Einstein's equation, de Broglie waves, Davisson–Germer experiment.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Einstein's equation": "hν = φ + ½mv²_max",
+        "de Broglie": "λ = h/p",
+        "Electron wavelength": "λ = 1.227/√V nm"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Does photoelectric current depend on intensity?",
+          "answer": "Yes (number of electrons), but max KE does not."
+        },
+        {
+          "question": "What is work function?",
+          "answer": "Minimum energy to eject an electron."
+        },
+        {
+          "question": "Which experiment confirmed electron waves?",
+          "answer": "Davisson–Germer."
+        },
+        {
+          "question": "Stopping potential depends on?",
+          "answer": "Frequency of light."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Quantum",
+          "sub_topic": "Electron microscope",
+          "detailed_content": "Short de Broglie wavelength of electrons gives much higher resolution than light microscopes.",
+          "key_concepts": [
+            "electron microscope"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Atoms and Nuclei",
+      "overview": "Rutherford model, Bohr's model, hydrogen spectrum, nucleus, mass defect, binding energy, radioactivity, fission and fusion.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Radius": "R = R₀A^(1/3)",
+        "Mass defect": "Δm = [Zm_p + (A − Z)m_n] − M",
+        "Binding energy": "E = Δm c²",
+        "Decay law": "N = N₀e^(−λt)",
+        "Half-life": "T½ = 0.693/λ"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which nuclei are most stable?",
+          "answer": "Those near iron (A ≈ 56)."
+        },
+        {
+          "question": "Half-life 5 days; fraction left after 15 days?",
+          "answer": "1/8."
+        },
+        {
+          "question": "Energy equivalent of 1 u?",
+          "answer": "931.5 MeV."
+        },
+        {
+          "question": "What is nuclear fusion?",
+          "answer": "Combining light nuclei with release of energy."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Nuclei",
+          "sub_topic": "Binding energy curve",
+          "detailed_content": "Fission of heavy nuclei and fusion of light nuclei both move towards higher binding energy per nucleon, releasing energy.",
+          "key_concepts": [
+            "BE curve"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Semiconductor Electronics",
+      "overview": "Intrinsic and extrinsic semiconductors, p–n junction, rectifiers, Zener diode, LED, solar cell, logic gates.",
+      "definitions": {},
+      "key_concepts": {
+        "doping": "n-type (pentavalent, electrons majority), p-type (trivalent, holes majority).",
+        "diode": "Forward biased conducts; reverse biased blocks.",
+        "zener": "Used as voltage regulator in reverse breakdown."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Majority carriers in p-type?",
+          "answer": "Holes."
+        },
+        {
+          "question": "Use of a full-wave rectifier?",
+          "answer": "Convert AC to DC using both halves."
+        },
+        {
+          "question": "Function of a Zener diode?",
+          "answer": "Voltage regulation."
+        },
+        {
+          "question": "Output of NOR for inputs 0,0?",
+          "answer": "1."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Electronics",
+          "sub_topic": "Solar cells",
+          "detailed_content": "A p–n junction under light generates emf; used in rooftop solar panels.",
+          "key_concepts": [
+            "photovoltaic"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 2,
+    "subject": "General Knowledge",
+    "textbook": "ICSE Class 2 General Knowledge",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 2 General Knowledge dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Our Country India",
+      "overview": "Capital, states, national symbols, national anthem and song.",
+      "definitions": {
+        "Capital": "City where the government works."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Capital of India?",
+          "answer": "New Delhi."
+        },
+        {
+          "question": "Who wrote our national anthem?",
+          "answer": "Rabindranath Tagore."
+        },
+        {
+          "question": "National song?",
+          "answer": "Vande Mataram."
+        },
+        {
+          "question": "National fruit?",
+          "answer": "Mango."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Country India",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Country India': Learn the national anthem with correct posture.",
+          "key_concepts": [
+            "Capital"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Learn the national anthem with correct posture."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Amazing Animals and Birds",
+      "overview": "Fastest, largest and special animals and birds.",
+      "definitions": {
+        "Mammal": "Animal that feeds milk to its young."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Largest animal?",
+          "answer": "Blue whale."
+        },
+        {
+          "question": "Fastest land animal?",
+          "answer": "Cheetah."
+        },
+        {
+          "question": "Bird that cannot fly but runs fast?",
+          "answer": "Ostrich."
+        },
+        {
+          "question": "Ship of the desert?",
+          "answer": "Camel."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Amazing Animals and Birds",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Amazing Animals and Birds': Make an animal fact card.",
+          "key_concepts": [
+            "Mammal"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make an animal fact card."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Plants and Flowers",
+      "overview": "Common flowers, trees and their uses.",
+      "definitions": {
+        "Flower": "Colourful part of a plant."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Flower that faces the Sun?",
+          "answer": "Sunflower."
+        },
+        {
+          "question": "Tree that gives coconut?",
+          "answer": "Coconut palm."
+        },
+        {
+          "question": "Name a flower used in garlands.",
+          "answer": "Marigold."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Plants and Flowers",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Plants and Flowers': Press a flower in a notebook.",
+          "key_concepts": [
+            "Flower"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Press a flower in a notebook."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Sports and Games",
+      "overview": "Popular games, equipment and players.",
+      "definitions": {
+        "Sport": "Game played with rules."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many players in a cricket team?",
+          "answer": "11."
+        },
+        {
+          "question": "Game played with a shuttlecock?",
+          "answer": "Badminton."
+        },
+        {
+          "question": "Which game uses a racket and a yellow ball?",
+          "answer": "Tennis."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Sports and Games",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Sports and Games': Play a team game and talk about teamwork.",
+          "key_concepts": [
+            "Sport"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Play a team game and talk about teamwork."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Space and the Sky",
+      "overview": "Sun, Moon, stars and planets.",
+      "definitions": {
+        "Planet": "Big object moving around the Sun."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Planet we live on?",
+          "answer": "Earth."
+        },
+        {
+          "question": "What gives us light in the day?",
+          "answer": "The Sun."
+        },
+        {
+          "question": "What do we see in the night sky?",
+          "answer": "Moon and stars."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Space and the Sky",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Space and the Sky': Draw the night sky.",
+          "key_concepts": [
+            "Planet"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw the night sky."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Good Manners",
+      "overview": "Magic words, respecting elders, sharing.",
+      "definitions": {
+        "Manners": "Polite ways of behaving."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Magic word to ask for something?",
+          "answer": "Please."
+        },
+        {
+          "question": "What do we say when we make a mistake?",
+          "answer": "Sorry."
+        },
+        {
+          "question": "Should we share toys?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Good Manners",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Good Manners': Role-play polite conversations.",
+          "key_concepts": [
+            "Manners"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Role-play polite conversations."
+        }
+      ]
+    }
+  ]
+}

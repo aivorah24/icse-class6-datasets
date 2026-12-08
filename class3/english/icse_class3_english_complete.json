@@ -1,0 +1,394 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 3,
+    "subject": "English",
+    "textbook": "ICSE Class 3 English (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 3 English dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Nouns",
+      "overview": "Common, proper and collective nouns; singular–plural; gender.",
+      "definitions": {
+        "Collective noun": "Name for a group, e.g. a flock of birds.",
+        "Proper noun": "Particular name; starts with a capital letter."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Collective noun: a ___ of cows.",
+          "answer": "herd."
+        },
+        {
+          "question": "Collective noun: a ___ of fish.",
+          "answer": "school."
+        },
+        {
+          "question": "Plural of 'leaf'?",
+          "answer": "leaves."
+        },
+        {
+          "question": "Feminine of 'actor'?",
+          "answer": "actress."
+        },
+        {
+          "question": "Is 'Himalayas' common or proper?",
+          "answer": "Proper."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Nouns",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Nouns': Make a collective-noun picture dictionary.",
+          "key_concepts": [
+            "Collective noun",
+            "Proper noun"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a collective-noun picture dictionary."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Pronouns",
+      "overview": "Personal and possessive pronouns: I/me/my, he/him/his, they/them/their.",
+      "definitions": {
+        "Possessive pronoun": "Shows ownership: mine, yours, his, hers, ours, theirs."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Fill: This pen is ___ (belongs to me).",
+          "answer": "mine."
+        },
+        {
+          "question": "Replace: Give the ball to Amit. Give the ball to ___.",
+          "answer": "him."
+        },
+        {
+          "question": "Fill: The children love ___ teacher.",
+          "answer": "their."
+        },
+        {
+          "question": "Pronoun for 'Sita and I'?",
+          "answer": "we."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Pronouns",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Pronouns': Rewrite a paragraph replacing repeated names with pronouns.",
+          "key_concepts": [
+            "Possessive pronoun"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Rewrite a paragraph replacing repeated names with pronouns."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Verbs and Simple Tenses",
+      "overview": "Action verbs; simple present, past and future.",
+      "definitions": {
+        "Tense": "Form of a verb that shows time.",
+        "Past tense": "Shows an action that already happened."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Past of 'go'?",
+          "answer": "went."
+        },
+        {
+          "question": "Past of 'eat'?",
+          "answer": "ate."
+        },
+        {
+          "question": "Future: I ___ (visit) Goa tomorrow.",
+          "answer": "will visit."
+        },
+        {
+          "question": "Present: She ___ (sing) well.",
+          "answer": "sings."
+        },
+        {
+          "question": "Past of 'play'?",
+          "answer": "played."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Verbs and Simple Tenses",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Verbs and Simple Tenses': Write three things you did yesterday and will do tomorrow.",
+          "key_concepts": [
+            "Tense",
+            "Past tense"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write three things you did yesterday and will do tomorrow."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Adjectives and Degrees",
+      "overview": "Adjectives of quality, quantity, number; positive, comparative, superlative.",
+      "definitions": {
+        "Comparative": "Compares two: taller.",
+        "Superlative": "Compares more than two: tallest."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Comparative of 'big'?",
+          "answer": "bigger."
+        },
+        {
+          "question": "Superlative of 'good'?",
+          "answer": "best."
+        },
+        {
+          "question": "Comparative of 'beautiful'?",
+          "answer": "more beautiful."
+        },
+        {
+          "question": "Pick the adjective: She has five pencils.",
+          "answer": "five."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Adjectives and Degrees",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Adjectives and Degrees': Compare three objects by size using -er and -est.",
+          "key_concepts": [
+            "Comparative",
+            "Superlative"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Compare three objects by size using -er and -est."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Adverbs",
+      "overview": "Words that tell how, when or where an action happens.",
+      "definitions": {
+        "Adverb": "A word that tells more about a verb."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Pick the adverb: The tortoise walks slowly.",
+          "answer": "slowly."
+        },
+        {
+          "question": "Adverb from 'quick'?",
+          "answer": "quickly."
+        },
+        {
+          "question": "Pick the adverb: Come here.",
+          "answer": "here."
+        },
+        {
+          "question": "What question does 'yesterday' answer?",
+          "answer": "When?"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Adverbs",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Adverbs': Act out verbs in different ways: walk slowly, walk quickly.",
+          "key_concepts": [
+            "Adverb"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Act out verbs in different ways: walk slowly, walk quickly."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Prepositions and Conjunctions",
+      "overview": "Prepositions of place and time; joining words and, but, or, because.",
+      "definitions": {
+        "Conjunction": "A joining word."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Join: I like tea. I like coffee. (and)",
+          "answer": "I like tea and coffee."
+        },
+        {
+          "question": "Fill: He was tired ___ he kept working. (but/and)",
+          "answer": "but."
+        },
+        {
+          "question": "Fill: The bird is ___ the cage.",
+          "answer": "in."
+        },
+        {
+          "question": "Fill: We have lunch ___ noon.",
+          "answer": "at."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Prepositions and Conjunctions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Prepositions and Conjunctions': Make sentence chains using 'and', 'but' and 'because'.",
+          "key_concepts": [
+            "Conjunction"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make sentence chains using 'and', 'but' and 'because'."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Punctuation and Sentences",
+      "overview": "Kinds of sentences; full stop, comma, question and exclamation marks; apostrophe.",
+      "definitions": {
+        "Exclamation mark": "Shows strong feeling: What a lovely day!",
+        "Comma": "Shows a short pause or separates items in a list."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Punctuate: what a big elephant",
+          "answer": "What a big elephant!"
+        },
+        {
+          "question": "Add commas: I bought apples mangoes and grapes.",
+          "answer": "I bought apples, mangoes and grapes."
+        },
+        {
+          "question": "Kind of sentence: Please shut the door.",
+          "answer": "Command (imperative)."
+        },
+        {
+          "question": "Short form of 'do not'?",
+          "answer": "don't."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Punctuation and Sentences",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Punctuation and Sentences': Punctuate a paragraph written without marks.",
+          "key_concepts": [
+            "Exclamation mark",
+            "Comma"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Punctuate a paragraph written without marks."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Writing: Paragraph and Letter",
+      "overview": "Writing a short paragraph; informal letter to a friend or relative.",
+      "definitions": {
+        "Paragraph": "Group of sentences about one idea.",
+        "Informal letter": "Letter to friends or family."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What do we write at the top right of a letter?",
+          "answer": "Address and date."
+        },
+        {
+          "question": "How do we begin a letter to a friend?",
+          "answer": "Dear (name),"
+        },
+        {
+          "question": "What should a paragraph have?",
+          "answer": "Sentences about one topic."
+        },
+        {
+          "question": "How do we end an informal letter?",
+          "answer": "Your loving friend, (name)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Writing: Paragraph and Letter",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Writing: Paragraph and Letter': Write a letter inviting a friend to your birthday.",
+          "key_concepts": [
+            "Paragraph",
+            "Informal letter"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write a letter inviting a friend to your birthday."
+        }
+      ]
+    }
+  ]
+}

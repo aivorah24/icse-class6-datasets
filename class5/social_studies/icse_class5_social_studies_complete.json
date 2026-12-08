@@ -1,0 +1,345 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 5,
+    "subject": "Social Studies",
+    "textbook": "ICSE Class 5 Social Studies (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 7,
+    "description": "ICSE Class 5 Social Studies dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 7,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "The Globe: Latitudes and Longitudes",
+      "overview": "Equator, Tropics, Prime Meridian; using a grid to locate places.",
+      "definitions": {
+        "Latitude": "Imaginary line running east–west.",
+        "Longitude": "Imaginary line running north–south.",
+        "Equator": "0° latitude dividing Earth into halves."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Latitude of the Equator?",
+          "answer": "0°."
+        },
+        {
+          "question": "Longitude of the Prime Meridian?",
+          "answer": "0°."
+        },
+        {
+          "question": "Which line passes through Greenwich?",
+          "answer": "Prime Meridian."
+        },
+        {
+          "question": "Which Tropic passes through India?",
+          "answer": "Tropic of Cancer."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "The Globe: Latitudes and Longitudes",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'The Globe: Latitudes and Longitudes': Locate places on a globe using latitude and longitude.",
+          "key_concepts": [
+            "Latitude",
+            "Longitude",
+            "Equator"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Locate places on a globe using latitude and longitude."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Movements of the Earth",
+      "overview": "Rotation (day and night) and revolution (seasons).",
+      "definitions": {
+        "Rotation": "Earth spinning on its axis — causes day and night.",
+        "Revolution": "Earth moving around the Sun — causes seasons."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Time for one rotation?",
+          "answer": "About 24 hours."
+        },
+        {
+          "question": "Time for one revolution?",
+          "answer": "About 365¼ days."
+        },
+        {
+          "question": "What causes seasons?",
+          "answer": "Tilt of Earth's axis and revolution."
+        },
+        {
+          "question": "Why do we have a leap year?",
+          "answer": "To adjust the extra ¼ day each year."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Movements of the Earth",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Movements of the Earth': Demonstrate day and night with a torch and globe.",
+          "key_concepts": [
+            "Rotation",
+            "Revolution"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Demonstrate day and night with a torch and globe."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Heat Zones and Climate",
+      "overview": "Torrid, temperate and frigid zones; weather and climate factors.",
+      "definitions": {
+        "Torrid zone": "Hottest zone between the Tropics.",
+        "Frigid zone": "Coldest zone near the poles."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Hottest heat zone?",
+          "answer": "Torrid zone."
+        },
+        {
+          "question": "Zone near the poles?",
+          "answer": "Frigid zone."
+        },
+        {
+          "question": "Does altitude affect temperature?",
+          "answer": "Yes, higher places are cooler."
+        },
+        {
+          "question": "Difference between weather and climate?",
+          "answer": "Weather is day-to-day; climate is long-term average."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Heat Zones and Climate",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Heat Zones and Climate': Mark heat zones on a world map.",
+          "key_concepts": [
+            "Torrid zone",
+            "Frigid zone"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Mark heat zones on a world map."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Life in Different Regions",
+      "overview": "Equatorial forests, hot deserts, grasslands, cold lands — people and animals.",
+      "definitions": {
+        "Nomad": "Person who moves from place to place.",
+        "Igloo": "Snow house of Inuit people."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name an equatorial region.",
+          "answer": "Amazon basin (Congo basin)."
+        },
+        {
+          "question": "Largest hot desert?",
+          "answer": "Sahara."
+        },
+        {
+          "question": "Grasslands of Africa?",
+          "answer": "Savanna."
+        },
+        {
+          "question": "People of the Arctic?",
+          "answer": "Inuit."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Life in Different Regions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Life in Different Regions': Make a comparison chart of four regions.",
+          "key_concepts": [
+            "Nomad",
+            "Igloo"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a comparison chart of four regions."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Natural Disasters",
+      "overview": "Earthquakes, floods, cyclones, droughts, tsunamis; safety measures.",
+      "definitions": {
+        "Disaster": "Sudden event causing great damage.",
+        "Tsunami": "Huge sea waves caused by undersea earthquakes."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What should you do in an earthquake?",
+          "answer": "Drop, cover and hold on."
+        },
+        {
+          "question": "What causes a tsunami?",
+          "answer": "Undersea earthquakes."
+        },
+        {
+          "question": "Long period without rain?",
+          "answer": "Drought."
+        },
+        {
+          "question": "Name an agency for disaster help in India.",
+          "answer": "NDRF/NDMA."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Natural Disasters",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Natural Disasters': Hold an earthquake safety drill.",
+          "key_concepts": [
+            "Disaster",
+            "Tsunami"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Hold an earthquake safety drill."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "India's Freedom Struggle",
+      "overview": "Revolt of 1857, national leaders, Gandhi's movements, independence.",
+      "definitions": {
+        "Satyagraha": "Non-violent protest based on truth."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "When did India gain independence?",
+          "answer": "15 August 1947."
+        },
+        {
+          "question": "Who led the Dandi March?",
+          "answer": "Mahatma Gandhi."
+        },
+        {
+          "question": "Who was the Rani of Jhansi?",
+          "answer": "Lakshmibai, a leader of the 1857 revolt."
+        },
+        {
+          "question": "Who gave the slogan 'Swaraj is my birthright'?",
+          "answer": "Bal Gangadhar Tilak."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "India's Freedom Struggle",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'India's Freedom Struggle': Make a freedom-struggle timeline.",
+          "key_concepts": [
+            "Satyagraha"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a freedom-struggle timeline."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Our Constitution and the United Nations",
+      "overview": "Constitution, rights and duties; UN and its agencies.",
+      "definitions": {
+        "Constitution": "Book of rules for running the country.",
+        "United Nations": "Organisation of countries working for world peace."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "When did the Constitution come into force?",
+          "answer": "26 January 1950."
+        },
+        {
+          "question": "Who chaired its drafting committee?",
+          "answer": "Dr B.R. Ambedkar."
+        },
+        {
+          "question": "UN headquarters?",
+          "answer": "New York."
+        },
+        {
+          "question": "Name a UN agency for children.",
+          "answer": "UNICEF."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Constitution and the United Nations",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Constitution and the United Nations': Write a class charter of rights and duties.",
+          "key_concepts": [
+            "Constitution",
+            "United Nations"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Write a class charter of rights and duties."
+        }
+      ]
+    }
+  ]
+}

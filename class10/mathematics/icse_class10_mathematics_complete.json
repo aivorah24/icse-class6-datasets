@@ -1,0 +1,1783 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 10,
+    "subject": "Mathematics",
+    "textbook": "Concise Mathematics - Selina Publishers (ICSE Class 10 syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 25,
+    "description": "ICSE Class 10 Mathematics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 25,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Goods and Services Tax (GST)",
+      "overview": "Computation of GST on goods and services, input tax credit and tax payable in intra-state and inter-state trade.",
+      "definitions": {
+        "GST": "A single comprehensive indirect tax levied on the supply of goods and services, replacing many earlier indirect taxes.",
+        "CGST and SGST": "Central and State GST, charged in equal halves on an intra-state supply.",
+        "IGST": "Integrated GST charged on an inter-state supply; it equals CGST + SGST.",
+        "Input tax credit (ITC)": "GST paid by a dealer on purchases, which can be set off against GST collected on sales.",
+        "Output tax": "GST collected by a dealer on sales."
+      },
+      "key_concepts": {
+        "tax_payable": "Net GST payable by a dealer = output GST − input GST (ITC).",
+        "intra_vs_inter": "Intra-state: CGST = SGST = rate/2 each. Inter-state: IGST at the full rate.",
+        "tax_on_value_added": "Overall, the government receives GST only on the value added at each stage, and the final consumer bears the entire tax."
+      },
+      "formulas": {
+        "GST amount": "GST = (rate/100) × taxable value",
+        "Net GST": "Net GST = Output GST − Input GST"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Intra-state bill",
+          "question": "An article listed at ₹5,000 is sold within a state with 12% GST. Find CGST, SGST and the total bill.",
+          "answer": "GST = 12% of 5000 = ₹600; CGST = SGST = ₹300; bill = ₹5,600."
+        },
+        {
+          "topic": "Net GST",
+          "question": "A dealer buys goods for ₹8,000 and sells them for ₹10,000; GST rate 18%. Find the GST he pays to the government.",
+          "answer": "Output GST = 1800, input GST = 1440; net GST = ₹360 (CGST ₹180, SGST ₹180)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "What is IGST?",
+          "answer": "GST levied on an inter-state supply, collected by the Centre; it equals the full GST rate."
+        },
+        {
+          "question": "A shopkeeper in Delhi sells an item worth ₹2,400 to a buyer in Delhi at 5% GST. Find SGST.",
+          "answer": "Total GST = ₹120; SGST = ₹60."
+        },
+        {
+          "question": "A service is charged ₹1,500 with 18% GST. Find the amount paid by the customer.",
+          "answer": "1500 + 270 = ₹1,770."
+        },
+        {
+          "question": "Why does GST avoid the cascading effect?",
+          "answer": "Tax is charged only on value added because tax paid on inputs is credited; tax is not levied on tax."
+        },
+        {
+          "question": "Inter-state sale of ₹20,000 at 28% GST. Find the tax.",
+          "answer": "IGST = 28% of 20,000 = ₹5,600."
+        }
+      ],
+      "key_facts": [
+        "GST came into force in India on 1 July 2017.",
+        "Common GST slabs: 0%, 5%, 12%, 18% and 28%."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "GST chain",
+          "sub_topic": "Tax through a supply chain",
+          "detailed_content": "In a chain manufacturer → wholesaler → retailer → consumer, each dealer pays GST only on the difference between his sale and purchase price. The total of all these payments equals GST on the final selling price, which is paid by the consumer.",
+          "key_concepts": [
+            "value added",
+            "input tax credit"
+          ],
+          "formulas": [
+            "Σ net GST = GST on final price"
+          ],
+          "examples": [
+            "three-stage supply"
+          ],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Banking (Recurring Deposit Accounts)",
+      "overview": "Recurring deposit accounts: computing interest and maturity value.",
+      "definitions": {
+        "Recurring deposit (RD)": "A bank account in which a fixed sum is deposited every month for a fixed period and interest is paid at maturity.",
+        "Maturity value": "Total amount received at the end of the period: total deposits plus interest.",
+        "Monthly instalment": "The fixed sum deposited every month."
+      },
+      "key_concepts": {
+        "equivalent_principal": "Interest on an RD is simple interest on an equivalent principal for one month: P × n(n+1)/2.",
+        "time": "Time for the equivalent principal is 1/12 year."
+      },
+      "formulas": {
+        "Interest": "I = P × n(n+1)/2 × r/(12 × 100)",
+        "Maturity value": "MV = P × n + I"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "RD interest",
+          "question": "₹500 is deposited monthly for 2 years at 8% p.a. Find the maturity value.",
+          "answer": "n = 24; I = 500 × 24×25/2 × 8/1200 = 500 × 300 × 1/150 = ₹1,000. MV = 12,000 + 1,000 = ₹13,000."
+        },
+        {
+          "topic": "Finding instalment",
+          "question": "An RD for 1 year at 6% gives ₹390 interest. Find the monthly instalment.",
+          "answer": "390 = P × 78 × 6/1200 = 0.39P, so P = ₹1,000."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "What is the equivalent principal for an RD of ₹200 for 12 months?",
+          "answer": "200 × 12×13/2 = ₹15,600."
+        },
+        {
+          "question": "Find the interest on ₹1,000 per month for 3 years at 9%.",
+          "answer": "n = 36; I = 1000 × 666 × 9/1200 = ₹4,995."
+        },
+        {
+          "question": "A man gets ₹7,668 at maturity after depositing ₹600 monthly for 12 months. Find the rate.",
+          "answer": "Deposits = ₹7,200, I = ₹468 = 600 × 78 × r/1200 = 39r → r = 12% p.a."
+        },
+        {
+          "question": "Why is the RD interest less than simple interest on the total deposit for the full period?",
+          "answer": "Each instalment stays in the bank for a different time; later instalments earn interest for fewer months."
+        },
+        {
+          "question": "For how many months must ₹100 be deposited at 10% to earn ₹55 interest?",
+          "answer": "100 × n(n+1)/2 × 10/1200 = 55 → n(n+1) = 132 → n = 11 months."
+        }
+      ],
+      "key_facts": [
+        "Interest on an RD is simple interest, not compound interest, in the ICSE syllabus."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "RD",
+          "sub_topic": "Why n(n+1)/2",
+          "detailed_content": "The first instalment earns interest for n months, the second for n−1 months, …, the last for 1 month. Total months = n + (n−1) + … + 1 = n(n+1)/2, so the deposit behaves like P × n(n+1)/2 kept for one month.",
+          "key_concepts": [
+            "sum of natural numbers"
+          ],
+          "formulas": [
+            "1 + 2 + … + n = n(n+1)/2"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Shares and Dividend",
+      "overview": "Shares, face value, market value, dividend, income and return on investment.",
+      "definitions": {
+        "Share": "A unit of the capital of a company.",
+        "Face value (nominal value)": "Value printed on the share certificate.",
+        "Market value": "Price at which a share is bought or sold in the market.",
+        "Dividend": "Part of the company's profit distributed per share, expressed as a percentage of face value.",
+        "At premium / at par / at discount": "Market value more than / equal to / less than face value."
+      },
+      "key_concepts": {
+        "dividend_on_fv": "Dividend is always calculated on face value, never on market value.",
+        "return": "Rate of return (yield) is income compared with the money invested (market value)."
+      },
+      "formulas": {
+        "Number of shares": "n = Investment / MV",
+        "Annual income": "Income = n × FV × dividend%",
+        "Return %": "Return = Income/Investment × 100 = (FV × div%)/MV × 100"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Income",
+          "question": "₹9,600 is invested in ₹100 shares at ₹120 paying 12% dividend. Find income and return.",
+          "answer": "n = 9600/120 = 80; income = 80 × 12 = ₹960; return = 960/9600 × 100 = 10%."
+        },
+        {
+          "topic": "Choice of investment",
+          "question": "Which is better: 10% ₹100 shares at ₹125 or 8% ₹50 shares at ₹40?",
+          "answer": "Return 1 = 10/125 × 100 = 8%; return 2 = 4/40 × 100 = 10%. The second is better."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Is dividend calculated on face or market value?",
+          "answer": "On face value."
+        },
+        {
+          "question": "Find the market value of a ₹50 share at 20% premium.",
+          "answer": "₹60."
+        },
+        {
+          "question": "How many ₹10 shares at ₹15 can be bought for ₹4,500?",
+          "answer": "300 shares."
+        },
+        {
+          "question": "A man's dividend at 15% on ₹20 shares is ₹600. How many shares does he hold?",
+          "answer": "Dividend per share ₹3; 200 shares."
+        },
+        {
+          "question": "A ₹100 share at a 10% discount pays 9%. Find the return.",
+          "answer": "MV = 90; return = 9/90 × 100 = 10%."
+        }
+      ],
+      "key_facts": [
+        "Brokerage is ignored unless stated.",
+        "Shares at a discount give a return higher than the dividend rate."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Investment",
+          "sub_topic": "Selling and reinvesting",
+          "detailed_content": "When shares are sold, money received = number × selling MV. If reinvested in another company, the new number of shares = money ÷ new MV, and income changes accordingly. Comparing incomes shows whether the switch was profitable.",
+          "key_concepts": [
+            "reinvestment",
+            "income change"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Linear Inequations",
+      "overview": "Solving linear inequations in one variable and representing solution sets on the number line.",
+      "definitions": {
+        "Linear inequation": "A statement of inequality involving a linear expression, e.g. 2x + 3 < 7.",
+        "Replacement set": "The set from which values of the variable are chosen.",
+        "Solution set": "Elements of the replacement set that satisfy the inequation."
+      },
+      "key_concepts": {
+        "rules": "Adding or subtracting the same number keeps the sign; multiplying or dividing by a positive number keeps it; by a negative number reverses it.",
+        "number_line": "A filled circle shows an included end point; a hollow circle shows an excluded one (for real numbers)."
+      },
+      "formulas": {
+        "Reversal rule": "If a < b and k < 0 then ka > kb"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Solve",
+          "question": "Solve 3 − 2x ≥ x − 12, x ∈ N.",
+          "answer": "15 ≥ 3x → x ≤ 5; solution set {1, 2, 3, 4, 5}."
+        },
+        {
+          "topic": "Combined",
+          "question": "Solve −3 < 2x − 1 ≤ 5, x ∈ R.",
+          "answer": "−2 < 2x ≤ 6 → −1 < x ≤ 3."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Solve 5x − 3 < 12, x ∈ W.",
+          "answer": "x < 3: {0, 1, 2}."
+        },
+        {
+          "question": "Solve −2x > 8, x ∈ Z.",
+          "answer": "x < −4: {…, −7, −6, −5}."
+        },
+        {
+          "question": "Solve 2 ≤ 3x − 4 < 11, x ∈ R.",
+          "answer": "6 ≤ 3x < 15 → 2 ≤ x < 5."
+        },
+        {
+          "question": "What happens to the inequality sign when both sides are multiplied by −1?",
+          "answer": "It reverses."
+        },
+        {
+          "question": "Find the smallest integer x for which 4x + 7 > 23.",
+          "answer": "x > 4, so x = 5."
+        }
+      ],
+      "key_facts": [
+        "N = natural, W = whole, Z = integers, R = real numbers.",
+        "For x ∈ R, the solution is shown by a thick line on the number line."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Inequations",
+          "sub_topic": "Intersection of two solution sets",
+          "detailed_content": "Solve each inequation separately, then take the common values. E.g. x > −2 and x ≤ 3 give −2 < x ≤ 3.",
+          "key_concepts": [
+            "intersection"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Quadratic Equations",
+      "overview": "Standard form, roots by factorisation and formula, nature of roots and discriminant.",
+      "definitions": {
+        "Quadratic equation": "An equation of the form ax² + bx + c = 0, a ≠ 0.",
+        "Root": "A value of x that satisfies the equation.",
+        "Discriminant": "D = b² − 4ac; it decides the nature of the roots."
+      },
+      "key_concepts": {
+        "nature": "D > 0: real and unequal; D = 0: real and equal; D < 0: no real roots. D a perfect square (with rational coefficients): rational roots.",
+        "methods": "Factorisation by splitting the middle term, or the quadratic (Sridharacharya) formula."
+      },
+      "formulas": {
+        "Quadratic formula": "x = [−b ± √(b² − 4ac)] / 2a",
+        "Discriminant": "D = b² − 4ac"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Factorisation",
+          "question": "Solve x² − 5x + 6 = 0.",
+          "answer": "(x − 2)(x − 3) = 0 → x = 2 or 3."
+        },
+        {
+          "topic": "Formula",
+          "question": "Solve 2x² + 3x − 4 = 0 to two decimal places.",
+          "answer": "D = 9 + 32 = 41; x = (−3 ± 6.403)/4 → x ≈ 0.85 or −2.35."
+        },
+        {
+          "topic": "Equal roots",
+          "question": "Find k if x² + kx + 9 = 0 has equal roots.",
+          "answer": "k² − 36 = 0 → k = ±6."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Find the discriminant of 3x² − 2x + 5 = 0 and nature of roots.",
+          "answer": "D = 4 − 60 = −56; no real roots."
+        },
+        {
+          "question": "Solve 6x² − x − 2 = 0.",
+          "answer": "(3x − 2)(2x + 1) = 0 → x = 2/3, −1/2."
+        },
+        {
+          "question": "Solve x + 1/x = 2.5.",
+          "answer": "2x² − 5x + 2 = 0 → x = 2 or 1/2."
+        },
+        {
+          "question": "For what p does px² − 4x + 1 = 0 have real roots?",
+          "answer": "16 − 4p ≥ 0 → p ≤ 4 (p ≠ 0)."
+        },
+        {
+          "question": "Is x = −3 a root of x² + x − 6 = 0?",
+          "answer": "9 − 3 − 6 = 0, yes."
+        }
+      ],
+      "key_facts": [
+        "A quadratic has at most two roots.",
+        "Sum of roots = −b/a; product = c/a."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Discriminant",
+          "sub_topic": "Geometric meaning",
+          "detailed_content": "The graph of y = ax² + bx + c is a parabola. D > 0 means it cuts the x-axis twice, D = 0 means it touches once, and D < 0 means it does not meet the x-axis.",
+          "key_concepts": [
+            "parabola",
+            "x-intercepts"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Solving Problems based on Quadratic Equations",
+      "overview": "Forming and solving quadratic equations from word problems on numbers, ages, speed, work and geometry.",
+      "definitions": {
+        "Admissible root": "A root that makes sense in the context of the problem (e.g. positive length)."
+      },
+      "key_concepts": {
+        "steps": "Choose the unknown, form the equation, solve, and reject roots that do not fit the context.",
+        "speed_problems": "Use time = distance/speed; differences in time usually give the equation."
+      },
+      "formulas": {
+        "Time": "t = d / s"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Numbers",
+          "question": "The product of two consecutive positive integers is 156. Find them.",
+          "answer": "x(x + 1) = 156 → x² + x − 156 = 0 → (x + 13)(x − 12) = 0 → 12 and 13."
+        },
+        {
+          "topic": "Speed",
+          "question": "A car covers 300 km; if its speed were 10 km/h more it would take 1 h less. Find the speed.",
+          "answer": "300/x − 300/(x + 10) = 1 → x² + 10x − 3000 = 0 → (x + 60)(x − 50) = 0 → x = 50 km/h (−60 rejected)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "The sum of a number and its reciprocal is 10/3. Find the number.",
+          "answer": "3x² − 10x + 3 = 0 → x = 3 or 1/3."
+        },
+        {
+          "question": "A rectangle has length 3 m more than breadth and area 108 m². Find its dimensions.",
+          "answer": "x(x + 3) = 108 → x = 9; 12 m × 9 m."
+        },
+        {
+          "question": "The sum of squares of two consecutive odd numbers is 394. Find them.",
+          "answer": "x² + (x + 2)² = 394 → x = 13; 13 and 15."
+        },
+        {
+          "question": "A two-digit number is 4 times the sum of its digits and 3 times the product of its digits. Find it.",
+          "answer": "10a + b = 4(a + b) → b = 2a; 12a = 3a(2a) → a = 2; the number is 24."
+        },
+        {
+          "question": "Why do we reject a negative root for a length?",
+          "answer": "Length cannot be negative, so that root is not admissible."
+        }
+      ],
+      "key_facts": [
+        "Always verify answers in the original statement."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Modelling",
+          "sub_topic": "From words to equations",
+          "detailed_content": "Translate phrases: 'exceeds by' → subtraction, 'product' → multiplication, 'reciprocal' → 1/x. Writing a table of known and unknown quantities before forming the equation reduces mistakes.",
+          "key_concepts": [
+            "modelling"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Ratio and Proportion",
+      "overview": "Ratios, proportion, continued proportion, mean proportional and componendo–dividendo.",
+      "definitions": {
+        "Proportion": "Four quantities a, b, c, d are in proportion if a : b = c : d.",
+        "Continued proportion": "a, b, c are in continued proportion if a : b = b : c.",
+        "Mean proportional": "b = √(ac) when a, b, c are in continued proportion.",
+        "Third proportional": "c = b²/a.",
+        "Fourth proportional": "d = bc/a."
+      },
+      "key_concepts": {
+        "properties": "Invertendo, alternendo, componendo, dividendo and componendo–dividendo help simplify proportions.",
+        "duplicate": "Duplicate ratio of a : b is a² : b²; sub-duplicate is √a : √b; triplicate is a³ : b³."
+      },
+      "formulas": {
+        "Componendo–dividendo": "If a/b = c/d then (a + b)/(a − b) = (c + d)/(c − d)",
+        "Mean proportional": "√(ab)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Mean proportional",
+          "question": "Find the mean proportional between 4 and 25.",
+          "answer": "√100 = 10."
+        },
+        {
+          "topic": "C–D",
+          "question": "Using componendo–dividendo, solve (x + 3)/(x − 3) = 5/2.",
+          "answer": "C–D gives [(x + 3) + (x − 3)]/[(x + 3) − (x − 3)] = (5 + 2)/(5 − 2) → 2x/6 = 7/3 → x = 7."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Find the fourth proportional to 3, 5, 9.",
+          "answer": "5 × 9/3 = 15."
+        },
+        {
+          "question": "Find the third proportional to 4 and 6.",
+          "answer": "36/4 = 9."
+        },
+        {
+          "question": "What number must be added to 5, 9, 7, 12 to make them proportional?",
+          "answer": "(5 + x)(12 + x) = (9 + x)(7 + x) → 60 + 17x = 63 + 16x → x = 3."
+        },
+        {
+          "question": "Find the duplicate ratio of 2 : 3.",
+          "answer": "4 : 9."
+        },
+        {
+          "question": "If a : b = 3 : 5, find (2a + b) : (a + 2b).",
+          "answer": "(6 + 5) : (3 + 10) = 11 : 13."
+        }
+      ],
+      "key_facts": [
+        "In a : b = c : d, a and d are extremes, b and c are means; product of extremes = product of means."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Proportion",
+          "sub_topic": "Using k-method",
+          "detailed_content": "Put a/b = c/d = k so a = bk, c = dk; substitute into both sides of the identity to prove it. This is often the simplest proof technique.",
+          "key_concepts": [
+            "k method"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Remainder and Factor Theorems",
+      "overview": "Remainder theorem, factor theorem and factorising cubic polynomials.",
+      "definitions": {
+        "Remainder theorem": "When f(x) is divided by (x − a), the remainder is f(a).",
+        "Factor theorem": "(x − a) is a factor of f(x) if and only if f(a) = 0."
+      },
+      "key_concepts": {
+        "divisor_form": "For divisor (ax + b), the remainder is f(−b/a).",
+        "factorising_cubic": "Find one root by trial (factors of the constant term), divide, then factorise the quadratic quotient."
+      },
+      "formulas": {
+        "Remainder": "R = f(a) for divisor (x − a)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Remainder",
+          "question": "Find the remainder when x³ − 2x² + 4 is divided by x − 2.",
+          "answer": "f(2) = 8 − 8 + 4 = 4."
+        },
+        {
+          "topic": "Factorise",
+          "question": "Factorise x³ − 6x² + 11x − 6.",
+          "answer": "f(1) = 0 → (x − 1)(x² − 5x + 6) = (x − 1)(x − 2)(x − 3)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Is (x + 1) a factor of x³ + 1?",
+          "answer": "f(−1) = 0; yes."
+        },
+        {
+          "question": "Find k if x − 3 is a factor of x² − kx + 6.",
+          "answer": "9 − 3k + 6 = 0 → k = 5."
+        },
+        {
+          "question": "Find the remainder when 2x³ + x − 1 is divided by 2x − 1.",
+          "answer": "f(1/2) = 1/4 + 1/2 − 1 = −1/4."
+        },
+        {
+          "question": "Factorise x³ + 2x² − x − 2.",
+          "answer": "(x − 1)(x + 1)(x + 2)."
+        },
+        {
+          "question": "Find a and b if x² + ax + b leaves remainder 0 when divided by x − 1 and x + 2.",
+          "answer": "1 + a + b = 0, 4 − 2a + b = 0 → a = 1, b = −2."
+        }
+      ],
+      "key_facts": [
+        "The remainder theorem saves long division when only the remainder is needed."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Polynomials",
+          "sub_topic": "Trial roots",
+          "detailed_content": "For a polynomial with integer coefficients and leading coefficient 1, any integer root divides the constant term. Test ±1, ±2, … in turn.",
+          "key_concepts": [
+            "integer root test"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Matrices",
+      "overview": "Order, types, addition, subtraction, multiplication of matrices and their properties.",
+      "definitions": {
+        "Matrix": "A rectangular array of numbers arranged in rows and columns.",
+        "Order": "m × n for m rows and n columns.",
+        "Identity matrix": "Square matrix with 1 on the leading diagonal and 0 elsewhere.",
+        "Transpose": "Matrix obtained by interchanging rows and columns."
+      },
+      "key_concepts": {
+        "addition": "Only matrices of the same order can be added; addition is commutative and associative.",
+        "multiplication": "AB exists when columns of A = rows of B; in general AB ≠ BA.",
+        "zero_product": "AB = O does not mean A = O or B = O."
+      },
+      "formulas": {
+        "Product element": "(AB)ᵢⱼ = Σ aᵢₖ bₖⱼ",
+        "Order of product": "(m×n)(n×p) → m×p"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Product",
+          "question": "Find AB if A = [[1, 2],[3, 4]], B = [[2, 0],[1, 3]].",
+          "answer": "AB = [[1·2 + 2·1, 0 + 6],[6 + 4, 0 + 12]] = [[4, 6],[10, 12]]."
+        },
+        {
+          "topic": "Unknowns",
+          "question": "If [[x, 3],[2, y]] + [[1, 1],[0, 2]] = [[4, 4],[2, 7]], find x, y.",
+          "answer": "x + 1 = 4 → x = 3; y + 2 = 7 → y = 5."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Can a 2×3 matrix be multiplied by a 2×3 matrix?",
+          "answer": "No; columns of the first (3) ≠ rows of the second (2)."
+        },
+        {
+          "question": "Find 2A if A = [[1, −1],[0, 3]].",
+          "answer": "[[2, −2],[0, 6]]."
+        },
+        {
+          "question": "Find A² for A = [[1, 1],[0, 1]].",
+          "answer": "[[1, 2],[0, 1]]."
+        },
+        {
+          "question": "Write the transpose of [[1, 2, 3],[4, 5, 6]].",
+          "answer": "[[1, 4],[2, 5],[3, 6]]."
+        },
+        {
+          "question": "Show AI = A for any 2×2 A.",
+          "answer": "Multiplying each row by identity columns returns the same elements."
+        }
+      ],
+      "key_facts": [
+        "Matrix multiplication is associative and distributive over addition but not commutative."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Matrices",
+          "sub_topic": "Matrices as data tables",
+          "detailed_content": "A shop's sales of 3 items over 2 days form a 2×3 matrix; multiplying by a 3×1 price matrix gives the 2×1 revenue matrix for each day.",
+          "key_concepts": [
+            "application"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Arithmetic Progression",
+      "overview": "General term, sum of n terms and problems on AP.",
+      "definitions": {
+        "AP": "A sequence in which each term after the first is obtained by adding a fixed number (common difference d).",
+        "Common difference": "d = aₙ − aₙ₋₁."
+      },
+      "key_concepts": {
+        "three_terms": "Three terms in AP can be taken as a − d, a, a + d for easy sums.",
+        "middle_term": "If a, b, c are in AP, then 2b = a + c."
+      },
+      "formulas": {
+        "nth term": "aₙ = a + (n − 1)d",
+        "Sum": "Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l)",
+        "Term from sum": "aₙ = Sₙ − Sₙ₋₁"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "nth term",
+          "question": "Find the 20th term of 3, 7, 11, …",
+          "answer": "a = 3, d = 4: a₂₀ = 3 + 76 = 79."
+        },
+        {
+          "topic": "Sum",
+          "question": "Find the sum of the first 50 natural numbers.",
+          "answer": "50 × 51/2 = 1275."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Which term of 5, 8, 11, … is 92?",
+          "answer": "5 + 3(n − 1) = 92 → n = 30."
+        },
+        {
+          "question": "Find the sum of all two-digit multiples of 7.",
+          "answer": "14 to 98, n = 13, S = 13/2 (14 + 98) = 728."
+        },
+        {
+          "question": "Is 0, −4, −8, … an AP?",
+          "answer": "Yes, d = −4."
+        },
+        {
+          "question": "The 4th term is 11 and 9th term is 26. Find a and d.",
+          "answer": "5d = 15 → d = 3, a = 2."
+        },
+        {
+          "question": "How many terms of 24, 21, 18, … give sum 78?",
+          "answer": "n/2 [48 − 3(n − 1)] = 78 → n² − 17n + 52 = 0 → n = 4 or 13 (both valid)."
+        }
+      ],
+      "key_facts": [
+        "Gauss is said to have summed 1 to 100 quickly by pairing terms."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "AP",
+          "sub_topic": "Pairing method for sum",
+          "detailed_content": "Writing the series forwards and backwards and adding gives n pairs each equal to (a + l), so 2S = n(a + l).",
+          "key_concepts": [
+            "pairing"
+          ],
+          "formulas": [
+            "S = n(a + l)/2"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Geometric Progression",
+      "overview": "General term and sum of a GP; infinite GP (as per syllabus scope).",
+      "definitions": {
+        "GP": "A sequence where each term after the first is obtained by multiplying by a fixed non-zero number (common ratio r).",
+        "Geometric mean": "G = √(ab) between a and b."
+      },
+      "key_concepts": {
+        "three_terms": "Three terms in GP can be taken as a/r, a, ar.",
+        "condition": "a, b, c in GP ⇔ b² = ac."
+      },
+      "formulas": {
+        "nth term": "aₙ = a rⁿ⁻¹",
+        "Sum (r ≠ 1)": "Sₙ = a(rⁿ − 1)/(r − 1)",
+        "Infinite sum (|r| < 1)": "S∞ = a/(1 − r)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "nth term",
+          "question": "Find the 6th term of 2, 6, 18, …",
+          "answer": "2 × 3⁵ = 486."
+        },
+        {
+          "topic": "Sum",
+          "question": "Find the sum of 1 + 2 + 4 + … to 10 terms.",
+          "answer": "(2¹⁰ − 1)/(2 − 1) = 1023."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Which term of 3, 6, 12, … is 384?",
+          "answer": "3 × 2ⁿ⁻¹ = 384 → 2ⁿ⁻¹ = 128 → n = 8."
+        },
+        {
+          "question": "Find the GM of 4 and 9.",
+          "answer": "6."
+        },
+        {
+          "question": "Find the sum of 1 + 1/2 + 1/4 + … to infinity.",
+          "answer": "1/(1 − 1/2) = 2."
+        },
+        {
+          "question": "Is 1, −1, 1, −1 a GP?",
+          "answer": "Yes, r = −1."
+        },
+        {
+          "question": "The 3rd term of a GP is 12 and the 6th is 96. Find r.",
+          "answer": "r³ = 8 → r = 2."
+        }
+      ],
+      "key_facts": [
+        "Compound interest amounts form a GP."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "GP",
+          "sub_topic": "Growth and decay",
+          "detailed_content": "Population growing at 10% per year forms a GP with r = 1.1; a machine depreciating 20% per year forms a GP with r = 0.8.",
+          "key_concepts": [
+            "exponential growth"
+          ],
+          "formulas": [
+            "A = P rⁿ"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Reflection",
+      "overview": "Reflection of points in the x-axis, y-axis, origin and lines x = a, y = b; invariant points.",
+      "definitions": {
+        "Reflection": "A transformation producing the mirror image of a point in a line (or point).",
+        "Invariant point": "A point that remains unchanged under the transformation."
+      },
+      "key_concepts": {
+        "rules": "Mₓ(x, y) = (x, −y); M_y(x, y) = (−x, y); M_O(x, y) = (−x, −y); in x = a: (2a − x, y); in y = b: (x, 2b − y).",
+        "invariance": "Points on the mirror line are invariant."
+      },
+      "formulas": {
+        "Reflection in origin": "(x, y) → (−x, −y)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Reflection",
+          "question": "Reflect P(3, −4) in the y-axis and then in the origin.",
+          "answer": "M_y: (−3, −4); then origin: (3, 4)."
+        },
+        {
+          "topic": "Line",
+          "question": "Reflect (5, 2) in x = 1.",
+          "answer": "(2·1 − 5, 2) = (−3, 2)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Image of (−2, 5) in the x-axis?",
+          "answer": "(−2, −5)."
+        },
+        {
+          "question": "Which points are invariant under reflection in the y-axis?",
+          "answer": "All points with x = 0."
+        },
+        {
+          "question": "A point reflected in the x-axis gives (4, 7). Find the point.",
+          "answer": "(4, −7)."
+        },
+        {
+          "question": "Reflection in the x-axis followed by the y-axis equals which single reflection?",
+          "answer": "Reflection in the origin."
+        },
+        {
+          "question": "Find the image of (3, 3) in y = 1.",
+          "answer": "(3, −1)."
+        }
+      ],
+      "key_facts": [
+        "Reflection preserves distances and angles (it is an isometry)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Reflection",
+          "sub_topic": "Figures from images",
+          "detailed_content": "Plotting a point and its images in both axes and the origin gives the vertices of a rectangle centred at the origin; area questions often follow.",
+          "key_concepts": [
+            "symmetry"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Section and Mid-Point Formula",
+      "overview": "Dividing a line segment internally in a given ratio; mid-point and centroid.",
+      "definitions": {
+        "Section formula": "Coordinates of the point dividing the join of two points in ratio m : n.",
+        "Centroid": "Point of intersection of the medians of a triangle."
+      },
+      "key_concepts": {
+        "ratio_by_axis": "A point on the x-axis has y = 0; on the y-axis x = 0 — useful for finding ratios.",
+        "parallelogram": "Diagonals of a parallelogram bisect each other, so their mid-points coincide."
+      },
+      "formulas": {
+        "Section formula": "P = ((m x₂ + n x₁)/(m + n), (m y₂ + n y₁)/(m + n))",
+        "Mid-point": "((x₁ + x₂)/2, (y₁ + y₂)/2)",
+        "Centroid": "((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Section",
+          "question": "Find P dividing A(2, 3), B(8, 9) in 1 : 2.",
+          "answer": "x = (8 + 4)/3 = 4, y = (9 + 6)/3 = 5; P(4, 5)."
+        },
+        {
+          "topic": "Ratio by axis",
+          "question": "In what ratio does the x-axis divide A(3, −4), B(5, 6)?",
+          "answer": "y = (6m − 4n)/(m + n) = 0 → m : n = 2 : 3."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Mid-point of (−2, 4) and (6, 0)?",
+          "answer": "(2, 2)."
+        },
+        {
+          "question": "Centroid of (1, 2), (3, 4), (5, 0)?",
+          "answer": "(3, 2)."
+        },
+        {
+          "question": "One end of a segment is (4, 1) and its mid-point is (2, 3). Find the other end.",
+          "answer": "(0, 5)."
+        },
+        {
+          "question": "Find the point dividing (−1, 7), (4, −3) in 2 : 3.",
+          "answer": "((8 − 3)/5, (−6 + 21)/5) = (1, 3)."
+        },
+        {
+          "question": "Three vertices of a parallelogram ABCD are A(1, 2), B(4, 3), C(6, 6). Find D.",
+          "answer": "Mid-point of AC = (3.5, 4) = mid-point of BD → D(3, 5)."
+        }
+      ],
+      "key_facts": [
+        "The centroid divides each median in the ratio 2 : 1 from the vertex."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Coordinate geometry",
+          "sub_topic": "Trisection points",
+          "detailed_content": "The points of trisection of AB divide it in 1 : 2 and 2 : 1. Use the section formula twice.",
+          "key_concepts": [
+            "trisection"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Equation of a Line",
+      "overview": "Slope, inclination, intercepts, slope–intercept and point–slope forms; parallel and perpendicular lines.",
+      "definitions": {
+        "Inclination": "Angle θ the line makes with the positive x-axis.",
+        "Slope (gradient)": "m = tan θ.",
+        "y-intercept": "The y-coordinate where the line meets the y-axis."
+      },
+      "key_concepts": {
+        "parallel": "Parallel lines have equal slopes.",
+        "perpendicular": "Perpendicular lines have m₁m₂ = −1.",
+        "collinear": "Three points are collinear if slopes of AB and BC are equal."
+      },
+      "formulas": {
+        "Slope from two points": "m = (y₂ − y₁)/(x₂ − x₁)",
+        "Slope–intercept": "y = mx + c",
+        "Point–slope": "y − y₁ = m(x − x₁)",
+        "Slope of ax + by + c = 0": "m = −a/b"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Equation",
+          "question": "Find the line through (2, 3) and (4, 7).",
+          "answer": "m = 2; y − 3 = 2(x − 2) → y = 2x − 1."
+        },
+        {
+          "topic": "Perpendicular",
+          "question": "Find the line through (1, 1) perpendicular to y = 3x + 2.",
+          "answer": "m = −1/3; y − 1 = −1/3 (x − 1) → x + 3y = 4."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Slope of a line with inclination 45°?",
+          "answer": "tan 45° = 1."
+        },
+        {
+          "question": "Slope and y-intercept of 2x − 3y + 6 = 0?",
+          "answer": "y = 2x/3 + 2 → m = 2/3, c = 2."
+        },
+        {
+          "question": "Are (1, 2), (3, 6), (5, 10) collinear?",
+          "answer": "Slopes AB = 2, BC = 2; yes."
+        },
+        {
+          "question": "Find the equation of the x-axis.",
+          "answer": "y = 0."
+        },
+        {
+          "question": "Find k if kx + 2y = 5 is parallel to 3x − y = 1.",
+          "answer": "−k/2 = 3 → k = −6."
+        }
+      ],
+      "key_facts": [
+        "A vertical line has undefined slope; a horizontal line has slope 0."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Lines",
+          "sub_topic": "Perpendicular bisector",
+          "detailed_content": "To find the perpendicular bisector of AB: take its mid-point and the negative reciprocal of AB's slope, then use point–slope form.",
+          "key_concepts": [
+            "mid-point",
+            "slope"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Similarity",
+      "overview": "Similar triangles, criteria (AA, SAS, SSS), areas of similar triangles and applications to maps and models.",
+      "definitions": {
+        "Similar figures": "Figures with the same shape: corresponding angles equal and corresponding sides proportional.",
+        "Scale factor": "Ratio of corresponding lengths of image to object."
+      },
+      "key_concepts": {
+        "criteria": "AA (or AAA), SAS (one angle equal and including sides proportional), SSS (all sides proportional).",
+        "area_ratio": "Ratio of areas of similar triangles equals the square of the ratio of corresponding sides.",
+        "bpt": "A line parallel to one side of a triangle divides the other two sides proportionally."
+      },
+      "formulas": {
+        "Area ratio": "A₁/A₂ = (s₁/s₂)²",
+        "Map scale": "Actual area = map area × k²"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Area",
+          "question": "Two similar triangles have sides in ratio 3 : 5. Find the ratio of their areas.",
+          "answer": "9 : 25."
+        },
+        {
+          "topic": "Map",
+          "question": "On a map 1 cm = 2 km. A plot shows 3 cm². Find the actual area.",
+          "answer": "k = 2 km/cm; area = 3 × 4 = 12 km²."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "State the AA criterion.",
+          "answer": "If two angles of one triangle equal two angles of another, the triangles are similar."
+        },
+        {
+          "question": "In ΔABC, DE ∥ BC with AD = 2, DB = 3, AE = 4. Find EC.",
+          "answer": "2/3 = 4/EC → EC = 6."
+        },
+        {
+          "question": "Areas of two similar triangles are 64 and 121 cm². Find the ratio of their sides.",
+          "answer": "8 : 11."
+        },
+        {
+          "question": "A model ship is 1 : 200. The model is 50 cm long. Find the real length.",
+          "answer": "100 m."
+        },
+        {
+          "question": "Are all congruent triangles similar?",
+          "answer": "Yes; congruence is similarity with scale factor 1."
+        }
+      ],
+      "key_facts": [
+        "Ratio of volumes of similar solids = cube of the scale factor."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Similarity",
+          "sub_topic": "Measuring heights with shadows",
+          "detailed_content": "At the same time of day, a stick and a tower form similar triangles with their shadows, so height/shadow is the same for both.",
+          "key_concepts": [
+            "similar triangles"
+          ],
+          "formulas": [
+            "h₁/s₁ = h₂/s₂"
+          ],
+          "examples": [
+            "tower height"
+          ],
+          "experiment": "Measure your shadow and a tree's shadow to estimate the tree's height."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Loci",
+      "overview": "Locus definition and standard loci; constructions involving loci.",
+      "definitions": {
+        "Locus": "The path traced by a point moving under given conditions; the set of all points satisfying them."
+      },
+      "key_concepts": {
+        "standard_loci": "Points equidistant from two points: the perpendicular bisector. From two intersecting lines: the angle bisectors. At fixed distance from a point: a circle. At fixed distance from a line: a pair of parallel lines.",
+        "incentre_circumcentre": "Angle bisectors meet at the incentre; perpendicular bisectors of sides meet at the circumcentre."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Locus",
+          "question": "Describe the locus of points 3 cm from a point O.",
+          "answer": "A circle with centre O and radius 3 cm."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Locus of points equidistant from A and B?",
+          "answer": "The perpendicular bisector of AB."
+        },
+        {
+          "question": "Locus of the centre of a wheel rolling on a straight road?",
+          "answer": "A line parallel to the road at height equal to the radius."
+        },
+        {
+          "question": "Locus of points equidistant from two intersecting lines?",
+          "answer": "The pair of bisectors of the angles between them."
+        },
+        {
+          "question": "Where do the perpendicular bisectors of a triangle's sides meet?",
+          "answer": "At the circumcentre, equidistant from the vertices."
+        },
+        {
+          "question": "Locus of points equidistant from two parallel lines?",
+          "answer": "A line parallel to both, midway between them."
+        }
+      ],
+      "key_facts": [
+        "Loci questions usually combine with constructions using ruler and compasses."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Loci",
+          "sub_topic": "Finding a point by two loci",
+          "detailed_content": "A point equidistant from A and B and 4 cm from C lies where the perpendicular bisector of AB meets the circle of radius 4 cm about C — there may be 0, 1 or 2 such points.",
+          "key_concepts": [
+            "intersection of loci"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Circles",
+      "overview": "Angle properties, cyclic quadrilaterals, arcs and chords.",
+      "definitions": {
+        "Cyclic quadrilateral": "A quadrilateral whose vertices lie on a circle.",
+        "Segment": "Region between a chord and an arc.",
+        "Concyclic points": "Points lying on the same circle."
+      },
+      "key_concepts": {
+        "centre_angle": "The angle subtended by an arc at the centre is double the angle at any point on the remaining part of the circle.",
+        "same_segment": "Angles in the same segment are equal.",
+        "semicircle": "The angle in a semicircle is a right angle.",
+        "cyclic_quad": "Opposite angles of a cyclic quadrilateral are supplementary; an exterior angle equals the interior opposite angle."
+      },
+      "formulas": {
+        "Central angle": "∠AOB = 2∠ACB",
+        "Cyclic quadrilateral": "∠A + ∠C = 180°"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Cyclic quadrilateral",
+          "question": "In cyclic ABCD, ∠A = 75°. Find ∠C.",
+          "answer": "105°."
+        },
+        {
+          "topic": "Centre angle",
+          "question": "Arc AB subtends 110° at the centre. Find the angle at the circumference.",
+          "answer": "55°."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Angle in a semicircle?",
+          "answer": "90°."
+        },
+        {
+          "question": "Two chords equidistant from the centre are … ?",
+          "answer": "Equal."
+        },
+        {
+          "question": "In cyclic PQRS, exterior angle at R is 80°. Find ∠P.",
+          "answer": "80°."
+        },
+        {
+          "question": "Equal chords subtend … angles at the centre.",
+          "answer": "Equal."
+        },
+        {
+          "question": "If ∠ACB = 40° in the same segment as ∠ADB, find ∠ADB.",
+          "answer": "40°."
+        }
+      ],
+      "key_facts": [
+        "Thales is credited with the angle-in-a-semicircle theorem."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Circle theorems",
+          "sub_topic": "Chaining angle facts",
+          "detailed_content": "Many problems need two steps: use the centre-angle theorem to find one angle, then cyclic-quadrilateral or same-segment properties for the next. Marking equal angles on the figure helps.",
+          "key_concepts": [
+            "angle chasing"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Tangents and Intersecting Chords",
+      "overview": "Tangent properties, alternate segment theorem and intersecting chords/secants.",
+      "definitions": {
+        "Tangent": "A line touching a circle at exactly one point.",
+        "Secant": "A line cutting a circle at two points.",
+        "Point of contact": "The point where a tangent touches the circle."
+      },
+      "key_concepts": {
+        "radius_tangent": "The tangent at any point is perpendicular to the radius through that point.",
+        "equal_tangents": "Tangents from an external point are equal in length.",
+        "alternate_segment": "The angle between a tangent and a chord equals the angle in the alternate segment.",
+        "chords": "If chords AB and CD intersect at P, PA·PB = PC·PD."
+      },
+      "formulas": {
+        "Intersecting chords": "PA × PB = PC × PD",
+        "Tangent–secant": "PT² = PA × PB"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Tangent length",
+          "question": "From a point 13 cm from the centre, a tangent is drawn to a circle of radius 5 cm. Find its length.",
+          "answer": "√(169 − 25) = 12 cm."
+        },
+        {
+          "topic": "Chords",
+          "question": "Chords AB, CD meet at P inside a circle; PA = 4, PB = 6, PC = 3. Find PD.",
+          "answer": "24 = 3PD → PD = 8."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Angle between tangent and radius at the point of contact?",
+          "answer": "90°."
+        },
+        {
+          "question": "How many tangents can be drawn from a point outside a circle?",
+          "answer": "Two."
+        },
+        {
+          "question": "PT is a tangent and PAB a secant; PA = 4, AB = 5. Find PT.",
+          "answer": "PT² = 4 × 9 = 36 → PT = 6."
+        },
+        {
+          "question": "State the alternate segment theorem.",
+          "answer": "The angle between a tangent and a chord through the point of contact equals the angle in the alternate segment."
+        },
+        {
+          "question": "Two circles touch externally. How many common tangents?",
+          "answer": "Three."
+        }
+      ],
+      "key_facts": [
+        "The line joining the centre to an external point bisects the angle between the two tangents."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Tangents",
+          "sub_topic": "Incircle of a triangle",
+          "detailed_content": "Tangents from each vertex to the incircle are equal, so side lengths can be written in terms of three tangent lengths; this solves many perimeter problems.",
+          "key_concepts": [
+            "equal tangents"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Constructions",
+      "overview": "Constructing tangents, circumcircles and incircles of triangles and regular hexagons.",
+      "definitions": {
+        "Circumcircle": "Circle passing through all vertices of a polygon.",
+        "Incircle": "Circle touching all sides of a polygon internally."
+      },
+      "key_concepts": {
+        "tangent_construction": "To draw tangents from an external point P: join PO, bisect it at M, draw a circle with centre M and radius MO; it cuts the circle at the points of contact.",
+        "circumcircle": "Draw perpendicular bisectors of two sides; their meeting point is the circumcentre.",
+        "incircle": "Draw bisectors of two angles; their meeting point is the incentre; drop a perpendicular for the radius."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Steps",
+          "question": "List the steps to inscribe a circle in a triangle.",
+          "answer": "Construct the triangle; bisect two angles meeting at I; draw IM ⊥ a side; with centre I and radius IM draw the circle."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Where is the circumcentre of a right triangle?",
+          "answer": "At the mid-point of the hypotenuse."
+        },
+        {
+          "question": "Which lines are bisected for an incircle?",
+          "answer": "The angles of the triangle."
+        },
+        {
+          "question": "How is a regular hexagon inscribed in a circle?",
+          "answer": "Mark chords equal to the radius six times around the circle."
+        },
+        {
+          "question": "Why does the tangent construction work?",
+          "answer": "The angle in a semicircle on OP is 90°, so the radius is perpendicular to PT."
+        },
+        {
+          "question": "Measure what after constructing the circumcircle?",
+          "answer": "The circumradius, as asked."
+        }
+      ],
+      "key_facts": [
+        "Keep construction arcs visible; they are part of the answer."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Constructions",
+          "sub_topic": "Accuracy tips",
+          "detailed_content": "Use a sharp pencil, set compasses firmly and check that the third angle bisector also passes through the incentre — a good accuracy test.",
+          "key_concepts": [
+            "accuracy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Cylinder, Cone and Sphere",
+      "overview": "Surface area and volume of cylinders, cones, spheres, hemispheres and combinations; conversion of solids.",
+      "definitions": {
+        "Slant height": "Distance from the apex of a cone to any point on the circumference of the base: l = √(r² + h²).",
+        "Hemisphere": "Half of a sphere."
+      },
+      "key_concepts": {
+        "conversion": "When a solid is melted and recast, volume is conserved.",
+        "combined_solids": "Total surface area of a combination counts only exposed faces."
+      },
+      "formulas": {
+        "Cylinder": "CSA = 2πrh; TSA = 2πr(r + h); V = πr²h",
+        "Cone": "CSA = πrl; TSA = πr(l + r); V = ⅓πr²h",
+        "Sphere": "SA = 4πr²; V = 4/3 πr³",
+        "Hemisphere": "CSA = 2πr²; TSA = 3πr²; V = 2/3 πr³"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Recasting",
+          "question": "A metal sphere of radius 6 cm is melted into a cone of radius 6 cm. Find the cone's height.",
+          "answer": "4/3 π 216 = ⅓ π 36 h → h = 24 cm."
+        },
+        {
+          "topic": "Cone",
+          "question": "Find the CSA of a cone with r = 7 cm, h = 24 cm.",
+          "answer": "l = 25; CSA = 22/7 × 7 × 25 = 550 cm²."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Volume of a cylinder r = 7 cm, h = 10 cm?",
+          "answer": "22/7 × 49 × 10 = 1540 cm³."
+        },
+        {
+          "question": "Surface area of a sphere of radius 3.5 cm?",
+          "answer": "4 × 22/7 × 12.25 = 154 cm²."
+        },
+        {
+          "question": "How many spheres of radius 1 cm can be made from a sphere of radius 4 cm?",
+          "answer": "64."
+        },
+        {
+          "question": "Ratio of volumes of a cone and a cylinder of equal base and height?",
+          "answer": "1 : 3."
+        },
+        {
+          "question": "A toy is a cone on a hemisphere, both radius 3.5 cm, cone height 12 cm. Find its volume.",
+          "answer": "⅓π(12.25)(12) + ⅔π(42.875) = 154 + 89.83 ≈ 243.8 cm³."
+        }
+      ],
+      "key_facts": [
+        "Take π = 22/7 unless stated otherwise."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Mensuration",
+          "sub_topic": "Water level rise",
+          "detailed_content": "When a solid is dropped into a cylindrical vessel of water, the rise in water level × base area of vessel = volume of solid.",
+          "key_concepts": [
+            "displacement"
+          ],
+          "formulas": [
+            "πR² h = V_solid"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Trigonometrical Identities",
+      "overview": "Proving identities using fundamental relations; complementary angles.",
+      "definitions": {
+        "Trigonometric identity": "An equation involving trigonometric ratios that is true for all values of the angle for which it is defined."
+      },
+      "key_concepts": {
+        "fundamental": "sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ.",
+        "complementary": "sin(90° − θ) = cos θ, tan(90° − θ) = cot θ, sec(90° − θ) = cosec θ.",
+        "strategy": "Convert to sin and cos, simplify the more complicated side, use conjugates for 1 ± sin θ forms."
+      },
+      "formulas": {
+        "Pythagorean": "sin²θ + cos²θ = 1",
+        "Secant": "sec²θ − tan²θ = 1",
+        "Cosecant": "cosec²θ − cot²θ = 1"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Identity",
+          "question": "Prove (1 − cos²A) cosec²A = 1.",
+          "answer": "(sin²A)(1/sin²A) = 1."
+        },
+        {
+          "topic": "Complementary",
+          "question": "Evaluate sin 35°/cos 55°.",
+          "answer": "sin 35° = cos 55°, so 1."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Prove sec A − cos A = sin A tan A.",
+          "answer": "(1 − cos²A)/cos A = sin²A/cos A = sin A tan A."
+        },
+        {
+          "question": "Evaluate tan 20° tan 70°.",
+          "answer": "tan 20° cot 20° = 1."
+        },
+        {
+          "question": "Prove (sec²θ − 1)(cosec²θ − 1) = 1.",
+          "answer": "tan²θ × cot²θ = 1."
+        },
+        {
+          "question": "Simplify cos²θ + 1/(1 + cot²θ).",
+          "answer": "cos²θ + sin²θ = 1."
+        },
+        {
+          "question": "Prove √[(1 + sin θ)/(1 − sin θ)] = sec θ + tan θ.",
+          "answer": "Multiply by (1 + sin θ): √[(1 + sin θ)²/cos²θ] = (1 + sin θ)/cos θ."
+        }
+      ],
+      "key_facts": [
+        "Never cross-multiply both sides when proving; work on one side."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Trigonometry",
+          "sub_topic": "Standard angle values",
+          "detailed_content": "sin 0°, 30°, 45°, 60°, 90° = √0/2, √1/2, √2/2, √3/2, √4/2 — an easy pattern; cos values run in reverse.",
+          "key_concepts": [
+            "standard angles"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Heights and Distances",
+      "overview": "Angles of elevation and depression and solving problems with one or two right triangles.",
+      "definitions": {
+        "Angle of elevation": "Angle between the horizontal and the line of sight to an object above the eye.",
+        "Angle of depression": "Angle between the horizontal and the line of sight to an object below the eye."
+      },
+      "key_concepts": {
+        "equal_angles": "The angle of depression from A to B equals the angle of elevation from B to A (alternate angles).",
+        "method": "Draw a neat figure, identify right triangles and use tan for height–distance relations."
+      },
+      "formulas": {
+        "Height": "h = d tan θ"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Tower",
+          "question": "From a point 50 m from a tower's foot, the elevation is 60°. Find the height.",
+          "answer": "h = 50 tan 60° = 50√3 ≈ 86.6 m."
+        },
+        {
+          "topic": "Two angles",
+          "question": "Elevations of a tower from two points 20 m apart in line are 30° and 60°. Find the height.",
+          "answer": "h = x√3 and h = (x + 20)/√3 → 3x = x + 20 → x = 10; h = 10√3 ≈ 17.32 m."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "A kite string 100 m long makes 30° with the ground. Find the kite's height.",
+          "answer": "100 sin 30° = 50 m."
+        },
+        {
+          "question": "From a 75 m cliff the depression of a boat is 45°. Find the distance.",
+          "answer": "75 m."
+        },
+        {
+          "question": "A ladder makes 60° with the ground and reaches 6√3 m up a wall. Find its length.",
+          "answer": "6√3/sin 60° = 12 m."
+        },
+        {
+          "question": "The shadow of a pole equals its height. Find the Sun's elevation.",
+          "answer": "45°."
+        },
+        {
+          "question": "As the Sun's elevation rises, what happens to a shadow?",
+          "answer": "It becomes shorter."
+        }
+      ],
+      "key_facts": [
+        "Use √3 ≈ 1.732 and √2 ≈ 1.414."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Applications",
+          "sub_topic": "Clinometer",
+          "detailed_content": "A clinometer measures the angle of elevation. Knowing the distance to a building's base, its height = eye height + d tan θ.",
+          "key_concepts": [
+            "clinometer"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a clinometer from a protractor and a weighted string."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Graphical Representation",
+      "overview": "Histograms, ogives and finding median, quartiles and percentiles from an ogive.",
+      "definitions": {
+        "Histogram": "Bar diagram of continuous class intervals with no gaps.",
+        "Ogive": "Cumulative frequency curve.",
+        "Quartiles": "Values dividing data into four equal parts."
+      },
+      "key_concepts": {
+        "mode_histogram": "Mode is estimated from a histogram by drawing crossing lines inside the tallest bar.",
+        "ogive_reading": "Median = value at n/2; Q1 at n/4; Q3 at 3n/4; interquartile range = Q3 − Q1."
+      },
+      "formulas": {
+        "Interquartile range": "IQR = Q₃ − Q₁"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Ogive",
+          "question": "For n = 80, at which cumulative frequency is the median read?",
+          "answer": "At 40 (n/2)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "What does the x-axis of an ogive show?",
+          "answer": "Upper class boundaries."
+        },
+        {
+          "question": "How is the mode found from a histogram?",
+          "answer": "Join the tops of the tallest bar to the adjacent bars crosswise; the intersection's x-value gives the mode."
+        },
+        {
+          "question": "For n = 120 find positions of Q1 and Q3.",
+          "answer": "30th and 90th values."
+        },
+        {
+          "question": "Why are no gaps left in a histogram?",
+          "answer": "Data is continuous."
+        },
+        {
+          "question": "Define the 70th percentile.",
+          "answer": "The value below which 70% of observations lie."
+        }
+      ],
+      "key_facts": [
+        "Discontinuous classes must be converted to boundaries before drawing."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Statistics",
+          "sub_topic": "Drawing an ogive",
+          "detailed_content": "Find cumulative frequencies, plot (upper boundary, cf) points, start from (lower boundary of first class, 0) and join with a free-hand smooth curve.",
+          "key_concepts": [
+            "cumulative frequency"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Measures of Central Tendency",
+      "overview": "Mean (direct, short-cut, step-deviation), median and mode of ungrouped and grouped data.",
+      "definitions": {
+        "Mean": "Sum of observations ÷ number of observations.",
+        "Median": "Middle value of arranged data.",
+        "Mode": "Most frequently occurring value."
+      },
+      "key_concepts": {
+        "median_odd_even": "n odd: median = ((n + 1)/2)th; n even: average of (n/2)th and (n/2 + 1)th.",
+        "methods": "Short-cut uses an assumed mean A; step-deviation also divides by class width."
+      },
+      "formulas": {
+        "Direct": "x̄ = Σfx/Σf",
+        "Short-cut": "x̄ = A + Σfd/Σf",
+        "Step-deviation": "x̄ = A + (Σft/Σf) × i"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Mean",
+          "question": "Find the mean of 4, 7, 9, 10, 15.",
+          "answer": "45/5 = 9."
+        },
+        {
+          "topic": "Median",
+          "question": "Median of 3, 8, 5, 12, 6, 9?",
+          "answer": "Ordered: 3, 5, 6, 8, 9, 12 → (6 + 8)/2 = 7."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Mode of 2, 3, 3, 5, 5, 5, 7?",
+          "answer": "5."
+        },
+        {
+          "question": "The mean of 5 numbers is 18. If one is removed the mean becomes 16. Find the removed number.",
+          "answer": "90 − 64 = 26."
+        },
+        {
+          "question": "Find the mean with A = 25: x = 15, 25, 35; f = 2, 5, 3.",
+          "answer": "Σfd = −20 + 0 + 30 = 10; x̄ = 25 + 10/10 = 26."
+        },
+        {
+          "question": "Which measure is best for shoe sizes?",
+          "answer": "Mode."
+        },
+        {
+          "question": "Which measure is affected most by extreme values?",
+          "answer": "Mean."
+        }
+      ],
+      "key_facts": [
+        "Step-deviation method reduces calculations for large values."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Statistics",
+          "sub_topic": "Choosing an average",
+          "detailed_content": "Use mean for balanced data, median when extreme values exist (e.g. incomes) and mode for categories or most popular items.",
+          "key_concepts": [
+            "mean",
+            "median",
+            "mode"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Probability",
+      "overview": "Random experiments, sample space, events and probability of simple events (coins, dice, cards).",
+      "definitions": {
+        "Experiment": "An action with well-defined outcomes.",
+        "Sample space": "Set of all possible outcomes.",
+        "Event": "A subset of the sample space.",
+        "Complementary event": "Event 'not E', with P(not E) = 1 − P(E)."
+      },
+      "key_concepts": {
+        "range": "0 ≤ P(E) ≤ 1; impossible event has 0, sure event 1.",
+        "cards": "A pack has 52 cards: 4 suits of 13; 26 red, 26 black; 12 face cards."
+      },
+      "formulas": {
+        "Probability": "P(E) = favourable outcomes / total outcomes",
+        "Complement": "P(E) + P(not E) = 1"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Dice",
+          "question": "Find the probability of getting a prime on a die.",
+          "answer": "{2, 3, 5}: 3/6 = 1/2."
+        },
+        {
+          "topic": "Two coins",
+          "question": "Probability of at least one head with two coins?",
+          "answer": "3/4."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Probability of a king from a pack?",
+          "answer": "4/52 = 1/13."
+        },
+        {
+          "question": "Probability of sum 7 with two dice?",
+          "answer": "6/36 = 1/6."
+        },
+        {
+          "question": "A bag has 3 red and 5 blue balls. P(red)?",
+          "answer": "3/8."
+        },
+        {
+          "question": "Can a probability be 1.2?",
+          "answer": "No; it lies between 0 and 1."
+        },
+        {
+          "question": "P(not E) if P(E) = 0.35?",
+          "answer": "0.65."
+        }
+      ],
+      "key_facts": [
+        "Total outcomes with two dice = 36; with three coins = 8."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Probability",
+          "sub_topic": "Experimental vs theoretical",
+          "detailed_content": "Tossing a coin 20 times may give 12 heads, but as the number of tosses grows, the fraction of heads approaches 1/2 — the theoretical probability.",
+          "key_concepts": [
+            "law of large numbers"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Toss a coin 50 times and compare the observed fraction of heads with 0.5."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 1,
+    "subject": "Computer",
+    "textbook": "ICSE Class 1 Computer Studies (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 1 Computer dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "What is a Computer?",
+      "overview": "A computer is a machine that helps us work, learn and play.",
+      "definitions": {
+        "Computer": "An electronic machine that works on our instructions.",
+        "Machine": "Something that helps us do work easily."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is a computer a machine?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Name one thing we can do on a computer.",
+          "answer": "Play games / draw / learn."
+        },
+        {
+          "question": "Does a computer work without electricity?",
+          "answer": "No (a laptop uses a charged battery)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "What is a Computer?",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'What is a Computer?': List machines at home and circle the computer.",
+          "key_concepts": [
+            "Computer",
+            "Machine"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "List machines at home and circle the computer."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Parts of a Computer",
+      "overview": "Monitor, keyboard, mouse and CPU.",
+      "definitions": {
+        "Monitor": "Shows pictures and words, like a TV screen.",
+        "Keyboard": "Used to type letters and numbers.",
+        "Mouse": "Used to point and click.",
+        "CPU": "The brain of the computer."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which part looks like a TV?",
+          "answer": "Monitor."
+        },
+        {
+          "question": "Which part is called the brain?",
+          "answer": "CPU."
+        },
+        {
+          "question": "Which part do we use to type?",
+          "answer": "Keyboard."
+        },
+        {
+          "question": "Which part has buttons to click?",
+          "answer": "Mouse."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Parts of a Computer",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Parts of a Computer': Label a picture of a computer's parts.",
+          "key_concepts": [
+            "Monitor",
+            "Keyboard",
+            "Mouse",
+            "CPU"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Label a picture of a computer's parts."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Uses of Computers",
+      "overview": "Computers at home, school, shops, banks and hospitals.",
+      "definitions": {
+        "Uses": "Ways in which something helps us."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How does a computer help at school?",
+          "answer": "Learning and making projects."
+        },
+        {
+          "question": "Name a place where computers print bills.",
+          "answer": "A shop."
+        },
+        {
+          "question": "Can we watch cartoons on a computer?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Uses of Computers",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Uses of Computers': Talk about where you have seen computers.",
+          "key_concepts": [
+            "Uses"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Talk about where you have seen computers."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Using the Mouse and Keyboard",
+      "overview": "Click, double-click, drag; letter and number keys, spacebar, enter.",
+      "definitions": {
+        "Click": "Pressing the left mouse button once.",
+        "Spacebar": "Longest key; gives a space between words."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which is the longest key?",
+          "answer": "Spacebar."
+        },
+        {
+          "question": "How do we open an icon?",
+          "answer": "By double-clicking."
+        },
+        {
+          "question": "Which key takes us to the next line?",
+          "answer": "Enter."
+        },
+        {
+          "question": "How many buttons does a common mouse have?",
+          "answer": "Two (left and right) and a wheel."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Using the Mouse and Keyboard",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Using the Mouse and Keyboard': Type your name using the keyboard.",
+          "key_concepts": [
+            "Click",
+            "Spacebar"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Type your name using the keyboard."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Drawing with Paint",
+      "overview": "Using a drawing program to draw shapes and fill colours.",
+      "definitions": {
+        "Paint": "A program for drawing and colouring.",
+        "Fill tool": "Pours colour into a closed shape."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which tool fills colour?",
+          "answer": "Fill (bucket) tool."
+        },
+        {
+          "question": "Can we draw a circle in Paint?",
+          "answer": "Yes, with the oval/ellipse tool."
+        },
+        {
+          "question": "How do we undo a mistake?",
+          "answer": "Press Ctrl + Z or click Undo."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Drawing with Paint",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Drawing with Paint': Draw and colour a house in Paint.",
+          "key_concepts": [
+            "Paint",
+            "Fill tool"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw and colour a house in Paint."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Taking Care of Computers",
+      "overview": "Rules for using computers safely and carefully.",
+      "definitions": {
+        "Care": "Looking after something properly."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Should we eat near a computer?",
+          "answer": "No."
+        },
+        {
+          "question": "Should we touch the computer with wet hands?",
+          "answer": "No."
+        },
+        {
+          "question": "Why cover a computer?",
+          "answer": "To keep dust away."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Taking Care of Computers",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Taking Care of Computers': Make a 'computer lab rules' poster.",
+          "key_concepts": [
+            "Care"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a 'computer lab rules' poster."
+        }
+      ]
+    }
+  ]
+}

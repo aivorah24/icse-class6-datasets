@@ -1,0 +1,268 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 2,
+    "subject": "Computer",
+    "textbook": "ICSE Class 2 Computer Studies (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 2 Computer dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Computer: A Smart Machine",
+      "overview": "What computers can do, what they cannot do, and why they are useful.",
+      "definitions": {
+        "Smart machine": "A machine that can do many jobs quickly."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Can a computer think on its own?",
+          "answer": "No, it follows instructions."
+        },
+        {
+          "question": "Name two things a computer does.",
+          "answer": "Calculate and store data."
+        },
+        {
+          "question": "Does a computer get tired?",
+          "answer": "No."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Computer: A Smart Machine",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Computer: A Smart Machine': Compare a calculator, a fan and a computer.",
+          "key_concepts": [
+            "Smart machine"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Compare a calculator, a fan and a computer."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Parts of a Computer",
+      "overview": "Monitor, CPU, keyboard, mouse, speakers and printer.",
+      "definitions": {
+        "Printer": "Prints on paper.",
+        "Speakers": "Give sound."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which part prints on paper?",
+          "answer": "Printer."
+        },
+        {
+          "question": "Which part gives sound?",
+          "answer": "Speakers."
+        },
+        {
+          "question": "Where is data processed?",
+          "answer": "CPU."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Parts of a Computer",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Parts of a Computer': Match parts with their jobs.",
+          "key_concepts": [
+            "Printer",
+            "Speakers"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Match parts with their jobs."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Keyboard",
+      "overview": "Alphabet, number, arrow keys, Enter, Backspace, Caps Lock, Spacebar.",
+      "definitions": {
+        "Backspace": "Erases the letter to the left.",
+        "Caps Lock": "Types capital letters."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which key types capital letters continuously?",
+          "answer": "Caps Lock."
+        },
+        {
+          "question": "Which key erases a letter?",
+          "answer": "Backspace."
+        },
+        {
+          "question": "How many arrow keys?",
+          "answer": "Four."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "The Keyboard",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'The Keyboard': Type the days of the week.",
+          "key_concepts": [
+            "Backspace",
+            "Caps Lock"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Type the days of the week."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The Mouse",
+      "overview": "Parts and actions: click, double-click, right-click, drag and drop.",
+      "definitions": {
+        "Drag and drop": "Holding the mouse button, moving, then releasing."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which action opens a file?",
+          "answer": "Double-click."
+        },
+        {
+          "question": "What is right-click used for?",
+          "answer": "To show more options."
+        },
+        {
+          "question": "What is a cursor?",
+          "answer": "The pointer on the screen."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "The Mouse",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'The Mouse': Play a drag-and-drop puzzle game.",
+          "key_concepts": [
+            "Drag and drop"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Play a drag-and-drop puzzle game."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Fun with Paint",
+      "overview": "Pencil, brush, shapes, eraser, fill and colour tools.",
+      "definitions": {
+        "Eraser tool": "Rubs out parts of a drawing.",
+        "Brush tool": "Paints with different strokes."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which tool rubs out?",
+          "answer": "Eraser."
+        },
+        {
+          "question": "How do we draw a straight line?",
+          "answer": "Use the line tool."
+        },
+        {
+          "question": "How do we save a drawing?",
+          "answer": "Click File → Save."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Fun with Paint",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Fun with Paint': Draw a garden scene.",
+          "key_concepts": [
+            "Eraser tool",
+            "Brush tool"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw a garden scene."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Starting and Shutting Down",
+      "overview": "Switching on, logging in and shutting down properly.",
+      "definitions": {
+        "Shut down": "Properly switching off a computer."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why should we shut down properly?",
+          "answer": "To protect files and the computer."
+        },
+        {
+          "question": "What do we switch on first?",
+          "answer": "The main power, then the CPU and monitor."
+        },
+        {
+          "question": "Where is the Shut down option?",
+          "answer": "In the Start menu."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Starting and Shutting Down",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Starting and Shutting Down': Practise the steps with your teacher.",
+          "key_concepts": [
+            "Shut down"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Practise the steps with your teacher."
+        }
+      ]
+    }
+  ]
+}

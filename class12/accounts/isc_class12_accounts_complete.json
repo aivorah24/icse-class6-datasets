@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Accounts",
+    "textbook": "ISC Accounts Class XII (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ISC Class 12 Accounts dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Partnership: Fundamentals",
+      "overview": "Partnership deed, provisions in absence of deed, profit and loss appropriation account, interest on capital and drawings, fixed and fluctuating capitals, guarantee of profit.",
+      "definitions": {},
+      "key_concepts": {
+        "no_deed": "Equal profit sharing, no interest on capital, 6% p.a. interest on partners' loans, no salary.",
+        "capitals": "Fixed capital method uses separate current accounts."
+      },
+      "formulas": {
+        "Interest on drawings (equal monthly, beginning)": "Total × rate × 6.5/12",
+        "Interest on drawings (end of month)": "Total × rate × 5.5/12"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Interest on partner's loan in absence of deed?",
+          "answer": "6% p.a."
+        },
+        {
+          "question": "Where is interest on capital shown?",
+          "answer": "Debit side of P&L Appropriation A/c."
+        },
+        {
+          "question": "What is a partnership deed?",
+          "answer": "Written agreement of partnership terms."
+        },
+        {
+          "question": "Average period for equal drawings at middle of each month?",
+          "answer": "6 months."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Partnership",
+          "sub_topic": "Past adjustments",
+          "detailed_content": "Errors in earlier appropriations are corrected through partners' capital accounts by a single adjustment entry.",
+          "key_concepts": [
+            "adjustment"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Goodwill",
+      "overview": "Nature, factors affecting, methods of valuation — average profit, super profit, capitalisation.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Average profit": "Goodwill = average profit × number of years' purchase",
+        "Super profit": "Super profit = average profit − normal profit",
+        "Capitalisation": "Goodwill = capitalised value of average profit − net assets"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Super profit",
+          "question": "Average profit ₹60,000, normal profit ₹40,000; goodwill at 3 years' purchase?",
+          "answer": "Super profit 20,000 × 3 = ₹60,000."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Is goodwill a fictitious asset?",
+          "answer": "No, it is intangible."
+        },
+        {
+          "question": "Name one factor affecting goodwill.",
+          "answer": "Location."
+        },
+        {
+          "question": "When is goodwill valued?",
+          "answer": "On change in profit ratio, admission, retirement or death."
+        },
+        {
+          "question": "What is normal profit?",
+          "answer": "Capital employed × normal rate of return."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Goodwill",
+          "sub_topic": "Hidden goodwill",
+          "detailed_content": "If a new partner's capital implies a higher firm value than net assets, the difference is hidden goodwill.",
+          "key_concepts": [
+            "hidden goodwill"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reconstitution: Admission, Retirement and Death of a Partner",
+      "overview": "New and sacrificing/gaining ratios, revaluation account, treatment of goodwill and reserves, capital adjustment, settlement of retiring/deceased partner.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Sacrificing ratio": "Old ratio − New ratio",
+        "Gaining ratio": "New ratio − Old ratio"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who compensates for goodwill on admission?",
+          "answer": "New partner to sacrificing partners."
+        },
+        {
+          "question": "Purpose of revaluation account?",
+          "answer": "Record changes in values of assets and liabilities."
+        },
+        {
+          "question": "Who pays retiring partner's goodwill share?",
+          "answer": "Gaining partners."
+        },
+        {
+          "question": "How are accumulated reserves treated?",
+          "answer": "Distributed to old partners in old ratio."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Reconstitution",
+          "sub_topic": "Executor's account",
+          "detailed_content": "Amount due to a deceased partner is transferred to the executor's account.",
+          "key_concepts": [
+            "executor"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Dissolution of Partnership Firm",
+      "overview": "Modes of dissolution, realisation account, settlement of accounts.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which account records sale of assets on dissolution?",
+          "answer": "Realisation account."
+        },
+        {
+          "question": "Order of payment on dissolution?",
+          "answer": "Outside liabilities, partners' loans, capital, then surplus."
+        },
+        {
+          "question": "Is dissolution of partnership same as dissolution of firm?",
+          "answer": "No."
+        },
+        {
+          "question": "Who bears realisation loss?",
+          "answer": "Partners in profit ratio."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Dissolution",
+          "sub_topic": "Garner vs Murray",
+          "detailed_content": "Deficiency of an insolvent partner is borne by solvent partners in capital ratio (where applicable).",
+          "key_concepts": [
+            "insolvency"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Company Accounts: Shares and Debentures",
+      "overview": "Issue of shares at par/premium, calls in arrears/advance, forfeiture and reissue; issue and redemption of debentures.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where is securities premium shown?",
+          "answer": "Under Reserves and Surplus."
+        },
+        {
+          "question": "What is forfeiture?",
+          "answer": "Cancellation of shares for non-payment of calls."
+        },
+        {
+          "question": "Can a company issue shares at a discount?",
+          "answer": "Only sweat equity, under law."
+        },
+        {
+          "question": "What is a debenture?",
+          "answer": "Acknowledgement of debt with fixed interest."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Company",
+          "sub_topic": "Over-subscription",
+          "detailed_content": "Excess applications are rejected, refunded or allotted pro rata.",
+          "key_concepts": [
+            "pro rata"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Analysis of Financial Statements",
+      "overview": "Comparative and common-size statements, accounting ratios, cash flow statement.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Current ratio": "Current assets/current liabilities",
+        "Quick ratio": "Quick assets/current liabilities",
+        "Debt–equity": "Long-term debt/equity",
+        "Net profit ratio": "Net profit/revenue × 100",
+        "Inventory turnover": "COGS/average inventory"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Ideal current ratio?",
+          "answer": "2:1."
+        },
+        {
+          "question": "Ideal quick ratio?",
+          "answer": "1:1."
+        },
+        {
+          "question": "Cash flow from operating activities includes?",
+          "answer": "Cash from sales and payments to suppliers."
+        },
+        {
+          "question": "Is depreciation added back in indirect method?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Analysis",
+          "sub_topic": "Limitations of ratios",
+          "detailed_content": "Ratios ignore qualitative factors and inflation and depend on accounting policies.",
+          "key_concepts": [
+            "limitations"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

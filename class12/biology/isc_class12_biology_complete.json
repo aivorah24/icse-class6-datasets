@@ -1,0 +1,438 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Biology",
+    "textbook": "ISC Biology Class XII (CISCE syllabus; Trueman / Nootan ISC texts)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 9,
+    "description": "ISC Class 12 Biology dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 9,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Reproduction in Organisms and Sexual Reproduction in Flowering Plants",
+      "overview": "Asexual and sexual reproduction; flower structure, microsporogenesis, megasporogenesis, pollination, double fertilisation, seed and fruit development, apomixis and polyembryony.",
+      "definitions": {
+        "Double fertilisation": "One male gamete fuses with egg (zygote) and the other with polar nuclei (triple fusion → endosperm).",
+        "Apomixis": "Seed formation without fertilisation.",
+        "Polyembryony": "More than one embryo in a seed."
+      },
+      "key_concepts": {
+        "pollination": "Self (autogamy, geitonogamy) and cross (xenogamy) by wind, water, insects.",
+        "outbreeding": "Dichogamy, self-incompatibility and unisexuality prevent self-pollination."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Ploidy of endosperm in angiosperms?",
+          "answer": "Triploid (3n)."
+        },
+        {
+          "question": "What is geitonogamy?",
+          "answer": "Pollination between flowers of the same plant."
+        },
+        {
+          "question": "Example of a false fruit?",
+          "answer": "Apple."
+        },
+        {
+          "question": "What is parthenocarpy?",
+          "answer": "Fruit formation without fertilisation (seedless fruits)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Plant reproduction",
+          "sub_topic": "Pollen–pistil interaction",
+          "detailed_content": "Compatible pollen grows a tube through the style; incompatible pollen is rejected chemically.",
+          "key_concepts": [
+            "self-incompatibility"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Human Reproduction and Reproductive Health",
+      "overview": "Male and female reproductive systems, gametogenesis, menstrual cycle, fertilisation, pregnancy, parturition; contraception, STIs, infertility and ART.",
+      "definitions": {},
+      "key_concepts": {
+        "menstrual_cycle": "Menstrual, follicular, ovulatory (LH surge ~day 14) and luteal phases.",
+        "contraception": "Barrier, IUDs, oral pills, surgical methods.",
+        "art": "IVF, ZIFT, GIFT, ICSI."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Hormone causing ovulation?",
+          "answer": "LH."
+        },
+        {
+          "question": "Where does fertilisation occur?",
+          "answer": "Ampullary region of the fallopian tube."
+        },
+        {
+          "question": "Name a copper-releasing IUD.",
+          "answer": "Cu-T."
+        },
+        {
+          "question": "What is amniocentesis?",
+          "answer": "Testing amniotic fluid to detect foetal disorders."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Reproduction",
+          "sub_topic": "Placenta",
+          "detailed_content": "The placenta exchanges nutrients, gases and wastes and secretes hormones (hCG, hPL, progesterone).",
+          "key_concepts": [
+            "placenta"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Principles of Inheritance and Variation",
+      "overview": "Mendel's laws, incomplete dominance, co-dominance, multiple alleles, chromosomal theory, linkage, sex determination, mutations and genetic disorders.",
+      "definitions": {},
+      "key_concepts": {
+        "mendel": "Laws of dominance, segregation and independent assortment.",
+        "ratios": "Monohybrid 3:1, dihybrid 9:3:3:1, test cross 1:1.",
+        "disorders": "Haemophilia, colour blindness (X-linked), sickle-cell anaemia (autosomal recessive), Down's syndrome (trisomy 21)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Phenotypic ratio in F2 of a dihybrid cross?",
+          "answer": "9:3:3:1."
+        },
+        {
+          "question": "Example of co-dominance?",
+          "answer": "AB blood group."
+        },
+        {
+          "question": "Sex determination in birds?",
+          "answer": "ZW (female heterogametic)."
+        },
+        {
+          "question": "Karyotype in Turner's syndrome?",
+          "answer": "45, XO."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Genetics",
+          "sub_topic": "Pedigree analysis",
+          "detailed_content": "Tracing traits through family trees reveals dominant, recessive and sex-linked inheritance.",
+          "key_concepts": [
+            "pedigree"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Molecular Basis of Inheritance",
+      "overview": "DNA structure, replication, transcription, genetic code, translation, lac operon, Human Genome Project, DNA fingerprinting.",
+      "definitions": {},
+      "key_concepts": {
+        "replication": "Semi-conservative (Meselson–Stahl).",
+        "central_dogma": "DNA → RNA → protein.",
+        "lac_operon": "Inducible operon; lactose inactivates the repressor."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who proved DNA replication is semi-conservative?",
+          "answer": "Meselson and Stahl."
+        },
+        {
+          "question": "Start codon?",
+          "answer": "AUG."
+        },
+        {
+          "question": "What is DNA fingerprinting based on?",
+          "answer": "VNTRs (repetitive DNA)."
+        },
+        {
+          "question": "Enzyme for transcription?",
+          "answer": "RNA polymerase."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Molecular genetics",
+          "sub_topic": "Genetic code features",
+          "detailed_content": "Triplet, degenerate, universal, non-overlapping and commaless.",
+          "key_concepts": [
+            "genetic code"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Evolution",
+      "overview": "Origin of life, evidences, Darwinism, mutation theory, Hardy–Weinberg principle, human evolution.",
+      "definitions": {},
+      "key_concepts": {
+        "evidences": "Fossils, homologous and analogous organs, embryology, molecular evidence.",
+        "hardy_weinberg": "p² + 2pq + q² = 1 in absence of evolutionary forces."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Example of homologous organs?",
+          "answer": "Forelimbs of human and whale."
+        },
+        {
+          "question": "Who proposed mutation theory?",
+          "answer": "Hugo de Vries."
+        },
+        {
+          "question": "What is genetic drift?",
+          "answer": "Random change in allele frequency in small populations."
+        },
+        {
+          "question": "Industrial melanism shows?",
+          "answer": "Natural selection."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Evolution",
+          "sub_topic": "Adaptive radiation",
+          "detailed_content": "Darwin's finches diversified to fill different niches from a common ancestor.",
+          "key_concepts": [
+            "adaptive radiation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Human Health and Disease",
+      "overview": "Common diseases, immunity, AIDS, cancer, drugs and alcohol abuse.",
+      "definitions": {},
+      "key_concepts": {
+        "immunity": "Innate and acquired; active and passive; humoral (B cells, antibodies) and cell-mediated (T cells).",
+        "diseases": "Typhoid, pneumonia, malaria, dengue, ringworm, ascariasis."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Causative agent of malaria?",
+          "answer": "Plasmodium."
+        },
+        {
+          "question": "Cells attacked by HIV?",
+          "answer": "Helper T cells."
+        },
+        {
+          "question": "Test for typhoid?",
+          "answer": "Widal test."
+        },
+        {
+          "question": "What is an allergy?",
+          "answer": "Exaggerated immune response to allergens."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Health",
+          "sub_topic": "Vaccination",
+          "detailed_content": "Vaccines train memory cells for faster secondary responses.",
+          "key_concepts": [
+            "vaccine"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Strategies for Enhancement in Food Production and Microbes in Human Welfare",
+      "overview": "Plant breeding, tissue culture, single cell protein, animal husbandry; microbes in food, industry, sewage treatment, biogas, biocontrol and biofertilisers.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is micropropagation?",
+          "answer": "Producing many plants by tissue culture."
+        },
+        {
+          "question": "Microbe in curd?",
+          "answer": "Lactobacillus."
+        },
+        {
+          "question": "Biofertiliser example?",
+          "answer": "Rhizobium / Azotobacter."
+        },
+        {
+          "question": "Source of penicillin?",
+          "answer": "Penicillium notatum."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Microbes",
+          "sub_topic": "Sewage treatment",
+          "detailed_content": "Primary treatment removes solids; secondary uses aerobic microbes (flocs) to reduce BOD.",
+          "key_concepts": [
+            "activated sludge"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Biotechnology: Principles, Processes and Applications",
+      "overview": "Restriction enzymes, vectors, PCR, gel electrophoresis, recombinant DNA; GM crops, gene therapy, transgenic animals, ethics.",
+      "definitions": {},
+      "key_concepts": {
+        "tools": "Restriction enzymes (EcoRI), ligase, plasmid vectors, competent hosts.",
+        "applications": "Bt cotton, Golden rice, recombinant insulin, gene therapy for ADA deficiency."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is a palindromic sequence?",
+          "answer": "Sequence reading the same on both strands in 5′→3′ direction."
+        },
+        {
+          "question": "Enzyme for joining DNA?",
+          "answer": "DNA ligase."
+        },
+        {
+          "question": "What does PCR do?",
+          "answer": "Amplifies DNA."
+        },
+        {
+          "question": "Bt toxin comes from?",
+          "answer": "Bacillus thuringiensis."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Biotech",
+          "sub_topic": "Biopiracy",
+          "detailed_content": "Use of bio-resources without compensating the source country; patents like Basmati raised concerns.",
+          "key_concepts": [
+            "ethics"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Ecology: Organisms, Populations, Ecosystem, Biodiversity and Environmental Issues",
+      "overview": "Population attributes and growth, interactions, ecosystem structure and energy flow, ecological pyramids, biodiversity and conservation, pollution.",
+      "definitions": {},
+      "key_concepts": {
+        "growth_models": "Exponential (J-shaped) and logistic (S-shaped) growth.",
+        "interactions": "Mutualism, competition, predation, parasitism, commensalism, amensalism.",
+        "conservation": "In situ (national parks, biosphere reserves) and ex situ (zoos, seed banks)."
+      },
+      "formulas": {
+        "Logistic growth": "dN/dt = rN(K − N)/K",
+        "10% law": "About 10% of energy passes to the next trophic level"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Pyramid of energy is always?",
+          "answer": "Upright."
+        },
+        {
+          "question": "Example of mutualism?",
+          "answer": "Lichens / mycorrhiza."
+        },
+        {
+          "question": "What is a biodiversity hotspot?",
+          "answer": "Region with high endemism under threat."
+        },
+        {
+          "question": "Main greenhouse gas?",
+          "answer": "CO₂."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Ecology",
+          "sub_topic": "Ecosystem services",
+          "detailed_content": "Pollination, climate regulation and water purification are natural services worth enormous value.",
+          "key_concepts": [
+            "services"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

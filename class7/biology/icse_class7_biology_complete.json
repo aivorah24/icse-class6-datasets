@@ -1,0 +1,444 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 7,
+    "subject": "Biology",
+    "textbook": "Concise Biology - Selina Publishers (ICSE Class 7 syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 7,
+    "description": "ICSE Class 7 Biology dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 7,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Plant and Animal Tissues",
+      "overview": "Meaning of tissues; plant tissues (meristematic and permanent) and animal tissues (epithelial, connective, muscular, nervous).",
+      "definitions": {
+        "Tissue": "A group of similar cells performing a particular function.",
+        "Meristematic tissue": "Plant tissue whose cells keep dividing, found at root and shoot tips.",
+        "Permanent tissue": "Plant tissue whose cells have stopped dividing and taken a definite shape and function.",
+        "Xylem": "Tissue carrying water and minerals from roots to leaves.",
+        "Phloem": "Tissue carrying food from leaves to other parts.",
+        "Epithelial tissue": "Animal tissue covering body surfaces and lining organs.",
+        "Connective tissue": "Animal tissue joining and supporting body parts, e.g. bone, blood.",
+        "Neuron": "Nerve cell that carries messages."
+      },
+      "key_concepts": {
+        "division_of_labour": "In multicellular organisms different tissues do different jobs, making the body efficient.",
+        "plant_vs_animal": "Plants have more dead supporting tissue (for standing upright); animals have more living tissue for movement.",
+        "muscle_types": "Striated (voluntary, limbs), smooth (involuntary, stomach) and cardiac (heart, never tires)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Identify the tissue",
+          "question": "Which tissue makes a plant grow taller?",
+          "answer": "Apical meristem at the shoot tip."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Define tissue.",
+          "answer": "A group of similar cells performing a common function."
+        },
+        {
+          "question": "Name the tissue that carries food in plants.",
+          "answer": "Phloem."
+        },
+        {
+          "question": "Why is blood called a connective tissue?",
+          "answer": "It connects all parts of the body by carrying materials, and has cells in a fluid matrix."
+        },
+        {
+          "question": "Which muscle works throughout life without tiring?",
+          "answer": "Cardiac muscle."
+        },
+        {
+          "question": "Where is meristematic tissue found?",
+          "answer": "At root and shoot tips (and in the cambium)."
+        },
+        {
+          "question": "Name the tissue that joins muscle to bone.",
+          "answer": "Tendon (connective tissue)."
+        },
+        {
+          "question": "What is the function of nervous tissue?",
+          "answer": "To receive and carry messages (impulses)."
+        }
+      ],
+      "key_facts": [
+        "The word 'tissue' was first used by the French anatomist Bichat.",
+        "Cork is a dead plant tissue used for bottle stoppers."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Tissues",
+          "sub_topic": "Tissues working together",
+          "detailed_content": "When you run, nervous tissue carries the signal, muscle tissue contracts, connective tissue (bones, tendons) supports and blood carries oxygen — tissues together form organs and systems.",
+          "key_concepts": [
+            "organ",
+            "organ system"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Observe an onion peel under a microscope to see a layer of similar cells."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Classification of Plants",
+      "overview": "Need for classification; cryptogams and phanerogams; thallophytes, bryophytes, pteridophytes, gymnosperms and angiosperms.",
+      "definitions": {
+        "Classification": "Grouping of organisms based on similarities and differences.",
+        "Cryptogams": "Non-flowering plants without seeds.",
+        "Phanerogams": "Seed-bearing plants.",
+        "Thallophyta": "Simple plants whose body is not divided into root, stem and leaf, e.g. algae.",
+        "Bryophyta": "Small non-vascular land plants needing water for reproduction, e.g. moss.",
+        "Pteridophyta": "Plants with roots, stem and leaves and vascular tissue but no seeds, e.g. ferns.",
+        "Gymnosperms": "Plants with naked seeds, e.g. pine.",
+        "Angiosperms": "Flowering plants with seeds enclosed in fruits."
+      },
+      "key_concepts": {
+        "monocot_dicot": "Monocots have one cotyledon, parallel venation and fibrous roots (maize); dicots have two cotyledons, reticulate venation and tap roots (pea).",
+        "why_classify": "Classification makes the study of many organisms easier and shows relationships."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Give an example of a bryophyte.",
+          "answer": "Moss (Funaria)."
+        },
+        {
+          "question": "Which plants have naked seeds?",
+          "answer": "Gymnosperms, e.g. pine."
+        },
+        {
+          "question": "Why are bryophytes called amphibians of the plant kingdom?",
+          "answer": "They live on land but need water for reproduction."
+        },
+        {
+          "question": "State two differences between monocots and dicots.",
+          "answer": "Monocots have one cotyledon and parallel venation; dicots have two cotyledons and reticulate venation."
+        },
+        {
+          "question": "Name a non-flowering plant that has vascular tissue.",
+          "answer": "Fern."
+        }
+      ],
+      "key_facts": [
+        "Carolus Linnaeus is called the father of taxonomy."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Classification",
+          "sub_topic": "Plant groups at a glance",
+          "detailed_content": "From simplest to most advanced: algae → mosses → ferns → gymnosperms → angiosperms. Each new group adds features like vascular tissue, seeds and finally flowers and fruits.",
+          "key_concepts": [
+            "evolution of plants"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Classification of Animals",
+      "overview": "Invertebrates and vertebrates; main phyla and classes with examples and features.",
+      "definitions": {
+        "Invertebrates": "Animals without a backbone.",
+        "Vertebrates": "Animals with a backbone.",
+        "Cold-blooded": "Body temperature changes with surroundings, e.g. fish, frogs.",
+        "Warm-blooded": "Constant body temperature, e.g. birds, mammals."
+      },
+      "key_concepts": {
+        "invertebrate_phyla": "Porifera (sponges), Cnidaria (Hydra), Platyhelminthes (tapeworm), Nematoda (roundworm), Annelida (earthworm), Arthropoda (insects), Mollusca (snail), Echinodermata (starfish).",
+        "vertebrate_classes": "Pisces (fish), Amphibia (frog), Reptilia (lizard), Aves (birds), Mammalia (mammals)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Give an example of an arthropod.",
+          "answer": "Cockroach (or butterfly, crab)."
+        },
+        {
+          "question": "Which vertebrates can live both on land and in water?",
+          "answer": "Amphibians."
+        },
+        {
+          "question": "Name two features of mammals.",
+          "answer": "Hair on the body and mammary glands that feed the young."
+        },
+        {
+          "question": "Is a bat a bird or a mammal?",
+          "answer": "A mammal."
+        },
+        {
+          "question": "Which class of animals has feathers?",
+          "answer": "Aves (birds)."
+        }
+      ],
+      "key_facts": [
+        "Arthropoda is the largest group of animals."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Animals",
+          "sub_topic": "Adaptations of birds",
+          "detailed_content": "Birds have hollow bones, feathers and a streamlined body that help in flight.",
+          "key_concepts": [
+            "adaptation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Photosynthesis and Respiration",
+      "overview": "Process and requirements of photosynthesis, experiments; aerobic and anaerobic respiration; comparison.",
+      "definitions": {
+        "Photosynthesis": "Process by which green plants make food from carbon dioxide and water using sunlight and chlorophyll, releasing oxygen.",
+        "Respiration": "Breakdown of food in cells to release energy.",
+        "Anaerobic respiration": "Respiration without oxygen, e.g. in yeast.",
+        "Chlorophyll": "Green pigment that traps sunlight."
+      },
+      "key_concepts": {
+        "comparison": "Photosynthesis takes place only in green cells in light and stores energy; respiration takes place in all living cells at all times and releases energy.",
+        "fermentation": "Yeast respires anaerobically producing alcohol and carbon dioxide — used in bread-making."
+      },
+      "formulas": {
+        "Photosynthesis": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in sunlight, with chlorophyll)",
+        "Aerobic respiration": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name the raw materials of photosynthesis.",
+          "answer": "Carbon dioxide and water."
+        },
+        {
+          "question": "Which gas is released in photosynthesis?",
+          "answer": "Oxygen."
+        },
+        {
+          "question": "How do we test a leaf for starch?",
+          "answer": "Boil in water, then in alcohol to remove chlorophyll, and add iodine — a blue-black colour shows starch."
+        },
+        {
+          "question": "Why do muscles ache after hard exercise?",
+          "answer": "Lactic acid builds up due to anaerobic respiration."
+        },
+        {
+          "question": "Give one difference between photosynthesis and respiration.",
+          "answer": "Photosynthesis uses CO₂ and releases O₂; respiration uses O₂ and releases CO₂."
+        }
+      ],
+      "key_facts": [
+        "Plants respire day and night, but photosynthesise only in light."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Experiments",
+          "sub_topic": "Light is necessary",
+          "detailed_content": "Cover part of a destarched leaf with black paper and keep the plant in sunlight. The covered part does not turn blue-black with iodine, showing light is needed.",
+          "key_concepts": [
+            "destarching",
+            "starch test"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Perform the black-paper experiment on a potted plant."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Excretion in Humans",
+      "overview": "Need for excretion; excretory organs — kidneys, skin, lungs, liver; human urinary system.",
+      "definitions": {
+        "Excretion": "Removal of harmful waste products from the body.",
+        "Kidney": "Bean-shaped organ that filters blood to form urine.",
+        "Urea": "Main nitrogenous waste in humans.",
+        "Nephron": "Filtering unit of the kidney."
+      },
+      "key_concepts": {
+        "organs": "Kidneys (urine), skin (sweat), lungs (carbon dioxide), liver (forms urea from excess proteins).",
+        "urinary_system": "Kidneys → ureters → urinary bladder → urethra."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name the main excretory organ.",
+          "answer": "Kidney."
+        },
+        {
+          "question": "What is removed by the lungs?",
+          "answer": "Carbon dioxide and some water vapour."
+        },
+        {
+          "question": "Where is urine stored?",
+          "answer": "Urinary bladder."
+        },
+        {
+          "question": "What is dialysis?",
+          "answer": "Artificial filtering of blood when kidneys fail."
+        },
+        {
+          "question": "Name the filtering unit of a kidney.",
+          "answer": "Nephron."
+        }
+      ],
+      "key_facts": [
+        "Each kidney contains about a million nephrons."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Health",
+          "sub_topic": "Keeping kidneys healthy",
+          "detailed_content": "Drinking enough water, eating less salt and avoiding self-medication help kidneys work well.",
+          "key_concepts": [
+            "kidney health"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Nervous System",
+      "overview": "Parts of the nervous system, brain, spinal cord, nerves, reflex action and sense organs.",
+      "definitions": {
+        "Brain": "Main control centre of the body, protected by the skull.",
+        "Spinal cord": "Bundle of nerves running from the brain through the backbone.",
+        "Reflex action": "Quick automatic response to a stimulus without thinking.",
+        "Neuron": "Basic unit of the nervous system."
+      },
+      "key_concepts": {
+        "brain_parts": "Cerebrum (thinking, memory), cerebellum (balance), medulla (heartbeat, breathing).",
+        "sense_organs": "Eyes, ears, nose, tongue and skin receive stimuli."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which part of the brain controls balance?",
+          "answer": "Cerebellum."
+        },
+        {
+          "question": "Give an example of a reflex action.",
+          "answer": "Pulling the hand away from a hot object."
+        },
+        {
+          "question": "What protects the spinal cord?",
+          "answer": "The vertebral column (backbone)."
+        },
+        {
+          "question": "Which part controls thinking?",
+          "answer": "Cerebrum."
+        },
+        {
+          "question": "Name the sense organ for smell.",
+          "answer": "Nose."
+        }
+      ],
+      "key_facts": [
+        "Nerve impulses can travel at over 100 m per second."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Nervous system",
+          "sub_topic": "Reflex arc",
+          "detailed_content": "In a reflex, the message goes from the sense organ to the spinal cord and back to the muscle without waiting for the brain, saving time and preventing injury.",
+          "key_concepts": [
+            "reflex arc"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Health and Hygiene",
+      "overview": "Communicable and non-communicable diseases, their causes and prevention; personal and community hygiene; first aid.",
+      "definitions": {
+        "Communicable disease": "Disease that spreads from one person to another, e.g. cold, malaria.",
+        "Non-communicable disease": "Disease that does not spread, e.g. diabetes.",
+        "Vaccination": "Giving a vaccine to develop immunity.",
+        "Vector": "Organism that carries disease germs, e.g. mosquito."
+      },
+      "key_concepts": {
+        "spread": "Diseases spread through air, water, food, contact and insects.",
+        "prevention": "Clean water, proper sanitation, vaccination, covering food and mosquito control."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a disease spread by mosquitoes.",
+          "answer": "Malaria (or dengue)."
+        },
+        {
+          "question": "How does cholera spread?",
+          "answer": "Through contaminated food and water."
+        },
+        {
+          "question": "Why is vaccination important?",
+          "answer": "It protects against diseases by making the body immune."
+        },
+        {
+          "question": "Give two habits of personal hygiene.",
+          "answer": "Washing hands before meals and bathing daily."
+        },
+        {
+          "question": "What is first aid?",
+          "answer": "Immediate help given to an injured person before medical help arrives."
+        }
+      ],
+      "key_facts": [
+        "Edward Jenner developed the first vaccine (smallpox) in 1796."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Hygiene",
+          "sub_topic": "Community hygiene",
+          "detailed_content": "Keeping surroundings clean, safe disposal of garbage and not letting water stagnate stop the spread of diseases in a locality.",
+          "key_concepts": [
+            "sanitation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

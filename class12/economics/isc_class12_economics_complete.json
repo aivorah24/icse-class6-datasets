@@ -1,0 +1,350 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Economics",
+    "textbook": "ISC Economics Class XII (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 7,
+    "description": "ISC Class 12 Economics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 7,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Consumer Behaviour",
+      "overview": "Utility analysis, law of diminishing marginal utility, consumer equilibrium, indifference curve analysis.",
+      "definitions": {
+        "Marginal utility": "Additional utility from one more unit.",
+        "Indifference curve": "Combinations of two goods giving equal satisfaction.",
+        "MRS": "Rate at which a consumer substitutes one good for another."
+      },
+      "key_concepts": {
+        "equilibrium_cardinal": "MUx/Px = MUy/Py = MUm.",
+        "equilibrium_ordinal": "Budget line tangent to the highest IC, MRS = Px/Py.",
+        "ic_properties": "Downward sloping, convex, never intersect."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why is an IC convex?",
+          "answer": "Diminishing MRS."
+        },
+        {
+          "question": "When is total utility maximum?",
+          "answer": "When MU = 0."
+        },
+        {
+          "question": "What shifts the budget line?",
+          "answer": "Change in income."
+        },
+        {
+          "question": "Can two ICs intersect?",
+          "answer": "No."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Consumer",
+          "sub_topic": "Price effect",
+          "detailed_content": "Price effect = substitution effect + income effect.",
+          "key_concepts": [
+            "Slutsky"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Production and Costs",
+      "overview": "Production function, law of variable proportions, returns to scale, cost concepts and curves.",
+      "definitions": {},
+      "key_concepts": {
+        "lvp": "Total product increases at increasing rate, then decreasing rate, then falls.",
+        "costs": "TC = TFC + TVC; AC, AVC and MC are U-shaped; MC cuts AC at its minimum."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Shape of AFC curve?",
+          "answer": "Rectangular hyperbola."
+        },
+        {
+          "question": "Where does MC cut AVC?",
+          "answer": "At its minimum."
+        },
+        {
+          "question": "What is a fixed cost?",
+          "answer": "Cost that does not change with output."
+        },
+        {
+          "question": "Define returns to scale.",
+          "answer": "Output change when all inputs change proportionately."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Costs",
+          "sub_topic": "Economies of scale",
+          "detailed_content": "Large firms enjoy lower average costs through specialisation and bulk buying.",
+          "key_concepts": [
+            "economies of scale"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Market Structures and Price Determination",
+      "overview": "Revenue concepts, perfect competition, monopoly, monopolistic competition, oligopoly; equilibrium of firm.",
+      "definitions": {},
+      "key_concepts": {
+        "equilibrium": "Profit max at MR = MC with MC rising.",
+        "perfect_competition": "Many sellers, homogeneous product, price taker, AR = MR.",
+        "monopoly": "Single seller, price maker, downward AR."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Shape of demand curve for a perfectly competitive firm?",
+          "answer": "Horizontal."
+        },
+        {
+          "question": "Example of monopolistic competition?",
+          "answer": "Toothpaste brands."
+        },
+        {
+          "question": "Condition for firm's equilibrium?",
+          "answer": "MR = MC and MC cuts MR from below."
+        },
+        {
+          "question": "What is oligopoly?",
+          "answer": "Few large sellers."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Markets",
+          "sub_topic": "Price ceiling and floor",
+          "detailed_content": "Government sets maximum prices (rationing) or minimum support prices (farmers).",
+          "key_concepts": [
+            "intervention"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "National Income",
+      "overview": "Circular flow, concepts (GDP, GNP, NNP, NDP), methods of measurement, real vs nominal.",
+      "definitions": {},
+      "key_concepts": {
+        "methods": "Value-added, income and expenditure methods.",
+        "precautions": "Avoid double counting; exclude transfer payments and second-hand goods."
+      },
+      "formulas": {
+        "NNP at FC": "GNP at MP − depreciation − net indirect taxes",
+        "GNP": "GDP + net factor income from abroad"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which is national income?",
+          "answer": "NNP at factor cost."
+        },
+        {
+          "question": "Are transfer payments included?",
+          "answer": "No."
+        },
+        {
+          "question": "Real GDP is measured at?",
+          "answer": "Constant prices."
+        },
+        {
+          "question": "What is the GDP deflator?",
+          "answer": "Nominal GDP/Real GDP × 100."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "National income",
+          "sub_topic": "GDP and welfare",
+          "detailed_content": "GDP ignores income distribution, non-market work and environmental damage.",
+          "key_concepts": [
+            "welfare"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Money and Banking",
+      "overview": "Functions of money, commercial banks and credit creation, RBI and monetary policy instruments.",
+      "definitions": {},
+      "key_concepts": {
+        "rbi_tools": "Repo rate, reverse repo, CRR, SLR, open market operations.",
+        "credit_creation": "Banks create deposits from initial deposits subject to reserve ratio."
+      },
+      "formulas": {
+        "Money multiplier": "1/CRR (or 1/LRR)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "If LRR is 20%, money multiplier?",
+          "answer": "5."
+        },
+        {
+          "question": "Effect of raising repo rate?",
+          "answer": "Reduces credit and inflation."
+        },
+        {
+          "question": "Primary function of money?",
+          "answer": "Medium of exchange."
+        },
+        {
+          "question": "Who issues currency notes in India?",
+          "answer": "RBI (₹1 notes by Government)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Banking",
+          "sub_topic": "Digital currency",
+          "detailed_content": "RBI is piloting the e-rupee (CBDC).",
+          "key_concepts": [
+            "CBDC"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Determination of Income and Employment",
+      "overview": "Aggregate demand and supply, consumption and saving functions, investment multiplier, excess and deficient demand.",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {
+        "Multiplier": "k = 1/(1 − MPC) = 1/MPS",
+        "Equilibrium": "AD = AS or S = I"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "If MPC = 0.8, multiplier?",
+          "answer": "5."
+        },
+        {
+          "question": "What is deficient demand?",
+          "answer": "AD less than AS at full employment."
+        },
+        {
+          "question": "MPC + MPS?",
+          "answer": "1."
+        },
+        {
+          "question": "Measure to correct inflationary gap?",
+          "answer": "Raise taxes / reduce government spending."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Macroeconomics",
+          "sub_topic": "Paradox of thrift",
+          "detailed_content": "If all save more, income may fall and total saving may not rise.",
+          "key_concepts": [
+            "paradox"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Government Budget and Balance of Payments",
+      "overview": "Budget components and deficits; foreign exchange rate; balance of payments.",
+      "definitions": {},
+      "key_concepts": {
+        "deficits": "Revenue deficit, fiscal deficit (borrowing requirement), primary deficit (fiscal deficit − interest).",
+        "bop": "Current account (trade, invisibles) and capital account (FDI, loans).",
+        "exchange_rate": "Flexible rates set by demand and supply of foreign currency."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What does fiscal deficit indicate?",
+          "answer": "Total borrowing requirement of government."
+        },
+        {
+          "question": "Effect of rupee depreciation on exports?",
+          "answer": "Exports become cheaper, may rise."
+        },
+        {
+          "question": "Is income tax direct?",
+          "answer": "Yes."
+        },
+        {
+          "question": "What is a trade deficit?",
+          "answer": "Imports exceed exports of goods."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Public finance",
+          "sub_topic": "Fiscal responsibility",
+          "detailed_content": "The FRBM Act targets reducing fiscal deficit to sustainable levels.",
+          "key_concepts": [
+            "FRBM"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

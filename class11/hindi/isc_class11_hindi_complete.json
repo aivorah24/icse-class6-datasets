@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Hindi",
+    "textbook": "ISC Hindi Class XI: भाषा; गद्य संकलन, काव्य मंजरी, सारा आकाश",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ISC Class 11 Hindi dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "निबंध-लेखन (Essay Writing)",
+      "overview": "भाषा: वर्णनात्मक, विचारात्मक, कथात्मक और समस्या-प्रधान निबंध।",
+      "definitions": {},
+      "key_concepts": {
+        "संरचना": "भूमिका, विषय-विस्तार, उपसंहार; विचारों का तार्किक क्रम।",
+        "भाषा": "शुद्ध, सरल और प्रभावी हिंदी; मुहावरों और उदाहरणों का प्रयोग।"
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "निबंध के तीन मुख्य भाग?",
+          "answer": "भूमिका, विस्तार, उपसंहार।"
+        },
+        {
+          "question": "विचारात्मक निबंध में क्या आवश्यक है?",
+          "answer": "तर्क और उदाहरण सहित अपने विचार।"
+        },
+        {
+          "question": "निबंध का शीर्षक कैसा हो?",
+          "answer": "संक्षिप्त और विषय को स्पष्ट करने वाला।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "लेखन",
+          "sub_topic": "प्रभावी आरंभ",
+          "detailed_content": "किसी घटना, प्रश्न या सूक्ति से आरंभ करने पर पाठक की रुचि बनती है।",
+          "key_concepts": [
+            "आरंभ"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "पत्र-लेखन और अपठित गद्यांश (Letter and Comprehension)",
+      "overview": "भाषा: औपचारिक/अनौपचारिक पत्र; अपठित गद्यांश पर प्रश्नोत्तर।",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "औपचारिक पत्र में 'विषय' क्यों लिखते हैं?",
+          "answer": "उद्देश्य स्पष्ट करने के लिए।"
+        },
+        {
+          "question": "अपठित गद्यांश के उत्तर कैसे लिखें?",
+          "answer": "अपने शब्दों में, संक्षेप में।"
+        },
+        {
+          "question": "संपादक को पत्र किस प्रकार का है?",
+          "answer": "औपचारिक।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "लेखन",
+          "sub_topic": "प्रारूप",
+          "detailed_content": "प्रेषक का पता, दिनांक, प्राप्तकर्ता, विषय, संबोधन, मुख्य भाग, समापन — क्रम का पालन आवश्यक है।",
+          "key_concepts": [
+            "प्रारूप"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "व्याकरण (Grammar)",
+      "overview": "भाषा: शब्द-शुद्धि, वाक्य-शुद्धि, मुहावरे, विलोम, पर्यायवाची, वाक्य-परिवर्तन।",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "शुद्ध करें: उसने मेरे को बुलाया।",
+          "answer": "उसने मुझे बुलाया।"
+        },
+        {
+          "question": "'आँखें बिछाना' का अर्थ?",
+          "answer": "प्रेमपूर्वक स्वागत करना।"
+        },
+        {
+          "question": "'उन्नति' का विलोम?",
+          "answer": "अवनति।"
+        },
+        {
+          "question": "'जल' के दो पर्यायवाची?",
+          "answer": "नीर, वारि।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "व्याकरण",
+          "sub_topic": "सामान्य अशुद्धियाँ",
+          "detailed_content": "'मेरे को', 'मैंने जाना है' जैसे प्रयोग अशुद्ध हैं; कर्ता-क्रिया मेल पर ध्यान दें।",
+          "key_concepts": [
+            "वाक्य-शुद्धि"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "गद्य संकलन: कहानियाँ (Prose Collection)",
+      "overview": "साहित्य: गद्य संकलन की कहानियों के विषय, पात्र और संदेश का अध्ययन।",
+      "definitions": {},
+      "key_concepts": {
+        "अध्ययन_विधि": "कथानक, पात्रों का चरित्र-चित्रण, भाषा-शैली, उद्देश्य और शीर्षक की सार्थकता पर ध्यान दें।",
+        "विषय": "सामाजिक यथार्थ, मानवीय संवेदना, नैतिक मूल्य।"
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "कहानी के तत्व कौन-से हैं?",
+          "answer": "कथानक, पात्र, संवाद, वातावरण, भाषा-शैली, उद्देश्य।"
+        },
+        {
+          "question": "चरित्र-चित्रण कैसे करें?",
+          "answer": "पात्र के कार्यों, संवादों और दूसरों की प्रतिक्रियाओं के आधार पर।"
+        },
+        {
+          "question": "शीर्षक की सार्थकता कैसे सिद्ध करें?",
+          "answer": "शीर्षक का कहानी के केंद्रीय भाव से संबंध दिखाकर।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "गद्य",
+          "sub_topic": "प्रसंग सहित व्याख्या",
+          "detailed_content": "प्रसंग, व्याख्या और विशेष (भाषा-शैली की विशेषता) — तीनों भाग लिखें।",
+          "key_concepts": [
+            "व्याख्या"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "काव्य मंजरी: कविताएँ (Poetry Collection)",
+      "overview": "साहित्य: भक्तिकाल से आधुनिक काल तक की कविताओं का भावार्थ और काव्य-सौंदर्य।",
+      "definitions": {},
+      "key_concepts": {
+        "काव्य_सौंदर्य": "भाव-पक्ष (विषय, रस) और कला-पक्ष (अलंकार, छंद, भाषा)।",
+        "युग": "भक्तिकाल (कबीर, सूर, तुलसी), रीतिकाल, आधुनिक काल (छायावाद — प्रसाद, निराला, पंत, महादेवी)।"
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "छायावाद के चार प्रमुख कवि?",
+          "answer": "प्रसाद, निराला, पंत, महादेवी वर्मा।"
+        },
+        {
+          "question": "अनुप्रास अलंकार किसे कहते हैं?",
+          "answer": "एक ही वर्ण की आवृत्ति।"
+        },
+        {
+          "question": "'सूरसागर' के रचयिता?",
+          "answer": "सूरदास।"
+        },
+        {
+          "question": "रस के कितने अंग हैं?",
+          "answer": "स्थायी भाव, विभाव, अनुभाव, संचारी भाव।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "काव्य",
+          "sub_topic": "अलंकार पहचान",
+          "detailed_content": "उपमा में 'सा/सी/सम' जैसे वाचक शब्द होते हैं; रूपक में उपमेय-उपमान का अभेद।",
+          "key_concepts": [
+            "अलंकार"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "उपन्यास: सारा आकाश — राजेंद्र यादव (भाग 1)",
+      "overview": "साहित्य: संयुक्त परिवार में नवविवाहित समर और प्रभा के बीच संवादहीनता और तनाव।",
+      "definitions": {},
+      "key_concepts": {
+        "कथानक": "समर पढ़ाई और भविष्य को लेकर असंतुष्ट है और विवाह को बाधा मानता है; प्रभा से वह बात नहीं करता। परिवार में आर्थिक तंगी और परंपरागत सोच तनाव बढ़ाते हैं।",
+        "विषय": "मध्यवर्गीय संयुक्त परिवार, स्त्री की स्थिति, पीढ़ियों का टकराव।"
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "उपन्यास के नायक-नायिका कौन हैं?",
+          "answer": "समर और प्रभा।"
+        },
+        {
+          "question": "समर प्रभा से दूरी क्यों रखता है?",
+          "answer": "वह विवाह को अपनी महत्वाकांक्षाओं में बाधा मानता है और अहंकार में है।"
+        },
+        {
+          "question": "उपन्यास किस वर्ग का चित्रण करता है?",
+          "answer": "निम्न-मध्यवर्गीय संयुक्त परिवार।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "उपन्यास",
+          "sub_topic": "शीर्षक",
+          "detailed_content": "'सारा आकाश' खुले आकाश जैसी स्वतंत्रता की आकांक्षा और घुटन भरे वातावरण के विरोधाभास की ओर संकेत करता है।",
+          "key_concepts": [
+            "प्रतीक"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

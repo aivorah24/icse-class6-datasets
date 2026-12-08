@@ -1,0 +1,15 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment
+1,Some Basic Concepts of Chemistry,Stoichiometry — Percentage yield,Actual yield is often less than theoretical due to side reactions and losses; % yield = actual/theoretical × 100.,yield,,,[]
+2,Atomic Structure,Atomic structure — Photoelectric effect,"Light of frequency above a threshold ejects electrons; KE = hν − hν₀, showing particle nature of light.",photon,E = hν,,[]
+3,Classification of Elements and Periodicity,Periodicity — Diagonal relationship,"Li–Mg, Be–Al and B–Si show similar properties due to similar charge/size ratio.",diagonal relationship,,,[]
+4,Chemical Bonding and Molecular Structure,Bonding — Fajans' rules,"Covalent character of ionic bonds increases with small cation, large anion and high charges (e.g. LiI more covalent than LiF).",polarisation,,,[]
+5,States of Matter: Gases and Liquids,Gases — Liquefaction,Gases are liquefied by cooling below the critical temperature and compressing — used to make LPG and liquid nitrogen.,critical temperature,,,[]
+6,Chemical Thermodynamics,Thermodynamics — Bond enthalpy,ΔH of reaction ≈ Σ bond energies broken − Σ bond energies formed — useful for gaseous reactions.,bond enthalpy,,,[]
+7,Equilibrium,Equilibrium — Blood buffer,The H₂CO₃/HCO₃⁻ buffer keeps blood pH near 7.4; small changes can be dangerous.,buffer,,,[]
+8,Redox Reactions,Redox — Galvanic cells,"In a Daniell cell, Zn is oxidised at the anode and Cu²⁺ reduced at the cathode; electrons flow through the external wire producing current.",electrochemical cell,,,[]
+9,Hydrogen,Hydrogen — Fuel cells,In a fuel cell H₂ and O₂ combine to give electricity and water with high efficiency; used in spacecraft and electric vehicles.,fuel cell,,,[]
+10,s-Block Elements,s-block — Biological role,Na⁺ and K⁺ maintain nerve impulses and fluid balance; Ca²⁺ builds bones and Mg²⁺ is in chlorophyll.,biology,,,[]
+11,p-Block Elements (Groups 13 and 14),p-block — Carbon nanotubes,"Rolled graphene sheets are extremely strong and conduct electricity, used in advanced materials.",nanomaterials,,,[]
+12,Organic Chemistry: Basic Principles and Techniques,Organic — Chromatography,Components of a mixture move at different rates over a stationary phase; paper chromatography separates plant pigments.,separation,,,Separate ink colours using paper chromatography.
+13,Hydrocarbons,Hydrocarbons — Petroleum refining,"Fractional distillation separates crude oil into LPG, petrol, kerosene, diesel and bitumen; cracking converts heavy fractions into lighter fuels.",cracking,,,[]
+14,Environmental Chemistry,Environment — Catalytic converters,"Converters in cars change CO, NOx and hydrocarbons into CO₂, N₂ and water, reducing air pollution.",catalysis,,,[]

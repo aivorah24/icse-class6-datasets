@@ -1,0 +1,652 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Computer Science",
+    "textbook": "ISC Computer Science Class XI (CISCE syllabus; Java)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 12,
+    "description": "ISC Class 11 Computer Science dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 12,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Number Systems",
+      "overview": "Binary, octal, decimal and hexadecimal systems, conversions and binary arithmetic.",
+      "definitions": {
+        "Radix (base)": "Number of distinct digits in a number system.",
+        "Bit": "Binary digit, 0 or 1.",
+        "Byte": "Group of 8 bits."
+      },
+      "key_concepts": {
+        "conversion": "Decimal → base b: repeated division by b; base b → decimal: sum of digit × bᵖᵒˢⁱᵗⁱᵒⁿ.",
+        "grouping": "Binary to octal in groups of 3 bits; binary to hex in groups of 4 bits.",
+        "complement": "2's complement = 1's complement + 1, used for negative numbers."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Conversion",
+          "question": "Convert (45)₁₀ to binary.",
+          "answer": "45 = 32 + 8 + 4 + 1 → 101101."
+        },
+        {
+          "topic": "Hex",
+          "question": "Convert (1011 1110)₂ to hex.",
+          "answer": "BE."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Convert (17)₈ to decimal.",
+          "answer": "15."
+        },
+        {
+          "question": "Add 1011 + 0110.",
+          "answer": "10001."
+        },
+        {
+          "question": "2's complement of 0101 (4-bit)?",
+          "answer": "1011."
+        },
+        {
+          "question": "Convert (A3)₁₆ to decimal.",
+          "answer": "163."
+        },
+        {
+          "question": "How many bits in a nibble?",
+          "answer": "4."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Numbers",
+          "sub_topic": "Floating point",
+          "detailed_content": "Real numbers are stored as sign, exponent and mantissa (IEEE 754), giving a large range with limited precision.",
+          "key_concepts": [
+            "IEEE 754"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Encodings",
+      "overview": "Character encodings: ASCII, ISCII, Unicode (UTF-8/UTF-16).",
+      "definitions": {
+        "ASCII": "7-bit code for 128 English characters.",
+        "Unicode": "Universal encoding covering scripts of all languages."
+      },
+      "key_concepts": {
+        "utf8": "Variable-length (1–4 bytes), backward compatible with ASCII.",
+        "java_char": "Java's char is a 16-bit UTF-16 code unit."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "ASCII value of 'A'?",
+          "answer": "65."
+        },
+        {
+          "question": "ASCII value of 'a'?",
+          "answer": "97."
+        },
+        {
+          "question": "Why was Unicode needed?",
+          "answer": "ASCII cannot represent non-English scripts."
+        },
+        {
+          "question": "Bytes for an ASCII character in UTF-8?",
+          "answer": "1."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Encoding",
+          "sub_topic": "Indian scripts",
+          "detailed_content": "ISCII and later Unicode support Devanagari and other Indian scripts on computers.",
+          "key_concepts": [
+            "ISCII"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Propositional Logic",
+      "overview": "Propositions, connectives, truth tables, tautology, contradiction, laws of logic.",
+      "definitions": {
+        "Proposition": "Statement that is true or false.",
+        "Tautology": "Proposition always true.",
+        "Contradiction": "Proposition always false."
+      },
+      "key_concepts": {
+        "connectives": "Negation (¬), conjunction (∧), disjunction (∨), implication (→), biconditional (↔).",
+        "implication": "p → q is false only when p true and q false; p → q ≡ ¬p ∨ q."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "When is p → q false?",
+          "answer": "When p is true and q is false."
+        },
+        {
+          "question": "Is p ∨ ¬p a tautology?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Write the contrapositive of p → q.",
+          "answer": "¬q → ¬p."
+        },
+        {
+          "question": "Truth value of T ∧ F?",
+          "answer": "F."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Logic",
+          "sub_topic": "Logical equivalence",
+          "detailed_content": "Two propositions are equivalent if their truth tables match, e.g. ¬(p ∧ q) ≡ ¬p ∨ ¬q.",
+          "key_concepts": [
+            "De Morgan"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Boolean Algebra and Logic Gates",
+      "overview": "Logic gates, Boolean laws, De Morgan's theorems, universal gates and simplification.",
+      "definitions": {
+        "Logic gate": "Electronic circuit performing a Boolean operation.",
+        "Universal gate": "Gate from which all others can be built — NAND, NOR."
+      },
+      "key_concepts": {
+        "laws": "Identity, null, idempotent, complement, involution, commutative, associative, distributive, absorption.",
+        "de_morgan": "(A + B)′ = A′B′; (AB)′ = A′ + B′."
+      },
+      "formulas": {
+        "Absorption": "A + AB = A",
+        "XOR": "A ⊕ B = A′B + AB′"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Simplify",
+          "question": "Simplify A + A′B.",
+          "answer": "(A + A′)(A + B) = A + B."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Output of NAND when both inputs 1?",
+          "answer": "0."
+        },
+        {
+          "question": "Why are NAND and NOR universal?",
+          "answer": "Any gate can be built using only them."
+        },
+        {
+          "question": "Simplify AB + AB′.",
+          "answer": "A."
+        },
+        {
+          "question": "Truth table output of XOR for 1,1?",
+          "answer": "0."
+        },
+        {
+          "question": "State De Morgan's first theorem.",
+          "answer": "(A + B)′ = A′·B′."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Gates",
+          "sub_topic": "Half adder",
+          "detailed_content": "A half adder adds two bits: Sum = A ⊕ B, Carry = AB.",
+          "key_concepts": [
+            "adder"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Objects and Classes in Java",
+      "overview": "Object-oriented concepts — objects, classes, encapsulation, abstraction, inheritance, polymorphism.",
+      "definitions": {
+        "Class": "Blueprint defining data members and methods.",
+        "Object": "Instance of a class with state and behaviour.",
+        "Encapsulation": "Wrapping data and methods together and hiding data.",
+        "Polymorphism": "Ability of one interface to take many forms (overloading/overriding)."
+      },
+      "key_concepts": {
+        "pillars": "Abstraction, encapsulation, inheritance and polymorphism.",
+        "new": "Objects are created with the new keyword calling a constructor."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is an instance variable?",
+          "answer": "A variable declared in a class, one copy per object."
+        },
+        {
+          "question": "Keyword to create objects?",
+          "answer": "new."
+        },
+        {
+          "question": "Give an example of polymorphism.",
+          "answer": "Method overloading."
+        },
+        {
+          "question": "Why is a class called a user-defined data type?",
+          "answer": "It defines a new type whose objects can be declared."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "OOP",
+          "sub_topic": "Real-world modelling",
+          "detailed_content": "A Student class bundles name, roll and marks with methods like computeResult — mirroring real objects.",
+          "key_concepts": [
+            "modelling"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Primitive Values, Wrapper Classes, Types and Casting",
+      "overview": "Data types, literals, variables, type conversion, wrapper classes and autoboxing.",
+      "definitions": {},
+      "key_concepts": {
+        "types": "byte, short, int, long, float, double, char, boolean.",
+        "casting": "Implicit (widening) and explicit (narrowing) conversions.",
+        "wrappers": "Integer, Double, Character etc.; autoboxing converts primitive to wrapper automatically."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Size of int in Java?",
+          "answer": "4 bytes."
+        },
+        {
+          "question": "Value of (int) 7.9?",
+          "answer": "7."
+        },
+        {
+          "question": "What is autoboxing?",
+          "answer": "Automatic conversion of a primitive to its wrapper object."
+        },
+        {
+          "question": "Default value of boolean field?",
+          "answer": "false."
+        },
+        {
+          "question": "Convert \"25\" to int.",
+          "answer": "Integer.parseInt(\"25\")."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Types",
+          "sub_topic": "Overflow",
+          "detailed_content": "int ranges from −2³¹ to 2³¹ − 1; exceeding it wraps around silently.",
+          "key_concepts": [
+            "overflow"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Variables, Expressions and Operators",
+      "overview": "Arithmetic, relational, logical, bitwise, assignment, increment and ternary operators; precedence.",
+      "definitions": {},
+      "key_concepts": {
+        "precedence": "Unary > multiplicative > additive > shift > relational > equality > bitwise > logical > ternary > assignment.",
+        "short_circuit": "&& and || skip evaluating the second operand when the result is known."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Value of 7 / 2 in Java?",
+          "answer": "3."
+        },
+        {
+          "question": "Value of 7 % 3?",
+          "answer": "1."
+        },
+        {
+          "question": "If a = 5, find a++ + ++a.",
+          "answer": "5 + 7 = 12."
+        },
+        {
+          "question": "Result of 5 > 3 ? 10 : 20?",
+          "answer": "10."
+        },
+        {
+          "question": "Result of 6 & 3?",
+          "answer": "2."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Operators",
+          "sub_topic": "Bitwise shifts",
+          "detailed_content": "x << 1 doubles x; x >> 1 halves it (for positive integers).",
+          "key_concepts": [
+            "shift"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Statements and Scope",
+      "overview": "Control statements — if, switch, loops, break and continue; variable scope.",
+      "definitions": {},
+      "key_concepts": {
+        "loops": "for, while (entry-controlled) and do-while (exit-controlled).",
+        "scope": "Local variables exist only within their block."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Loop",
+          "question": "Write a loop printing the sum of 1 to 10.",
+          "answer": "int s = 0; for (int i = 1; i <= 10; i++) s += i; System.out.println(s); // 55"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Which loop runs at least once?",
+          "answer": "do-while."
+        },
+        {
+          "question": "Purpose of break in switch?",
+          "answer": "Exit the switch to prevent fall-through."
+        },
+        {
+          "question": "What does continue do?",
+          "answer": "Skips to the next iteration."
+        },
+        {
+          "question": "Can a switch use a String in Java 7+?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Control",
+          "sub_topic": "Loop invariants",
+          "detailed_content": "A loop invariant is a condition true before and after each iteration; it helps reason about correctness.",
+          "key_concepts": [
+            "invariant"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Methods and Constructors",
+      "overview": "Defining methods, parameters, return types, overloading, constructors, this keyword.",
+      "definitions": {
+        "Method": "Named block of code performing a task.",
+        "Constructor": "Special method with the class name used to initialise objects; no return type.",
+        "Overloading": "Same name, different parameter lists."
+      },
+      "key_concepts": {
+        "pass_by_value": "Java passes copies of primitive values; object references are copied too (so object state can change).",
+        "this": "Refers to the current object."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Can a constructor return a value?",
+          "answer": "No."
+        },
+        {
+          "question": "What is a default constructor?",
+          "answer": "One with no parameters, supplied if none is written."
+        },
+        {
+          "question": "Difference between static and instance methods?",
+          "answer": "Static methods belong to the class and cannot use instance variables directly."
+        },
+        {
+          "question": "Use of 'this'?",
+          "answer": "To refer to the current object's members."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Methods",
+          "sub_topic": "Pure vs impure",
+          "detailed_content": "Pure methods don't change object state; impure methods do (mutators).",
+          "key_concepts": [
+            "side effects"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Arrays and Strings",
+      "overview": "Single and double dimensional arrays, searching and sorting; String and StringBuffer methods.",
+      "definitions": {},
+      "key_concepts": {
+        "searching": "Linear search O(n); binary search O(log n) on sorted arrays.",
+        "sorting": "Bubble, selection and insertion sort (O(n²)).",
+        "strings": "String is immutable; StringBuffer is mutable."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Binary search",
+          "question": "How many comparisons at most to search 1024 sorted items?",
+          "answer": "log₂1024 = 10 (about 11)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Index of first element?",
+          "answer": "0."
+        },
+        {
+          "question": "Method to get string length?",
+          "answer": "length()."
+        },
+        {
+          "question": "Output of \"Java\".charAt(2)?",
+          "answer": "'v'."
+        },
+        {
+          "question": "Why is String immutable?",
+          "answer": "For security, thread-safety and string pooling."
+        },
+        {
+          "question": "Which sort swaps adjacent elements?",
+          "answer": "Bubble sort."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Arrays",
+          "sub_topic": "2D arrays",
+          "detailed_content": "A matrix is stored as an array of arrays; row-major traversal uses nested loops.",
+          "key_concepts": [
+            "matrix"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Recursion",
+      "overview": "Recursive methods, base case, recursion vs iteration, examples.",
+      "definitions": {
+        "Recursion": "A method calling itself.",
+        "Base case": "Condition that stops recursion."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Factorial",
+          "question": "Write a recursive factorial.",
+          "answer": "int fact(int n) { return n <= 1 ? 1 : n * fact(n - 1); }"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "What happens without a base case?",
+          "answer": "Infinite recursion → StackOverflowError."
+        },
+        {
+          "question": "fib(5) where fib(0)=0, fib(1)=1?",
+          "answer": "5."
+        },
+        {
+          "question": "One advantage of recursion?",
+          "answer": "Elegant solutions for problems like tree traversal."
+        },
+        {
+          "question": "One disadvantage?",
+          "answer": "More memory due to stack frames."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Recursion",
+          "sub_topic": "Tracing",
+          "detailed_content": "Draw a call tree or stack to trace recursive calls and returns.",
+          "key_concepts": [
+            "call stack"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Trends in Computing and Ethical Issues",
+      "overview": "AI, cloud, IoT, cyber security, intellectual property, privacy, netiquette.",
+      "definitions": {},
+      "key_concepts": {
+        "trends": "Artificial intelligence, machine learning, cloud computing, IoT, blockchain.",
+        "ethics": "Respect privacy, avoid plagiarism and piracy, follow cyber laws (IT Act 2000)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is phishing?",
+          "answer": "Fraudulent attempt to obtain sensitive information by posing as trustworthy."
+        },
+        {
+          "question": "Name an open-source licence.",
+          "answer": "GPL."
+        },
+        {
+          "question": "What is IoT?",
+          "answer": "Network of physical devices exchanging data."
+        },
+        {
+          "question": "Define plagiarism.",
+          "answer": "Presenting someone else's work as one's own."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Ethics",
+          "sub_topic": "Digital footprint",
+          "detailed_content": "Everything posted online leaves a trace; think before sharing.",
+          "key_concepts": [
+            "privacy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

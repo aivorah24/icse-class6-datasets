@@ -1,0 +1,16 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment
+1,"Units, Dimensions and Measurement",Measurement — Vernier and screw gauge,A vernier calliper has least count = 1 MSD − 1 VSD (usually 0.01 cm); a screw gauge has least count = pitch/number of circular divisions (usually 0.001 cm). Zero error must be subtracted.,least count; zero error,LC = pitch / n,,Measure the diameter of a wire with a screw gauge and correct for zero error.
+2,Vectors,Vectors — Relative velocity,Velocity of A relative to B is v_A − v_B; rain appearing slanted to a moving person is an application.,relative velocity,v_AB = v_A − v_B,,[]
+3,Motion in One Dimension,Kinematics — Calculus approach,Velocity is the derivative of position; integrating acceleration gives velocity. Equations of motion follow by integrating a constant acceleration.,calculus,v = ∫a dt,,[]
+4,Motion in a Plane,Projectiles — Horizontal projection,A body thrown horizontally from height h takes t = √(2h/g) to land and travels R = u√(2h/g).,horizontal projection,R = u√(2h/g),,[]
+5,Laws of Motion,Dynamics — Free-body diagrams,"Draw each body separately with all forces on it, choose axes, and apply ΣF = ma along each axis — the key method for pulley and incline problems.",FBD,,,[]
+6,"Work, Energy and Power",Energy — Vertical circle,"For a body on a string to complete a vertical circle, speed at the bottom must be at least √(5gr) and at the top at least √(gr).",vertical circle,v_bottom ≥ √(5gr),,[]
+7,System of Particles and Rotational Motion,Rotation — Analogy table,"Mass ↔ moment of inertia, force ↔ torque, linear momentum ↔ angular momentum, F = ma ↔ τ = Iα — helping transfer ideas from linear to rotational motion.",analogy,,,[]
+8,Gravitation,Satellites — Uses,Geostationary satellites relay TV and weather data; polar satellites map Earth and monitor resources.,satellites,,,[]
+9,Mechanical Properties of Solids,Elasticity — Searle's apparatus,"Measures Young's modulus by loading a wire and reading extension with a spirit level and micrometer, comparing with a reference wire.",Young's modulus,,,Determine Y of a wire using Searle's method.
+10,Mechanical Properties of Fluids,Fluids — Detergents,"Detergents reduce surface tension so water spreads and penetrates fabric fibres, lifting dirt.",surface tension,,,[]
+11,Thermal Properties of Matter,Heat — Greenhouse effect,"Sunlight (short wavelength) passes through the atmosphere; Earth radiates infrared which CO₂ and water vapour trap, warming the planet.",infrared,,,[]
+12,Thermodynamics,Thermodynamics — Entropy idea,Natural processes increase disorder (entropy) of the universe; this explains why heat flows from hot to cold.,entropy,,,[]
+13,Kinetic Theory of Gases,Kinetic theory — Brownian motion,Random zig-zag motion of pollen in water results from uneven molecular bombardment — evidence for molecules.,Brownian motion,,,[]
+14,Oscillations,SHM — Springs in combination,Springs in series: 1/k = 1/k₁ + 1/k₂; in parallel: k = k₁ + k₂ — changing the period accordingly.,spring constant,,,[]
+15,Waves,Waves — Musical instruments,"Strings (guitar) use transverse stationary waves; flutes use air columns. Pitch is changed by length, tension or pressing holes.",harmonics,,,Find the speed of sound using a resonance tube.

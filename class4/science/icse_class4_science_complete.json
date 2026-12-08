@@ -1,0 +1,392 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 4,
+    "subject": "Science",
+    "textbook": "ICSE Class 4 Science (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 4 Science dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Plants: Making Food",
+      "overview": "Photosynthesis in simple terms; leaves, chlorophyll, sunlight; plants as producers.",
+      "definitions": {
+        "Photosynthesis": "Process by which green plants make food using sunlight, water and carbon dioxide.",
+        "Chlorophyll": "Green colouring in leaves that traps sunlight."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What do plants give out during photosynthesis?",
+          "answer": "Oxygen."
+        },
+        {
+          "question": "Which gas do leaves take in to make food?",
+          "answer": "Carbon dioxide."
+        },
+        {
+          "question": "Why are plants called producers?",
+          "answer": "They make their own food."
+        },
+        {
+          "question": "Name a plant that eats insects.",
+          "answer": "Pitcher plant."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Plants: Making Food",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Plants: Making Food': Cover a leaf with black paper for two days and see it turn pale.",
+          "key_concepts": [
+            "Photosynthesis",
+            "Chlorophyll"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Cover a leaf with black paper for two days and see it turn pale."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Adaptations in Animals",
+      "overview": "How animals are suited to deserts, cold regions, water and trees.",
+      "definitions": {
+        "Adaptation": "Special feature that helps a living thing survive in its habitat."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How is a camel adapted to the desert?",
+          "answer": "Hump stores fat; long eyelashes; wide feet."
+        },
+        {
+          "question": "Why do polar bears have thick fur?",
+          "answer": "To keep warm."
+        },
+        {
+          "question": "How do fish breathe?",
+          "answer": "Through gills."
+        },
+        {
+          "question": "Why do frogs have webbed feet?",
+          "answer": "To swim."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Adaptations in Animals",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Adaptations in Animals': Make a 'design an animal for the desert' poster.",
+          "key_concepts": [
+            "Adaptation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a 'design an animal for the desert' poster."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Food and Digestion",
+      "overview": "Digestive system, digestive organs, good eating habits.",
+      "definitions": {
+        "Digestion": "Breaking food into simpler forms the body can use.",
+        "Saliva": "Liquid in the mouth that begins digestion."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where does digestion begin?",
+          "answer": "In the mouth."
+        },
+        {
+          "question": "Which organ is like a long coiled tube?",
+          "answer": "Small intestine."
+        },
+        {
+          "question": "Why chew food well?",
+          "answer": "To make digestion easier."
+        },
+        {
+          "question": "Where is undigested food stored before removal?",
+          "answer": "Large intestine (rectum)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Food and Digestion",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Food and Digestion': Chew a piece of bread slowly and notice it taste sweeter.",
+          "key_concepts": [
+            "Digestion",
+            "Saliva"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Chew a piece of bread slowly and notice it taste sweeter."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Teeth and Their Care",
+      "overview": "Milk and permanent teeth, kinds of teeth, tooth decay.",
+      "definitions": {
+        "Milk teeth": "First set of 20 teeth.",
+        "Permanent teeth": "Second set of 32 teeth."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many milk teeth?",
+          "answer": "20."
+        },
+        {
+          "question": "Which teeth tear food?",
+          "answer": "Canines."
+        },
+        {
+          "question": "Which teeth grind food?",
+          "answer": "Molars."
+        },
+        {
+          "question": "What causes tooth decay?",
+          "answer": "Germs acting on sugary food left on teeth."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Teeth and Their Care",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Teeth and Their Care': Use a mirror to count your teeth.",
+          "key_concepts": [
+            "Milk teeth",
+            "Permanent teeth"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Use a mirror to count your teeth."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Matter and Its States",
+      "overview": "Solids, liquids, gases; changes of state.",
+      "definitions": {
+        "Matter": "Anything that has mass and takes up space.",
+        "Melting": "Solid changing into liquid.",
+        "Freezing": "Liquid changing into solid."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name the three states of matter.",
+          "answer": "Solid, liquid, gas."
+        },
+        {
+          "question": "What is ice changing into water called?",
+          "answer": "Melting."
+        },
+        {
+          "question": "Does a gas have a fixed shape?",
+          "answer": "No."
+        },
+        {
+          "question": "Example of condensation?",
+          "answer": "Water drops on a cold glass."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Matter and Its States",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Matter and Its States': Watch ice melt and water evaporate.",
+          "key_concepts": [
+            "Matter",
+            "Melting",
+            "Freezing"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Watch ice melt and water evaporate."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Force, Work and Energy",
+      "overview": "Push and pull, friction, gravity; forms of energy.",
+      "definitions": {
+        "Force": "A push or a pull.",
+        "Friction": "Force that opposes motion between surfaces.",
+        "Gravity": "Force that pulls things towards the Earth."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why does a ball stop rolling?",
+          "answer": "Friction."
+        },
+        {
+          "question": "Why do things fall down?",
+          "answer": "Gravity."
+        },
+        {
+          "question": "Name two forms of energy.",
+          "answer": "Heat and light."
+        },
+        {
+          "question": "Opening a door is a push or pull?",
+          "answer": "Either, depending on the door."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Force, Work and Energy",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Force, Work and Energy': Roll a ball on carpet and on a smooth floor; compare distances.",
+          "key_concepts": [
+            "Force",
+            "Friction",
+            "Gravity"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Roll a ball on carpet and on a smooth floor; compare distances."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Air, Water and Weather",
+      "overview": "Composition of air, air pressure, water sources, clean water, weather instruments.",
+      "definitions": {
+        "Thermometer": "Measures temperature.",
+        "Rain gauge": "Measures rainfall."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Main gas in air?",
+          "answer": "Nitrogen."
+        },
+        {
+          "question": "Gas we need to breathe?",
+          "answer": "Oxygen."
+        },
+        {
+          "question": "How can we make water safe?",
+          "answer": "Boiling or filtering."
+        },
+        {
+          "question": "Instrument for rainfall?",
+          "answer": "Rain gauge."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Air, Water and Weather",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Air, Water and Weather': Make a simple rain gauge with a bottle.",
+          "key_concepts": [
+            "Thermometer",
+            "Rain gauge"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a simple rain gauge with a bottle."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Safety and First Aid",
+      "overview": "Safety at home, school, road; first aid for cuts, burns and nosebleeds.",
+      "definitions": {
+        "First aid": "Immediate help before a doctor comes."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "First aid for a small burn?",
+          "answer": "Hold under cool running water."
+        },
+        {
+          "question": "What should a first-aid box have?",
+          "answer": "Bandages, antiseptic, cotton, scissors."
+        },
+        {
+          "question": "Emergency number in India?",
+          "answer": "112."
+        },
+        {
+          "question": "First aid for a nosebleed?",
+          "answer": "Sit, lean forward and pinch the soft part of the nose."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Safety and First Aid",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Safety and First Aid': Make a classroom first-aid kit list.",
+          "key_concepts": [
+            "First aid"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a classroom first-aid kit list."
+        }
+      ]
+    }
+  ]
+}

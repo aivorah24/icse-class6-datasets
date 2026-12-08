@@ -1,0 +1,893 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Chemistry",
+    "textbook": "ISC Chemistry Class XI (CISCE syllabus; Nootan / Dinesh ISC texts)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 14,
+    "description": "ISC Class 11 Chemistry dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 14,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Some Basic Concepts of Chemistry",
+      "overview": "Laws of chemical combination, atomic and molecular masses, mole concept, empirical and molecular formulae, stoichiometry.",
+      "definitions": {
+        "Mole": "Amount of substance containing 6.022 × 10²³ particles (Avogadro's number).",
+        "Molar mass": "Mass of one mole of a substance in grams.",
+        "Empirical formula": "Simplest whole-number ratio of atoms in a compound.",
+        "Limiting reagent": "Reactant that is completely consumed first and limits the product."
+      },
+      "key_concepts": {
+        "laws": "Conservation of mass, definite proportions, multiple proportions, Gay-Lussac's law of gaseous volumes, Avogadro's law.",
+        "concentration": "Molarity (mol L⁻¹), molality (mol kg⁻¹ solvent), mole fraction and mass percent."
+      },
+      "formulas": {
+        "Moles": "n = mass / molar mass",
+        "Molarity": "M = n / V(L)",
+        "Molality": "m = n / mass of solvent (kg)",
+        "Molar volume at STP": "22.4 L"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Mole",
+          "question": "How many molecules are in 9 g of water?",
+          "answer": "n = 9/18 = 0.5 mol → 0.5 × 6.022 × 10²³ = 3.011 × 10²³."
+        },
+        {
+          "topic": "Empirical formula",
+          "question": "A compound has C 40%, H 6.7%, O 53.3%. Find its empirical formula.",
+          "answer": "Mole ratio C 3.33 : H 6.7 : O 3.33 = 1 : 2 : 1 → CH₂O."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Define molarity.",
+          "answer": "Moles of solute per litre of solution."
+        },
+        {
+          "question": "Why is molality preferred over molarity?",
+          "answer": "It does not change with temperature."
+        },
+        {
+          "question": "Mass of 0.2 mol of CO₂?",
+          "answer": "8.8 g."
+        },
+        {
+          "question": "State the law of multiple proportions.",
+          "answer": "When two elements form more than one compound, masses of one combining with a fixed mass of the other are in simple ratio."
+        },
+        {
+          "question": "What is the limiting reagent when 2 g H₂ reacts with 32 g O₂?",
+          "answer": "H₂ (1 mol needs 0.5 mol O₂; O₂ is in excess)."
+        }
+      ],
+      "key_facts": [
+        "1 amu = 1.66 × 10⁻²⁷ kg."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Stoichiometry",
+          "sub_topic": "Percentage yield",
+          "detailed_content": "Actual yield is often less than theoretical due to side reactions and losses; % yield = actual/theoretical × 100.",
+          "key_concepts": [
+            "yield"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Atomic Structure",
+      "overview": "Discovery of subatomic particles, atomic models, Bohr's model, quantum numbers, orbitals and electronic configuration.",
+      "definitions": {
+        "Orbital": "Region around the nucleus where the probability of finding an electron is maximum.",
+        "Quantum numbers": "Set of four numbers (n, l, m, s) describing an electron.",
+        "Aufbau principle": "Electrons fill orbitals in order of increasing energy.",
+        "Pauli exclusion principle": "No two electrons in an atom can have the same four quantum numbers.",
+        "Hund's rule": "Electrons occupy degenerate orbitals singly before pairing."
+      },
+      "key_concepts": {
+        "bohr": "Electrons revolve in fixed orbits with quantised angular momentum mvr = nh/2π; energy is emitted/absorbed on transitions.",
+        "dual_nature": "de Broglie: matter has wave nature λ = h/mv.",
+        "uncertainty": "Heisenberg: position and momentum cannot both be known exactly.",
+        "n_plus_l": "Orbitals fill in order of increasing (n + l); for equal values, lower n first."
+      },
+      "formulas": {
+        "Energy of nth orbit (H)": "Eₙ = −13.6/n² eV",
+        "de Broglie": "λ = h/mv",
+        "Uncertainty": "Δx·Δp ≥ h/4π",
+        "Rydberg": "1/λ = R(1/n₁² − 1/n₂²)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Configuration",
+          "question": "Write the electronic configuration of Cr (Z = 24).",
+          "answer": "[Ar] 3d⁵ 4s¹ (half-filled d is extra stable)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Maximum electrons in n = 3?",
+          "answer": "18."
+        },
+        {
+          "question": "Quantum numbers for a 3p electron: n and l?",
+          "answer": "n = 3, l = 1."
+        },
+        {
+          "question": "Why is Cu 3d¹⁰ 4s¹?",
+          "answer": "A completely filled d-subshell is more stable."
+        },
+        {
+          "question": "Which series of H spectrum lies in the visible region?",
+          "answer": "Balmer series."
+        },
+        {
+          "question": "Shape of a p orbital?",
+          "answer": "Dumb-bell."
+        }
+      ],
+      "key_facts": [
+        "Rutherford's gold foil experiment showed the atom has a small dense nucleus."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Atomic structure",
+          "sub_topic": "Photoelectric effect",
+          "detailed_content": "Light of frequency above a threshold ejects electrons; KE = hν − hν₀, showing particle nature of light.",
+          "key_concepts": [
+            "photon"
+          ],
+          "formulas": [
+            "E = hν"
+          ],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Classification of Elements and Periodicity",
+      "overview": "Modern periodic law, long form periodic table, periodic trends in atomic radius, ionisation enthalpy, electron gain enthalpy, electronegativity and valency.",
+      "definitions": {
+        "Modern periodic law": "Properties of elements are periodic functions of their atomic numbers.",
+        "Ionisation enthalpy": "Energy needed to remove the outermost electron from an isolated gaseous atom.",
+        "Electron gain enthalpy": "Enthalpy change when an electron is added to a gaseous atom.",
+        "Electronegativity": "Tendency of an atom in a molecule to attract shared electrons."
+      },
+      "key_concepts": {
+        "trends": "Atomic radius decreases across a period and increases down a group; ionisation enthalpy increases across and decreases down.",
+        "blocks": "s-block (groups 1–2), p-block (13–18), d-block (3–12), f-block (lanthanoids, actinoids).",
+        "anomalies": "N has higher IE than O (half-filled p); Be higher than B (filled s)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why does atomic radius decrease across a period?",
+          "answer": "Nuclear charge increases while electrons enter the same shell, pulling them closer."
+        },
+        {
+          "question": "Which element has the highest electronegativity?",
+          "answer": "Fluorine."
+        },
+        {
+          "question": "Why do noble gases have high ionisation enthalpy?",
+          "answer": "Stable completely filled configuration."
+        },
+        {
+          "question": "Why is Cl's electron gain enthalpy more negative than F's?",
+          "answer": "F is small; added electron faces strong repulsion."
+        },
+        {
+          "question": "Name the block of Fe.",
+          "answer": "d-block."
+        }
+      ],
+      "key_facts": [
+        "Mendeleev left gaps for undiscovered elements like eka-silicon (germanium)."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Periodicity",
+          "sub_topic": "Diagonal relationship",
+          "detailed_content": "Li–Mg, Be–Al and B–Si show similar properties due to similar charge/size ratio.",
+          "key_concepts": [
+            "diagonal relationship"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Chemical Bonding and Molecular Structure",
+      "overview": "Ionic and covalent bonds, Lewis structures, VSEPR theory, hybridisation, molecular orbital theory, hydrogen bonding.",
+      "definitions": {
+        "Ionic bond": "Bond formed by transfer of electrons.",
+        "Covalent bond": "Bond formed by sharing electrons.",
+        "Hybridisation": "Mixing of atomic orbitals to form new equivalent orbitals.",
+        "Bond order": "Half the difference between bonding and antibonding electrons.",
+        "Hydrogen bond": "Attraction between H bonded to F, O or N and another electronegative atom."
+      },
+      "key_concepts": {
+        "vsepr": "Electron pairs repel and arrange to minimise repulsion; lone pairs repel more (lp–lp > lp–bp > bp–bp).",
+        "shapes": "sp – linear (BeCl₂), sp² – trigonal planar (BF₃), sp³ – tetrahedral (CH₄), sp³d – trigonal bipyramidal (PCl₅), sp³d² – octahedral (SF₆).",
+        "mot": "O₂ is paramagnetic with bond order 2; N₂ bond order 3."
+      },
+      "formulas": {
+        "Bond order": "BO = (N_b − N_a)/2",
+        "Dipole moment": "μ = q × d"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "VSEPR",
+          "question": "Predict the shape of NH₃.",
+          "answer": "sp³, three bond pairs and one lone pair → trigonal pyramidal, ~107°."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Why is water's bond angle 104.5°?",
+          "answer": "Two lone pairs on O compress the H–O–H angle."
+        },
+        {
+          "question": "Why is O₂ paramagnetic?",
+          "answer": "It has two unpaired electrons in π* orbitals."
+        },
+        {
+          "question": "Why does ice float?",
+          "answer": "Hydrogen bonds create an open cage structure with lower density."
+        },
+        {
+          "question": "Hybridisation of C in ethyne?",
+          "answer": "sp."
+        },
+        {
+          "question": "Is CO₂ polar?",
+          "answer": "No; its linear shape cancels the dipoles."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Bonding",
+          "sub_topic": "Fajans' rules",
+          "detailed_content": "Covalent character of ionic bonds increases with small cation, large anion and high charges (e.g. LiI more covalent than LiF).",
+          "key_concepts": [
+            "polarisation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "States of Matter: Gases and Liquids",
+      "overview": "Gas laws, ideal gas equation, Dalton's law, Graham's law, kinetic theory, real gases, liquids.",
+      "definitions": {
+        "Boyle's law": "At constant T, P ∝ 1/V.",
+        "Charles' law": "At constant P, V ∝ T.",
+        "Dalton's law": "Total pressure = sum of partial pressures.",
+        "Critical temperature": "Temperature above which a gas cannot be liquefied by pressure alone."
+      },
+      "key_concepts": {
+        "real_gas": "Van der Waals equation corrects for intermolecular attraction (a) and molecular volume (b).",
+        "graham": "Rate of diffusion ∝ 1/√(molar mass).",
+        "compressibility": "Z = PV/nRT; Z = 1 for ideal gas."
+      },
+      "formulas": {
+        "Ideal gas": "PV = nRT",
+        "Van der Waals": "(P + an²/V²)(V − nb) = nRT",
+        "Graham": "r₁/r₂ = √(M₂/M₁)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Graham",
+          "question": "Compare rates of diffusion of H₂ and O₂.",
+          "answer": "√(32/2) = 4; H₂ diffuses four times faster."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Value of R in J K⁻¹ mol⁻¹?",
+          "answer": "8.314."
+        },
+        {
+          "question": "Why do real gases deviate at low temperature?",
+          "answer": "Intermolecular attractions become significant."
+        },
+        {
+          "question": "State Dalton's law.",
+          "answer": "Total pressure of a mixture of non-reacting gases equals the sum of their partial pressures."
+        },
+        {
+          "question": "What happens to the volume of a gas if T doubles at constant P?",
+          "answer": "Volume doubles."
+        },
+        {
+          "question": "Why do liquids have surface tension?",
+          "answer": "Surface molecules experience a net inward pull."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Gases",
+          "sub_topic": "Liquefaction",
+          "detailed_content": "Gases are liquefied by cooling below the critical temperature and compressing — used to make LPG and liquid nitrogen.",
+          "key_concepts": [
+            "critical temperature"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Chemical Thermodynamics",
+      "overview": "System and surroundings, internal energy, enthalpy, Hess's law, entropy, Gibbs energy and spontaneity.",
+      "definitions": {
+        "Enthalpy": "H = U + PV; heat change at constant pressure.",
+        "Entropy": "Measure of disorder of a system.",
+        "Gibbs energy": "G = H − TS; decides spontaneity.",
+        "Standard enthalpy of formation": "Enthalpy change when one mole of a compound forms from its elements in standard states."
+      },
+      "key_concepts": {
+        "hess": "Total enthalpy change is independent of path.",
+        "spontaneity": "ΔG < 0 spontaneous; ΔG > 0 non-spontaneous; ΔG = 0 equilibrium.",
+        "first_law": "ΔU = q + w."
+      },
+      "formulas": {
+        "ΔH and ΔU": "ΔH = ΔU + Δn_g RT",
+        "Gibbs": "ΔG = ΔH − TΔS",
+        "ΔG°": "ΔG° = −RT ln K"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Spontaneity",
+          "question": "ΔH = +40 kJ, ΔS = +0.1 kJ K⁻¹. Above what temperature is it spontaneous?",
+          "answer": "T > ΔH/ΔS = 400 K."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Is melting of ice endothermic?",
+          "answer": "Yes."
+        },
+        {
+          "question": "State Hess's law.",
+          "answer": "Enthalpy change of a reaction is the same whether it occurs in one step or several."
+        },
+        {
+          "question": "Sign of ΔS for gas → liquid?",
+          "answer": "Negative."
+        },
+        {
+          "question": "When is a reaction spontaneous at all temperatures?",
+          "answer": "When ΔH < 0 and ΔS > 0."
+        },
+        {
+          "question": "What is an extensive property?",
+          "answer": "One depending on amount of matter, e.g. volume."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Thermodynamics",
+          "sub_topic": "Bond enthalpy",
+          "detailed_content": "ΔH of reaction ≈ Σ bond energies broken − Σ bond energies formed — useful for gaseous reactions.",
+          "key_concepts": [
+            "bond enthalpy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Equilibrium",
+      "overview": "Chemical equilibrium, Kc and Kp, Le Chatelier's principle, ionic equilibrium, pH, buffers and solubility product.",
+      "definitions": {
+        "Equilibrium constant": "Ratio of product of concentrations of products to reactants, each raised to its stoichiometric power.",
+        "pH": "−log[H⁺].",
+        "Buffer": "Solution resisting change in pH on adding small amounts of acid or base.",
+        "Solubility product": "Product of ion concentrations in a saturated solution."
+      },
+      "key_concepts": {
+        "le_chatelier": "A system at equilibrium shifts to oppose any change in concentration, pressure or temperature.",
+        "acid_base": "Arrhenius, Brønsted–Lowry (proton donor/acceptor) and Lewis (electron pair acceptor) concepts.",
+        "common_ion": "Adding a common ion suppresses ionisation of a weak electrolyte."
+      },
+      "formulas": {
+        "Kp and Kc": "Kp = Kc(RT)^Δn",
+        "Water": "Kw = [H⁺][OH⁻] = 10⁻¹⁴ at 298 K",
+        "pH + pOH": "14",
+        "Henderson": "pH = pKa + log([salt]/[acid])"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "pH",
+          "question": "Find pH of 0.001 M HCl.",
+          "answer": "[H⁺] = 10⁻³ → pH = 3."
+        },
+        {
+          "topic": "Le Chatelier",
+          "question": "Effect of pressure on N₂ + 3H₂ ⇌ 2NH₃?",
+          "answer": "Increasing pressure shifts it right (fewer moles of gas)."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "pH of neutral water at 298 K?",
+          "answer": "7."
+        },
+        {
+          "question": "Name a buffer.",
+          "answer": "CH₃COOH + CH₃COONa."
+        },
+        {
+          "question": "What is a conjugate base of H₂O?",
+          "answer": "OH⁻."
+        },
+        {
+          "question": "Does a catalyst change K?",
+          "answer": "No, it only speeds attainment of equilibrium."
+        },
+        {
+          "question": "Write Ksp for AgCl.",
+          "answer": "Ksp = [Ag⁺][Cl⁻]."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Equilibrium",
+          "sub_topic": "Blood buffer",
+          "detailed_content": "The H₂CO₃/HCO₃⁻ buffer keeps blood pH near 7.4; small changes can be dangerous.",
+          "key_concepts": [
+            "buffer"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Redox Reactions",
+      "overview": "Oxidation and reduction, oxidation number, balancing redox equations and electrode processes.",
+      "definitions": {
+        "Oxidation": "Loss of electrons or increase in oxidation number.",
+        "Reduction": "Gain of electrons or decrease in oxidation number.",
+        "Oxidising agent": "Species that accepts electrons and is reduced.",
+        "Disproportionation": "A reaction in which the same element is both oxidised and reduced."
+      },
+      "key_concepts": {
+        "rules": "O is −2 (except peroxides −1), H is +1 (except hydrides −1), sum of ON in a neutral molecule is zero.",
+        "balancing": "Ion-electron (half-reaction) method or oxidation-number method."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Oxidation number",
+          "question": "Find ON of Mn in KMnO₄.",
+          "answer": "1 + x − 8 = 0 → x = +7."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "ON of Cr in K₂Cr₂O₇?",
+          "answer": "+6."
+        },
+        {
+          "question": "Is 2H₂O₂ → 2H₂O + O₂ disproportionation?",
+          "answer": "Yes; O goes from −1 to −2 and 0."
+        },
+        {
+          "question": "Identify the reducing agent in Zn + Cu²⁺ → Zn²⁺ + Cu.",
+          "answer": "Zn."
+        },
+        {
+          "question": "What is the ON of S in H₂SO₄?",
+          "answer": "+6."
+        },
+        {
+          "question": "Define oxidising agent.",
+          "answer": "A substance that gains electrons."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Redox",
+          "sub_topic": "Galvanic cells",
+          "detailed_content": "In a Daniell cell, Zn is oxidised at the anode and Cu²⁺ reduced at the cathode; electrons flow through the external wire producing current.",
+          "key_concepts": [
+            "electrochemical cell"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Hydrogen",
+      "overview": "Position in periodic table, isotopes, preparation and properties of hydrogen, water, heavy water, hydrogen peroxide and hydrogen as fuel.",
+      "definitions": {
+        "Isotopes of hydrogen": "Protium, deuterium and tritium.",
+        "Heavy water": "D₂O, used as moderator in nuclear reactors.",
+        "Hard water": "Water containing Ca²⁺ and Mg²⁺ salts."
+      },
+      "key_concepts": {
+        "position": "H resembles alkali metals (1 electron) and halogens (needs 1 electron), so its position is unique.",
+        "hardness": "Temporary hardness (bicarbonates) is removed by boiling; permanent (chlorides, sulphates) by washing soda or ion exchange.",
+        "h2o2": "Acts as both oxidising and reducing agent; used as bleach and antiseptic."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why is hydrogen called a future fuel?",
+          "answer": "High energy per mass and its combustion produces only water."
+        },
+        {
+          "question": "How is temporary hardness removed?",
+          "answer": "By boiling or Clark's method (lime)."
+        },
+        {
+          "question": "Name the isotope of H with a neutron.",
+          "answer": "Deuterium."
+        },
+        {
+          "question": "Why is H₂O₂ stored in dark bottles?",
+          "answer": "Light decomposes it."
+        },
+        {
+          "question": "What is the hydrogen economy?",
+          "answer": "Using hydrogen as the main energy carrier."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Hydrogen",
+          "sub_topic": "Fuel cells",
+          "detailed_content": "In a fuel cell H₂ and O₂ combine to give electricity and water with high efficiency; used in spacecraft and electric vehicles.",
+          "key_concepts": [
+            "fuel cell"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "s-Block Elements",
+      "overview": "Alkali and alkaline earth metals: properties, trends, anomalous behaviour, important compounds.",
+      "definitions": {
+        "Alkali metals": "Group 1 elements: Li, Na, K, Rb, Cs, Fr.",
+        "Alkaline earth metals": "Group 2 elements: Be, Mg, Ca, Sr, Ba, Ra."
+      },
+      "key_concepts": {
+        "reactivity": "Reactivity increases down the group as ionisation enthalpy falls.",
+        "flame_colours": "Li crimson, Na yellow, K violet, Ca brick red, Sr crimson, Ba apple green.",
+        "compounds": "NaOH (caustic soda), Na₂CO₃ (washing soda, Solvay process), NaHCO₃ (baking soda), CaO (quicklime), plaster of Paris CaSO₄·½H₂O."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why are alkali metals stored in kerosene?",
+          "answer": "They react vigorously with air and moisture."
+        },
+        {
+          "question": "Flame colour of potassium?",
+          "answer": "Violet (lilac)."
+        },
+        {
+          "question": "Formula of plaster of Paris?",
+          "answer": "CaSO₄·½H₂O."
+        },
+        {
+          "question": "Why does Li differ from other alkali metals?",
+          "answer": "Very small size and high polarising power."
+        },
+        {
+          "question": "Name the process for making washing soda.",
+          "answer": "Solvay process."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "s-block",
+          "sub_topic": "Biological role",
+          "detailed_content": "Na⁺ and K⁺ maintain nerve impulses and fluid balance; Ca²⁺ builds bones and Mg²⁺ is in chlorophyll.",
+          "key_concepts": [
+            "biology"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "p-Block Elements (Groups 13 and 14)",
+      "overview": "Boron and carbon families: trends, anomalous behaviour, allotropes of carbon, important compounds.",
+      "definitions": {
+        "Allotropy": "Existence of an element in different physical forms.",
+        "Inert pair effect": "Reluctance of ns² electrons to take part in bonding down a group."
+      },
+      "key_concepts": {
+        "boron": "Boron forms electron-deficient compounds (BF₃ is a Lewis acid); diborane has 3-centre 2-electron bonds.",
+        "carbon_allotropes": "Diamond (sp³, hard), graphite (sp², conducting layers), fullerenes (C₆₀), graphene.",
+        "silicones": "Polymers with Si–O–Si chains used as water repellents and lubricants."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why is BF₃ a Lewis acid?",
+          "answer": "B has an incomplete octet and accepts an electron pair."
+        },
+        {
+          "question": "Why is graphite a good conductor?",
+          "answer": "It has delocalised electrons between layers."
+        },
+        {
+          "question": "Why is +1 state of Tl more stable than +3?",
+          "answer": "Inert pair effect."
+        },
+        {
+          "question": "Name a use of silicones.",
+          "answer": "Water-proofing fabrics."
+        },
+        {
+          "question": "Formula of borax?",
+          "answer": "Na₂B₄O₇·10H₂O."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "p-block",
+          "sub_topic": "Carbon nanotubes",
+          "detailed_content": "Rolled graphene sheets are extremely strong and conduct electricity, used in advanced materials.",
+          "key_concepts": [
+            "nanomaterials"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Organic Chemistry: Basic Principles and Techniques",
+      "overview": "Classification, IUPAC nomenclature, isomerism, electronic effects, reaction intermediates, purification and analysis.",
+      "definitions": {
+        "Functional group": "Atom or group responsible for characteristic properties.",
+        "Isomerism": "Same molecular formula but different structures or arrangements.",
+        "Inductive effect": "Permanent shift of σ-electrons due to electronegativity difference.",
+        "Resonance": "Delocalisation of π-electrons represented by several structures.",
+        "Carbocation": "Species with a positively charged carbon having six electrons."
+      },
+      "key_concepts": {
+        "effects": "Inductive, electromeric, resonance (mesomeric) and hyperconjugation effects explain stability and reactivity.",
+        "stability": "Carbocation stability: 3° > 2° > 1° > methyl.",
+        "purification": "Crystallisation, distillation, sublimation, chromatography.",
+        "detection": "Lassaigne's test detects N, S and halogens."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "IUPAC",
+          "question": "Name CH₃CH(CH₃)CH₂OH.",
+          "answer": "2-methylpropan-1-ol."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "What is the hybridisation of carbocation carbon?",
+          "answer": "sp²."
+        },
+        {
+          "question": "Name the test for nitrogen in organic compounds.",
+          "answer": "Lassaigne's test (Prussian blue)."
+        },
+        {
+          "question": "What is homolytic fission?",
+          "answer": "Bond cleavage giving free radicals."
+        },
+        {
+          "question": "Give an example of position isomers.",
+          "answer": "Propan-1-ol and propan-2-ol."
+        },
+        {
+          "question": "Why is a tertiary carbocation more stable?",
+          "answer": "More +I and hyperconjugation from alkyl groups."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Organic",
+          "sub_topic": "Chromatography",
+          "detailed_content": "Components of a mixture move at different rates over a stationary phase; paper chromatography separates plant pigments.",
+          "key_concepts": [
+            "separation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Separate ink colours using paper chromatography."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Hydrocarbons",
+      "overview": "Alkanes, alkenes, alkynes and aromatic hydrocarbons: preparation, properties, mechanisms and conformations.",
+      "definitions": {
+        "Markovnikov's rule": "In addition of HX to an unsymmetrical alkene, H goes to the carbon with more H atoms.",
+        "Aromaticity": "Planar cyclic conjugated systems with (4n + 2) π electrons are aromatic (Hückel's rule).",
+        "Conformation": "Different spatial arrangements due to rotation about a single bond."
+      },
+      "key_concepts": {
+        "reactions": "Alkanes: substitution; alkenes/alkynes: addition; benzene: electrophilic substitution.",
+        "peroxide_effect": "In presence of peroxide, HBr adds anti-Markovnikov.",
+        "ethane_conformers": "Staggered conformation is more stable than eclipsed."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Markovnikov",
+          "question": "Product of HBr + propene?",
+          "answer": "2-bromopropane."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Name the test for unsaturation.",
+          "answer": "Decolourisation of bromine water or Baeyer's reagent."
+        },
+        {
+          "question": "Why is benzene stable?",
+          "answer": "Delocalised π electrons (resonance)."
+        },
+        {
+          "question": "Product of ethyne + water (Hg²⁺/H⁺)?",
+          "answer": "Ethanal."
+        },
+        {
+          "question": "What is Wurtz reaction?",
+          "answer": "Alkyl halides with Na in dry ether give higher alkanes."
+        },
+        {
+          "question": "Give an example of electrophilic substitution in benzene.",
+          "answer": "Nitration with HNO₃/H₂SO₄."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Hydrocarbons",
+          "sub_topic": "Petroleum refining",
+          "detailed_content": "Fractional distillation separates crude oil into LPG, petrol, kerosene, diesel and bitumen; cracking converts heavy fractions into lighter fuels.",
+          "key_concepts": [
+            "cracking"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Environmental Chemistry",
+      "overview": "Air, water and soil pollution, ozone depletion, acid rain, greenhouse effect and green chemistry.",
+      "definitions": {
+        "Smog": "Mixture of smoke and fog; photochemical smog forms from NOx and hydrocarbons in sunlight.",
+        "BOD": "Biochemical oxygen demand; oxygen needed by microbes to decompose organic matter in water.",
+        "Green chemistry": "Designing chemical processes that reduce hazardous substances."
+      },
+      "key_concepts": {
+        "ozone": "CFCs release Cl radicals that destroy ozone, causing the ozone hole.",
+        "acid_rain": "SO₂ and NOx form acids that damage buildings (e.g. marble) and aquatic life."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name a gas responsible for ozone depletion.",
+          "answer": "CFCs."
+        },
+        {
+          "question": "What is a high BOD indicative of?",
+          "answer": "Highly polluted water."
+        },
+        {
+          "question": "Give an effect of acid rain.",
+          "answer": "Corrosion of marble (Taj Mahal)."
+        },
+        {
+          "question": "Name two greenhouse gases.",
+          "answer": "CO₂ and methane."
+        },
+        {
+          "question": "State one principle of green chemistry.",
+          "answer": "Prevent waste rather than treat it."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Environment",
+          "sub_topic": "Catalytic converters",
+          "detailed_content": "Converters in cars change CO, NOx and hydrocarbons into CO₂, N₂ and water, reducing air pollution.",
+          "key_concepts": [
+            "catalysis"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

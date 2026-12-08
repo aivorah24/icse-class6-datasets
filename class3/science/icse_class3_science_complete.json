@@ -1,0 +1,392 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 3,
+    "subject": "Science",
+    "textbook": "ICSE Class 3 Science (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ICSE Class 3 Science dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Living and Non-Living Things",
+      "overview": "Features of living things: growth, movement, breathing, food, reproduction, response.",
+      "definitions": {
+        "Living thing": "Something that grows, breathes, eats and reproduces.",
+        "Non-living thing": "Something that does not show signs of life."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is a plant living?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Give two features of living things.",
+          "answer": "They grow and breathe."
+        },
+        {
+          "question": "Is a car living? Why?",
+          "answer": "No; it moves but does not grow or breathe."
+        },
+        {
+          "question": "Name a non-living natural thing.",
+          "answer": "Rock (water)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Living and Non-Living Things",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Living and Non-Living Things': Sort pictures into living and non-living.",
+          "key_concepts": [
+            "Living thing",
+            "Non-living thing"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Sort pictures into living and non-living."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Plants: Parts and Their Functions",
+      "overview": "Root, stem, leaf, flower, fruit and seed; plants as food makers.",
+      "definitions": {
+        "Root": "Holds the plant and absorbs water.",
+        "Stem": "Carries water and food.",
+        "Leaf": "Makes food for the plant."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which part makes food?",
+          "answer": "Leaf."
+        },
+        {
+          "question": "Which part becomes a fruit?",
+          "answer": "Flower."
+        },
+        {
+          "question": "Edible root?",
+          "answer": "Carrot (radish)."
+        },
+        {
+          "question": "Edible stem?",
+          "answer": "Potato (sugarcane)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Plants: Parts and Their Functions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Plants: Parts and Their Functions': Put a celery stalk in coloured water and watch the colour rise.",
+          "key_concepts": [
+            "Root",
+            "Stem",
+            "Leaf"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Put a celery stalk in coloured water and watch the colour rise."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Animals: Food and Habitats",
+      "overview": "Herbivores, carnivores, omnivores; habitats — land, water, air.",
+      "definitions": {
+        "Habitat": "Natural home of an animal.",
+        "Amphibian": "Lives on land and in water, e.g. frog."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name an amphibian.",
+          "answer": "Frog."
+        },
+        {
+          "question": "Habitat of a fish?",
+          "answer": "Water."
+        },
+        {
+          "question": "What does a carnivore eat?",
+          "answer": "Flesh of other animals."
+        },
+        {
+          "question": "Name an omnivore.",
+          "answer": "Bear (crow, human)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Animals: Food and Habitats",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Animals: Food and Habitats': Make a food chain: grass → deer → tiger.",
+          "key_concepts": [
+            "Habitat",
+            "Amphibian"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a food chain: grass → deer → tiger."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Our Body: Bones, Muscles and Teeth",
+      "overview": "Skeleton, joints, muscles; kinds of teeth and dental care.",
+      "definitions": {
+        "Skeleton": "Framework of bones.",
+        "Joint": "Place where two bones meet."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "How many bones in an adult?",
+          "answer": "206."
+        },
+        {
+          "question": "Which teeth cut food?",
+          "answer": "Incisors."
+        },
+        {
+          "question": "What protects the brain?",
+          "answer": "Skull."
+        },
+        {
+          "question": "How should we care for teeth?",
+          "answer": "Brush twice and eat less sweets."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Body: Bones, Muscles and Teeth",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Body: Bones, Muscles and Teeth': Feel your joints bend: elbow, knee, wrist.",
+          "key_concepts": [
+            "Skeleton",
+            "Joint"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Feel your joints bend: elbow, knee, wrist."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Food and Health",
+      "overview": "Nutrients, balanced diet, cooking and storing food, healthy habits.",
+      "definitions": {
+        "Nutrient": "Substance in food that the body needs."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which nutrient builds the body?",
+          "answer": "Proteins."
+        },
+        {
+          "question": "Which nutrient gives energy?",
+          "answer": "Carbohydrates (and fats)."
+        },
+        {
+          "question": "Why cover food?",
+          "answer": "To keep flies and dust away."
+        },
+        {
+          "question": "Give a source of vitamins.",
+          "answer": "Fruits."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Food and Health",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Food and Health': Keep a food diary for three days.",
+          "key_concepts": [
+            "Nutrient"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Keep a food diary for three days."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Air, Water and Weather",
+      "overview": "Properties and uses of air and water; water cycle; weather.",
+      "definitions": {
+        "Evaporation": "Water changing into vapour on heating.",
+        "Water cycle": "Continuous movement of water between Earth and sky."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is evaporation?",
+          "answer": "Water turning into vapour."
+        },
+        {
+          "question": "What forms clouds?",
+          "answer": "Condensed water vapour."
+        },
+        {
+          "question": "Name a use of air.",
+          "answer": "Breathing (flying kites)."
+        },
+        {
+          "question": "What makes rain?",
+          "answer": "Water drops falling from clouds."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Air, Water and Weather",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Air, Water and Weather': Watch water evaporate from a plate in sunlight.",
+          "key_concepts": [
+            "Evaporation",
+            "Water cycle"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Watch water evaporate from a plate in sunlight."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Soil and Rocks",
+      "overview": "Types of soil, uses of soil and rocks, soil care.",
+      "definitions": {
+        "Soil": "Top layer of the Earth in which plants grow.",
+        "Humus": "Rotten plant and animal matter that makes soil fertile."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which soil holds most water?",
+          "answer": "Clayey soil."
+        },
+        {
+          "question": "What makes soil fertile?",
+          "answer": "Humus."
+        },
+        {
+          "question": "Name a use of rocks.",
+          "answer": "Building houses."
+        },
+        {
+          "question": "How do roots help soil?",
+          "answer": "They hold soil and stop erosion."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Soil and Rocks",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Soil and Rocks': Compare how fast water passes through sand and clay.",
+          "key_concepts": [
+            "Soil",
+            "Humus"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Compare how fast water passes through sand and clay."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Light, Sound and the Sky",
+      "overview": "Sources of light, shadows; sounds; Sun, Moon and stars.",
+      "definitions": {
+        "Shadow": "Dark area formed when an object blocks light.",
+        "Luminous": "Gives its own light, e.g. Sun."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Is the Moon luminous?",
+          "answer": "No, it reflects sunlight."
+        },
+        {
+          "question": "When is your shadow shortest?",
+          "answer": "At noon."
+        },
+        {
+          "question": "How is sound produced?",
+          "answer": "By vibration."
+        },
+        {
+          "question": "Name a natural source of light.",
+          "answer": "Sun."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Light, Sound and the Sky",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Light, Sound and the Sky': Make shadow puppets with a torch.",
+          "key_concepts": [
+            "Shadow",
+            "Luminous"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make shadow puppets with a torch."
+        }
+      ]
+    }
+  ]
+}

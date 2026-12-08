@@ -1,0 +1,429 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "Accounts",
+    "textbook": "ISC Accounts Class XI (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 8,
+    "description": "ISC Class 11 Accounts dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 8,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Introduction to Accounting",
+      "overview": "Meaning, objectives, users of accounting information, basic terms, accounting principles and concepts.",
+      "definitions": {
+        "Accounting": "Process of identifying, recording, classifying, summarising and communicating financial information.",
+        "Asset": "Resource owned by the business with future benefit.",
+        "Liability": "Amount owed to outsiders.",
+        "Capital": "Owner's investment in the business."
+      },
+      "key_concepts": {
+        "concepts": "Business entity, money measurement, going concern, accounting period, cost, dual aspect, revenue recognition, matching, accrual, conservatism, consistency, materiality.",
+        "users": "Owners, management, creditors, investors, government."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "State the business entity concept.",
+          "answer": "Business is separate from its owner."
+        },
+        {
+          "question": "What is the dual aspect concept?",
+          "answer": "Every transaction has two equal aspects: debit and credit."
+        },
+        {
+          "question": "Which concept assumes the business will continue?",
+          "answer": "Going concern."
+        },
+        {
+          "question": "Give one internal user.",
+          "answer": "Management."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Accounting",
+          "sub_topic": "Accounting standards",
+          "detailed_content": "Ind AS and AS issued by ICAI ensure uniformity and comparability of financial statements.",
+          "key_concepts": [
+            "standards"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Accounting Equation and Rules of Debit and Credit",
+      "overview": "Accounting equation, effect of transactions, rules of debit and credit.",
+      "definitions": {},
+      "key_concepts": {
+        "modern_rules": "Increase in assets and expenses: debit; increase in liabilities, capital and income: credit.",
+        "traditional_rules": "Personal: debit receiver, credit giver; real: debit what comes in; nominal: debit expenses and losses, credit incomes and gains."
+      },
+      "formulas": {
+        "Accounting equation": "Assets = Liabilities + Capital"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Equation",
+          "question": "Started business with cash ₹50,000; bought goods on credit ₹10,000. Show the equation.",
+          "answer": "Assets (cash 50,000 + stock 10,000) = Liabilities (creditors 10,000) + Capital 50,000."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Effect of paying a creditor?",
+          "answer": "Assets and liabilities both decrease."
+        },
+        {
+          "question": "Is drawings debited or credited?",
+          "answer": "Debited."
+        },
+        {
+          "question": "Rent paid — which account is debited?",
+          "answer": "Rent A/c."
+        },
+        {
+          "question": "What is a nominal account?",
+          "answer": "Account of expenses, losses, incomes and gains."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Rules",
+          "sub_topic": "Double entry",
+          "detailed_content": "Every debit has an equal credit, so total debits always equal total credits.",
+          "key_concepts": [
+            "double entry"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Journal and Ledger",
+      "overview": "Recording transactions in the journal, compound entries, posting to ledger and balancing.",
+      "definitions": {
+        "Journal": "Book of original entry recording transactions chronologically.",
+        "Ledger": "Principal book containing all accounts.",
+        "Narration": "Brief explanation below a journal entry."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Entry",
+          "question": "Purchased furniture for cash ₹5,000. Journalise.",
+          "answer": "Furniture A/c Dr 5,000 To Cash A/c 5,000 (Being furniture purchased for cash)."
+        },
+        {
+          "topic": "Entry",
+          "question": "Sold goods to Ravi on credit ₹8,000.",
+          "answer": "Ravi A/c Dr 8,000 To Sales A/c 8,000."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "What is posting?",
+          "answer": "Transferring journal entries to ledger accounts."
+        },
+        {
+          "question": "What does a debit balance in a personal account indicate?",
+          "answer": "The person is a debtor."
+        },
+        {
+          "question": "Journalise: withdrew cash for personal use ₹2,000.",
+          "answer": "Drawings A/c Dr 2,000 To Cash A/c 2,000."
+        },
+        {
+          "question": "Why is a journal called a book of original entry?",
+          "answer": "Transactions are first recorded there."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Recording",
+          "sub_topic": "Compound entry",
+          "detailed_content": "When several accounts are affected, one compound entry records all debits and credits together.",
+          "key_concepts": [
+            "compound entry"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Subsidiary Books and Cash Book",
+      "overview": "Purchases, sales, returns books, journal proper; single, double and triple column cash books; petty cash book.",
+      "definitions": {},
+      "key_concepts": {
+        "books": "Purchases book records credit purchases of goods; sales book records credit sales; cash book records all cash transactions.",
+        "contra": "Contra entries affect both cash and bank columns (marked 'C').",
+        "imprest": "Petty cash under imprest system is restored to a fixed amount periodically."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which book records credit sales of goods?",
+          "answer": "Sales book."
+        },
+        {
+          "question": "What is a contra entry?",
+          "answer": "An entry affecting both cash and bank accounts."
+        },
+        {
+          "question": "Can the cash column show a credit balance?",
+          "answer": "No."
+        },
+        {
+          "question": "What is an imprest amount?",
+          "answer": "Fixed float given to the petty cashier."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Cash book",
+          "sub_topic": "Discount columns",
+          "detailed_content": "Discount allowed is recorded on the debit side and discount received on the credit side of the triple column cash book.",
+          "key_concepts": [
+            "discount"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Bank Reconciliation Statement",
+      "overview": "Need for BRS, causes of difference between cash book and pass book, preparation.",
+      "definitions": {},
+      "key_concepts": {
+        "causes": "Cheques issued but not presented, cheques deposited but not cleared, bank charges, interest credited, direct deposits, errors."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "BRS",
+          "question": "Cash book balance ₹10,000; cheques issued but not presented ₹2,000; bank charges ₹100. Find pass book balance.",
+          "answer": "10,000 + 2,000 − 100 = ₹11,900."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Why is BRS prepared?",
+          "answer": "To reconcile differences between cash book and pass book balances."
+        },
+        {
+          "question": "Effect of cheques deposited but not yet credited on pass book?",
+          "answer": "Pass book shows a lower balance."
+        },
+        {
+          "question": "Is BRS part of the books of account?",
+          "answer": "No, it is a statement."
+        },
+        {
+          "question": "What is an overdraft?",
+          "answer": "Excess withdrawal over deposit allowed by the bank."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "BRS",
+          "sub_topic": "Detecting fraud",
+          "detailed_content": "Regular reconciliation detects errors and unauthorised transactions early.",
+          "key_concepts": [
+            "internal control"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Trial Balance and Rectification of Errors",
+      "overview": "Preparation of trial balance, types of errors, suspense account and rectification.",
+      "definitions": {
+        "Trial balance": "Statement of debit and credit balances of all ledger accounts to check arithmetical accuracy.",
+        "Suspense account": "Temporary account to hold the difference in a trial balance."
+      },
+      "key_concepts": {
+        "errors": "Errors of omission, commission, principle and compensating errors; some do not affect the trial balance."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Give an error not disclosed by trial balance.",
+          "answer": "Error of complete omission."
+        },
+        {
+          "question": "What is an error of principle?",
+          "answer": "Treating capital expenditure as revenue or vice versa."
+        },
+        {
+          "question": "Purpose of suspense account?",
+          "answer": "To temporarily balance the trial balance."
+        },
+        {
+          "question": "Is trial balance an account?",
+          "answer": "No, a statement."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Errors",
+          "sub_topic": "Rectifying entries",
+          "detailed_content": "Rectify by passing an entry that reverses the wrong effect and records the right one, through suspense if one side only was wrong.",
+          "key_concepts": [
+            "rectification"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Depreciation, Provisions and Reserves",
+      "overview": "Meaning and causes of depreciation, straight line and written down value methods, provisions and reserves.",
+      "definitions": {
+        "Depreciation": "Permanent decline in value of a fixed asset due to use, time or obsolescence.",
+        "Provision": "Amount set aside for a known liability or loss.",
+        "Reserve": "Appropriation of profit to strengthen the business."
+      },
+      "key_concepts": {},
+      "formulas": {
+        "SLM": "Depreciation = (Cost − Scrap value) / Useful life",
+        "WDV": "Depreciation = Book value × rate"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "SLM",
+          "question": "Machine cost ₹1,00,000, scrap ₹10,000, life 9 years. Annual depreciation?",
+          "answer": "(1,00,000 − 10,000)/9 = ₹10,000."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Which method gives equal depreciation each year?",
+          "answer": "Straight line method."
+        },
+        {
+          "question": "Is a provision a charge on profit?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Give an example of a reserve.",
+          "answer": "General reserve."
+        },
+        {
+          "question": "Cause of depreciation?",
+          "answer": "Wear and tear."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Depreciation",
+          "sub_topic": "Choosing a method",
+          "detailed_content": "WDV suits assets losing value faster early (vehicles); SLM suits assets with uniform use.",
+          "key_concepts": [
+            "method choice"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Financial Statements of a Sole Proprietor",
+      "overview": "Trading account, profit and loss account and balance sheet with adjustments.",
+      "definitions": {},
+      "key_concepts": {
+        "adjustments": "Closing stock, outstanding and prepaid expenses, accrued and advance income, depreciation, bad debts and provision for doubtful debts.",
+        "gross_profit": "Gross profit = net sales − cost of goods sold."
+      },
+      "formulas": {
+        "COGS": "Opening stock + Purchases + Direct expenses − Closing stock"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where is closing stock shown?",
+          "answer": "Credit side of trading account and assets side of balance sheet."
+        },
+        {
+          "question": "Treatment of outstanding salary?",
+          "answer": "Added to salary in P&L and shown as liability."
+        },
+        {
+          "question": "What is a balance sheet?",
+          "answer": "Statement of financial position on a date."
+        },
+        {
+          "question": "Is carriage inwards a direct expense?",
+          "answer": "Yes."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Final accounts",
+          "sub_topic": "Marshalling",
+          "detailed_content": "Assets and liabilities can be arranged in order of liquidity or permanence in the balance sheet.",
+          "key_concepts": [
+            "marshalling"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

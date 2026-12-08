@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 4,
+    "subject": "General Knowledge",
+    "textbook": "ICSE Class 4 General Knowledge",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 4 General Knowledge dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Wonders of the World",
+      "overview": "Natural and man-made wonders.",
+      "definitions": {
+        "Wonder": "Something amazing and admired."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Where is the Great Wall?",
+          "answer": "China."
+        },
+        {
+          "question": "Highest mountain peak?",
+          "answer": "Mount Everest."
+        },
+        {
+          "question": "Longest river in the world?",
+          "answer": "Nile (often cited)."
+        },
+        {
+          "question": "Where is the Taj Mahal?",
+          "answer": "Agra."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Wonders of the World",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Wonders of the World': Make a wonders scrapbook.",
+          "key_concepts": [
+            "Wonder"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a wonders scrapbook."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Science Around Us",
+      "overview": "Everyday science facts.",
+      "definitions": {
+        "Magnet": "Object that attracts iron."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who discovered gravity?",
+          "answer": "Isaac Newton."
+        },
+        {
+          "question": "Boiling point of water?",
+          "answer": "100 °C."
+        },
+        {
+          "question": "What does a magnet attract?",
+          "answer": "Iron and steel."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Science Around Us",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Science Around Us': Test which objects a magnet attracts.",
+          "key_concepts": [
+            "Magnet"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Test which objects a magnet attracts."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Indian Space Missions",
+      "overview": "ISRO and its missions.",
+      "definitions": {
+        "ISRO": "Indian Space Research Organisation."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "India's first satellite?",
+          "answer": "Aryabhata."
+        },
+        {
+          "question": "Mission that landed near the Moon's south pole?",
+          "answer": "Chandrayaan-3."
+        },
+        {
+          "question": "India's Mars mission?",
+          "answer": "Mangalyaan."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Indian Space Missions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Indian Space Missions': Draw a rocket and label its parts.",
+          "key_concepts": [
+            "ISRO"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw a rocket and label its parts."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Books and Authors",
+      "overview": "Famous books and writers.",
+      "definitions": {
+        "Author": "Person who writes a book."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who wrote 'Gitanjali'?",
+          "answer": "Rabindranath Tagore."
+        },
+        {
+          "question": "Who wrote 'Malgudi Days'?",
+          "answer": "R.K. Narayan."
+        },
+        {
+          "question": "Who wrote 'The Jungle Book'?",
+          "answer": "Rudyard Kipling."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Books and Authors",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Books and Authors': Share your favourite book's summary.",
+          "key_concepts": [
+            "Author"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Share your favourite book's summary."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Important Days",
+      "overview": "National and international days.",
+      "definitions": {
+        "Republic Day": "26 January."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Independence Day?",
+          "answer": "15 August."
+        },
+        {
+          "question": "Children's Day?",
+          "answer": "14 November."
+        },
+        {
+          "question": "Teachers' Day?",
+          "answer": "5 September."
+        },
+        {
+          "question": "World Water Day?",
+          "answer": "22 March."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Important Days",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Important Days': Make a class calendar of important days.",
+          "key_concepts": [
+            "Republic Day"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a class calendar of important days."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Logical Reasoning",
+      "overview": "Patterns, odd one out, simple puzzles.",
+      "definitions": {
+        "Odd one out": "The item that does not belong to the group."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Odd one out: apple, mango, potato, banana.",
+          "answer": "Potato."
+        },
+        {
+          "question": "Next: 2, 4, 8, 16, __",
+          "answer": "32."
+        },
+        {
+          "question": "Odd one out: car, bus, ship, truck.",
+          "answer": "Ship."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Logical Reasoning",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Logical Reasoning': Make your own pattern puzzle.",
+          "key_concepts": [
+            "Odd one out"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make your own pattern puzzle."
+        }
+      ]
+    }
+  ]
+}

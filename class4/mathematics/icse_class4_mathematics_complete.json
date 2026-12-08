@@ -1,0 +1,445 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 4,
+    "subject": "Mathematics",
+    "textbook": "ICSE Class 4 Mathematics (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 9,
+    "description": "ICSE Class 4 Mathematics dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 9,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Large Numbers",
+      "overview": "Numbers up to 6 digits; Indian and International place-value systems; rounding; Roman numerals to 100.",
+      "definitions": {
+        "Lakh": "1,00,000 in the Indian system.",
+        "Rounding": "Changing a number to the nearest ten, hundred, etc."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Write 2,45,306 in words.",
+          "answer": "Two lakh forty-five thousand three hundred six."
+        },
+        {
+          "question": "Place value of 8 in 3,82,145?",
+          "answer": "80,000."
+        },
+        {
+          "question": "Round 6,749 to the nearest hundred.",
+          "answer": "6,700."
+        },
+        {
+          "question": "Roman numeral for 49?",
+          "answer": "XLIX."
+        },
+        {
+          "question": "1 lakh = ___ thousand.",
+          "answer": "100."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Large Numbers",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Large Numbers': Read numbers from newspaper headlines.",
+          "key_concepts": [
+            "Lakh",
+            "Rounding"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Read numbers from newspaper headlines."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Four Operations",
+      "overview": "Addition, subtraction, multiplication by 2–3 digits, long division; word problems.",
+      "definitions": {
+        "Long division": "Step-by-step division for bigger numbers."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "4,56,789 + 1,23,456 = ?",
+          "answer": "5,80,245."
+        },
+        {
+          "question": "234 × 56 = ?",
+          "answer": "13,104."
+        },
+        {
+          "question": "8,640 ÷ 24 = ?",
+          "answer": "360."
+        },
+        {
+          "question": "A factory makes 1,250 toys a day. How many in 30 days?",
+          "answer": "37,500."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Four Operations",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Four Operations': Solve shopping-list word problems.",
+          "key_concepts": [
+            "Long division"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Solve shopping-list word problems."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Factors and Multiples",
+      "overview": "Factors, multiples, prime and composite numbers, divisibility rules.",
+      "definitions": {
+        "Factor": "Number that divides another exactly.",
+        "Multiple": "Product of a number with another number.",
+        "Prime number": "Has only two factors, 1 and itself."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Factors of 12?",
+          "answer": "1, 2, 3, 4, 6, 12."
+        },
+        {
+          "question": "First three multiples of 7?",
+          "answer": "7, 14, 21."
+        },
+        {
+          "question": "Is 21 prime?",
+          "answer": "No (3 × 7)."
+        },
+        {
+          "question": "Divisibility rule for 5?",
+          "answer": "Ends in 0 or 5."
+        },
+        {
+          "question": "Smallest prime?",
+          "answer": "2."
+        }
+      ],
+      "key_facts": [
+        "1 is neither prime nor composite."
+      ],
+      "enriched_topics": [
+        {
+          "topic": "Factors and Multiples",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Factors and Multiples': Colour primes on a 1–100 chart (Sieve of Eratosthenes).",
+          "key_concepts": [
+            "Factor",
+            "Multiple",
+            "Prime number"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Colour primes on a 1–100 chart (Sieve of Eratosthenes)."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Fractions",
+      "overview": "Equivalent, like/unlike, proper/improper, mixed fractions; addition and subtraction of like fractions.",
+      "definitions": {
+        "Equivalent fractions": "Fractions with equal value, e.g. 1/2 = 2/4.",
+        "Mixed fraction": "Whole number with a fraction, e.g. 1½."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Equivalent of 2/3 with denominator 9?",
+          "answer": "6/9."
+        },
+        {
+          "question": "3/8 + 2/8 = ?",
+          "answer": "5/8."
+        },
+        {
+          "question": "Convert 7/4 to a mixed fraction.",
+          "answer": "1¾."
+        },
+        {
+          "question": "Which is bigger: 3/5 or 3/7?",
+          "answer": "3/5."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Fractions",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Fractions': Fraction strips to show equivalent fractions.",
+          "key_concepts": [
+            "Equivalent fractions",
+            "Mixed fraction"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Fraction strips to show equivalent fractions."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Decimals",
+      "overview": "Tenths and hundredths, decimals in money and measurement.",
+      "definitions": {
+        "Decimal": "Number with a decimal point, e.g. 2.5.",
+        "Tenth": "One part out of ten: 0.1."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Write 3/10 as a decimal.",
+          "answer": "0.3."
+        },
+        {
+          "question": "₹5 and 50 paise as a decimal?",
+          "answer": "₹5.50."
+        },
+        {
+          "question": "Which is bigger: 0.5 or 0.45?",
+          "answer": "0.5."
+        },
+        {
+          "question": "Write 0.07 as a fraction.",
+          "answer": "7/100."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Decimals",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Decimals': Shade tenths on a 10-strip grid.",
+          "key_concepts": [
+            "Decimal",
+            "Tenth"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Shade tenths on a 10-strip grid."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Geometry: Angles and Circles",
+      "overview": "Types of angles, using a protractor; circle — centre, radius, diameter.",
+      "definitions": {
+        "Right angle": "Angle of 90°.",
+        "Acute angle": "Less than 90°.",
+        "Obtuse angle": "More than 90° but less than 180°.",
+        "Radius": "Distance from centre to the circle."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Angle between clock hands at 3 o'clock?",
+          "answer": "90° (right angle)."
+        },
+        {
+          "question": "If radius = 4 cm, diameter = ?",
+          "answer": "8 cm."
+        },
+        {
+          "question": "Type of angle: 120°?",
+          "answer": "Obtuse."
+        },
+        {
+          "question": "Type: 45°?",
+          "answer": "Acute."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Geometry: Angles and Circles",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Geometry: Angles and Circles': Draw circles with a compass of different radii.",
+          "key_concepts": [
+            "Right angle",
+            "Acute angle",
+            "Obtuse angle",
+            "Radius"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw circles with a compass of different radii."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Perimeter and Area",
+      "overview": "Perimeter of shapes; area by counting squares; rectangle and square.",
+      "definitions": {
+        "Perimeter": "Distance around a shape.",
+        "Area": "Space covered by a shape."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Perimeter of a square with side 5 cm?",
+          "answer": "20 cm."
+        },
+        {
+          "question": "Area of a rectangle 6 cm × 4 cm?",
+          "answer": "24 sq cm."
+        },
+        {
+          "question": "Perimeter of a rectangle 8 m × 3 m?",
+          "answer": "22 m."
+        },
+        {
+          "question": "Unit of area?",
+          "answer": "Square units (sq cm, sq m)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Perimeter and Area",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Perimeter and Area': Find the perimeter of your desk with a string.",
+          "key_concepts": [
+            "Perimeter",
+            "Area"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Find the perimeter of your desk with a string."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Measurement, Time and Money",
+      "overview": "Conversion of units; 24-hour clock; elapsed time; bills.",
+      "definitions": {
+        "24-hour clock": "Clock from 00:00 to 23:59."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "3:30 p.m. in 24-hour time?",
+          "answer": "15:30."
+        },
+        {
+          "question": "2 km 300 m = ___ m.",
+          "answer": "2,300."
+        },
+        {
+          "question": "A film starts at 4:15 and ends at 6:00. Duration?",
+          "answer": "1 hour 45 minutes."
+        },
+        {
+          "question": "5 kg 250 g = ___ g.",
+          "answer": "5,250."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Measurement, Time and Money",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Measurement, Time and Money': Read a train timetable and find journey time.",
+          "key_concepts": [
+            "24-hour clock"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Read a train timetable and find journey time."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Data Handling",
+      "overview": "Tables, pictographs and bar graphs; reading and drawing.",
+      "definitions": {
+        "Scale": "What one unit on a graph stands for."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why use a scale in a bar graph?",
+          "answer": "To show big numbers in a small space."
+        },
+        {
+          "question": "If 1 cm = 10 students, a 4 cm bar = ?",
+          "answer": "40 students."
+        },
+        {
+          "question": "What is a table?",
+          "answer": "Data arranged in rows and columns."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Data Handling",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Data Handling': Graph the number of rainy days in each month.",
+          "key_concepts": [
+            "Scale"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Graph the number of rainy days in each month."
+        }
+      ]
+    }
+  ]
+}

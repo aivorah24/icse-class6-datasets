@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 11,
+    "subject": "History",
+    "textbook": "ISC History Class XI (CISCE syllabus)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ISC Class 11 History dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Harappan Civilisation",
+      "overview": "Discovery, town planning, economy, society, religion and decline of the Harappan (Indus Valley) civilisation.",
+      "definitions": {
+        "Harappan civilisation": "Bronze Age urban civilisation of the north-west Indian subcontinent (c. 2600–1900 BCE).",
+        "Citadel": "Raised, fortified part of a Harappan city.",
+        "Great Bath": "Large public bathing tank at Mohenjo-daro."
+      },
+      "key_concepts": {
+        "town_planning": "Grid-pattern streets, covered drains, baked-brick houses and granaries.",
+        "economy": "Agriculture, craft production (beads, seals), long-distance trade with Mesopotamia.",
+        "decline": "Theories include climate change, shifting rivers, floods and decline of trade."
+      },
+      "formulas": {},
+      "notable_figures": [
+        "Daya Ram Sahni – excavated Harappa (1921).",
+        "R.D. Banerji – excavated Mohenjo-daro (1922)."
+      ],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name two Harappan sites in India.",
+          "answer": "Lothal and Dholavira (also Kalibangan, Rakhigarhi)."
+        },
+        {
+          "question": "What does the dockyard at Lothal indicate?",
+          "answer": "Maritime trade."
+        },
+        {
+          "question": "Why is the Harappan script undeciphered?",
+          "answer": "No bilingual inscription and texts are very short."
+        },
+        {
+          "question": "State one theory of decline.",
+          "answer": "Drying of the Ghaggar-Hakra river."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Harappa",
+          "sub_topic": "Seals",
+          "detailed_content": "Steatite seals with animals and script were probably used in trade to mark goods.",
+          "key_concepts": [
+            "seals"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Vedic Age and Emergence of Early States",
+      "overview": "Early and later Vedic society, polity, economy, religion; sixteen Mahajanapadas and rise of Magadha.",
+      "definitions": {},
+      "key_concepts": {
+        "vedic": "Early Vedic pastoral tribes (sabha, samiti); later Vedic agriculture, iron, varna hardening.",
+        "mahajanapadas": "Sixteen great states in 6th century BCE; Magadha rose due to fertile land, iron, rivers and able rulers (Bimbisara, Ajatashatru)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Earliest Veda?",
+          "answer": "Rig Veda."
+        },
+        {
+          "question": "Name two Mahajanapadas.",
+          "answer": "Magadha and Kosala."
+        },
+        {
+          "question": "Why did Magadha become powerful?",
+          "answer": "Fertile land, iron ore, river routes and ambitious rulers."
+        },
+        {
+          "question": "What were sabha and samiti?",
+          "answer": "Vedic tribal assemblies."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Early states",
+          "sub_topic": "Second urbanisation",
+          "detailed_content": "Cities re-emerged in the Ganga valley with coins, trade and new religions (Buddhism, Jainism).",
+          "key_concepts": [
+            "urbanisation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Mauryan Empire",
+      "overview": "Chandragupta, Ashoka, dhamma, administration, economy and decline.",
+      "definitions": {},
+      "key_concepts": {
+        "sources": "Arthashastra, Megasthenes' Indica, Ashokan edicts.",
+        "dhamma": "Ashoka's moral code of tolerance, non-violence and welfare after the Kalinga war.",
+        "administration": "Centralised rule with provinces, spies and officials."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who wrote the Arthashastra?",
+          "answer": "Kautilya (Chanakya)."
+        },
+        {
+          "question": "What made Ashoka adopt dhamma?",
+          "answer": "Suffering of the Kalinga war."
+        },
+        {
+          "question": "Script of most Ashokan edicts?",
+          "answer": "Brahmi."
+        },
+        {
+          "question": "Who was Megasthenes?",
+          "answer": "Greek ambassador at Chandragupta's court."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Mauryas",
+          "sub_topic": "Edicts as sources",
+          "detailed_content": "Rock and pillar edicts across India show the empire's extent and Ashoka's ideas.",
+          "key_concepts": [
+            "inscriptions"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Post-Mauryan Period and the Guptas",
+      "overview": "Kushanas, Satavahanas, Sangam age; Gupta rulers, administration, art, science and literature.",
+      "definitions": {},
+      "key_concepts": {
+        "kushanas": "Kanishka patronised Buddhism; Gandhara and Mathura art.",
+        "guptas": "Samudragupta's conquests, Chandragupta II; flowering of Sanskrit literature (Kalidasa), science (Aryabhata), temple architecture."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which Gupta ruler is called the 'Napoleon of India'?",
+          "answer": "Samudragupta."
+        },
+        {
+          "question": "Name a work of Kalidasa.",
+          "answer": "Abhijnanashakuntalam."
+        },
+        {
+          "question": "Who was Aryabhata?",
+          "answer": "Gupta-period mathematician and astronomer."
+        },
+        {
+          "question": "Two art schools of the Kushana period?",
+          "answer": "Gandhara and Mathura."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Guptas",
+          "sub_topic": "Golden age debate",
+          "detailed_content": "Gupta achievements in culture are celebrated, but historians note growing caste rigidity and land grants.",
+          "key_concepts": [
+            "historiography"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Delhi Sultanate and Regional Kingdoms",
+      "overview": "Establishment and administration of the Sultanate; Vijayanagara empire; Bhakti and Sufi movements.",
+      "definitions": {},
+      "key_concepts": {
+        "sultanate": "Iqta system, Alauddin's market reforms, Muhammad Tughlaq's experiments.",
+        "vijayanagara": "Nayaka system, Hampi, Krishnadeva Raya.",
+        "movements": "Bhakti and Sufi saints promoted devotion and harmony."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What was the iqta system?",
+          "answer": "Assignment of land revenue to officers in lieu of salary."
+        },
+        {
+          "question": "Greatest Vijayanagara ruler?",
+          "answer": "Krishnadeva Raya."
+        },
+        {
+          "question": "Name a Sufi silsila.",
+          "answer": "Chishti."
+        },
+        {
+          "question": "Who wrote dohas against ritualism?",
+          "answer": "Kabir."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Medieval India",
+          "sub_topic": "Architecture",
+          "detailed_content": "Indo-Islamic architecture introduced the true arch and dome, as in the Qutb complex.",
+          "key_concepts": [
+            "architecture"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The Mughal Empire",
+      "overview": "Babur to Aurangzeb; mansabdari and zabt systems; religious policy; art and architecture; decline.",
+      "definitions": {},
+      "key_concepts": {
+        "administration": "Mansabdari (rank and cavalry), zabt/dahsala revenue system of Todar Mal.",
+        "religious_policy": "Akbar's sulh-i-kul; Aurangzeb's orthodox policies.",
+        "decline": "Wars in the Deccan, jagirdari crisis, regional powers and invasions."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What was the dahsala system?",
+          "answer": "Revenue fixed on average produce and prices of ten years."
+        },
+        {
+          "question": "Who was Todar Mal?",
+          "answer": "Akbar's finance minister."
+        },
+        {
+          "question": "Name two Mughal monuments.",
+          "answer": "Taj Mahal and Fatehpur Sikri."
+        },
+        {
+          "question": "State one cause of Mughal decline.",
+          "answer": "Prolonged Deccan wars."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Mughals",
+          "sub_topic": "Ain-i-Akbari",
+          "detailed_content": "Abul Fazl's Ain-i-Akbari records Akbar's administration and society.",
+          "key_concepts": [
+            "sources"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Chemistry",
+    "textbook": "ISC Chemistry Class XII (CISCE syllabus; Nootan / Dinesh ISC texts)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 12,
+    "description": "ISC Class 12 Chemistry dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 12,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Solutions",
+      "overview": "Concentration terms, Raoult's law, ideal and non-ideal solutions, colligative properties, van't Hoff factor.",
+      "definitions": {},
+      "key_concepts": {
+        "colligative": "Depend on number of solute particles, not their nature.",
+        "deviation": "Positive deviation (ethanol–water) and negative deviation (chloroform–acetone)."
+      },
+      "formulas": {
+        "Raoult's law": "p = x p°",
+        "Lowering of VP": "Δp/p° = x_solute",
+        "Elevation of BP": "ΔT_b = iK_b m",
+        "Depression of FP": "ΔT_f = iK_f m",
+        "Osmotic pressure": "π = iCRT"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [
+        {
+          "topic": "Osmotic pressure",
+          "question": "π of 0.1 M glucose at 300 K (R = 0.0821)?",
+          "answer": "0.1 × 0.0821 × 300 ≈ 2.46 atm."
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Why is salt spread on icy roads?",
+          "answer": "It lowers the freezing point of water."
+        },
+        {
+          "question": "van't Hoff factor of NaCl (complete dissociation)?",
+          "answer": "2."
+        },
+        {
+          "question": "What is reverse osmosis?",
+          "answer": "Forcing solvent through a membrane against osmotic pressure."
+        },
+        {
+          "question": "Which colligative property is used for proteins' molar mass?",
+          "answer": "Osmotic pressure."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Solutions",
+          "sub_topic": "Azeotropes",
+          "detailed_content": "Azeotropes boil at constant composition and cannot be separated by fractional distillation.",
+          "key_concepts": [
+            "azeotrope"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Electrochemistry",
+      "overview": "Conductance, Kohlrausch's law, galvanic cells, Nernst equation, electrolysis, batteries and corrosion.",
+      "definitions": {},
+      "key_concepts": {
+        "kohlrausch": "Limiting molar conductivity is the sum of ionic contributions.",
+        "corrosion": "Electrochemical rusting of iron; prevented by galvanising, painting, cathodic protection."
+      },
+      "formulas": {
+        "Nernst": "E = E° − (0.0591/n) log Q",
+        "ΔG": "ΔG° = −nFE°",
+        "Faraday's first law": "m = ZIt",
+        "Molar conductivity": "Λm = κ × 1000/M"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Value of 1 Faraday?",
+          "answer": "96,500 C mol⁻¹."
+        },
+        {
+          "question": "What happens to molar conductivity on dilution?",
+          "answer": "Increases."
+        },
+        {
+          "question": "Name a secondary cell.",
+          "answer": "Lead–acid battery."
+        },
+        {
+          "question": "How does galvanising prevent rusting?",
+          "answer": "Zinc corrodes preferentially (sacrificial)."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Electrochemistry",
+          "sub_topic": "Fuel cells",
+          "detailed_content": "H₂–O₂ fuel cells convert chemical energy directly into electricity with high efficiency.",
+          "key_concepts": [
+            "fuel cell"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Chemical Kinetics",
+      "overview": "Rate of reaction, rate law, order and molecularity, integrated rate equations, half-life, Arrhenius equation.",
+      "definitions": {},
+      "key_concepts": {
+        "order_vs_molecularity": "Order is experimental and can be fractional; molecularity is theoretical and a whole number.",
+        "catalyst": "Lowers activation energy."
+      },
+      "formulas": {
+        "First order": "k = (2.303/t) log([R]₀/[R])",
+        "Half-life (1st order)": "t½ = 0.693/k",
+        "Arrhenius": "k = A e^(−Ea/RT)"
+      },
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Unit of rate constant for first order?",
+          "answer": "s⁻¹."
+        },
+        {
+          "question": "Does half-life of a first-order reaction depend on concentration?",
+          "answer": "No."
+        },
+        {
+          "question": "Effect of 10 °C rise on rate?",
+          "answer": "Roughly doubles."
+        },
+        {
+          "question": "What is activation energy?",
+          "answer": "Minimum extra energy needed for reaction."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Kinetics",
+          "sub_topic": "Radioactive decay",
+          "detailed_content": "Radioactive decay follows first-order kinetics.",
+          "key_concepts": [
+            "first order"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Surface Chemistry",
+      "overview": "Adsorption, catalysis, colloids — types, properties and applications, emulsions.",
+      "definitions": {},
+      "key_concepts": {
+        "adsorption": "Physisorption (weak, reversible) and chemisorption (strong, specific).",
+        "colloids": "Tyndall effect, Brownian motion, electrophoresis, coagulation (Hardy–Schulze rule).",
+        "emulsions": "Oil-in-water (milk) and water-in-oil (butter)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "What is the Tyndall effect?",
+          "answer": "Scattering of light by colloidal particles."
+        },
+        {
+          "question": "Example of a lyophilic colloid?",
+          "answer": "Starch."
+        },
+        {
+          "question": "Hardy–Schulze rule?",
+          "answer": "Higher valency ion causes greater coagulation."
+        },
+        {
+          "question": "Is milk an emulsion?",
+          "answer": "Yes, oil in water."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Colloids",
+          "sub_topic": "Cottrell precipitator",
+          "detailed_content": "Charged smoke particles are removed electrically from chimney gases.",
+          "key_concepts": [
+            "coagulation"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "p-Block Elements (Groups 15–18)",
+      "overview": "Nitrogen, oxygen, halogen and noble gas families: trends, important compounds (NH₃, HNO₃, SO₂, H₂SO₄, Cl₂, interhalogens, xenon compounds).",
+      "definitions": {},
+      "key_concepts": {
+        "processes": "Haber's process (NH₃), Ostwald's process (HNO₃), Contact process (H₂SO₄).",
+        "anomalies": "N, O and F show anomalous behaviour due to small size and absence of d orbitals.",
+        "xenon": "XeF₂, XeF₄, XeF₆ show noble gases can form compounds."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Catalyst in Haber process?",
+          "answer": "Iron (with Mo promoter)."
+        },
+        {
+          "question": "Why is N₂ inert?",
+          "answer": "Strong triple bond."
+        },
+        {
+          "question": "Shape of XeF₄?",
+          "answer": "Square planar."
+        },
+        {
+          "question": "Why is H₂SO₄ called king of chemicals?",
+          "answer": "Wide industrial use."
+        },
+        {
+          "question": "Most reactive halogen?",
+          "answer": "Fluorine."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "p-block",
+          "sub_topic": "Ozone",
+          "detailed_content": "O₃ in the stratosphere absorbs harmful UV; it is a strong oxidant at ground level.",
+          "key_concepts": [
+            "ozone"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "d- and f-Block Elements",
+      "overview": "Transition elements — properties, K₂Cr₂O₇ and KMnO₄; lanthanoids and actinoids; lanthanoid contraction.",
+      "definitions": {},
+      "key_concepts": {
+        "properties": "Variable oxidation states, coloured ions, catalytic and magnetic properties, complex formation.",
+        "contraction": "Steady decrease in size of lanthanoids due to poor shielding by 4f electrons."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why are transition metal ions coloured?",
+          "answer": "d–d transitions of electrons."
+        },
+        {
+          "question": "Name a consequence of lanthanoid contraction.",
+          "answer": "Zr and Hf have nearly same size."
+        },
+        {
+          "question": "Oxidation state of Mn in KMnO₄?",
+          "answer": "+7."
+        },
+        {
+          "question": "Why is Zn not a typical transition element?",
+          "answer": "Its d-subshell is full in ground state and ions."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "d-block",
+          "sub_topic": "Catalysts",
+          "detailed_content": "Fe (Haber), V₂O₅ (Contact), Ni (hydrogenation) — variable oxidation states help catalysis.",
+          "key_concepts": [
+            "catalysis"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Coordination Compounds",
+      "overview": "Werner's theory, ligands, nomenclature, isomerism, VBT, crystal field theory.",
+      "definitions": {
+        "Ligand": "Ion or molecule donating electron pairs to the central metal.",
+        "Coordination number": "Number of ligand donor atoms bonded to the metal.",
+        "Chelate": "Complex with a polydentate ligand forming a ring."
+      },
+      "key_concepts": {
+        "cft": "Ligands split d orbitals; strong-field ligands (CN⁻) form low-spin complexes.",
+        "isomerism": "Structural (ionisation, linkage, hydrate) and stereo (geometrical, optical)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "IUPAC name of [Co(NH₃)₆]Cl₃?",
+          "answer": "Hexaamminecobalt(III) chloride."
+        },
+        {
+          "question": "Is EDTA hexadentate?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Hybridisation of [Ni(CN)₄]²⁻?",
+          "answer": "dsp², square planar."
+        },
+        {
+          "question": "Example of linkage isomerism ligand?",
+          "answer": "NO₂⁻ / ONO⁻."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Complexes",
+          "sub_topic": "Biological complexes",
+          "detailed_content": "Haemoglobin (Fe), chlorophyll (Mg) and vitamin B₁₂ (Co) are coordination compounds.",
+          "key_concepts": [
+            "bioinorganic"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Haloalkanes and Haloarenes",
+      "overview": "Nomenclature, preparation, SN1/SN2 mechanisms, reactions and environmental effects.",
+      "definitions": {},
+      "key_concepts": {
+        "sn2": "One step, inversion of configuration, favoured by 1° halides.",
+        "sn1": "Carbocation intermediate, racemisation, favoured by 3° halides.",
+        "haloarenes": "Less reactive due to partial double-bond character (resonance)."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why are haloarenes less reactive to nucleophiles?",
+          "answer": "C–X has partial double bond character."
+        },
+        {
+          "question": "Which mechanism shows inversion?",
+          "answer": "SN2."
+        },
+        {
+          "question": "Name a reagent converting alcohol to chloride.",
+          "answer": "SOCl₂."
+        },
+        {
+          "question": "Use of DDT and problem?",
+          "answer": "Insecticide; persistent and bioaccumulates."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Organic",
+          "sub_topic": "Chirality",
+          "detailed_content": "Molecules with a chiral carbon exist as non-superimposable mirror images (enantiomers).",
+          "key_concepts": [
+            "chirality"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Alcohols, Phenols and Ethers",
+      "overview": "Preparation, physical and chemical properties, acidity of phenol, tests.",
+      "definitions": {},
+      "key_concepts": {
+        "acidity": "Phenol is more acidic than alcohols due to resonance-stabilised phenoxide.",
+        "tests": "Lucas test distinguishes 1°, 2°, 3° alcohols; FeCl₃ gives violet colour with phenol."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Product of oxidation of a primary alcohol?",
+          "answer": "Aldehyde then carboxylic acid."
+        },
+        {
+          "question": "Why is phenol acidic?",
+          "answer": "Phenoxide ion is resonance stabilised."
+        },
+        {
+          "question": "Test for phenol?",
+          "answer": "Violet colour with neutral FeCl₃."
+        },
+        {
+          "question": "Williamson synthesis prepares?",
+          "answer": "Ethers."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Organic",
+          "sub_topic": "Denatured alcohol",
+          "detailed_content": "Ethanol for industry is made unfit for drinking by adding methanol/pyridine.",
+          "key_concepts": [
+            "denaturing"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Aldehydes, Ketones and Carboxylic Acids",
+      "overview": "Preparation, nucleophilic addition, aldol and Cannizzaro reactions, tests, acidity of carboxylic acids.",
+      "definitions": {},
+      "key_concepts": {
+        "tests": "Tollens' (silver mirror) and Fehling's tests for aldehydes; iodoform test for methyl ketones.",
+        "aldol": "Aldehydes with α-H condense in dilute alkali.",
+        "cannizzaro": "Aldehydes without α-H disproportionate in concentrated alkali."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Which gives Cannizzaro reaction: HCHO or CH₃CHO?",
+          "answer": "HCHO."
+        },
+        {
+          "question": "Test for methyl ketones?",
+          "answer": "Iodoform test."
+        },
+        {
+          "question": "Why are carboxylic acids acidic?",
+          "answer": "Carboxylate ion is resonance stabilised."
+        },
+        {
+          "question": "Does acetone give Tollens' test?",
+          "answer": "No."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Organic",
+          "sub_topic": "Formalin",
+          "detailed_content": "40% aqueous formaldehyde preserves biological specimens.",
+          "key_concepts": [
+            "formalin"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Organic Compounds containing Nitrogen",
+      "overview": "Amines: classification, basicity, preparation, reactions; diazonium salts.",
+      "definitions": {},
+      "key_concepts": {
+        "basicity": "In water, 2° > 1° > 3° (aliphatic) due to inductive, solvation and steric effects; aniline is weaker than ammonia.",
+        "tests": "Hinsberg test distinguishes 1°, 2° and 3° amines; carbylamine test for 1° amines.",
+        "diazonium": "Used in coupling to make azo dyes."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Why is aniline less basic than ammonia?",
+          "answer": "Lone pair delocalised into the ring."
+        },
+        {
+          "question": "Test for primary amines?",
+          "answer": "Carbylamine (isocyanide) test."
+        },
+        {
+          "question": "What are azo dyes?",
+          "answer": "Coloured compounds from diazonium coupling."
+        },
+        {
+          "question": "Product of Hoffmann bromamide reaction?",
+          "answer": "Amine with one less carbon."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Amines",
+          "sub_topic": "Dyes",
+          "detailed_content": "Azo dyes like methyl orange are used as indicators and colourants.",
+          "key_concepts": [
+            "dyes"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Biomolecules and Polymers",
+      "overview": "Carbohydrates, proteins, enzymes, vitamins, nucleic acids; polymer classification and examples.",
+      "definitions": {},
+      "key_concepts": {
+        "carbohydrates": "Glucose, sucrose, starch, cellulose.",
+        "proteins": "Peptide bonds; denaturation destroys secondary/tertiary structure.",
+        "polymers": "Addition (polythene, PVC) and condensation (nylon-6,6, terylene); natural rubber and vulcanisation."
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Monomer of natural rubber?",
+          "answer": "Isoprene."
+        },
+        {
+          "question": "Is nylon-6,6 condensation polymer?",
+          "answer": "Yes."
+        },
+        {
+          "question": "Name a fat-soluble vitamin.",
+          "answer": "Vitamin A (D, E, K)."
+        },
+        {
+          "question": "What is vulcanisation?",
+          "answer": "Heating rubber with sulphur to form cross-links."
+        },
+        {
+          "question": "Bases in RNA?",
+          "answer": "A, G, C, U."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Polymers",
+          "sub_topic": "Biodegradable polymers",
+          "detailed_content": "PHBV and nylon-2-nylon-6 degrade naturally, reducing plastic waste.",
+          "key_concepts": [
+            "biodegradable"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

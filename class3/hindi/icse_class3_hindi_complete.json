@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 3,
+    "subject": "Hindi",
+    "textbook": "ICSE Class 3 Hindi (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 3 Hindi dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "संज्ञा और उसके भेद",
+      "overview": "व्यक्तिवाचक, जातिवाचक और भाववाचक संज्ञा।",
+      "definitions": {
+        "व्यक्तिवाचक संज्ञा": "किसी विशेष व्यक्ति, स्थान या वस्तु का नाम।",
+        "जातिवाचक संज्ञा": "पूरी जाति का बोध कराने वाला नाम।",
+        "भाववाचक संज्ञा": "गुण या भाव का नाम, जैसे प्रेम।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'गंगा' कौन-सी संज्ञा है?",
+          "answer": "व्यक्तिवाचक।"
+        },
+        {
+          "question": "'पुस्तक' कौन-सी संज्ञा है?",
+          "answer": "जातिवाचक।"
+        },
+        {
+          "question": "'मिठास' कौन-सी संज्ञा है?",
+          "answer": "भाववाचक।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "संज्ञा और उसके भेद",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'संज्ञा और उसके भेद': अपने आसपास की संज्ञाओं को तीन समूहों में बाँटें।",
+          "key_concepts": [
+            "व्यक्तिवाचक संज्ञा",
+            "जातिवाचक संज्ञा",
+            "भाववाचक संज्ञा"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "अपने आसपास की संज्ञाओं को तीन समूहों में बाँटें।"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "सर्वनाम",
+      "overview": "संज्ञा के स्थान पर आने वाले शब्द: मैं, तुम, वह, हम, वे।",
+      "definitions": {
+        "सर्वनाम": "संज्ञा के स्थान पर प्रयुक्त शब्द।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'सीता पढ़ती है। ___ अच्छी लड़की है।'",
+          "answer": "वह।"
+        },
+        {
+          "question": "अपने लिए कौन-सा सर्वनाम?",
+          "answer": "मैं।"
+        },
+        {
+          "question": "बहुत लोगों के लिए?",
+          "answer": "वे।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "सर्वनाम",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'सर्वनाम': कहानी में बार-बार आए नामों को सर्वनाम से बदलें।",
+          "key_concepts": [
+            "सर्वनाम"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "कहानी में बार-बार आए नामों को सर्वनाम से बदलें।"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "विशेषण",
+      "overview": "संज्ञा की विशेषता बताने वाले शब्द।",
+      "definitions": {
+        "विशेषण": "संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'लाल गुलाब' में विशेषण?",
+          "answer": "लाल।"
+        },
+        {
+          "question": "'चार केले' में विशेषण?",
+          "answer": "चार।"
+        },
+        {
+          "question": "हाथी के लिए एक विशेषण?",
+          "answer": "विशाल।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "विशेषण",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'विशेषण': किसी फल का पाँच विशेषणों से वर्णन करें।",
+          "key_concepts": [
+            "विशेषण"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "किसी फल का पाँच विशेषणों से वर्णन करें।"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "क्रिया",
+      "overview": "काम करने का बोध कराने वाले शब्द।",
+      "definitions": {
+        "क्रिया": "जिससे किसी काम का होना या करना पता चले।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'बच्चे खेलते हैं' में क्रिया?",
+          "answer": "खेलते हैं।"
+        },
+        {
+          "question": "दो क्रियाएँ लिखिए।",
+          "answer": "दौड़ना, पढ़ना।"
+        },
+        {
+          "question": "'माँ खाना बनाती है' में क्रिया?",
+          "answer": "बनाती है।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "क्रिया",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'क्रिया': अभिनय करके क्रिया पहचानने का खेल।",
+          "key_concepts": [
+            "क्रिया"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "अभिनय करके क्रिया पहचानने का खेल।"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "पर्यायवाची और विलोम",
+      "overview": "समान अर्थ वाले और उलटे अर्थ वाले शब्द।",
+      "definitions": {
+        "पर्यायवाची": "समान अर्थ वाले शब्द।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'सूर्य' के दो पर्यायवाची?",
+          "answer": "सूरज, रवि।"
+        },
+        {
+          "question": "'पानी' के पर्यायवाची?",
+          "answer": "जल, नीर।"
+        },
+        {
+          "question": "'सच' का विलोम?",
+          "answer": "झूठ।"
+        },
+        {
+          "question": "'मित्र' का विलोम?",
+          "answer": "शत्रु।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "पर्यायवाची और विलोम",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'पर्यायवाची और विलोम': पर्यायवाची शब्दों की माला बनाएँ।",
+          "key_concepts": [
+            "पर्यायवाची"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "पर्यायवाची शब्दों की माला बनाएँ।"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "अनुच्छेद और पत्र-लेखन",
+      "overview": "सरल विषयों पर अनुच्छेद; छुट्टी के लिए प्रार्थना-पत्र।",
+      "definitions": {
+        "प्रार्थना-पत्र": "विनम्र अनुरोध के लिए लिखा पत्र।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "छुट्टी का पत्र किसे लिखते हैं?",
+          "answer": "कक्षा-अध्यापक/प्रधानाचार्य को।"
+        },
+        {
+          "question": "पत्र के अंत में क्या लिखते हैं?",
+          "answer": "आपका आज्ञाकारी शिष्य/शिष्या, नाम।"
+        },
+        {
+          "question": "'मेरा विद्यालय' पर पहला वाक्य?",
+          "answer": "मेरे विद्यालय का नाम ... है।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "अनुच्छेद और पत्र-लेखन",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'अनुच्छेद और पत्र-लेखन': 'मेरा प्रिय त्योहार' पर पाँच वाक्य लिखें।",
+          "key_concepts": [
+            "प्रार्थना-पत्र"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "'मेरा प्रिय त्योहार' पर पाँच वाक्य लिखें।"
+        }
+      ]
+    }
+  ]
+}

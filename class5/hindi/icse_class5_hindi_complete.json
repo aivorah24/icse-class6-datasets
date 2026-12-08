@@ -1,0 +1,272 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 5,
+    "subject": "Hindi",
+    "textbook": "ICSE Class 5 Hindi (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 5 Hindi dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "संज्ञा, सर्वनाम, विशेषण — पुनरावृत्ति",
+      "overview": "भेदों सहित प्रयोग और पहचान।",
+      "definitions": {
+        "निश्चयवाचक सर्वनाम": "निश्चित वस्तु बताने वाला सर्वनाम: यह, वह।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'बुढ़ापा' कौन-सी संज्ञा?",
+          "answer": "भाववाचक।"
+        },
+        {
+          "question": "'कोई आया है' में सर्वनाम का भेद?",
+          "answer": "अनिश्चयवाचक।"
+        },
+        {
+          "question": "'तीसरा लड़का' में विशेषण का भेद?",
+          "answer": "संख्यावाचक।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "संज्ञा, सर्वनाम, विशेषण — पुनरावृत्ति",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'संज्ञा, सर्वनाम, विशेषण — पुनरावृत्ति': पाठ से सभी विशेषण छाँटकर भेद लिखें।",
+          "key_concepts": [
+            "निश्चयवाचक सर्वनाम"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "पाठ से सभी विशेषण छाँटकर भेद लिखें।"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "क्रिया, काल और वाच्य (परिचय)",
+      "overview": "क्रिया के भेद, काल के उपभेद; कर्तृवाच्य और कर्मवाच्य का परिचय।",
+      "definitions": {
+        "वाच्य": "क्रिया का वह रूप जिससे पता चले कि वाक्य में कर्ता प्रधान है या कर्म।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'बच्चा सो रहा था' — काल?",
+          "answer": "भूतकाल (अपूर्ण)।"
+        },
+        {
+          "question": "कर्मवाच्य बनाइए: राम ने फल खाया।",
+          "answer": "राम द्वारा फल खाया गया।"
+        },
+        {
+          "question": "'सोना' सकर्मक या अकर्मक?",
+          "answer": "अकर्मक।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "क्रिया, काल और वाच्य (परिचय)",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'क्रिया, काल और वाच्य (परिचय)': वाक्यों को तीनों कालों में बदलें।",
+          "key_concepts": [
+            "वाच्य"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "वाक्यों को तीनों कालों में बदलें।"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "उपसर्ग और प्रत्यय",
+      "overview": "शब्द-निर्माण: अ, अन, प्र, सु; -ता, -पन, -वाला, -इक।",
+      "definitions": {
+        "उपसर्ग": "शब्द के आरंभ में जुड़कर अर्थ बदलने वाला अंश।",
+        "प्रत्यय": "शब्द के अंत में जुड़ने वाला अंश।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'अज्ञान' में उपसर्ग?",
+          "answer": "अ।"
+        },
+        {
+          "question": "'मिठास' में प्रत्यय?",
+          "answer": "आस।"
+        },
+        {
+          "question": "'सु' उपसर्ग से शब्द?",
+          "answer": "सुपुत्र।"
+        },
+        {
+          "question": "'लड़कपन' में प्रत्यय?",
+          "answer": "पन।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "उपसर्ग और प्रत्यय",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'उपसर्ग और प्रत्यय': उपसर्ग-प्रत्यय से नए शब्दों की सूची बनाएँ।",
+          "key_concepts": [
+            "उपसर्ग",
+            "प्रत्यय"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "उपसर्ग-प्रत्यय से नए शब्दों की सूची बनाएँ।"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "मुहावरे, लोकोक्तियाँ और अनेक शब्दों के लिए एक शब्द",
+      "overview": "अर्थ और वाक्य-प्रयोग।",
+      "definitions": {
+        "लोकोक्ति": "लोक में प्रचलित कहावत।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'नाक में दम करना' का अर्थ?",
+          "answer": "बहुत परेशान करना।"
+        },
+        {
+          "question": "'जो ईश्वर में विश्वास रखे'?",
+          "answer": "आस्तिक।"
+        },
+        {
+          "question": "'जिसका कोई आकार न हो'?",
+          "answer": "निराकार।"
+        },
+        {
+          "question": "'अब पछताए होत क्या जब चिड़िया चुग गई खेत' का भाव?",
+          "answer": "समय निकल जाने पर पछताना व्यर्थ है।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "मुहावरे, लोकोक्तियाँ और अनेक शब्दों के लिए एक शब्द",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'मुहावरे, लोकोक्तियाँ और अनेक शब्दों के लिए एक शब्द': मुहावरों से एक छोटी कहानी लिखें।",
+          "key_concepts": [
+            "लोकोक्ति"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "मुहावरों से एक छोटी कहानी लिखें।"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "पत्र-लेखन और निबंध",
+      "overview": "औपचारिक प्रार्थना-पत्र, अनौपचारिक पत्र; विचारात्मक निबंध।",
+      "definitions": {
+        "औपचारिक पत्र": "प्रधानाचार्य, अधिकारी आदि को लिखा पत्र।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "प्रार्थना-पत्र में 'विषय' क्यों?",
+          "answer": "पत्र का उद्देश्य बताने के लिए।"
+        },
+        {
+          "question": "'पर्यावरण संरक्षण' निबंध के दो बिंदु?",
+          "answer": "पेड़ लगाना, प्रदूषण कम करना।"
+        },
+        {
+          "question": "पत्र में दिनांक कहाँ लिखते हैं?",
+          "answer": "प्रेषक के पते के नीचे।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "पत्र-लेखन और निबंध",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'पत्र-लेखन और निबंध': प्रधानाचार्य को पुस्तकालय में नई पुस्तकें मँगाने हेतु पत्र लिखें।",
+          "key_concepts": [
+            "औपचारिक पत्र"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "प्रधानाचार्य को पुस्तकालय में नई पुस्तकें मँगाने हेतु पत्र लिखें।"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "अपठित गद्यांश और कविता",
+      "overview": "अपठित गद्यांश/पद्यांश पर प्रश्न; कविता का भाव।",
+      "definitions": {
+        "भावार्थ": "कविता का अर्थ अपने शब्दों में।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "भावार्थ कैसे लिखें?",
+          "answer": "सरल शब्दों में मुख्य भाव बताकर।"
+        },
+        {
+          "question": "अपठित के उत्तर किस आधार पर?",
+          "answer": "केवल दिए गए अंश के आधार पर।"
+        },
+        {
+          "question": "कविता में तुक का क्या महत्व है?",
+          "answer": "लय और सौंदर्य बढ़ाता है।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "अपठित गद्यांश और कविता",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'अपठित गद्यांश और कविता': अपनी पसंद की कविता का भावार्थ लिखें।",
+          "key_concepts": [
+            "भावार्थ"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "अपनी पसंद की कविता का भावार्थ लिखें।"
+        }
+      ]
+    }
+  ]
+}

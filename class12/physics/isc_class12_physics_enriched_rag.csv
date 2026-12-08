@@ -1,0 +1,13 @@
+chapter,topic,sub_topic,detailed_content,key_concepts,formulas,examples,experiment
+1,Electric Charges and Fields,Electrostatics — Electrostatic shielding,Sensitive instruments are enclosed in metal boxes because the field inside a conductor cavity is zero.,shielding,,,[]
+2,Electrostatic Potential and Capacitance,Capacitors — Uses,"Capacitors smooth power supplies, store energy for camera flashes and tune radio circuits.",applications,,,[]
+3,Current Electricity,Circuits — Metre bridge,Unknown resistance S = R(100 − l)/l at balance length l.,metre bridge,,,Find the resistance of a wire using a metre bridge.
+4,Moving Charges and Magnetism,Magnetism — Cyclotron,A cyclotron accelerates ions using an alternating field between dees inside a magnetic field; frequency f = qB/2πm.,cyclotron,,,[]
+5,Magnetism and Matter,Magnetism — Electromagnet core,Soft iron has low coercivity and small hysteresis loss — ideal for transformer cores.,soft iron,,,[]
+6,Electromagnetic Induction and Alternating Current,AC — Quality factor,Q = ω₀L/R measures sharpness of resonance in an LCR circuit — important for tuning radios.,Q factor,,,[]
+7,Electromagnetic Waves,EM waves — Uses,"UV sterilises, IR in remote controls, X-rays in medical imaging.",spectrum,,,[]
+8,Ray Optics and Optical Instruments,Optics — Reflecting telescopes,Mirrors avoid chromatic aberration and can be made very large.,telescope,,,[]
+9,Wave Optics,Wave optics — Polaroids,Polaroid sunglasses cut glare from reflecting surfaces.,polaroid,,,[]
+10,Dual Nature of Radiation and Matter,Quantum — Electron microscope,Short de Broglie wavelength of electrons gives much higher resolution than light microscopes.,electron microscope,,,[]
+11,Atoms and Nuclei,Nuclei — Binding energy curve,"Fission of heavy nuclei and fusion of light nuclei both move towards higher binding energy per nucleon, releasing energy.",BE curve,,,[]
+12,Semiconductor Electronics,Electronics — Solar cells,A p–n junction under light generates emf; used in rooftop solar panels.,photovoltaic,,,[]

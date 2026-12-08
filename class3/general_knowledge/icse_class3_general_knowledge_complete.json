@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 3,
+    "subject": "General Knowledge",
+    "textbook": "ICSE Class 3 General Knowledge",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 3 General Knowledge dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "India: States and Capitals",
+      "overview": "States of India with their capitals and special features.",
+      "definitions": {
+        "Union Territory": "Area governed directly by the Central Government."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Capital of Maharashtra?",
+          "answer": "Mumbai."
+        },
+        {
+          "question": "Capital of Karnataka?",
+          "answer": "Bengaluru."
+        },
+        {
+          "question": "Capital of West Bengal?",
+          "answer": "Kolkata."
+        },
+        {
+          "question": "Capital of Rajasthan?",
+          "answer": "Jaipur."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "India: States and Capitals",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'India: States and Capitals': Make flash cards of states and capitals.",
+          "key_concepts": [
+            "Union Territory"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make flash cards of states and capitals."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Great Indians",
+      "overview": "Freedom fighters, scientists and leaders.",
+      "definitions": {
+        "Freedom fighter": "Person who fought for India's freedom."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Father of the Nation?",
+          "answer": "Mahatma Gandhi."
+        },
+        {
+          "question": "First Prime Minister?",
+          "answer": "Jawaharlal Nehru."
+        },
+        {
+          "question": "Missile Man of India?",
+          "answer": "Dr A.P.J. Abdul Kalam."
+        },
+        {
+          "question": "Who gave the slogan 'Jai Hind'?",
+          "answer": "Netaji Subhas Chandra Bose."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Great Indians",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Great Indians': Present one great Indian to the class.",
+          "key_concepts": [
+            "Freedom fighter"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Present one great Indian to the class."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Inventions and Discoveries",
+      "overview": "Telephone, bulb, aeroplane and their inventors.",
+      "definitions": {
+        "Invention": "Something new made for the first time."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Who invented the telephone?",
+          "answer": "Alexander Graham Bell."
+        },
+        {
+          "question": "Who invented the electric bulb?",
+          "answer": "Thomas Edison."
+        },
+        {
+          "question": "Who first flew an aeroplane?",
+          "answer": "The Wright brothers."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Inventions and Discoveries",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Inventions and Discoveries': Draw an invention you would like to make.",
+          "key_concepts": [
+            "Invention"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Draw an invention you would like to make."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Our Body Facts",
+      "overview": "Interesting facts about the human body.",
+      "definitions": {
+        "Organ": "Body part with a special job."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Largest organ?",
+          "answer": "Skin."
+        },
+        {
+          "question": "Smallest bone in the body?",
+          "answer": "Stapes, in the ear."
+        },
+        {
+          "question": "Which organ filters blood?",
+          "answer": "Kidney."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Our Body Facts",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Our Body Facts': Count your heartbeats in a minute.",
+          "key_concepts": [
+            "Organ"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Count your heartbeats in a minute."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Sports World",
+      "overview": "Games, famous players, trophies.",
+      "definitions": {
+        "Trophy": "Prize given to winners."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "National game of India (traditionally regarded)?",
+          "answer": "Hockey."
+        },
+        {
+          "question": "Who is called the 'Flying Sikh'?",
+          "answer": "Milkha Singh."
+        },
+        {
+          "question": "Which sport is Sachin Tendulkar famous for?",
+          "answer": "Cricket."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Sports World",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Sports World': Collect pictures of Indian sportspersons.",
+          "key_concepts": [
+            "Trophy"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Collect pictures of Indian sportspersons."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Environment Care",
+      "overview": "Saving water, trees, energy; reduce, reuse, recycle.",
+      "definitions": {
+        "Recycle": "Making new things from used materials."
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "Name the 3Rs.",
+          "answer": "Reduce, Reuse, Recycle."
+        },
+        {
+          "question": "When is World Environment Day?",
+          "answer": "5 June."
+        },
+        {
+          "question": "Give one way to save electricity.",
+          "answer": "Switch off lights when not needed."
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "Environment Care",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'Environment Care': Make a pen stand from a used bottle.",
+          "key_concepts": [
+            "Recycle"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "Make a pen stand from a used bottle."
+        }
+      ]
+    }
+  ]
+}

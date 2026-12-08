@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "board": "ISC",
+    "class": 12,
+    "subject": "Hindi",
+    "textbook": "ISC Hindi Class XII: भाषा; काव्य मंजरी, सारा आकाश, आषाढ़ का एक दिन",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ISC Class 12 Hindi dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "निबंध-लेखन (Essay Writing)",
+      "overview": "भाषा: वर्णनात्मक, विचारात्मक, कथात्मक और समस्या-प्रधान निबंध।",
+      "definitions": {},
+      "key_concepts": {
+        "संरचना": "भूमिका, विषय-विस्तार, उपसंहार; विचारों का तार्किक क्रम।",
+        "भाषा": "शुद्ध, सरल और प्रभावी हिंदी; मुहावरों और उदाहरणों का प्रयोग।"
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "निबंध के तीन मुख्य भाग?",
+          "answer": "भूमिका, विस्तार, उपसंहार।"
+        },
+        {
+          "question": "विचारात्मक निबंध में क्या आवश्यक है?",
+          "answer": "तर्क और उदाहरण सहित अपने विचार।"
+        },
+        {
+          "question": "निबंध का शीर्षक कैसा हो?",
+          "answer": "संक्षिप्त और विषय को स्पष्ट करने वाला।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "लेखन",
+          "sub_topic": "प्रभावी आरंभ",
+          "detailed_content": "किसी घटना, प्रश्न या सूक्ति से आरंभ करने पर पाठक की रुचि बनती है।",
+          "key_concepts": [
+            "आरंभ"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "पत्र-लेखन और अपठित गद्यांश (Letter and Comprehension)",
+      "overview": "भाषा: औपचारिक/अनौपचारिक पत्र; अपठित गद्यांश पर प्रश्नोत्तर।",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "औपचारिक पत्र में 'विषय' क्यों लिखते हैं?",
+          "answer": "उद्देश्य स्पष्ट करने के लिए।"
+        },
+        {
+          "question": "अपठित गद्यांश के उत्तर कैसे लिखें?",
+          "answer": "अपने शब्दों में, संक्षेप में।"
+        },
+        {
+          "question": "संपादक को पत्र किस प्रकार का है?",
+          "answer": "औपचारिक।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "लेखन",
+          "sub_topic": "प्रारूप",
+          "detailed_content": "प्रेषक का पता, दिनांक, प्राप्तकर्ता, विषय, संबोधन, मुख्य भाग, समापन — क्रम का पालन आवश्यक है।",
+          "key_concepts": [
+            "प्रारूप"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "व्याकरण (Grammar)",
+      "overview": "भाषा: शब्द-शुद्धि, वाक्य-शुद्धि, मुहावरे, विलोम, पर्यायवाची, वाक्य-परिवर्तन।",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "शुद्ध करें: उसने मेरे को बुलाया।",
+          "answer": "उसने मुझे बुलाया।"
+        },
+        {
+          "question": "'आँखें बिछाना' का अर्थ?",
+          "answer": "प्रेमपूर्वक स्वागत करना।"
+        },
+        {
+          "question": "'उन्नति' का विलोम?",
+          "answer": "अवनति।"
+        },
+        {
+          "question": "'जल' के दो पर्यायवाची?",
+          "answer": "नीर, वारि।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "व्याकरण",
+          "sub_topic": "सामान्य अशुद्धियाँ",
+          "detailed_content": "'मेरे को', 'मैंने जाना है' जैसे प्रयोग अशुद्ध हैं; कर्ता-क्रिया मेल पर ध्यान दें।",
+          "key_concepts": [
+            "वाक्य-शुद्धि"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "उपन्यास: सारा आकाश — राजेंद्र यादव (भाग 2)",
+      "overview": "साहित्य: समर-प्रभा का संबंध-परिवर्तन, पारिवारिक संघर्ष और उपन्यास का संदेश।",
+      "definitions": {},
+      "key_concepts": {
+        "परिवर्तन": "समय के साथ समर प्रभा के गुणों और सहनशीलता को समझता है, और दोनों में संवाद शुरू होता है।",
+        "संदेश": "संवाद और परस्पर सम्मान से ही दांपत्य और परिवार सुखी होते हैं; रूढ़ियाँ व्यक्ति के विकास में बाधा हैं।"
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "प्रभा का चरित्र कैसा है?",
+          "answer": "शिक्षित, सहनशील, स्वाभिमानी और परिश्रमी।"
+        },
+        {
+          "question": "उपन्यास का मुख्य संदेश?",
+          "answer": "पारस्परिक संवाद और सम्मान का महत्व।"
+        },
+        {
+          "question": "परिवार की आर्थिक स्थिति का क्या प्रभाव है?",
+          "answer": "तनाव, कटुता और सपनों का टूटना।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "उपन्यास",
+          "sub_topic": "स्त्री-दृष्टि",
+          "detailed_content": "प्रभा के माध्यम से लेखक परिवार में स्त्री की उपेक्षा और उसकी शक्ति दोनों दिखाते हैं।",
+          "key_concepts": [
+            "स्त्री-विमर्श"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "नाटक: आषाढ़ का एक दिन — मोहन राकेश",
+      "overview": "साहित्य: कालिदास, मल्लिका, अम्बिका और विलोम; प्रेम, महत्वाकांक्षा और सृजन का द्वंद्व।",
+      "definitions": {},
+      "key_concepts": {
+        "कथानक": "कालिदास ग्राम छोड़कर उज्जयिनी में राजकवि बनते हैं; मल्लिका प्रतीक्षा करती रह जाती है। वर्षों बाद कालिदास लौटते हैं, पर तब तक मल्लिका का जीवन बदल चुका होता है।",
+        "पात्र": "मल्लिका — त्यागमयी, भावुक; अम्बिका — व्यावहारिक माँ; विलोम — कालिदास का विरोधी, कठोर यथार्थ का प्रतीक।",
+        "विषय": "कलाकार और परिवेश का संबंध, प्रेम बनाम महत्वाकांक्षा, समय की क्रूरता।"
+      },
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "नाटक के नायक कौन हैं?",
+          "answer": "कालिदास।"
+        },
+        {
+          "question": "मल्लिका का चरित्र?",
+          "answer": "प्रेममयी, त्यागी और स्वाभिमानी।"
+        },
+        {
+          "question": "शीर्षक का क्या महत्व है?",
+          "answer": "आषाढ़ के पहले दिन की वर्षा से नाटक शुरू और समाप्त होता है — प्रेम और स्मृति का प्रतीक।"
+        },
+        {
+          "question": "विलोम किसका प्रतीक है?",
+          "answer": "कटु यथार्थ और व्यावहारिकता का।"
+        }
+      ],
+      "key_facts": [
+        "'आषाढ़ का एक दिन' आधुनिक हिंदी नाटक का महत्वपूर्ण पड़ाव माना जाता है।"
+      ],
+      "enriched_topics": [
+        {
+          "topic": "नाटक",
+          "sub_topic": "रंगमंचीयता",
+          "detailed_content": "सीमित पात्र, एक ही स्थान (मल्लिका का घर) और प्रतीकात्मक वातावरण नाटक को मंचन योग्य बनाते हैं।",
+          "key_concepts": [
+            "रंगमंच"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "काव्य मंजरी: पुनरावृत्ति और व्याख्या (Poetry Revision)",
+      "overview": "साहित्य: प्रमुख कविताओं की प्रसंग सहित व्याख्या, केंद्रीय भाव और काव्य-सौंदर्य।",
+      "definitions": {},
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "प्रसंग में क्या लिखते हैं?",
+          "answer": "कवि, कविता का नाम और पंक्तियों का संदर्भ।"
+        },
+        {
+          "question": "केंद्रीय भाव कैसे लिखें?",
+          "answer": "कविता के मुख्य विचार को दो-तीन वाक्यों में।"
+        },
+        {
+          "question": "काव्य-सौंदर्य में क्या आता है?",
+          "answer": "भाषा, अलंकार, रस, छंद और बिंब।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "काव्य",
+          "sub_topic": "बिंब",
+          "detailed_content": "कविता में दृश्य, श्रव्य या स्पर्श संबंधी बिंब पाठक के मन में चित्र बनाते हैं।",
+          "key_concepts": [
+            "बिंब"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": []
+        }
+      ]
+    }
+  ]
+}

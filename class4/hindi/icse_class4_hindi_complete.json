@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 4,
+    "subject": "Hindi",
+    "textbook": "ICSE Class 4 Hindi (CISCE primary curriculum)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_chapters": 6,
+    "description": "ICSE Class 4 Hindi dataset following the CISCE syllabus: definitions, key concepts, formulas, worked examples, practice questions with answers, key facts and enriched topics for every chapter. Original study material; textbook text and exercises are not reproduced.",
+    "enriched_topics_added": 6,
+    "enrichment_date": "2026-12-05"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "संज्ञा, सर्वनाम और विशेषण",
+      "overview": "भेदों सहित पुनरावृत्ति और प्रयोग।",
+      "definitions": {
+        "पुरुषवाचक सर्वनाम": "मैं, तुम, वह आदि।",
+        "गुणवाचक विशेषण": "गुण बताने वाला विशेषण, जैसे सुंदर।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'ईमानदारी' कौन-सी संज्ञा?",
+          "answer": "भाववाचक।"
+        },
+        {
+          "question": "'मोटा आदमी' में विशेषण का भेद?",
+          "answer": "गुणवाचक।"
+        },
+        {
+          "question": "'दो किलो चीनी' में विशेषण?",
+          "answer": "परिमाणवाचक (दो किलो)।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "संज्ञा, सर्वनाम और विशेषण",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'संज्ञा, सर्वनाम और विशेषण': पाठ से संज्ञा, सर्वनाम और विशेषण छाँटें।",
+          "key_concepts": [
+            "पुरुषवाचक सर्वनाम",
+            "गुणवाचक विशेषण"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "पाठ से संज्ञा, सर्वनाम और विशेषण छाँटें।"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "क्रिया और काल",
+      "overview": "सकर्मक/अकर्मक क्रिया; भूतकाल, वर्तमान काल, भविष्यत् काल।",
+      "definitions": {
+        "काल": "क्रिया के होने का समय।",
+        "सकर्मक क्रिया": "जिसके साथ कर्म हो।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'राम खेल रहा है' — कौन-सा काल?",
+          "answer": "वर्तमान काल।"
+        },
+        {
+          "question": "'मैं कल जाऊँगा' — कौन-सा काल?",
+          "answer": "भविष्यत् काल।"
+        },
+        {
+          "question": "'सीता ने पत्र लिखा' — क्रिया सकर्मक या अकर्मक?",
+          "answer": "सकर्मक।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "क्रिया और काल",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'क्रिया और काल': एक ही वाक्य को तीनों कालों में बदलें।",
+          "key_concepts": [
+            "काल",
+            "सकर्मक क्रिया"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "एक ही वाक्य को तीनों कालों में बदलें।"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "लिंग, वचन और कारक",
+      "overview": "लिंग-वचन बदलना; कारक चिह्न (ने, को, से, का, में, पर)।",
+      "definitions": {
+        "कारक": "संज्ञा का क्रिया से संबंध बताने वाला रूप।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'ने' कौन-सा कारक चिह्न है?",
+          "answer": "कर्ता कारक।"
+        },
+        {
+          "question": "'मेज़ ___ किताब है।' (पर/में)",
+          "answer": "पर।"
+        },
+        {
+          "question": "'नदी' का बहुवचन?",
+          "answer": "नदियाँ।"
+        },
+        {
+          "question": "'शेर' का स्त्रीलिंग?",
+          "answer": "शेरनी।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "लिंग, वचन और कारक",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'लिंग, वचन और कारक': कारक चिह्नों से रिक्त स्थान भरें।",
+          "key_concepts": [
+            "कारक"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "कारक चिह्नों से रिक्त स्थान भरें।"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "मुहावरे और लोकोक्तियाँ",
+      "overview": "सरल मुहावरे, अर्थ और वाक्य-प्रयोग।",
+      "definitions": {
+        "मुहावरा": "विशेष अर्थ देने वाला वाक्यांश।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "'आँखों का तारा' का अर्थ?",
+          "answer": "बहुत प्यारा।"
+        },
+        {
+          "question": "'हाथ बँटाना' का अर्थ?",
+          "answer": "मदद करना।"
+        },
+        {
+          "question": "'कान खाना' का अर्थ?",
+          "answer": "बहुत शोर करना/परेशान करना।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "मुहावरे और लोकोक्तियाँ",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'मुहावरे और लोकोक्तियाँ': मुहावरों का अभिनय करके अर्थ बताएँ।",
+          "key_concepts": [
+            "मुहावरा"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "मुहावरों का अभिनय करके अर्थ बताएँ।"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "पत्र और निबंध",
+      "overview": "अनौपचारिक पत्र; 'मेरा प्रिय खेल', 'गाय' जैसे निबंध।",
+      "definitions": {
+        "अनौपचारिक पत्र": "मित्रों, रिश्तेदारों को लिखा पत्र।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "मित्र को पत्र में संबोधन?",
+          "answer": "प्रिय मित्र ...,"
+        },
+        {
+          "question": "निबंध में कितने भाग?",
+          "answer": "भूमिका, मुख्य भाग, उपसंहार।"
+        },
+        {
+          "question": "'मेरा प्रिय खेल' का पहला वाक्य?",
+          "answer": "मेरा प्रिय खेल क्रिकेट है।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "पत्र और निबंध",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'पत्र और निबंध': दादा-दादी को अपनी पढ़ाई के बारे में पत्र लिखें।",
+          "key_concepts": [
+            "अनौपचारिक पत्र"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "दादा-दादी को अपनी पढ़ाई के बारे में पत्र लिखें।"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "अपठित गद्यांश",
+      "overview": "गद्यांश पढ़कर प्रश्नों के उत्तर देना और शीर्षक देना।",
+      "definitions": {
+        "अपठित": "जो पहले न पढ़ा हो।"
+      },
+      "key_concepts": {},
+      "formulas": {},
+      "notable_figures": [],
+      "important_events": [],
+      "worked_examples": [],
+      "exercises": [
+        {
+          "question": "उत्तर कैसे लिखें?",
+          "answer": "पूर्ण वाक्यों में।"
+        },
+        {
+          "question": "शीर्षक कैसा हो?",
+          "answer": "छोटा और मुख्य भाव बताने वाला।"
+        },
+        {
+          "question": "कठिन शब्दों के अर्थ कैसे समझें?",
+          "answer": "प्रसंग से।"
+        }
+      ],
+      "key_facts": [],
+      "enriched_topics": [
+        {
+          "topic": "अपठित गद्यांश",
+          "sub_topic": "Learning activity",
+          "detailed_content": "Hands-on learning for 'अपठित गद्यांश': समाचार-पत्र की एक छोटी खबर पढ़कर तीन प्रश्न बनाएँ।",
+          "key_concepts": [
+            "अपठित"
+          ],
+          "formulas": [],
+          "examples": [],
+          "experiment": "समाचार-पत्र की एक छोटी खबर पढ़कर तीन प्रश्न बनाएँ।"
+        }
+      ]
+    }
+  ]
+}
