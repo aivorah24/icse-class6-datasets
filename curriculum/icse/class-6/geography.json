@@ -5,7 +5,7 @@
     "subject": "Geography",
     "subject_key": "geography",
     "academic_year": "2026-27",
-    "curriculum_version": "1.0",
+    "curriculum_version": "1.1",
     "total_chapters": 6
   },
   "chapters": [
@@ -20,25 +20,25 @@
           "topic_index": 1,
           "topic": "Types of Maps and Their Uses",
           "sub_topic": "Physical, Political, and Thematic Maps",
-          "1_learning_objectives": [
-            "Explain the concept of physical map and its significance in geography.",
-            "Define the key terms introduced in this topic and use them correctly in context.",
-            "Apply the principles learned to solve problems and analyze real-world examples.",
-            "Compare and contrast related concepts to understand their relationships and differences."
+          "Learning objectives": [
+            "Define and explain the concept of physical map as it relates to Representation of Geographical Features (Maps) in geography.",
+            "Identify and describe the relationship between physical map and political map.",
+            "Apply the concept of physical map to explain real-world phenomena such as A physical map of India shows the Himalayas and the Deccan Plateau..",
+            "Compare different aspects of Representation of Geographical Features (Maps) and explain why this topic is important in the study of geography."
           ],
-          "2_textbook_explanation": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps focus on a specific theme like population, climate, or resources. By scale: large-scale (detailed, small area) and small-scale (general, large area). Understanding map types helps us choose the right map for the right task.\n\n**Examples**:\n- A physical map of India shows the Himalayas and the Deccan Plateau.\n- A thematic map of India showing rainfall distribution.",
-          "3_simplified_explanation": "Let's understand this in simple words:\n\nMaps are classified by purpose: (1) Physical maps show natural features like mountains. rivers and plains; (2) Political maps show countries states and cities with boundaries; (3) Thematic maps focus on a specific theme like population climate or resources.. By scale: large-scale (detailed, small area) and small-scale (general, large area). Understanding map types helps us choose the right map for the right task.\n\n**Think of it like this**: Just like everyday things around us, the idea of 'physical map' helps us understand how geography works.",
-          "4_storytelling_script": {
+          "Textbook explanation": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps focus on a specific theme like population, climate, or resources. By scale: large-scale (detailed, small area) and small-scale (general, large area). Understanding map types helps us choose the right map for the right task.\n\n**Key Concepts:**\n- physical map\n- political map\n- thematic map\n- scale\n- purpose\n\n**Examples:**\n- A physical map of India shows the Himalayas and the Deccan Plateau.\n- A thematic map of India showing rainfall distribution.\n\n**Experiment:** Find three different types of maps (physical, political, thematic) and compare what each shows about the same region.",
+          "Simplified explanation": "Let's understand **Representation of Geographical Features (Maps)** in simple words:\n\nMaps are classified by purpose: (1) Physical maps show natural features like mountains. rivers and plains; (2) Political maps show countries states and cities with boundaries; (3) Thematic maps focus on a specific theme like population climate or resources.. By scale: large-scale (detailed, small area) and small-scale (general, large area). Understanding map types helps us choose the right map for the right task.\n\n**Think of it like this:** Imagine physical map is like something you see every day. Just as everyday things have their own rules, physical map follows the rules of geography.  For example, A physical map of India shows the Himalayas and the Deccan Plateau..",
+          "Storytelling script": {
             "script_title": "The Story of Representation of Geographical Features (Maps)",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 154,
+            "estimated_word_count": 153,
             "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
             "voice_recommendations": {
               "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of physical map... Did you know? Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps foc Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, A physical map of India shows the Himalayas and the Deccan Plateau.; for example, A thematic map of India showing rainfall distribution.. Here's a fun experiment you can try! Find three different types of maps (physical, political, thematic) and compare what each shows about the same region. Wow! Today we discovered the amazing world of physical map. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of physical map... Did you know? Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; ( Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, A physical map of India shows the Himalayas and the Deccan Plateau.. And did you know? A thematic map of India showing rainfall distribution..  Here's a fun experiment you can try! Find three different types of maps (physical, political, thematic) and compare what each shows about the same region. Wow! Today we discovered the amazing world of physical map. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
             "scenes": [
               {
                 "scene_number": 1,
@@ -48,7 +48,7 @@
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of physical map...",
+                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of physical map...",
                 "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
                 "duration_seconds": 30,
                 "tone": "Wonder and curiosity",
@@ -61,7 +61,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps foc Let me tell you more...",
+                "dialogue": "Did you know? Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; ( Let me tell you more...",
                 "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
                 "duration_seconds": 45,
                 "tone": "Informative and engaging",
@@ -74,7 +74,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, A physical map of India shows the Himalayas and the Deccan Plateau.; for example, A thematic map of India showing rainfall distribution..",
+                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, A physical map of India shows the Himalayas and the Deccan Plateau.. And did you know? A thematic map of India showing rainfall distribution.. ",
                 "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
                 "duration_seconds": 40,
                 "tone": "Relatable and practical",
@@ -125,7 +125,7 @@
               "Background music tracks (5 mood variations)"
             ]
           },
-          "5_static_video": {
+          "Static video": {
             "video_title": "Static Video: Representation of Geographical Features (Maps)",
             "video_type": "Static slideshow video with narration",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -210,7 +210,7 @@
               "End screen template"
             ]
           },
-          "6_audio_narration": {
+          "Audio narration": {
             "audio_title": "Audio Narration: Representation of Geographical Features (Maps)",
             "audio_type": "Educational narration with music cues",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -326,7 +326,7 @@
               "Audio editing (mixing, mastering)"
             ]
           },
-          "7_illustrations": [
+          "Illustrations": [
             {
               "illustration_id": 1,
               "type": "cover",
@@ -355,136 +355,176 @@
               ]
             }
           ],
-          "8_faqs": [
-            {
-              "question": "What is physical map?",
-              "answer": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps foc..."
-            },
-            {
-              "question": "Why is physical map important in geography?",
-              "answer": "physical map is fundamental to understanding geography because it forms the basis for many other concepts you will learn later."
-            },
-            {
-              "question": "How does physical map appear in everyday life?",
-              "answer": "You can observe physical map in many daily activities. Pay attention to your surroundings and you'll find examples everywhere!"
-            },
-            {
-              "question": "What is the difference between physical map and political map?",
-              "answer": "While both physical map and political map are related to geography, they differ in specific aspects. physical map refers to..., whereas political map refers to..."
-            }
-          ],
-          "9_question_bank": {
-            "chapter": "Representation of Geographical Features (Maps)",
-            "total_questions": 5,
-            "questions": {
-              "multiple_choice": [
-                {
-                  "question": "Which of the following best describes physical map?",
-                  "options": [
-                    "The concept explained in this chapter about physical map",
-                    "An unrelated concept",
-                    "A different topic entirely",
-                    "None of the above"
-                  ],
-                  "correct_answer": 0,
-                  "difficulty": "easy"
-                }
-              ],
-              "true_false": [],
-              "short_answer": [
-                {
-                  "question": "Define physical map in your own words.",
-                  "expected_length": "2-3 sentences",
-                  "difficulty": "easy"
-                },
-                {
-                  "question": "List any two key features of physical map.",
-                  "expected_length": "Bullet points",
-                  "difficulty": "easy"
-                }
-              ],
-              "long_answer": [
-                {
-                  "question": "Explain Representation of Geographical Features (Maps) in detail with suitable examples.",
-                  "expected_length": "150-200 words",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ],
-              "application": [
-                {
-                  "question": "Using the example of 'A physical map of India shows the Himalayas and the Deccan Plateau.', explain how the concept of physical map applies.",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ]
-            },
-            "answer_key_available": true,
-            "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
-          },
-          "10_assessment_rubric": {
-            "topic": "Representation of Geographical Features (Maps)",
-            "subject": "Geography",
-            "class": 6,
-            "assessment_criteria": [
+          "Important Key Points": {
+            "FAQs": [
               {
-                "criterion": "Conceptual Understanding",
-                "description": "Ability to explain key concepts in own words",
-                "weight_percent": 30,
-                "levels": {
-                  "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology",
-                  "Good (3)": "Explains most concepts correctly with minor errors",
-                  "Satisfactory (2)": "Explains basic concepts but misses details",
-                  "Needs Improvement (0-1)": "Struggles to explain core concepts"
-                }
+                "question": "What is physical map?",
+                "answer": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps focus on a specific theme like population, climate, o..."
               },
               {
-                "criterion": "Application",
-                "description": "Ability to apply concepts to new situations and examples",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
-                  "Good (3)": "Applies concepts to familiar situations correctly",
-                  "Satisfactory (2)": "Applies concepts with guidance",
-                  "Needs Improvement (0-1)": "Cannot apply concepts independently"
-                }
+                "question": "Why is physical map important?",
+                "answer": "physical map is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
               },
               {
-                "criterion": "Analysis",
-                "description": "Ability to compare, contrast, and analyze relationships between concepts",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
-                  "Good (3)": "Makes correct comparisons between main concepts",
-                  "Satisfactory (2)": "Identifies basic similarities and differences",
-                  "Needs Improvement (0-1)": "Struggles to compare concepts"
-                }
+                "question": "Where do we see physical map in everyday life?",
+                "answer": "You can observe physical map in many daily activities. For example, A physical map of India shows the Himalayas and the Deccan Plateau.. Pay attention to your surroundings and you'll find examples everywhere!"
               },
               {
-                "criterion": "Communication",
-                "description": "Clarity, structure, and use of subject-specific terminology",
-                "weight_percent": 20,
-                "levels": {
-                  "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
-                  "Good (3)": "Mostly clear with appropriate terminology",
-                  "Satisfactory (2)": "Understandable but lacks structure or precise terms",
-                  "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
-                }
+                "question": " What is the difference between physical map and political map?",
+                "answer": "While both physical map and political map are related to geography, they differ in important ways. physical map refers to the first concept, whereas political map refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+              },
+              {
+                "question": "Can you give a simple example of physical map?",
+                "answer": "Sure! A physical map of India shows the Himalayas and the Deccan Plateau. This shows how the concept applies in a real situation."
               }
             ],
-            "total_marks": 100,
-            "recommended_question_types": [
-              "Multiple choice",
-              "Short answer",
-              "Long answer",
-              "Application-based"
-            ],
-            "learning_objectives_assessed": [
-              "Explain the concept of physical map and its significance in geography.",
-              "Define the key terms introduced in this topic and use them correctly in context.",
-              "Apply the principles learned to solve problems and analyze real-world examples.",
-              "Compare and contrast related concepts to understand their relationships and differences."
-            ]
+            "Question Bank": {
+              "chapter": "Representation of Geographical Features (Maps)",
+              "total_questions": 10,
+              "questions": {
+                "multiple_choice": [
+                  {
+                    "question": "Which of the following best describes physical map?",
+                    "options": [
+                      "The concept explained in this chapter about physical map",
+                      "An unrelated concept from a different topic",
+                      "A completely different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "What is the significance of physical map in geography?",
+                    "options": [
+                      "It is a fundamental concept that explains many phenomena related to physical map",
+                      "It has no practical significance",
+                      "It is only theoretical",
+                      "It is unrelated to the subject"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium"
+                  }
+                ],
+                "true_false": [
+                  {
+                    "question": "physical map has no real-world applications. (True/False)",
+                    "correct_answer": "False",
+                    "difficulty": "easy"
+                  }
+                ],
+                "short_answer": [
+                  {
+                    "question": "Define physical map in your own words.",
+                    "expected_length": "2-3 sentences",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "List any three key features of physical map.",
+                    "expected_length": "Bullet points",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "Explain the difference between two related concepts in this topic.",
+                    "expected_length": "3-4 sentences",
+                    "difficulty": "medium"
+                  }
+                ],
+                "long_answer": [
+                  {
+                    "question": "Explain Representation of Geographical Features (Maps) in detail with suitable examples.",
+                    "expected_length": "150-200 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Describe the importance of physical map in geography with real-life examples.",
+                    "expected_length": "200-250 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ],
+                "application": [
+                  {
+                    "question": "Using the example of 'A physical map of India shows the Himalayas and the Deccan Plateau.', explain how the concept of physical map applies.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Think of a situation in your daily life where physical map is relevant. Describe it and explain the connection.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ]
+              },
+              "answer_key_available": true,
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+            },
+            "Assessment Rubric": {
+              "topic": "Representation of Geographical Features (Maps)",
+              "subject": "Geography",
+              "class": 6,
+              "assessment_criteria": [
+                {
+                  "criterion": "Conceptual Understanding",
+                  "description": "Ability to explain key concepts in own words",
+                  "weight_percent": 30,
+                  "levels": {
+                    "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology and depth",
+                    "Good (3)": "Explains most concepts correctly with minor errors",
+                    "Satisfactory (2)": "Explains basic concepts but misses details",
+                    "Needs Improvement (0-1)": "Struggles to explain core concepts"
+                  }
+                },
+                {
+                  "criterion": "Application",
+                  "description": "Ability to apply concepts to new situations and examples",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
+                    "Good (3)": "Applies concepts to familiar situations correctly",
+                    "Satisfactory (2)": "Applies concepts with guidance",
+                    "Needs Improvement (0-1)": "Cannot apply concepts independently"
+                  }
+                },
+                {
+                  "criterion": "Analysis",
+                  "description": "Ability to compare, contrast, and analyze relationships between concepts",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
+                    "Good (3)": "Makes correct comparisons between main concepts",
+                    "Satisfactory (2)": "Identifies basic similarities and differences",
+                    "Needs Improvement (0-1)": "Struggles to compare concepts"
+                  }
+                },
+                {
+                  "criterion": "Communication",
+                  "description": "Clarity, structure, and use of subject-specific terminology",
+                  "weight_percent": 20,
+                  "levels": {
+                    "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
+                    "Good (3)": "Mostly clear with appropriate terminology",
+                    "Satisfactory (2)": "Understandable but lacks structure or precise terms",
+                    "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
+                  }
+                }
+              ],
+              "total_marks": 100,
+              "recommended_question_types": [
+                "Multiple choice",
+                "True/False",
+                "Short answer",
+                "Long answer",
+                "Application-based"
+              ],
+              "learning_objectives_assessed": [
+                "Define and explain the concept of physical map as it relates to Representation of Geographical Features (Maps) in geography.",
+                "Identify and describe the relationship between physical map and political map.",
+                "Apply the concept of physical map to explain real-world phenomena such as A physical map of India shows the Himalayas and the Deccan Plateau..",
+                "Compare different aspects of Representation of Geographical Features (Maps) and explain why this topic is important in the study of geography."
+              ]
+            }
           }
         }
       ]
@@ -500,25 +540,25 @@
           "topic_index": 1,
           "topic": "Landforms and Human Life",
           "sub_topic": "How Terrain Shapes Settlement and Economy",
-          "1_learning_objectives": [
-            "Explain the concept of settlement and its significance in geography.",
-            "Define the key terms introduced in this topic and use them correctly in context.",
-            "Apply the principles learned to solve problems and analyze real-world examples.",
-            "Compare and contrast related concepts to understand their relationships and differences."
+          "Learning objectives": [
+            "Define and explain the concept of settlement as it relates to Landforms in geography.",
+            "Identify and describe the relationship between settlement and agriculture.",
+            "Apply the concept of settlement to explain real-world phenomena such as The Himalayas feed major rivers like the Ganga and Indus, supporting millions..",
+            "Compare different aspects of Landforms and explain why this topic is important in the study of geography."
           ],
-          "2_textbook_explanation": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to fertile soil, easy transport, and farming. Valleys often host rivers and fertile land. Understanding this helps in planning settlements, agriculture, and infrastructure.\n\n**Examples**:\n- The Himalayas feed major rivers like the Ganga and Indus, supporting millions.\n- The Deccan Plateau's black soil is ideal for cotton.",
-          "3_simplified_explanation": "Let's understand this in simple words:\n\nLandforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to fertile soil, easy transport, and farming. Valleys often host rivers and fertile land. Understanding this helps in planning settlements, agriculture, and infrastructure.\n\n**Think of it like this**: Just like everyday things around us, the idea of 'settlement' helps us understand how geography works.",
-          "4_storytelling_script": {
+          "Textbook explanation": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to fertile soil, easy transport, and farming. Valleys often host rivers and fertile land. Understanding this helps in planning settlements, agriculture, and infrastructure.\n\n**Key Concepts:**\n- settlement\n- agriculture\n- mining\n- tourism\n- transport\n\n**Examples:**\n- The Himalayas feed major rivers like the Ganga and Indus, supporting millions.\n- The Deccan Plateau's black soil is ideal for cotton.\n\n**Experiment:** Compare the population density and main occupations of a mountain region vs a plain region in India.",
+          "Simplified explanation": "Let's understand **Landforms** in simple words:\n\nLandforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to fertile soil, easy transport, and farming. Valleys often host rivers and fertile land. Understanding this helps in planning settlements, agriculture, and infrastructure.\n\n**Think of it like this:** Imagine settlement is like something you see every day. Just as everyday things have their own rules, settlement follows the rules of geography.  For example, The Himalayas feed major rivers like the Ganga and Indus, supporting millions..",
+          "Storytelling script": {
             "script_title": "The Story of Landforms",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 151,
+            "estimated_word_count": 150,
             "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
             "voice_recommendations": {
               "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of settlement... Did you know? Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good fo Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, The Himalayas feed major rivers like the Ganga and Indus, supporting millions.; for example, The Deccan Plateau's black soil is ideal for cotton.. Here's a fun experiment you can try! Compare the population density and main occupations of a mountain region vs a plain region in India. Wow! Today we discovered the amazing world of settlement. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of settlement... Did you know? Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mine Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, The Himalayas feed major rivers like the Ganga and Indus, supporting millions.. And did you know? The Deccan Plateau's black soil is ideal for cotton..  Here's a fun experiment you can try! Compare the population density and main occupations of a mountain region vs a plain region in India. Wow! Today we discovered the amazing world of settlement. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
             "scenes": [
               {
                 "scene_number": 1,
@@ -528,7 +568,7 @@
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of settlement...",
+                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of settlement...",
                 "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
                 "duration_seconds": 30,
                 "tone": "Wonder and curiosity",
@@ -541,7 +581,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good fo Let me tell you more...",
+                "dialogue": "Did you know? Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mine Let me tell you more...",
                 "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
                 "duration_seconds": 45,
                 "tone": "Informative and engaging",
@@ -554,7 +594,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, The Himalayas feed major rivers like the Ganga and Indus, supporting millions.; for example, The Deccan Plateau's black soil is ideal for cotton..",
+                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, The Himalayas feed major rivers like the Ganga and Indus, supporting millions.. And did you know? The Deccan Plateau's black soil is ideal for cotton.. ",
                 "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
                 "duration_seconds": 40,
                 "tone": "Relatable and practical",
@@ -605,7 +645,7 @@
               "Background music tracks (5 mood variations)"
             ]
           },
-          "5_static_video": {
+          "Static video": {
             "video_title": "Static Video: Landforms",
             "video_type": "Static slideshow video with narration",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -690,7 +730,7 @@
               "End screen template"
             ]
           },
-          "6_audio_narration": {
+          "Audio narration": {
             "audio_title": "Audio Narration: Landforms",
             "audio_type": "Educational narration with music cues",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -806,7 +846,7 @@
               "Audio editing (mixing, mastering)"
             ]
           },
-          "7_illustrations": [
+          "Illustrations": [
             {
               "illustration_id": 1,
               "type": "cover",
@@ -835,136 +875,176 @@
               ]
             }
           ],
-          "8_faqs": [
-            {
-              "question": "What is settlement?",
-              "answer": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good fo..."
-            },
-            {
-              "question": "Why is settlement important in geography?",
-              "answer": "settlement is fundamental to understanding geography because it forms the basis for many other concepts you will learn later."
-            },
-            {
-              "question": "How does settlement appear in everyday life?",
-              "answer": "You can observe settlement in many daily activities. Pay attention to your surroundings and you'll find examples everywhere!"
-            },
-            {
-              "question": "What is the difference between settlement and agriculture?",
-              "answer": "While both settlement and agriculture are related to geography, they differ in specific aspects. settlement refers to..., whereas agriculture refers to..."
-            }
-          ],
-          "9_question_bank": {
-            "chapter": "Landforms",
-            "total_questions": 5,
-            "questions": {
-              "multiple_choice": [
-                {
-                  "question": "Which of the following best describes settlement?",
-                  "options": [
-                    "The concept explained in this chapter about settlement",
-                    "An unrelated concept",
-                    "A different topic entirely",
-                    "None of the above"
-                  ],
-                  "correct_answer": 0,
-                  "difficulty": "easy"
-                }
-              ],
-              "true_false": [],
-              "short_answer": [
-                {
-                  "question": "Define settlement in your own words.",
-                  "expected_length": "2-3 sentences",
-                  "difficulty": "easy"
-                },
-                {
-                  "question": "List any two key features of settlement.",
-                  "expected_length": "Bullet points",
-                  "difficulty": "easy"
-                }
-              ],
-              "long_answer": [
-                {
-                  "question": "Explain Landforms in detail with suitable examples.",
-                  "expected_length": "150-200 words",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ],
-              "application": [
-                {
-                  "question": "Using the example of 'The Himalayas feed major rivers like the Ganga and Indus, supporting millions.', explain how the concept of settlement applies.",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ]
-            },
-            "answer_key_available": true,
-            "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
-          },
-          "10_assessment_rubric": {
-            "topic": "Landforms",
-            "subject": "Geography",
-            "class": 6,
-            "assessment_criteria": [
+          "Important Key Points": {
+            "FAQs": [
               {
-                "criterion": "Conceptual Understanding",
-                "description": "Ability to explain key concepts in own words",
-                "weight_percent": 30,
-                "levels": {
-                  "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology",
-                  "Good (3)": "Explains most concepts correctly with minor errors",
-                  "Satisfactory (2)": "Explains basic concepts but misses details",
-                  "Needs Improvement (0-1)": "Struggles to explain core concepts"
-                }
+                "question": "What is settlement?",
+                "answer": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the..."
               },
               {
-                "criterion": "Application",
-                "description": "Ability to apply concepts to new situations and examples",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
-                  "Good (3)": "Applies concepts to familiar situations correctly",
-                  "Satisfactory (2)": "Applies concepts with guidance",
-                  "Needs Improvement (0-1)": "Cannot apply concepts independently"
-                }
+                "question": "Why is settlement important?",
+                "answer": "settlement is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
               },
               {
-                "criterion": "Analysis",
-                "description": "Ability to compare, contrast, and analyze relationships between concepts",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
-                  "Good (3)": "Makes correct comparisons between main concepts",
-                  "Satisfactory (2)": "Identifies basic similarities and differences",
-                  "Needs Improvement (0-1)": "Struggles to compare concepts"
-                }
+                "question": "Where do we see settlement in everyday life?",
+                "answer": "You can observe settlement in many daily activities. For example, The Himalayas feed major rivers like the Ganga and Indus, supporting millions.. Pay attention to your surroundings and you'll find examples everywhere!"
               },
               {
-                "criterion": "Communication",
-                "description": "Clarity, structure, and use of subject-specific terminology",
-                "weight_percent": 20,
-                "levels": {
-                  "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
-                  "Good (3)": "Mostly clear with appropriate terminology",
-                  "Satisfactory (2)": "Understandable but lacks structure or precise terms",
-                  "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
-                }
+                "question": " What is the difference between settlement and agriculture?",
+                "answer": "While both settlement and agriculture are related to geography, they differ in important ways. settlement refers to the first concept, whereas agriculture refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+              },
+              {
+                "question": "Can you give a simple example of settlement?",
+                "answer": "Sure! The Himalayas feed major rivers like the Ganga and Indus, supporting millions. This shows how the concept applies in a real situation."
               }
             ],
-            "total_marks": 100,
-            "recommended_question_types": [
-              "Multiple choice",
-              "Short answer",
-              "Long answer",
-              "Application-based"
-            ],
-            "learning_objectives_assessed": [
-              "Explain the concept of settlement and its significance in geography.",
-              "Define the key terms introduced in this topic and use them correctly in context.",
-              "Apply the principles learned to solve problems and analyze real-world examples.",
-              "Compare and contrast related concepts to understand their relationships and differences."
-            ]
+            "Question Bank": {
+              "chapter": "Landforms",
+              "total_questions": 10,
+              "questions": {
+                "multiple_choice": [
+                  {
+                    "question": "Which of the following best describes settlement?",
+                    "options": [
+                      "The concept explained in this chapter about settlement",
+                      "An unrelated concept from a different topic",
+                      "A completely different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "What is the significance of settlement in geography?",
+                    "options": [
+                      "It is a fundamental concept that explains many phenomena related to settlement",
+                      "It has no practical significance",
+                      "It is only theoretical",
+                      "It is unrelated to the subject"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium"
+                  }
+                ],
+                "true_false": [
+                  {
+                    "question": "settlement has no real-world applications. (True/False)",
+                    "correct_answer": "False",
+                    "difficulty": "easy"
+                  }
+                ],
+                "short_answer": [
+                  {
+                    "question": "Define settlement in your own words.",
+                    "expected_length": "2-3 sentences",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "List any three key features of settlement.",
+                    "expected_length": "Bullet points",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "Explain the difference between two related concepts in this topic.",
+                    "expected_length": "3-4 sentences",
+                    "difficulty": "medium"
+                  }
+                ],
+                "long_answer": [
+                  {
+                    "question": "Explain Landforms in detail with suitable examples.",
+                    "expected_length": "150-200 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Describe the importance of settlement in geography with real-life examples.",
+                    "expected_length": "200-250 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ],
+                "application": [
+                  {
+                    "question": "Using the example of 'The Himalayas feed major rivers like the Ganga and Indus, supporting millions.', explain how the concept of settlement applies.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Think of a situation in your daily life where settlement is relevant. Describe it and explain the connection.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ]
+              },
+              "answer_key_available": true,
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+            },
+            "Assessment Rubric": {
+              "topic": "Landforms",
+              "subject": "Geography",
+              "class": 6,
+              "assessment_criteria": [
+                {
+                  "criterion": "Conceptual Understanding",
+                  "description": "Ability to explain key concepts in own words",
+                  "weight_percent": 30,
+                  "levels": {
+                    "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology and depth",
+                    "Good (3)": "Explains most concepts correctly with minor errors",
+                    "Satisfactory (2)": "Explains basic concepts but misses details",
+                    "Needs Improvement (0-1)": "Struggles to explain core concepts"
+                  }
+                },
+                {
+                  "criterion": "Application",
+                  "description": "Ability to apply concepts to new situations and examples",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
+                    "Good (3)": "Applies concepts to familiar situations correctly",
+                    "Satisfactory (2)": "Applies concepts with guidance",
+                    "Needs Improvement (0-1)": "Cannot apply concepts independently"
+                  }
+                },
+                {
+                  "criterion": "Analysis",
+                  "description": "Ability to compare, contrast, and analyze relationships between concepts",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
+                    "Good (3)": "Makes correct comparisons between main concepts",
+                    "Satisfactory (2)": "Identifies basic similarities and differences",
+                    "Needs Improvement (0-1)": "Struggles to compare concepts"
+                  }
+                },
+                {
+                  "criterion": "Communication",
+                  "description": "Clarity, structure, and use of subject-specific terminology",
+                  "weight_percent": 20,
+                  "levels": {
+                    "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
+                    "Good (3)": "Mostly clear with appropriate terminology",
+                    "Satisfactory (2)": "Understandable but lacks structure or precise terms",
+                    "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
+                  }
+                }
+              ],
+              "total_marks": 100,
+              "recommended_question_types": [
+                "Multiple choice",
+                "True/False",
+                "Short answer",
+                "Long answer",
+                "Application-based"
+              ],
+              "learning_objectives_assessed": [
+                "Define and explain the concept of settlement as it relates to Landforms in geography.",
+                "Identify and describe the relationship between settlement and agriculture.",
+                "Apply the concept of settlement to explain real-world phenomena such as The Himalayas feed major rivers like the Ganga and Indus, supporting millions..",
+                "Compare different aspects of Landforms and explain why this topic is important in the study of geography."
+              ]
+            }
           }
         }
       ]
@@ -980,15 +1060,15 @@
           "topic_index": 1,
           "topic": "Ocean Conservation and Marine Resources",
           "sub_topic": "Protecting Our Oceans",
-          "1_learning_objectives": [
-            "Explain the concept of pollution and its significance in geography.",
-            "Define the key terms introduced in this topic and use them correctly in context.",
-            "Apply the principles learned to solve problems and analyze real-world examples.",
-            "Compare and contrast related concepts to understand their relationships and differences."
+          "Learning objectives": [
+            "Define and explain the concept of pollution as it relates to Water Bodies: Oceans, Seas, Lakes and Rivers in geography.",
+            "Identify and describe the relationship between pollution and overfishing.",
+            "Apply the concept of pollution to explain real-world phenomena such as The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific..",
+            "Compare different aspects of Water Bodies: Oceans, Seas, Lakes and Rivers and explain why this topic is important in the study of geography."
           ],
-          "2_textbook_explanation": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (coral reefs, mangroves) are essential. International efforts like the UN Convention on the Law of the Sea (UNCLOS) govern ocean use.\n\n**Examples**:\n- The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.\n- Coral reefs support 25% of marine life but are dying due to warming.",
-          "3_simplified_explanation": "Let's understand this in simple words:\n\nOceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (coral reefs, mangroves) are essential. International efforts like the UN Convention on the Law of the Sea (UNCLOS) govern ocean use.\n\n**Think of it like this**: Just like everyday things around us, the idea of 'pollution' helps us understand how geography works.",
-          "4_storytelling_script": {
+          "Textbook explanation": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (coral reefs, mangroves) are essential. International efforts like the UN Convention on the Law of the Sea (UNCLOS) govern ocean use.\n\n**Key Concepts:**\n- pollution\n- overfishing\n- marine resources\n- conservation\n- UNCLOS\n\n**Examples:**\n- The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.\n- Coral reefs support 25% of marine life but are dying due to warming.\n\n**Experiment:** Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it.",
+          "Simplified explanation": "Let's understand **Water Bodies: Oceans, Seas, Lakes and Rivers** in simple words:\n\nOceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (coral reefs, mangroves) are essential. International efforts like the UN Convention on the Law of the Sea (UNCLOS) govern ocean use.\n\n**Think of it like this:** Imagine pollution is like something you see every day. Just as everyday things have their own rules, pollution follows the rules of geography.  For example, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific..",
+          "Storytelling script": {
             "script_title": "The Story of Water Bodies: Oceans, Seas, Lakes and Rivers",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 200,
@@ -998,7 +1078,7 @@
               "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of pollution... Did you know? Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.; for example, Coral reefs support 25% of marine life but are dying due to warming.. Here's a fun experiment you can try! Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it. Wow! Today we discovered the amazing world of pollution. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of pollution... Did you know? Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals  Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.. And did you know? Coral reefs support 25% of marine life but are dying due to warming..  Here's a fun experiment you can try! Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it. Wow! Today we discovered the amazing world of pollution. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
             "scenes": [
               {
                 "scene_number": 1,
@@ -1008,7 +1088,7 @@
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of pollution...",
+                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of pollution...",
                 "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
                 "duration_seconds": 30,
                 "tone": "Wonder and curiosity",
@@ -1021,7 +1101,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Let me tell you more...",
+                "dialogue": "Did you know? Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals  Let me tell you more...",
                 "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
                 "duration_seconds": 45,
                 "tone": "Informative and engaging",
@@ -1034,7 +1114,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.; for example, Coral reefs support 25% of marine life but are dying due to warming..",
+                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.. And did you know? Coral reefs support 25% of marine life but are dying due to warming.. ",
                 "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
                 "duration_seconds": 40,
                 "tone": "Relatable and practical",
@@ -1085,7 +1165,7 @@
               "Background music tracks (5 mood variations)"
             ]
           },
-          "5_static_video": {
+          "Static video": {
             "video_title": "Static Video: Water Bodies: Oceans, Seas, Lakes and Rivers",
             "video_type": "Static slideshow video with narration",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -1170,7 +1250,7 @@
               "End screen template"
             ]
           },
-          "6_audio_narration": {
+          "Audio narration": {
             "audio_title": "Audio Narration: Water Bodies: Oceans, Seas, Lakes and Rivers",
             "audio_type": "Educational narration with music cues",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -1286,7 +1366,7 @@
               "Audio editing (mixing, mastering)"
             ]
           },
-          "7_illustrations": [
+          "Illustrations": [
             {
               "illustration_id": 1,
               "type": "cover",
@@ -1315,136 +1395,176 @@
               ]
             }
           ],
-          "8_faqs": [
-            {
-              "question": "What is pollution?",
-              "answer": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules)...."
-            },
-            {
-              "question": "Why is pollution important in geography?",
-              "answer": "pollution is fundamental to understanding geography because it forms the basis for many other concepts you will learn later."
-            },
-            {
-              "question": "How does pollution appear in everyday life?",
-              "answer": "You can observe pollution in many daily activities. Pay attention to your surroundings and you'll find examples everywhere!"
-            },
-            {
-              "question": "What is the difference between pollution and overfishing?",
-              "answer": "While both pollution and overfishing are related to geography, they differ in specific aspects. pollution refers to..., whereas overfishing refers to..."
-            }
-          ],
-          "9_question_bank": {
-            "chapter": "Water Bodies: Oceans, Seas, Lakes and Rivers",
-            "total_questions": 5,
-            "questions": {
-              "multiple_choice": [
-                {
-                  "question": "Which of the following best describes pollution?",
-                  "options": [
-                    "The concept explained in this chapter about pollution",
-                    "An unrelated concept",
-                    "A different topic entirely",
-                    "None of the above"
-                  ],
-                  "correct_answer": 0,
-                  "difficulty": "easy"
-                }
-              ],
-              "true_false": [],
-              "short_answer": [
-                {
-                  "question": "Define pollution in your own words.",
-                  "expected_length": "2-3 sentences",
-                  "difficulty": "easy"
-                },
-                {
-                  "question": "List any two key features of pollution.",
-                  "expected_length": "Bullet points",
-                  "difficulty": "easy"
-                }
-              ],
-              "long_answer": [
-                {
-                  "question": "Explain Water Bodies: Oceans, Seas, Lakes and Rivers in detail with suitable examples.",
-                  "expected_length": "150-200 words",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ],
-              "application": [
-                {
-                  "question": "Using the example of 'The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.', explain how the concept of pollution applies.",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ]
-            },
-            "answer_key_available": true,
-            "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
-          },
-          "10_assessment_rubric": {
-            "topic": "Water Bodies: Oceans, Seas, Lakes and Rivers",
-            "subject": "Geography",
-            "class": 6,
-            "assessment_criteria": [
+          "Important Key Points": {
+            "FAQs": [
               {
-                "criterion": "Conceptual Understanding",
-                "description": "Ability to explain key concepts in own words",
-                "weight_percent": 30,
-                "levels": {
-                  "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology",
-                  "Good (3)": "Explains most concepts correctly with minor errors",
-                  "Satisfactory (2)": "Explains basic concepts but misses details",
-                  "Needs Improvement (0-1)": "Struggles to explain core concepts"
-                }
+                "question": "What is pollution?",
+                "answer": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and ..."
               },
               {
-                "criterion": "Application",
-                "description": "Ability to apply concepts to new situations and examples",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
-                  "Good (3)": "Applies concepts to familiar situations correctly",
-                  "Satisfactory (2)": "Applies concepts with guidance",
-                  "Needs Improvement (0-1)": "Cannot apply concepts independently"
-                }
+                "question": "Why is pollution important?",
+                "answer": "pollution is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
               },
               {
-                "criterion": "Analysis",
-                "description": "Ability to compare, contrast, and analyze relationships between concepts",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
-                  "Good (3)": "Makes correct comparisons between main concepts",
-                  "Satisfactory (2)": "Identifies basic similarities and differences",
-                  "Needs Improvement (0-1)": "Struggles to compare concepts"
-                }
+                "question": "Where do we see pollution in everyday life?",
+                "answer": "You can observe pollution in many daily activities. For example, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.. Pay attention to your surroundings and you'll find examples everywhere!"
               },
               {
-                "criterion": "Communication",
-                "description": "Clarity, structure, and use of subject-specific terminology",
-                "weight_percent": 20,
-                "levels": {
-                  "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
-                  "Good (3)": "Mostly clear with appropriate terminology",
-                  "Satisfactory (2)": "Understandable but lacks structure or precise terms",
-                  "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
-                }
+                "question": " What is the difference between pollution and overfishing?",
+                "answer": "While both pollution and overfishing are related to geography, they differ in important ways. pollution refers to the first concept, whereas overfishing refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+              },
+              {
+                "question": "Can you give a simple example of pollution?",
+                "answer": "Sure! The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific. This shows how the concept applies in a real situation."
               }
             ],
-            "total_marks": 100,
-            "recommended_question_types": [
-              "Multiple choice",
-              "Short answer",
-              "Long answer",
-              "Application-based"
-            ],
-            "learning_objectives_assessed": [
-              "Explain the concept of pollution and its significance in geography.",
-              "Define the key terms introduced in this topic and use them correctly in context.",
-              "Apply the principles learned to solve problems and analyze real-world examples.",
-              "Compare and contrast related concepts to understand their relationships and differences."
-            ]
+            "Question Bank": {
+              "chapter": "Water Bodies: Oceans, Seas, Lakes and Rivers",
+              "total_questions": 10,
+              "questions": {
+                "multiple_choice": [
+                  {
+                    "question": "Which of the following best describes pollution?",
+                    "options": [
+                      "The concept explained in this chapter about pollution",
+                      "An unrelated concept from a different topic",
+                      "A completely different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "What is the significance of pollution in geography?",
+                    "options": [
+                      "It is a fundamental concept that explains many phenomena related to pollution",
+                      "It has no practical significance",
+                      "It is only theoretical",
+                      "It is unrelated to the subject"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium"
+                  }
+                ],
+                "true_false": [
+                  {
+                    "question": "pollution has no real-world applications. (True/False)",
+                    "correct_answer": "False",
+                    "difficulty": "easy"
+                  }
+                ],
+                "short_answer": [
+                  {
+                    "question": "Define pollution in your own words.",
+                    "expected_length": "2-3 sentences",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "List any three key features of pollution.",
+                    "expected_length": "Bullet points",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "Explain the difference between two related concepts in this topic.",
+                    "expected_length": "3-4 sentences",
+                    "difficulty": "medium"
+                  }
+                ],
+                "long_answer": [
+                  {
+                    "question": "Explain Water Bodies: Oceans, Seas, Lakes and Rivers in detail with suitable examples.",
+                    "expected_length": "150-200 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Describe the importance of pollution in geography with real-life examples.",
+                    "expected_length": "200-250 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ],
+                "application": [
+                  {
+                    "question": "Using the example of 'The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.', explain how the concept of pollution applies.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Think of a situation in your daily life where pollution is relevant. Describe it and explain the connection.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ]
+              },
+              "answer_key_available": true,
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+            },
+            "Assessment Rubric": {
+              "topic": "Water Bodies: Oceans, Seas, Lakes and Rivers",
+              "subject": "Geography",
+              "class": 6,
+              "assessment_criteria": [
+                {
+                  "criterion": "Conceptual Understanding",
+                  "description": "Ability to explain key concepts in own words",
+                  "weight_percent": 30,
+                  "levels": {
+                    "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology and depth",
+                    "Good (3)": "Explains most concepts correctly with minor errors",
+                    "Satisfactory (2)": "Explains basic concepts but misses details",
+                    "Needs Improvement (0-1)": "Struggles to explain core concepts"
+                  }
+                },
+                {
+                  "criterion": "Application",
+                  "description": "Ability to apply concepts to new situations and examples",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
+                    "Good (3)": "Applies concepts to familiar situations correctly",
+                    "Satisfactory (2)": "Applies concepts with guidance",
+                    "Needs Improvement (0-1)": "Cannot apply concepts independently"
+                  }
+                },
+                {
+                  "criterion": "Analysis",
+                  "description": "Ability to compare, contrast, and analyze relationships between concepts",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
+                    "Good (3)": "Makes correct comparisons between main concepts",
+                    "Satisfactory (2)": "Identifies basic similarities and differences",
+                    "Needs Improvement (0-1)": "Struggles to compare concepts"
+                  }
+                },
+                {
+                  "criterion": "Communication",
+                  "description": "Clarity, structure, and use of subject-specific terminology",
+                  "weight_percent": 20,
+                  "levels": {
+                    "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
+                    "Good (3)": "Mostly clear with appropriate terminology",
+                    "Satisfactory (2)": "Understandable but lacks structure or precise terms",
+                    "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
+                  }
+                }
+              ],
+              "total_marks": 100,
+              "recommended_question_types": [
+                "Multiple choice",
+                "True/False",
+                "Short answer",
+                "Long answer",
+                "Application-based"
+              ],
+              "learning_objectives_assessed": [
+                "Define and explain the concept of pollution as it relates to Water Bodies: Oceans, Seas, Lakes and Rivers in geography.",
+                "Identify and describe the relationship between pollution and overfishing.",
+                "Apply the concept of pollution to explain real-world phenomena such as The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific..",
+                "Compare different aspects of Water Bodies: Oceans, Seas, Lakes and Rivers and explain why this topic is important in the study of geography."
+              ]
+            }
           }
         }
       ]
@@ -1460,25 +1580,25 @@
           "topic_index": 1,
           "topic": "Sustainable Agriculture and Food Security",
           "sub_topic": "Farming for the Future",
-          "1_learning_objectives": [
-            "Explain the concept of sustainable and its significance in geography.",
-            "Define the key terms introduced in this topic and use them correctly in context.",
-            "Apply the principles learned to solve problems and analyze real-world examples.",
-            "Compare and contrast related concepts to understand their relationships and differences."
+          "Learning objectives": [
+            "Define and explain the concept of sustainable as it relates to Agriculture in geography.",
+            "Identify and describe the relationship between sustainable and organic farming.",
+            "Apply the concept of sustainable to explain real-world phenomena such as Organic farming avoids chemical fertilizers and pesticides..",
+            "Compare different aspects of Agriculture and explain why this topic is important in the study of geography."
           ],
-          "2_textbook_explanation": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to optimize inputs. Food security means all people have access to enough nutritious food. India promotes schemes like zero-budget natural farming and soil health cards.\n\n**Examples**:\n- Organic farming avoids chemical fertilizers and pesticides.\n- Crop rotation (e.g., legumes after cereals) restores soil nitrogen.",
-          "3_simplified_explanation": "Let's understand this in simple words:\n\nModern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to optimize inputs. Food security means all people have access to enough nutritious food. India promotes schemes like zero-budget natural farming and soil health cards.\n\n**Think of it like this**: Just like everyday things around us, the idea of 'sustainable' helps us understand how geography works.",
-          "4_storytelling_script": {
+          "Textbook explanation": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to optimize inputs. Food security means all people have access to enough nutritious food. India promotes schemes like zero-budget natural farming and soil health cards.\n\n**Key Concepts:**\n- sustainable\n- organic farming\n- crop rotation\n- food security\n- precision agriculture\n\n**Examples:**\n- Organic farming avoids chemical fertilizers and pesticides.\n- Crop rotation (e.g., legumes after cereals) restores soil nitrogen.\n\n**Experiment:** Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables.",
+          "Simplified explanation": "Let's understand **Agriculture** in simple words:\n\nModern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to optimize inputs. Food security means all people have access to enough nutritious food. India promotes schemes like zero-budget natural farming and soil health cards.\n\n**Think of it like this:** Imagine sustainable is like something you see every day. Just as everyday things have their own rules, sustainable follows the rules of geography.  For example, Organic farming avoids chemical fertilizers and pesticides..",
+          "Storytelling script": {
             "script_title": "The Story of Agriculture",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 142,
+            "estimated_word_count": 141,
             "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
             "voice_recommendations": {
               "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of sustainable... Did you know? Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help prote Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, Organic farming avoids chemical fertilizers and pesticides.; for example, Crop rotation (e.g., legumes after cereals) restores soil nitrogen.. Here's a fun experiment you can try! Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables. Wow! Today we discovered the amazing world of sustainable. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of sustainable... Did you know? Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservatio Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, Organic farming avoids chemical fertilizers and pesticides.. And did you know? Crop rotation (e.g., legumes after cereals) restores soil nitrogen..  Here's a fun experiment you can try! Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables. Wow! Today we discovered the amazing world of sustainable. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
             "scenes": [
               {
                 "scene_number": 1,
@@ -1488,7 +1608,7 @@
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of sustainable...",
+                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of sustainable...",
                 "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
                 "duration_seconds": 30,
                 "tone": "Wonder and curiosity",
@@ -1501,7 +1621,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help prote Let me tell you more...",
+                "dialogue": "Did you know? Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservatio Let me tell you more...",
                 "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
                 "duration_seconds": 45,
                 "tone": "Informative and engaging",
@@ -1514,7 +1634,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, Organic farming avoids chemical fertilizers and pesticides.; for example, Crop rotation (e.g., legumes after cereals) restores soil nitrogen..",
+                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, Organic farming avoids chemical fertilizers and pesticides.. And did you know? Crop rotation (e.g., legumes after cereals) restores soil nitrogen.. ",
                 "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
                 "duration_seconds": 40,
                 "tone": "Relatable and practical",
@@ -1565,7 +1685,7 @@
               "Background music tracks (5 mood variations)"
             ]
           },
-          "5_static_video": {
+          "Static video": {
             "video_title": "Static Video: Agriculture",
             "video_type": "Static slideshow video with narration",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -1650,7 +1770,7 @@
               "End screen template"
             ]
           },
-          "6_audio_narration": {
+          "Audio narration": {
             "audio_title": "Audio Narration: Agriculture",
             "audio_type": "Educational narration with music cues",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -1766,7 +1886,7 @@
               "Audio editing (mixing, mastering)"
             ]
           },
-          "7_illustrations": [
+          "Illustrations": [
             {
               "illustration_id": 1,
               "type": "cover",
@@ -1795,136 +1915,176 @@
               ]
             }
           ],
-          "8_faqs": [
-            {
-              "question": "What is sustainable?",
-              "answer": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help prote..."
-            },
-            {
-              "question": "Why is sustainable important in geography?",
-              "answer": "sustainable is fundamental to understanding geography because it forms the basis for many other concepts you will learn later."
-            },
-            {
-              "question": "How does sustainable appear in everyday life?",
-              "answer": "You can observe sustainable in many daily activities. Pay attention to your surroundings and you'll find examples everywhere!"
-            },
-            {
-              "question": "What is the difference between sustainable and organic farming?",
-              "answer": "While both sustainable and organic farming are related to geography, they differ in specific aspects. sustainable refers to..., whereas organic farming refers to..."
-            }
-          ],
-          "9_question_bank": {
-            "chapter": "Agriculture",
-            "total_questions": 5,
-            "questions": {
-              "multiple_choice": [
-                {
-                  "question": "Which of the following best describes sustainable?",
-                  "options": [
-                    "The concept explained in this chapter about sustainable",
-                    "An unrelated concept",
-                    "A different topic entirely",
-                    "None of the above"
-                  ],
-                  "correct_answer": 0,
-                  "difficulty": "easy"
-                }
-              ],
-              "true_false": [],
-              "short_answer": [
-                {
-                  "question": "Define sustainable in your own words.",
-                  "expected_length": "2-3 sentences",
-                  "difficulty": "easy"
-                },
-                {
-                  "question": "List any two key features of sustainable.",
-                  "expected_length": "Bullet points",
-                  "difficulty": "easy"
-                }
-              ],
-              "long_answer": [
-                {
-                  "question": "Explain Agriculture in detail with suitable examples.",
-                  "expected_length": "150-200 words",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ],
-              "application": [
-                {
-                  "question": "Using the example of 'Organic farming avoids chemical fertilizers and pesticides.', explain how the concept of sustainable applies.",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ]
-            },
-            "answer_key_available": true,
-            "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
-          },
-          "10_assessment_rubric": {
-            "topic": "Agriculture",
-            "subject": "Geography",
-            "class": 6,
-            "assessment_criteria": [
+          "Important Key Points": {
+            "FAQs": [
               {
-                "criterion": "Conceptual Understanding",
-                "description": "Ability to explain key concepts in own words",
-                "weight_percent": 30,
-                "levels": {
-                  "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology",
-                  "Good (3)": "Explains most concepts correctly with minor errors",
-                  "Satisfactory (2)": "Explains basic concepts but misses details",
-                  "Needs Improvement (0-1)": "Struggles to explain core concepts"
-                }
+                "question": "What is sustainable?",
+                "answer": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses tec..."
               },
               {
-                "criterion": "Application",
-                "description": "Ability to apply concepts to new situations and examples",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
-                  "Good (3)": "Applies concepts to familiar situations correctly",
-                  "Satisfactory (2)": "Applies concepts with guidance",
-                  "Needs Improvement (0-1)": "Cannot apply concepts independently"
-                }
+                "question": "Why is sustainable important?",
+                "answer": "sustainable is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
               },
               {
-                "criterion": "Analysis",
-                "description": "Ability to compare, contrast, and analyze relationships between concepts",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
-                  "Good (3)": "Makes correct comparisons between main concepts",
-                  "Satisfactory (2)": "Identifies basic similarities and differences",
-                  "Needs Improvement (0-1)": "Struggles to compare concepts"
-                }
+                "question": "Where do we see sustainable in everyday life?",
+                "answer": "You can observe sustainable in many daily activities. For example, Organic farming avoids chemical fertilizers and pesticides.. Pay attention to your surroundings and you'll find examples everywhere!"
               },
               {
-                "criterion": "Communication",
-                "description": "Clarity, structure, and use of subject-specific terminology",
-                "weight_percent": 20,
-                "levels": {
-                  "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
-                  "Good (3)": "Mostly clear with appropriate terminology",
-                  "Satisfactory (2)": "Understandable but lacks structure or precise terms",
-                  "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
-                }
+                "question": " What is the difference between sustainable and organic farming?",
+                "answer": "While both sustainable and organic farming are related to geography, they differ in important ways. sustainable refers to the first concept, whereas organic farming refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+              },
+              {
+                "question": "Can you give a simple example of sustainable?",
+                "answer": "Sure! Organic farming avoids chemical fertilizers and pesticides. This shows how the concept applies in a real situation."
               }
             ],
-            "total_marks": 100,
-            "recommended_question_types": [
-              "Multiple choice",
-              "Short answer",
-              "Long answer",
-              "Application-based"
-            ],
-            "learning_objectives_assessed": [
-              "Explain the concept of sustainable and its significance in geography.",
-              "Define the key terms introduced in this topic and use them correctly in context.",
-              "Apply the principles learned to solve problems and analyze real-world examples.",
-              "Compare and contrast related concepts to understand their relationships and differences."
-            ]
+            "Question Bank": {
+              "chapter": "Agriculture",
+              "total_questions": 10,
+              "questions": {
+                "multiple_choice": [
+                  {
+                    "question": "Which of the following best describes sustainable?",
+                    "options": [
+                      "The concept explained in this chapter about sustainable",
+                      "An unrelated concept from a different topic",
+                      "A completely different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "What is the significance of sustainable in geography?",
+                    "options": [
+                      "It is a fundamental concept that explains many phenomena related to sustainable",
+                      "It has no practical significance",
+                      "It is only theoretical",
+                      "It is unrelated to the subject"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium"
+                  }
+                ],
+                "true_false": [
+                  {
+                    "question": "sustainable has no real-world applications. (True/False)",
+                    "correct_answer": "False",
+                    "difficulty": "easy"
+                  }
+                ],
+                "short_answer": [
+                  {
+                    "question": "Define sustainable in your own words.",
+                    "expected_length": "2-3 sentences",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "List any three key features of sustainable.",
+                    "expected_length": "Bullet points",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "Explain the difference between two related concepts in this topic.",
+                    "expected_length": "3-4 sentences",
+                    "difficulty": "medium"
+                  }
+                ],
+                "long_answer": [
+                  {
+                    "question": "Explain Agriculture in detail with suitable examples.",
+                    "expected_length": "150-200 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Describe the importance of sustainable in geography with real-life examples.",
+                    "expected_length": "200-250 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ],
+                "application": [
+                  {
+                    "question": "Using the example of 'Organic farming avoids chemical fertilizers and pesticides.', explain how the concept of sustainable applies.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Think of a situation in your daily life where sustainable is relevant. Describe it and explain the connection.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ]
+              },
+              "answer_key_available": true,
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+            },
+            "Assessment Rubric": {
+              "topic": "Agriculture",
+              "subject": "Geography",
+              "class": 6,
+              "assessment_criteria": [
+                {
+                  "criterion": "Conceptual Understanding",
+                  "description": "Ability to explain key concepts in own words",
+                  "weight_percent": 30,
+                  "levels": {
+                    "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology and depth",
+                    "Good (3)": "Explains most concepts correctly with minor errors",
+                    "Satisfactory (2)": "Explains basic concepts but misses details",
+                    "Needs Improvement (0-1)": "Struggles to explain core concepts"
+                  }
+                },
+                {
+                  "criterion": "Application",
+                  "description": "Ability to apply concepts to new situations and examples",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
+                    "Good (3)": "Applies concepts to familiar situations correctly",
+                    "Satisfactory (2)": "Applies concepts with guidance",
+                    "Needs Improvement (0-1)": "Cannot apply concepts independently"
+                  }
+                },
+                {
+                  "criterion": "Analysis",
+                  "description": "Ability to compare, contrast, and analyze relationships between concepts",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
+                    "Good (3)": "Makes correct comparisons between main concepts",
+                    "Satisfactory (2)": "Identifies basic similarities and differences",
+                    "Needs Improvement (0-1)": "Struggles to compare concepts"
+                  }
+                },
+                {
+                  "criterion": "Communication",
+                  "description": "Clarity, structure, and use of subject-specific terminology",
+                  "weight_percent": 20,
+                  "levels": {
+                    "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
+                    "Good (3)": "Mostly clear with appropriate terminology",
+                    "Satisfactory (2)": "Understandable but lacks structure or precise terms",
+                    "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
+                  }
+                }
+              ],
+              "total_marks": 100,
+              "recommended_question_types": [
+                "Multiple choice",
+                "True/False",
+                "Short answer",
+                "Long answer",
+                "Application-based"
+              ],
+              "learning_objectives_assessed": [
+                "Define and explain the concept of sustainable as it relates to Agriculture in geography.",
+                "Identify and describe the relationship between sustainable and organic farming.",
+                "Apply the concept of sustainable to explain real-world phenomena such as Organic farming avoids chemical fertilizers and pesticides..",
+                "Compare different aspects of Agriculture and explain why this topic is important in the study of geography."
+              ]
+            }
           }
         }
       ]
@@ -1940,25 +2100,25 @@
           "topic_index": 1,
           "topic": "Mineral Conservation and Renewable Energy",
           "sub_topic": "Transitioning Away from Fossil Fuels",
-          "1_learning_objectives": [
-            "Explain the concept of conservation and its significance in geography.",
-            "Define the key terms introduced in this topic and use them correctly in context.",
-            "Apply the principles learned to solve problems and analyze real-world examples.",
-            "Compare and contrast related concepts to understand their relationships and differences."
+          "Learning objectives": [
+            "Define and explain the concept of conservation as it relates to Minerals in geography.",
+            "Identify and describe the relationship between conservation and recycling.",
+            "Apply the concept of conservation to explain real-world phenomena such as Recycling aluminium saves 95% of the energy needed to make new aluminium..",
+            "Compare different aspects of Minerals and explain why this topic is important in the study of geography."
           ],
-          "2_textbook_explanation": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power (National Solar Mission) and wind energy. Sustainable mining practices reduce environmental damage.\n\n**Examples**:\n- Recycling aluminium saves 95% of the energy needed to make new aluminium.\n- India's target of 500 GW of non-fossil energy by 2030.",
-          "3_simplified_explanation": "Let's understand this in simple words:\n\nMineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power (National Solar Mission) and wind energy. Sustainable mining practices reduce environmental damage.\n\n**Think of it like this**: Just like everyday things around us, the idea of 'conservation' helps us understand how geography works.",
-          "4_storytelling_script": {
+          "Textbook explanation": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power (National Solar Mission) and wind energy. Sustainable mining practices reduce environmental damage.\n\n**Key Concepts:**\n- conservation\n- recycling\n- renewable energy\n- solar\n- wind\n\n**Examples:**\n- Recycling aluminium saves 95% of the energy needed to make new aluminium.\n- India's target of 500 GW of non-fossil energy by 2030.\n\n**Experiment:** Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore.",
+          "Simplified explanation": "Let's understand **Minerals** in simple words:\n\nMineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power (National Solar Mission) and wind energy. Sustainable mining practices reduce environmental damage.\n\n**Think of it like this:** Imagine conservation is like something you see every day. Just as everyday things have their own rules, conservation follows the rules of geography.  For example, Recycling aluminium saves 95% of the energy needed to make new aluminium..",
+          "Storytelling script": {
             "script_title": "The Story of Minerals",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 200,
-            "estimated_word_count": 154,
+            "estimated_word_count": 153,
             "narration_style": "Friendly, warm, conversational — like a knowledgeable older sibling or favorite teacher",
             "voice_recommendations": {
               "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of conservation... Did you know? Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, us Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, Recycling aluminium saves 95% of the energy needed to make new aluminium.; for example, India's target of 500 GW of non-fossil energy by 2030.. Here's a fun experiment you can try! Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore. Wow! Today we discovered the amazing world of conservation. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of conservation... Did you know? Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves  Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, Recycling aluminium saves 95% of the energy needed to make new aluminium.. And did you know? India's target of 500 GW of non-fossil energy by 2030..  Here's a fun experiment you can try! Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore. Wow! Today we discovered the amazing world of conservation. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
             "scenes": [
               {
                 "scene_number": 1,
@@ -1968,7 +2128,7 @@
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of conservation...",
+                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of conservation...",
                 "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
                 "duration_seconds": 30,
                 "tone": "Wonder and curiosity",
@@ -1981,7 +2141,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, us Let me tell you more...",
+                "dialogue": "Did you know? Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves  Let me tell you more...",
                 "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
                 "duration_seconds": 45,
                 "tone": "Informative and engaging",
@@ -1994,7 +2154,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, Recycling aluminium saves 95% of the energy needed to make new aluminium.; for example, India's target of 500 GW of non-fossil energy by 2030..",
+                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, Recycling aluminium saves 95% of the energy needed to make new aluminium.. And did you know? India's target of 500 GW of non-fossil energy by 2030.. ",
                 "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
                 "duration_seconds": 40,
                 "tone": "Relatable and practical",
@@ -2045,7 +2205,7 @@
               "Background music tracks (5 mood variations)"
             ]
           },
-          "5_static_video": {
+          "Static video": {
             "video_title": "Static Video: Minerals",
             "video_type": "Static slideshow video with narration",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -2130,7 +2290,7 @@
               "End screen template"
             ]
           },
-          "6_audio_narration": {
+          "Audio narration": {
             "audio_title": "Audio Narration: Minerals",
             "audio_type": "Educational narration with music cues",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -2246,7 +2406,7 @@
               "Audio editing (mixing, mastering)"
             ]
           },
-          "7_illustrations": [
+          "Illustrations": [
             {
               "illustration_id": 1,
               "type": "cover",
@@ -2275,136 +2435,176 @@
               ]
             }
           ],
-          "8_faqs": [
-            {
-              "question": "What is conservation?",
-              "answer": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, us..."
-            },
-            {
-              "question": "Why is conservation important in geography?",
-              "answer": "conservation is fundamental to understanding geography because it forms the basis for many other concepts you will learn later."
-            },
-            {
-              "question": "How does conservation appear in everyday life?",
-              "answer": "You can observe conservation in many daily activities. Pay attention to your surroundings and you'll find examples everywhere!"
-            },
-            {
-              "question": "What is the difference between conservation and recycling?",
-              "answer": "While both conservation and recycling are related to geography, they differ in specific aspects. conservation refers to..., whereas recycling refers to..."
-            }
-          ],
-          "9_question_bank": {
-            "chapter": "Minerals",
-            "total_questions": 5,
-            "questions": {
-              "multiple_choice": [
-                {
-                  "question": "Which of the following best describes conservation?",
-                  "options": [
-                    "The concept explained in this chapter about conservation",
-                    "An unrelated concept",
-                    "A different topic entirely",
-                    "None of the above"
-                  ],
-                  "correct_answer": 0,
-                  "difficulty": "easy"
-                }
-              ],
-              "true_false": [],
-              "short_answer": [
-                {
-                  "question": "Define conservation in your own words.",
-                  "expected_length": "2-3 sentences",
-                  "difficulty": "easy"
-                },
-                {
-                  "question": "List any two key features of conservation.",
-                  "expected_length": "Bullet points",
-                  "difficulty": "easy"
-                }
-              ],
-              "long_answer": [
-                {
-                  "question": "Explain Minerals in detail with suitable examples.",
-                  "expected_length": "150-200 words",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ],
-              "application": [
-                {
-                  "question": "Using the example of 'Recycling aluminium saves 95% of the energy needed to make new aluminium.', explain how the concept of conservation applies.",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ]
-            },
-            "answer_key_available": true,
-            "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
-          },
-          "10_assessment_rubric": {
-            "topic": "Minerals",
-            "subject": "Geography",
-            "class": 6,
-            "assessment_criteria": [
+          "Important Key Points": {
+            "FAQs": [
               {
-                "criterion": "Conceptual Understanding",
-                "description": "Ability to explain key concepts in own words",
-                "weight_percent": 30,
-                "levels": {
-                  "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology",
-                  "Good (3)": "Explains most concepts correctly with minor errors",
-                  "Satisfactory (2)": "Explains basic concepts but misses details",
-                  "Needs Improvement (0-1)": "Struggles to explain core concepts"
-                }
+                "question": "What is conservation?",
+                "answer": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternativ..."
               },
               {
-                "criterion": "Application",
-                "description": "Ability to apply concepts to new situations and examples",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
-                  "Good (3)": "Applies concepts to familiar situations correctly",
-                  "Satisfactory (2)": "Applies concepts with guidance",
-                  "Needs Improvement (0-1)": "Cannot apply concepts independently"
-                }
+                "question": "Why is conservation important?",
+                "answer": "conservation is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
               },
               {
-                "criterion": "Analysis",
-                "description": "Ability to compare, contrast, and analyze relationships between concepts",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
-                  "Good (3)": "Makes correct comparisons between main concepts",
-                  "Satisfactory (2)": "Identifies basic similarities and differences",
-                  "Needs Improvement (0-1)": "Struggles to compare concepts"
-                }
+                "question": "Where do we see conservation in everyday life?",
+                "answer": "You can observe conservation in many daily activities. For example, Recycling aluminium saves 95% of the energy needed to make new aluminium.. Pay attention to your surroundings and you'll find examples everywhere!"
               },
               {
-                "criterion": "Communication",
-                "description": "Clarity, structure, and use of subject-specific terminology",
-                "weight_percent": 20,
-                "levels": {
-                  "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
-                  "Good (3)": "Mostly clear with appropriate terminology",
-                  "Satisfactory (2)": "Understandable but lacks structure or precise terms",
-                  "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
-                }
+                "question": " What is the difference between conservation and recycling?",
+                "answer": "While both conservation and recycling are related to geography, they differ in important ways. conservation refers to the first concept, whereas recycling refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+              },
+              {
+                "question": "Can you give a simple example of conservation?",
+                "answer": "Sure! Recycling aluminium saves 95% of the energy needed to make new aluminium. This shows how the concept applies in a real situation."
               }
             ],
-            "total_marks": 100,
-            "recommended_question_types": [
-              "Multiple choice",
-              "Short answer",
-              "Long answer",
-              "Application-based"
-            ],
-            "learning_objectives_assessed": [
-              "Explain the concept of conservation and its significance in geography.",
-              "Define the key terms introduced in this topic and use them correctly in context.",
-              "Apply the principles learned to solve problems and analyze real-world examples.",
-              "Compare and contrast related concepts to understand their relationships and differences."
-            ]
+            "Question Bank": {
+              "chapter": "Minerals",
+              "total_questions": 10,
+              "questions": {
+                "multiple_choice": [
+                  {
+                    "question": "Which of the following best describes conservation?",
+                    "options": [
+                      "The concept explained in this chapter about conservation",
+                      "An unrelated concept from a different topic",
+                      "A completely different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "What is the significance of conservation in geography?",
+                    "options": [
+                      "It is a fundamental concept that explains many phenomena related to conservation",
+                      "It has no practical significance",
+                      "It is only theoretical",
+                      "It is unrelated to the subject"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium"
+                  }
+                ],
+                "true_false": [
+                  {
+                    "question": "conservation has no real-world applications. (True/False)",
+                    "correct_answer": "False",
+                    "difficulty": "easy"
+                  }
+                ],
+                "short_answer": [
+                  {
+                    "question": "Define conservation in your own words.",
+                    "expected_length": "2-3 sentences",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "List any three key features of conservation.",
+                    "expected_length": "Bullet points",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "Explain the difference between two related concepts in this topic.",
+                    "expected_length": "3-4 sentences",
+                    "difficulty": "medium"
+                  }
+                ],
+                "long_answer": [
+                  {
+                    "question": "Explain Minerals in detail with suitable examples.",
+                    "expected_length": "150-200 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Describe the importance of conservation in geography with real-life examples.",
+                    "expected_length": "200-250 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ],
+                "application": [
+                  {
+                    "question": "Using the example of 'Recycling aluminium saves 95% of the energy needed to make new aluminium.', explain how the concept of conservation applies.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Think of a situation in your daily life where conservation is relevant. Describe it and explain the connection.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ]
+              },
+              "answer_key_available": true,
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+            },
+            "Assessment Rubric": {
+              "topic": "Minerals",
+              "subject": "Geography",
+              "class": 6,
+              "assessment_criteria": [
+                {
+                  "criterion": "Conceptual Understanding",
+                  "description": "Ability to explain key concepts in own words",
+                  "weight_percent": 30,
+                  "levels": {
+                    "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology and depth",
+                    "Good (3)": "Explains most concepts correctly with minor errors",
+                    "Satisfactory (2)": "Explains basic concepts but misses details",
+                    "Needs Improvement (0-1)": "Struggles to explain core concepts"
+                  }
+                },
+                {
+                  "criterion": "Application",
+                  "description": "Ability to apply concepts to new situations and examples",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
+                    "Good (3)": "Applies concepts to familiar situations correctly",
+                    "Satisfactory (2)": "Applies concepts with guidance",
+                    "Needs Improvement (0-1)": "Cannot apply concepts independently"
+                  }
+                },
+                {
+                  "criterion": "Analysis",
+                  "description": "Ability to compare, contrast, and analyze relationships between concepts",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
+                    "Good (3)": "Makes correct comparisons between main concepts",
+                    "Satisfactory (2)": "Identifies basic similarities and differences",
+                    "Needs Improvement (0-1)": "Struggles to compare concepts"
+                  }
+                },
+                {
+                  "criterion": "Communication",
+                  "description": "Clarity, structure, and use of subject-specific terminology",
+                  "weight_percent": 20,
+                  "levels": {
+                    "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
+                    "Good (3)": "Mostly clear with appropriate terminology",
+                    "Satisfactory (2)": "Understandable but lacks structure or precise terms",
+                    "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
+                  }
+                }
+              ],
+              "total_marks": 100,
+              "recommended_question_types": [
+                "Multiple choice",
+                "True/False",
+                "Short answer",
+                "Long answer",
+                "Application-based"
+              ],
+              "learning_objectives_assessed": [
+                "Define and explain the concept of conservation as it relates to Minerals in geography.",
+                "Identify and describe the relationship between conservation and recycling.",
+                "Apply the concept of conservation to explain real-world phenomena such as Recycling aluminium saves 95% of the energy needed to make new aluminium..",
+                "Compare different aspects of Minerals and explain why this topic is important in the study of geography."
+              ]
+            }
           }
         }
       ]
@@ -2420,15 +2620,15 @@
           "topic_index": 1,
           "topic": "The Amazon Rainforest - Earth's Green Lungs",
           "sub_topic": "Biodiversity and Conservation",
-          "1_learning_objectives": [
-            "Explain the concept of biodiversity and its significance in geography.",
-            "Define the key terms introduced in this topic and use them correctly in context.",
-            "Apply the principles learned to solve problems and analyze real-world examples.",
-            "Compare and contrast related concepts to understand their relationships and differences."
+          "Learning objectives": [
+            "Define and explain the concept of biodiversity as it relates to Study of Continents: North America and South America in geography.",
+            "Identify and describe the relationship between biodiversity and deforestation.",
+            "Apply the concept of biodiversity to explain real-world phenomena such as The Amazon holds about 390 billion individual trees..",
+            "Compare different aspects of Study of Continents: North America and South America and explain why this topic is important in the study of geography."
           ],
-          "2_textbook_explanation": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Threats: deforestation for agriculture, logging, mining, and fires. Conservation efforts aim to balance development with protecting this vital ecosystem.\n\n**Examples**:\n- The Amazon holds about 390 billion individual trees.\n- Deforestation releases stored carbon, contributing to climate change.",
-          "3_simplified_explanation": "Let's understand this in simple words:\n\nThe Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Threats: deforestation for agriculture, logging, mining, and fires. Conservation efforts aim to balance development with protecting this vital ecosystem.\n\n**Think of it like this**: Just like everyday things around us, the idea of 'biodiversity' helps us understand how geography works.",
-          "4_storytelling_script": {
+          "Textbook explanation": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Threats: deforestation for agriculture, logging, mining, and fires. Conservation efforts aim to balance development with protecting this vital ecosystem.\n\n**Key Concepts:**\n- biodiversity\n- deforestation\n- carbon cycle\n- conservation\n- ecosystem\n\n**Examples:**\n- The Amazon holds about 390 billion individual trees.\n- Deforestation releases stored carbon, contributing to climate change.\n\n**Experiment:** Research the impact of deforestation on the Amazon and propose three ways to protect it.",
+          "Simplified explanation": "Let's understand **Study of Continents: North America and South America** in simple words:\n\nThe Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Threats: deforestation for agriculture, logging, mining, and fires. Conservation efforts aim to balance development with protecting this vital ecosystem.\n\n**Think of it like this:** Imagine biodiversity is like something you see every day. Just as everyday things have their own rules, biodiversity follows the rules of geography.  For example, The Amazon holds about 390 billion individual trees..",
+          "Storytelling script": {
             "script_title": "The Story of Study of Continents: North America and South America",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
             "estimated_total_duration_seconds": 200,
@@ -2438,7 +2638,7 @@
               "narrator": "Clear, warm, engaging voice. Moderate pace (130-150 words per minute). Emphasize key terms.",
               "optional_character": "Younger, energetic voice if a child character is included."
             },
-            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of biodiversity... Did you know? The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants.  Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, The Amazon holds about 390 billion individual trees.; for example, Deforestation releases stored carbon, contributing to climate change.. Here's a fun experiment you can try! Research the impact of deforestation on the Amazon and propose three ways to protect it. Wow! Today we discovered the amazing world of biodiversity. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
+            "full_narration_transcript": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of biodiversity... Did you know? The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, an Let me tell you more... Now, let's see where we can find this in our daily lives. For instance, The Amazon holds about 390 billion individual trees.. And did you know? Deforestation releases stored carbon, contributing to climate change..  Here's a fun experiment you can try! Research the impact of deforestation on the Amazon and propose three ways to protect it. Wow! Today we discovered the amazing world of biodiversity. Remember, geography is all around us, waiting to be explored. See you in the next adventure!",
             "scenes": [
               {
                 "scene_number": 1,
@@ -2448,7 +2648,7 @@
                   "Narrator (warm, friendly voice)",
                   "Curious Kid (optional, age 10-12)"
                 ],
-                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR/CHARACTER]. Today, our explorer discovers the fascinating world of biodiversity...",
+                "dialogue": "Once upon a time, in a world where geography comes alive, there lived a curious young explorer named [NARRATOR]. Today, our explorer discovers the fascinating world of biodiversity...",
                 "visual_direction": "Open with an animated title card. Show the narrator in a colorful, engaging environment. Use bright colors and friendly animations.",
                 "duration_seconds": 30,
                 "tone": "Wonder and curiosity",
@@ -2461,7 +2661,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Did you know? The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants.  Let me tell you more...",
+                "dialogue": "Did you know? The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, an Let me tell you more...",
                 "visual_direction": "Animate the key concept with simple, clear graphics. Use metaphors kids can relate to. Highlight key terms with on-screen text.",
                 "duration_seconds": 45,
                 "tone": "Informative and engaging",
@@ -2474,7 +2674,7 @@
                 "characters": [
                   "Narrator"
                 ],
-                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, The Amazon holds about 390 billion individual trees.; for example, Deforestation releases stored carbon, contributing to climate change..",
+                "dialogue": "Now, let's see where we can find this in our daily lives. For instance, The Amazon holds about 390 billion individual trees.. And did you know? Deforestation releases stored carbon, contributing to climate change.. ",
                 "visual_direction": "Show relatable real-world examples with illustrations or short live-action clips. Use split-screen to compare.",
                 "duration_seconds": 40,
                 "tone": "Relatable and practical",
@@ -2525,7 +2725,7 @@
               "Background music tracks (5 mood variations)"
             ]
           },
-          "5_static_video": {
+          "Static video": {
             "video_title": "Static Video: Study of Continents: North America and South America",
             "video_type": "Static slideshow video with narration",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -2610,7 +2810,7 @@
               "End screen template"
             ]
           },
-          "6_audio_narration": {
+          "Audio narration": {
             "audio_title": "Audio Narration: Study of Continents: North America and South America",
             "audio_type": "Educational narration with music cues",
             "target_audience": "ICSE Class 6 students (ages 11-12)",
@@ -2726,7 +2926,7 @@
               "Audio editing (mixing, mastering)"
             ]
           },
-          "7_illustrations": [
+          "Illustrations": [
             {
               "illustration_id": 1,
               "type": "cover",
@@ -2755,136 +2955,176 @@
               ]
             }
           ],
-          "8_faqs": [
-            {
-              "question": "What is biodiversity?",
-              "answer": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. ..."
-            },
-            {
-              "question": "Why is biodiversity important in geography?",
-              "answer": "biodiversity is fundamental to understanding geography because it forms the basis for many other concepts you will learn later."
-            },
-            {
-              "question": "How does biodiversity appear in everyday life?",
-              "answer": "You can observe biodiversity in many daily activities. Pay attention to your surroundings and you'll find examples everywhere!"
-            },
-            {
-              "question": "What is the difference between biodiversity and deforestation?",
-              "answer": "While both biodiversity and deforestation are related to geography, they differ in specific aspects. biodiversity refers to..., whereas deforestation refers to..."
-            }
-          ],
-          "9_question_bank": {
-            "chapter": "Study of Continents: North America and South America",
-            "total_questions": 5,
-            "questions": {
-              "multiple_choice": [
-                {
-                  "question": "Which of the following best describes biodiversity?",
-                  "options": [
-                    "The concept explained in this chapter about biodiversity",
-                    "An unrelated concept",
-                    "A different topic entirely",
-                    "None of the above"
-                  ],
-                  "correct_answer": 0,
-                  "difficulty": "easy"
-                }
-              ],
-              "true_false": [],
-              "short_answer": [
-                {
-                  "question": "Define biodiversity in your own words.",
-                  "expected_length": "2-3 sentences",
-                  "difficulty": "easy"
-                },
-                {
-                  "question": "List any two key features of biodiversity.",
-                  "expected_length": "Bullet points",
-                  "difficulty": "easy"
-                }
-              ],
-              "long_answer": [
-                {
-                  "question": "Explain Study of Continents: North America and South America in detail with suitable examples.",
-                  "expected_length": "150-200 words",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ],
-              "application": [
-                {
-                  "question": "Using the example of 'The Amazon holds about 390 billion individual trees.', explain how the concept of biodiversity applies.",
-                  "difficulty": "hard",
-                  "marks": 5
-                }
-              ]
-            },
-            "answer_key_available": true,
-            "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
-          },
-          "10_assessment_rubric": {
-            "topic": "Study of Continents: North America and South America",
-            "subject": "Geography",
-            "class": 6,
-            "assessment_criteria": [
+          "Important Key Points": {
+            "FAQs": [
               {
-                "criterion": "Conceptual Understanding",
-                "description": "Ability to explain key concepts in own words",
-                "weight_percent": 30,
-                "levels": {
-                  "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology",
-                  "Good (3)": "Explains most concepts correctly with minor errors",
-                  "Satisfactory (2)": "Explains basic concepts but misses details",
-                  "Needs Improvement (0-1)": "Struggles to explain core concepts"
-                }
+                "question": "What is biodiversity?",
+                "answer": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycl..."
               },
               {
-                "criterion": "Application",
-                "description": "Ability to apply concepts to new situations and examples",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
-                  "Good (3)": "Applies concepts to familiar situations correctly",
-                  "Satisfactory (2)": "Applies concepts with guidance",
-                  "Needs Improvement (0-1)": "Cannot apply concepts independently"
-                }
+                "question": "Why is biodiversity important?",
+                "answer": "biodiversity is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world."
               },
               {
-                "criterion": "Analysis",
-                "description": "Ability to compare, contrast, and analyze relationships between concepts",
-                "weight_percent": 25,
-                "levels": {
-                  "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
-                  "Good (3)": "Makes correct comparisons between main concepts",
-                  "Satisfactory (2)": "Identifies basic similarities and differences",
-                  "Needs Improvement (0-1)": "Struggles to compare concepts"
-                }
+                "question": "Where do we see biodiversity in everyday life?",
+                "answer": "You can observe biodiversity in many daily activities. For example, The Amazon holds about 390 billion individual trees.. Pay attention to your surroundings and you'll find examples everywhere!"
               },
               {
-                "criterion": "Communication",
-                "description": "Clarity, structure, and use of subject-specific terminology",
-                "weight_percent": 20,
-                "levels": {
-                  "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
-                  "Good (3)": "Mostly clear with appropriate terminology",
-                  "Satisfactory (2)": "Understandable but lacks structure or precise terms",
-                  "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
-                }
+                "question": " What is the difference between biodiversity and deforestation?",
+                "answer": "While both biodiversity and deforestation are related to geography, they differ in important ways. biodiversity refers to the first concept, whereas deforestation refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+              },
+              {
+                "question": "Can you give a simple example of biodiversity?",
+                "answer": "Sure! The Amazon holds about 390 billion individual trees. This shows how the concept applies in a real situation."
               }
             ],
-            "total_marks": 100,
-            "recommended_question_types": [
-              "Multiple choice",
-              "Short answer",
-              "Long answer",
-              "Application-based"
-            ],
-            "learning_objectives_assessed": [
-              "Explain the concept of biodiversity and its significance in geography.",
-              "Define the key terms introduced in this topic and use them correctly in context.",
-              "Apply the principles learned to solve problems and analyze real-world examples.",
-              "Compare and contrast related concepts to understand their relationships and differences."
-            ]
+            "Question Bank": {
+              "chapter": "Study of Continents: North America and South America",
+              "total_questions": 10,
+              "questions": {
+                "multiple_choice": [
+                  {
+                    "question": "Which of the following best describes biodiversity?",
+                    "options": [
+                      "The concept explained in this chapter about biodiversity",
+                      "An unrelated concept from a different topic",
+                      "A completely different subject",
+                      "None of the above"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "What is the significance of biodiversity in geography?",
+                    "options": [
+                      "It is a fundamental concept that explains many phenomena related to biodiversity",
+                      "It has no practical significance",
+                      "It is only theoretical",
+                      "It is unrelated to the subject"
+                    ],
+                    "correct_answer": 0,
+                    "difficulty": "medium"
+                  }
+                ],
+                "true_false": [
+                  {
+                    "question": "biodiversity has no real-world applications. (True/False)",
+                    "correct_answer": "False",
+                    "difficulty": "easy"
+                  }
+                ],
+                "short_answer": [
+                  {
+                    "question": "Define biodiversity in your own words.",
+                    "expected_length": "2-3 sentences",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "List any three key features of biodiversity.",
+                    "expected_length": "Bullet points",
+                    "difficulty": "easy"
+                  },
+                  {
+                    "question": "Explain the difference between two related concepts in this topic.",
+                    "expected_length": "3-4 sentences",
+                    "difficulty": "medium"
+                  }
+                ],
+                "long_answer": [
+                  {
+                    "question": "Explain Study of Continents: North America and South America in detail with suitable examples.",
+                    "expected_length": "150-200 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Describe the importance of biodiversity in geography with real-life examples.",
+                    "expected_length": "200-250 words",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ],
+                "application": [
+                  {
+                    "question": "Using the example of 'The Amazon holds about 390 billion individual trees.', explain how the concept of biodiversity applies.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  },
+                  {
+                    "question": "Think of a situation in your daily life where biodiversity is relevant. Describe it and explain the connection.",
+                    "difficulty": "hard",
+                    "marks": 5
+                  }
+                ]
+              },
+              "answer_key_available": true,
+              "notes": "Answers to MCQs and True/False are provided. Short/Long answer keys should reference the textbook explanation and simplified explanation fields."
+            },
+            "Assessment Rubric": {
+              "topic": "Study of Continents: North America and South America",
+              "subject": "Geography",
+              "class": 6,
+              "assessment_criteria": [
+                {
+                  "criterion": "Conceptual Understanding",
+                  "description": "Ability to explain key concepts in own words",
+                  "weight_percent": 30,
+                  "levels": {
+                    "Excellent (4-5)": "Clearly explains all key concepts with accurate terminology and depth",
+                    "Good (3)": "Explains most concepts correctly with minor errors",
+                    "Satisfactory (2)": "Explains basic concepts but misses details",
+                    "Needs Improvement (0-1)": "Struggles to explain core concepts"
+                  }
+                },
+                {
+                  "criterion": "Application",
+                  "description": "Ability to apply concepts to new situations and examples",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Applies concepts correctly to novel situations with creative examples",
+                    "Good (3)": "Applies concepts to familiar situations correctly",
+                    "Satisfactory (2)": "Applies concepts with guidance",
+                    "Needs Improvement (0-1)": "Cannot apply concepts independently"
+                  }
+                },
+                {
+                  "criterion": "Analysis",
+                  "description": "Ability to compare, contrast, and analyze relationships between concepts",
+                  "weight_percent": 25,
+                  "levels": {
+                    "Excellent (4-5)": "Provides insightful comparisons and identifies subtle relationships",
+                    "Good (3)": "Makes correct comparisons between main concepts",
+                    "Satisfactory (2)": "Identifies basic similarities and differences",
+                    "Needs Improvement (0-1)": "Struggles to compare concepts"
+                  }
+                },
+                {
+                  "criterion": "Communication",
+                  "description": "Clarity, structure, and use of subject-specific terminology",
+                  "weight_percent": 20,
+                  "levels": {
+                    "Excellent (4-5)": "Well-structured, clear, uses terminology accurately",
+                    "Good (3)": "Mostly clear with appropriate terminology",
+                    "Satisfactory (2)": "Understandable but lacks structure or precise terms",
+                    "Needs Improvement (0-1)": "Unclear or incorrect use of terminology"
+                  }
+                }
+              ],
+              "total_marks": 100,
+              "recommended_question_types": [
+                "Multiple choice",
+                "True/False",
+                "Short answer",
+                "Long answer",
+                "Application-based"
+              ],
+              "learning_objectives_assessed": [
+                "Define and explain the concept of biodiversity as it relates to Study of Continents: North America and South America in geography.",
+                "Identify and describe the relationship between biodiversity and deforestation.",
+                "Apply the concept of biodiversity to explain real-world phenomena such as The Amazon holds about 390 billion individual trees..",
+                "Compare different aspects of Study of Continents: North America and South America and explain why this topic is important in the study of geography."
+              ]
+            }
           }
         }
       ]
