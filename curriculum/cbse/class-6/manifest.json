@@ -1,0 +1,49 @@
+{
+  "board": "CBSE",
+  "grade": 6,
+  "framework": "NCF-SE 2023",
+  "subjects": {
+    "english": {
+      "display": "English",
+      "textbook": "Poorvi",
+      "chapters": 16,
+      "topics": 28,
+      "file": "english.json"
+    },
+    "hindi": {
+      "display": "Hindi",
+      "textbook": "मल्हार",
+      "chapters": 13,
+      "topics": 13,
+      "file": "hindi.json"
+    },
+    "mathematics": {
+      "display": "Mathematics",
+      "textbook": "Ganita Prakash",
+      "chapters": 10,
+      "topics": 20,
+      "file": "mathematics.json"
+    },
+    "sanskrit": {
+      "display": "Sanskrit",
+      "textbook": "दीपकम्",
+      "chapters": 15,
+      "topics": 15,
+      "file": "sanskrit.json"
+    },
+    "science": {
+      "display": "Science",
+      "textbook": "Curiosity",
+      "chapters": 12,
+      "topics": 23,
+      "file": "science.json"
+    },
+    "social_science": {
+      "display": "Social Science",
+      "textbook": "Exploring Society: India and Beyond",
+      "chapters": 14,
+      "topics": 16,
+      "file": "social_science.json"
+    }
+  }
+}
