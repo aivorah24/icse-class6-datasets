@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "mathematics",
+    "subject_key": "mathematics",
+    "chapter": "Decimal Fractions",
+    "chapter_index": 7,
+    "chapter_id": "ch07-decimal-fractions",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "decimal-fractions",
+  "topics": [
+    "decimal-fractions-recurring-decimals-to-fractions"
+  ],
+  "topic_files": [
+    "topic-01-recurring-decimals-to-fractions.json"
+  ]
+}

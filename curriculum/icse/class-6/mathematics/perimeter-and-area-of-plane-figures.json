@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "mathematics",
+    "subject_key": "mathematics",
+    "chapter": "Perimeter and Area of Plane Figures",
+    "chapter_index": 21,
+    "chapter_id": "ch21-perimeter-and-area-of-plane-figures",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "perimeter-and-area-of-plane-figures",
+  "topics": [
+    "perimeter-and-area-of-plane-figures-composite-figures"
+  ],
+  "topic_files": [
+    "topic-01-composite-figures.json"
+  ]
+}

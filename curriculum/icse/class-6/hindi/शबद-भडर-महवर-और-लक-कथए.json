@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "Hindi",
+    "subject_key": "hindi",
+    "chapter": "शब्‍द-भंडार, मुहावरे और लोक-कथाएँ",
+    "chapter_index": 8,
+    "chapter_id": "ch08-शबद-भडर-महवर-और-लक-कथए",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "शबद-भडर-महवर-और-लक-कथए",
+  "topics": [
+    "शबद-भडर-महवर-और-लक-कथए-महवर-और-लक-कथए-भरतय-ससकत-क-खजन"
+  ],
+  "topic_files": [
+    "topic-01-महवर-और-लक-कथए-भरतय-ससकत-क-खजन.json"
+  ]
+}

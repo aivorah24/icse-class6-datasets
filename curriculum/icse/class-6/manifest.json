@@ -1,0 +1,65 @@
+{
+  "board": "ICSE",
+  "grade": 6,
+  "curriculum_version": "1.0",
+  "generated_from": "icse_class6_complete.json",
+  "subjects": {
+    "physics": {
+      "display": "physics",
+      "chapters": 6,
+      "topics": 28
+    },
+    "chemistry": {
+      "display": "chemistry",
+      "chapters": 5,
+      "topics": 60
+    },
+    "biology": {
+      "display": "biology",
+      "chapters": 5,
+      "topics": 26
+    },
+    "mathematics": {
+      "display": "mathematics",
+      "chapters": 22,
+      "topics": 23
+    },
+    "history_civics": {
+      "display": "history and civics",
+      "chapters": 8,
+      "topics": 9
+    },
+    "geography": {
+      "display": "geography",
+      "chapters": 6,
+      "topics": 6
+    },
+    "computer_applications": {
+      "display": "computer applications",
+      "chapters": 8,
+      "topics": 8
+    },
+    "general_knowledge": {
+      "display": "general knowledge",
+      "chapters": 8,
+      "topics": 8
+    },
+    "english": {
+      "display": "English",
+      "chapters": 8,
+      "topics": 8
+    },
+    "hindi": {
+      "display": "Hindi",
+      "chapters": 8,
+      "topics": 8
+    },
+    "sanskrit": {
+      "display": "Sanskrit",
+      "chapters": 8,
+      "topics": 8
+    }
+  },
+  "total_chapters": 92,
+  "total_topics": 192
+}

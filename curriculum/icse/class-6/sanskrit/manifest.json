@@ -1,0 +1,64 @@
+{
+  "subject_key": "sanskrit",
+  "subject_display": "Sanskrit",
+  "chapters": [
+    {
+      "chapter_id": "ch01-वय-वरणमल-पठम-vayam-varnamalaṃ-paṭhāmaḥ",
+      "chapter_title": "वयं वर्णमालां पठामः (Vayam Varnamalaṃ Paṭhāmaḥ)",
+      "chapter_file": "वय-वरणमल-पठम-vayam-varnamalaṃ-paṭhāmaḥ.json",
+      "topic_dir": "वय-वरणमल-पठम-vayam-varnamalaṃ-paṭhāmaḥ",
+      "topic_count": 1
+    },
+    {
+      "chapter_id": "ch02-सयकत-वयञजनन-saṃyukta-vyañjanāni",
+      "chapter_title": "संयुक्त-व्यञ्जनानि (Saṃyukta-Vyañjanāni)",
+      "chapter_file": "सयकत-वयञजनन-saṃyukta-vyañjanāni.json",
+      "topic_dir": "सयकत-वयञजनन-saṃyukta-vyañjanāni",
+      "topic_count": 1
+    },
+    {
+      "chapter_id": "ch03-एष-क-एष-क-एतत-क-eṣaḥ-kaḥ-eṣā-kā-etat-kiṃ",
+      "chapter_title": "एषः कः? एषा का? एतत् किं? (Eṣaḥ Kaḥ? Eṣā Kā? Etat Kiṃ?)",
+      "chapter_file": "एष-क-एष-क-एतत-क-eṣaḥ-kaḥ-eṣā-kā-etat-kiṃ.json",
+      "topic_dir": "एष-क-एष-क-एतत-क-eṣaḥ-kaḥ-eṣā-kā-etat-kiṃ",
+      "topic_count": 1
+    },
+    {
+      "chapter_id": "ch04-अह-च-तव-च-ahaṃ-ca-tvaṃ-ca",
+      "chapter_title": "अहं च त्वं च (Ahaṃ Ca Tvaṃ Ca)",
+      "chapter_file": "अह-च-तव-च-ahaṃ-ca-tvaṃ-ca.json",
+      "topic_dir": "अह-च-तव-च-ahaṃ-ca-tvaṃ-ca",
+      "topic_count": 1
+    },
+    {
+      "chapter_id": "ch05-सखयगणननन-सरल-saṃkhyāgaṇanā-nanu-saralā",
+      "chapter_title": "संख्यागणनाननु सरल (Saṃkhyāgaṇanā Nanu Saralā)",
+      "chapter_file": "सखयगणननन-सरल-saṃkhyāgaṇanā-nanu-saralā.json",
+      "topic_dir": "सखयगणननन-सरल-saṃkhyāgaṇanā-nanu-saralā",
+      "topic_count": 1
+    },
+    {
+      "chapter_id": "ch06-अह-परत-उतथषठम-ahaṃ-prātaḥ-uttiṣṭhāmi",
+      "chapter_title": "अहं प्रातः उत्थिष्ठामि (Ahaṃ Prātaḥ Uttiṣṭhāmi)",
+      "chapter_file": "अह-परत-उतथषठम-ahaṃ-prātaḥ-uttiṣṭhāmi.json",
+      "topic_dir": "अह-परत-उतथषठम-ahaṃ-prātaḥ-uttiṣṭhāmi",
+      "topic_count": 1
+    },
+    {
+      "chapter_id": "ch07-शर-वय-धर-वय-śūrāḥ-vayaṃ-dhīrāḥ-vayam",
+      "chapter_title": "शूराः वयं धीराः वयं (Śūrāḥ Vayaṃ Dhīrāḥ Vayam)",
+      "chapter_file": "शर-वय-धर-वय-śūrāḥ-vayaṃ-dhīrāḥ-vayam.json",
+      "topic_dir": "शर-वय-धर-वय-śūrāḥ-vayaṃ-dhīrāḥ-vayam",
+      "topic_count": 1
+    },
+    {
+      "chapter_id": "ch08-बदध-सरवरथसधक-buddhiḥ-sarvārthasādhikā",
+      "chapter_title": "बुद्धिः सर्वार्थसाधिक (Buddhiḥ Sarvārthasādhikā)",
+      "chapter_file": "बदध-सरवरथसधक-buddhiḥ-sarvārthasādhikā.json",
+      "topic_dir": "बदध-सरवरथसधक-buddhiḥ-sarvārthasādhikā",
+      "topic_count": 1
+    }
+  ],
+  "total_chapters": 8,
+  "total_topics": 8
+}

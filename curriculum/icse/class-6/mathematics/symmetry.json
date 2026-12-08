@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "mathematics",
+    "subject_key": "mathematics",
+    "chapter": "Symmetry",
+    "chapter_index": 18,
+    "chapter_id": "ch18-symmetry",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "symmetry",
+  "topics": [
+    "symmetry-symmetry-in-nature-and-art"
+  ],
+  "topic_files": [
+    "topic-01-symmetry-in-nature-and-art.json"
+  ]
+}

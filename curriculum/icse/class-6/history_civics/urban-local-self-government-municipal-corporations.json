@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "history and civics",
+    "subject_key": "history_civics",
+    "chapter": "Urban Local Self Government (Municipal Corporations)",
+    "chapter_index": 8,
+    "chapter_id": "ch08-urban-local-self-government-municipal-corporations",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "urban-local-self-government-municipal-corporations",
+  "topics": [
+    "urban-local-self-government-municipal-corporations-challenges-of-urban-governance-in-india"
+  ],
+  "topic_files": [
+    "topic-01-challenges-of-urban-governance-in-india.json"
+  ]
+}

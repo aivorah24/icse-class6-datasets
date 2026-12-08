@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "physics",
+    "subject_key": "physics",
+    "chapter": "Magnetism",
+    "chapter_index": 6,
+    "chapter_id": "ch06-magnetism",
+    "total_topics": 4,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "magnetism",
+  "topics": [
+    "magnetism-magnetic-field",
+    "magnetism-magnetic-materials",
+    "magnetism-making-magnets",
+    "magnetism-uses-of-magnets"
+  ],
+  "topic_files": [
+    "topic-01-magnetic-field.json",
+    "topic-02-magnetic-materials.json",
+    "topic-03-making-magnets.json",
+    "topic-04-uses-of-magnets.json"
+  ]
+}

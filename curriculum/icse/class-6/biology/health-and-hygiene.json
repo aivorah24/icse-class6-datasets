@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "biology",
+    "subject_key": "biology",
+    "chapter": "Health and Hygiene",
+    "chapter_index": 4,
+    "chapter_id": "ch04-health-and-hygiene",
+    "total_topics": 3,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "health-and-hygiene",
+  "topics": [
+    "health-and-hygiene-balanced-diet-and-nutrients",
+    "health-and-hygiene-vaccination-and-immunity",
+    "health-and-hygiene-first-aid-basics"
+  ],
+  "topic_files": [
+    "topic-01-balanced-diet-and-nutrients.json",
+    "topic-02-vaccination-and-immunity.json",
+    "topic-03-first-aid-basics.json"
+  ]
+}

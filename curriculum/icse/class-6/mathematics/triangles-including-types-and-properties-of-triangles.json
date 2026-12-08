@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "mathematics",
+    "subject_key": "mathematics",
+    "chapter": "Triangles (Including Types and Properties of Triangles)",
+    "chapter_index": 15,
+    "chapter_id": "ch15-triangles-including-types-and-properties-of-triangles",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "triangles-including-types-and-properties-of-triangles",
+  "topics": [
+    "triangles-including-types-and-properties-of-triangles-pythagoras-theorem"
+  ],
+  "topic_files": [
+    "topic-01-pythagoras-theorem.json"
+  ]
+}

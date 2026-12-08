@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "biology",
+    "subject_key": "biology",
+    "chapter": "Plant Life",
+    "chapter_index": 1,
+    "chapter_id": "ch01-plant-life",
+    "total_topics": 7,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "plant-life",
+  "topics": [
+    "plant-life-photosynthesis-process",
+    "plant-life-transpiration",
+    "plant-life-parts-of-a-flower",
+    "plant-life-pollination-and-fertilization",
+    "plant-life-fruit-and-seed-formation",
+    "plant-life-seed-germination",
+    "plant-life-vegetative-propagation"
+  ],
+  "topic_files": [
+    "topic-01-photosynthesis-process.json",
+    "topic-02-transpiration.json",
+    "topic-03-parts-of-a-flower.json",
+    "topic-04-pollination-and-fertilization.json",
+    "topic-05-fruit-and-seed-formation.json",
+    "topic-06-seed-germination.json",
+    "topic-07-vegetative-propagation.json"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "history and civics",
+    "subject_key": "history_civics",
+    "chapter": "The Mauryan Empire",
+    "chapter_index": 5,
+    "chapter_id": "ch05-the-mauryan-empire",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "the-mauryan-empire",
+  "topics": [
+    "the-mauryan-empire-ashokas-edicts-and-their-message"
+  ],
+  "topic_files": [
+    "topic-01-ashokas-edicts-and-their-message.json"
+  ]
+}

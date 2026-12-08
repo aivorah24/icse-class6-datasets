@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "geography",
+    "subject_key": "geography",
+    "chapter": "Agriculture",
+    "chapter_index": 4,
+    "chapter_id": "ch04-agriculture",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "agriculture",
+  "topics": [
+    "agriculture-sustainable-agriculture-and-food-security"
+  ],
+  "topic_files": [
+    "topic-01-sustainable-agriculture-and-food-security.json"
+  ]
+}

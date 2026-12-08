@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "mathematics",
+    "subject_key": "mathematics",
+    "chapter": "Sets",
+    "chapter_index": 5,
+    "chapter_id": "ch05-sets",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "sets",
+  "topics": [
+    "sets-representation-of-sets"
+  ],
+  "topic_files": [
+    "topic-01-representation-of-sets.json"
+  ]
+}

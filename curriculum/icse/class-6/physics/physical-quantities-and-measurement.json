@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "physics",
+    "subject_key": "physics",
+    "chapter": "Physical Quantities and Measurement",
+    "chapter_index": 2,
+    "chapter_id": "ch02-physical-quantities-and-measurement",
+    "total_topics": 5,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "physical-quantities-and-measurement",
+  "topics": [
+    "physical-quantities-and-measurement-si-units",
+    "physical-quantities-and-measurement-measurement-of-length",
+    "physical-quantities-and-measurement-measurement-of-volume",
+    "physical-quantities-and-measurement-measurement-of-mass",
+    "physical-quantities-and-measurement-measurement-of-time"
+  ],
+  "topic_files": [
+    "topic-01-si-units.json",
+    "topic-02-measurement-of-length.json",
+    "topic-03-measurement-of-volume.json",
+    "topic-04-measurement-of-mass.json",
+    "topic-05-measurement-of-time.json"
+  ]
+}

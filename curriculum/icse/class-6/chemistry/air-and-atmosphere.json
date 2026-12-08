@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "chemistry",
+    "subject_key": "chemistry",
+    "chapter": "Air and Atmosphere",
+    "chapter_index": 5,
+    "chapter_id": "ch05-air-and-atmosphere",
+    "total_topics": 15,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "air-and-atmosphere",
+  "topics": [
+    "air-and-atmosphere-proof-of-air-components",
+    "air-and-atmosphere-combustion-and-oxygen",
+    "air-and-atmosphere-photosynthesis-and-respiration",
+    "air-and-atmosphere-acid-rain",
+    "air-and-atmosphere-greenhouse-effect-and-global-warming",
+    "air-and-atmosphere-ozone-layer-depletion",
+    "air-and-atmosphere-uses-of-noble-gases",
+    "air-and-atmosphere-atmosphere-and-air-definitions",
+    "air-and-atmosphere-composition-of-air",
+    "air-and-atmosphere-respiration-photosynthesis-combustion",
+    "air-and-atmosphere-uses-of-air-components",
+    "air-and-atmosphere-air-pollution",
+    "air-and-atmosphere-candle-in-inverted-jar-experiment",
+    "air-and-atmosphere-greenhouse-effect-and-global-warming",
+    "air-and-atmosphere-ozone-layer-and-depletion"
+  ],
+  "topic_files": [
+    "topic-01-proof-of-air-components.json",
+    "topic-02-combustion-and-oxygen.json",
+    "topic-03-photosynthesis-and-respiration.json",
+    "topic-04-acid-rain.json",
+    "topic-05-greenhouse-effect-and-global-warming.json",
+    "topic-06-ozone-layer-depletion.json",
+    "topic-07-uses-of-noble-gases.json",
+    "topic-08-atmosphere-and-air-definitions.json",
+    "topic-09-composition-of-air.json",
+    "topic-10-respiration-photosynthesis-combustion.json",
+    "topic-11-uses-of-air-components.json",
+    "topic-12-air-pollution.json",
+    "topic-13-candle-in-inverted-jar-experiment.json",
+    "topic-14-greenhouse-effect-and-global-warming.json",
+    "topic-15-ozone-layer-and-depletion.json"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "mathematics",
+    "subject_key": "mathematics",
+    "chapter": "Numbers in Indian and International Systems (With Comparison)",
+    "chapter_index": 2,
+    "chapter_id": "ch02-numbers-in-indian-and-international-systems-with-comparison",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "numbers-in-indian-and-international-systems-with-comparison",
+  "topics": [
+    "numbers-in-indian-and-international-systems-with-comparison-reading-large-numbers"
+  ],
+  "topic_files": [
+    "topic-01-reading-large-numbers.json"
+  ]
+}

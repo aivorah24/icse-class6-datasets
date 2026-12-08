@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "chemistry",
+    "subject_key": "chemistry",
+    "chapter": "Matter",
+    "chapter_index": 3,
+    "chapter_id": "ch03-matter",
+    "total_topics": 10,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "matter",
+  "topics": [
+    "matter-latent-heat",
+    "matter-diffusion-in-different-states",
+    "matter-effects-of-temperature-on-state",
+    "matter-definitions-matter-mass-volume",
+    "matter-classification-of-matter",
+    "matter-three-states-of-matter-comparison",
+    "matter-terms-related-to-particles",
+    "matter-change-of-state-interconversion",
+    "matter-atom-vs-molecule",
+    "matter-effects-of-heat-on-matter"
+  ],
+  "topic_files": [
+    "topic-01-latent-heat.json",
+    "topic-02-diffusion-in-different-states.json",
+    "topic-03-effects-of-temperature-on-state.json",
+    "topic-04-definitions-matter-mass-volume.json",
+    "topic-05-classification-of-matter.json",
+    "topic-06-three-states-of-matter-comparison.json",
+    "topic-07-terms-related-to-particles.json",
+    "topic-08-change-of-state-interconversion.json",
+    "topic-09-atom-vs-molecule.json",
+    "topic-10-effects-of-heat-on-matter.json"
+  ]
+}

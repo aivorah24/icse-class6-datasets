@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "Hindi",
+    "subject_key": "hindi",
+    "chapter": "व्याकरण: भाषा, वर्ण-विचार और शब्द-विचार",
+    "chapter_index": 1,
+    "chapter_id": "ch01-वयकरण-भष-वरण-वचर-और-शबद-वचर",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "वयकरण-भष-वरण-वचर-और-शबद-वचर",
+  "topics": [
+    "वयकरण-भष-वरण-वचर-और-शबद-वचर-वरण-वचर-और-शबद-वचर-क-महतव"
+  ],
+  "topic_files": [
+    "topic-01-वरण-वचर-और-शबद-वचर-क-महतव.json"
+  ]
+}

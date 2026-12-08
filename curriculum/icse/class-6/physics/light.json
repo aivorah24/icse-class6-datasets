@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "physics",
+    "subject_key": "physics",
+    "chapter": "Light",
+    "chapter_index": 5,
+    "chapter_id": "ch05-light",
+    "total_topics": 5,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "light",
+  "topics": [
+    "light-rectilinear-propagation",
+    "light-shadows",
+    "light-pinhole-camera",
+    "light-eclipses",
+    "light-reflection-of-light"
+  ],
+  "topic_files": [
+    "topic-01-rectilinear-propagation.json",
+    "topic-02-shadows.json",
+    "topic-03-pinhole-camera.json",
+    "topic-04-eclipses.json",
+    "topic-05-reflection-of-light.json"
+  ]
+}

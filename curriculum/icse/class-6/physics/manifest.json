@@ -1,0 +1,50 @@
+{
+  "subject_key": "physics",
+  "subject_display": "physics",
+  "chapters": [
+    {
+      "chapter_id": "ch01-matter",
+      "chapter_title": "Matter",
+      "chapter_file": "matter.json",
+      "topic_dir": "matter",
+      "topic_count": 5
+    },
+    {
+      "chapter_id": "ch02-physical-quantities-and-measurement",
+      "chapter_title": "Physical Quantities and Measurement",
+      "chapter_file": "physical-quantities-and-measurement.json",
+      "topic_dir": "physical-quantities-and-measurement",
+      "topic_count": 5
+    },
+    {
+      "chapter_id": "ch03-force",
+      "chapter_title": "Force",
+      "chapter_file": "force.json",
+      "topic_dir": "force",
+      "topic_count": 5
+    },
+    {
+      "chapter_id": "ch04-simple-machines-energy",
+      "chapter_title": "Simple Machines (Energy)",
+      "chapter_file": "simple-machines-energy.json",
+      "topic_dir": "simple-machines-energy",
+      "topic_count": 4
+    },
+    {
+      "chapter_id": "ch05-light",
+      "chapter_title": "Light",
+      "chapter_file": "light.json",
+      "topic_dir": "light",
+      "topic_count": 5
+    },
+    {
+      "chapter_id": "ch06-magnetism",
+      "chapter_title": "Magnetism",
+      "chapter_file": "magnetism.json",
+      "topic_dir": "magnetism",
+      "topic_count": 4
+    }
+  ],
+  "total_chapters": 6,
+  "total_topics": 28
+}

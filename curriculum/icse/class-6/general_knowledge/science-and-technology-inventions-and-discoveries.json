@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "general knowledge",
+    "subject_key": "general_knowledge",
+    "chapter": "Science and Technology: Inventions and Discoveries",
+    "chapter_index": 2,
+    "chapter_id": "ch02-science-and-technology-inventions-and-discoveries",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "science-and-technology-inventions-and-discoveries",
+  "topics": [
+    "science-and-technology-inventions-and-discoveries-indias-contribution-to-science-and-technology"
+  ],
+  "topic_files": [
+    "topic-01-indias-contribution-to-science-and-technology.json"
+  ]
+}

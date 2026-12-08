@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "Hindi",
+    "subject_key": "hindi",
+    "chapter": "साहित्‍य: कविता और रचना कौशल",
+    "chapter_index": 6,
+    "chapter_id": "ch06-सहतय-कवत-और-रचन-कशल",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "सहतय-कवत-और-रचन-कशल",
+  "topics": [
+    "सहतय-कवत-और-रचन-कशल-हनद-कवत-क-इतहस"
+  ],
+  "topic_files": [
+    "topic-01-हनद-कवत-क-इतहस.json"
+  ]
+}

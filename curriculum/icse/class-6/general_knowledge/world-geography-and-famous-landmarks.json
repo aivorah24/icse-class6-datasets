@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "general knowledge",
+    "subject_key": "general_knowledge",
+    "chapter": "World Geography and Famous Landmarks",
+    "chapter_index": 4,
+    "chapter_id": "ch04-world-geography-and-famous-landmarks",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "world-geography-and-famous-landmarks",
+  "topics": [
+    "world-geography-and-famous-landmarks-the-seven-wonders-of-the-world"
+  ],
+  "topic_files": [
+    "topic-01-the-seven-wonders-of-the-world.json"
+  ]
+}

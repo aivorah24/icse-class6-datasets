@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "Sanskrit",
+    "subject_key": "sanskrit",
+    "chapter": "शूराः वयं धीराः वयं (Śūrāḥ Vayaṃ Dhīrāḥ Vayam)",
+    "chapter_index": 7,
+    "chapter_id": "ch07-शर-वय-धर-वय-śūrāḥ-vayaṃ-dhīrāḥ-vayam",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "शर-वय-धर-वय-śūrāḥ-vayaṃ-dhīrāḥ-vayam",
+  "topics": [
+    "शर-वय-धर-वय-śūrāḥ-vayaṃ-dhīrāḥ-vayam-सदगणन-वदध"
+  ],
+  "topic_files": [
+    "topic-01-सदगणन-वदध.json"
+  ]
+}

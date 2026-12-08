@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "mathematics",
+    "subject_key": "mathematics",
+    "chapter": "Data Handling (Including Mean and Median)",
+    "chapter_index": 22,
+    "chapter_id": "ch22-data-handling-including-mean-and-median",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "data-handling-including-mean-and-median",
+  "topics": [
+    "data-handling-including-mean-and-median-choosing-the-right-average"
+  ],
+  "topic_files": [
+    "topic-01-choosing-the-right-average.json"
+  ]
+}

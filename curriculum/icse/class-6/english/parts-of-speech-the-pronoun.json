@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "English",
+    "subject_key": "english",
+    "chapter": "Parts of Speech: The Pronoun",
+    "chapter_index": 2,
+    "chapter_id": "ch02-parts-of-speech-the-pronoun",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "parts-of-speech-the-pronoun",
+  "topics": [
+    "parts-of-speech-the-pronoun-pronoun-agreement-and-usage"
+  ],
+  "topic_files": [
+    "topic-01-pronoun-agreement-and-usage.json"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "Sanskrit",
+    "subject_key": "sanskrit",
+    "chapter": "वयं वर्णमालां पठामः (Vayam Varnamalaṃ Paṭhāmaḥ)",
+    "chapter_index": 1,
+    "chapter_id": "ch01-वय-वरणमल-पठम-vayam-varnamalaṃ-paṭhāmaḥ",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "वय-वरणमल-पठम-vayam-varnamalaṃ-paṭhāmaḥ",
+  "topics": [
+    "वय-वरणमल-पठम-vayam-varnamalaṃ-paṭhāmaḥ-वरणमलसय-महत"
+  ],
+  "topic_files": [
+    "topic-01-वरणमलसय-महत.json"
+  ]
+}

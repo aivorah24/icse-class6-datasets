@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "mathematics",
+    "subject_key": "mathematics",
+    "chapter": "Fundamental Concepts (With Operations on Algebraic Expressions)",
+    "chapter_index": 12,
+    "chapter_id": "ch12-fundamental-concepts-with-operations-on-algebraic-expressions",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "fundamental-concepts-with-operations-on-algebraic-expressions",
+  "topics": [
+    "fundamental-concepts-with-operations-on-algebraic-expressions-forming-expressions-from-word-problems"
+  ],
+  "topic_files": [
+    "topic-01-forming-expressions-from-word-problems.json"
+  ]
+}

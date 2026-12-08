@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "history and civics",
+    "subject_key": "history_civics",
+    "chapter": "The River Valley Civilizations",
+    "chapter_index": 1,
+    "chapter_id": "ch01-the-river-valley-civilizations",
+    "total_topics": 2,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "the-river-valley-civilizations",
+  "topics": [
+    "the-river-valley-civilizations-decline-of-the-indus-valley-civilization",
+    "the-river-valley-civilizations-indus-valley-trade-and-economy"
+  ],
+  "topic_files": [
+    "topic-01-decline-of-the-indus-valley-civilization.json",
+    "topic-02-indus-valley-trade-and-economy.json"
+  ]
+}

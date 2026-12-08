@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "physics",
+    "subject_key": "physics",
+    "chapter": "Simple Machines (Energy)",
+    "chapter_index": 4,
+    "chapter_id": "ch04-simple-machines-energy",
+    "total_topics": 4,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "simple-machines-energy",
+  "topics": [
+    "simple-machines-energy-simple-machines",
+    "simple-machines-energy-lever",
+    "simple-machines-energy-pulley",
+    "simple-machines-energy-inclined-plane"
+  ],
+  "topic_files": [
+    "topic-01-simple-machines.json",
+    "topic-02-lever.json",
+    "topic-03-pulley.json",
+    "topic-04-inclined-plane.json"
+  ]
+}

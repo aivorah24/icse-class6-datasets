@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "English",
+    "subject_key": "english",
+    "chapter": "Literature: Poetry and Prose",
+    "chapter_index": 7,
+    "chapter_id": "ch07-literature-poetry-and-prose",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "literature-poetry-and-prose",
+  "topics": [
+    "literature-poetry-and-prose-appreciating-poetry-a-readers-guide"
+  ],
+  "topic_files": [
+    "topic-01-appreciating-poetry-a-readers-guide.json"
+  ]
+}

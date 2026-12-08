@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "history and civics",
+    "subject_key": "history_civics",
+    "chapter": "Mahavira & Buddha - Great Preachers",
+    "chapter_index": 3,
+    "chapter_id": "ch03-mahavira-buddha-great-preachers",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "mahavira-buddha-great-preachers",
+  "topics": [
+    "mahavira-buddha-great-preachers-comparison-of-jainism-and-buddhism"
+  ],
+  "topic_files": [
+    "topic-01-comparison-of-jainism-and-buddhism.json"
+  ]
+}

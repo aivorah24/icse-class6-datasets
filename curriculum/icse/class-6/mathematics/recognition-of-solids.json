@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "grade": 6,
+    "subject": "mathematics",
+    "subject_key": "mathematics",
+    "chapter": "Recognition of Solids",
+    "chapter_index": 20,
+    "chapter_id": "ch20-recognition-of-solids",
+    "total_topics": 1,
+    "academic_year": "2026-27",
+    "curriculum_version": "1.0"
+  },
+  "chapters_dir": "recognition-of-solids",
+  "topics": [
+    "recognition-of-solids-nets-of-solids"
+  ],
+  "topic_files": [
+    "topic-01-nets-of-solids.json"
+  ]
+}
