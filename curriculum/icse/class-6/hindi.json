@@ -358,15 +358,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: व्याकरण: भाषा, वर्ण-विचार और शब्द-विचार Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: एक 'शब्द-चार्ट' बनाइए: 4 स्तंभ (तत्सम, तदभव, पर्यायवाची, विलोम) में 5-5 उदाहरण लिखिए। उदाहरण: तत्सम-पुस्तक, तदभव-पुस्त, पर्यायवाची-सूरज/सूर्य/आदित्य, विलोम-गरम/ठंडा।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: वर्ण-विचार vs शब्द-विचार",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'वर्ण-विचार' and 'शब्द-विचार'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: वर्ण-विचार features",
+                "Right column: शब्द-विचार features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include सूर्य के पर्यायवाची: रवि, आदित्य, भानु, आदि, गरम का विलोम: ठंडा; ऊपर का विलोम: नीचे.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include सूर्य के पर्यायवाची: रवि, आदित्य, भानु, आदि, गरम का विलोम: ठंडा; ऊपर का विलोम: नीचे. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -374,70 +403,82 @@
             "FAQs": [
               {
                 "question": "What is वर्ण-विचार?",
-                "answer": "वर्ण-विचार और शब्द-विचार हिन्दी व्याकरण की नींव हैं। वर्ण-विचार में हम स्वर, व्यंजन, हलंत, मात्रा और अक्षर सीखते हैं, जो पढ़ने-लिखने की मूल कौशल हैं। शब्द-विचार में हम शब्दों की उत्पत्ति (तत्सम, तदभव, देशज, विदेशी), पर्यायवाची, विलोम, अनेकार्थी शब्दो..."
+                "answer": "वर्ण-विचार और शब्द-विचार हिन्दी व्याकरण की नींव हैं। वर्ण-विचार में हम स्वर, व्यंजन, हलंत, मात्रा और अक्षर सीखते हैं, जो पढ़ने-लिखने की मूल कौशल हैं। शब्द-विचार में हम शब्दों की उत्पत्ति (तत्सम, तदभव, देशज, विदेशी), पर्यायवाची, विलोम, अनेकार्थी शब्दों को समझते हैं। इनका ज्ञान हमे."
               },
               {
-                "question": " Why is वर्ण-विचार important to learn?",
-                "answer": "वर्ण-विचार is fundamental to understanding hindi because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is वर्ण-विचार important to learn?",
+                "answer": "वर्ण-विचार is important because it is a foundational idea in hindi such as सूर्य के पर्यायवाची: रवि, आदित्य, भानु, आदि; गरम का विलोम: ठंडा; ऊपर का विलोम: नीचे. Without understanding वर्ण-विचार, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see वर्ण-विचार in everyday life?",
-                "answer": "You can observe वर्ण-विचार in many daily activities. For example, सूर्य के पर्यायवाची: रवि, आदित्य, भानु, आदि. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see वर्ण-विचार in everyday life in several ways. Real examples include: सूर्य के पर्यायवाची: रवि, आदित्य, भानु, आदि; गरम का विलोम: ठंडा; ऊपर का विलोम: नीचे. Once you know what to look for, you will notice वर्ण-विचार around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between वर्ण-विचार and शब्द-विचार?",
-                "answer": "While both वर्ण-विचार and शब्द-विचार are related to hindi, they differ in important ways. वर्ण-विचार refers to the first concept, whereas शब्द-विचार refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between वर्ण-विचार and शब्द-विचार?",
+                "answer": "वर्ण-विचार and शब्द-विचार are both important in hindi, but they are not the same. Both are part of व्याकरण: भाषा, वर्ण-विचार और शब्द-विचार. वर्ण-विचार focuses on one aspect while शब्द-विचार focuses on another, as explained in this chapter. Learning the difference helps you understand व्याकरण: भाषा, वर्ण-विचार और शब्द-विचार more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of वर्ण-विचार?",
-                "answer": "Sure! सूर्य के पर्यायवाची: रवि, आदित्य, भानु, आदि This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see वर्ण-विचार in action: एक 'शब्द-चार्ट' बनाइए: 4 स्तंभ (तत्सम, तदभव, पर्यायवाची, विलोम) में 5-5 उदाहरण लिखिए। उदाहरण: तत्सम-पुस्तक, तदभव-पुस्त, पर्यायवाची-सूरज/सूर्य/आदित्य, विलोम-गरम/ठंडा। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "व्याकरण: भाषा, वर्ण-विचार और शब्द-विचार",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes वर्ण-विचार?",
                     "options": [
                       "The concept explained in this chapter about वर्ण-विचार",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "शब्द-विचार",
+                      "स्वर",
+                      "व्यंजन"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of वर्ण-विचार in hindi?",
+                    "question": "Why is वर्ण-विचार important in hindi?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to वर्ण-विचार",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to व्याकरण: भाषा, वर्ण-विचार और शब्द-विचार",
+                      "It is the same as शब्द-विचार",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of वर्ण-विचार?",
+                    "question": "Which of the following is an example of वर्ण-विचार?",
                     "options": [
                       "सूर्य के पर्यायवाची: रवि, आदित्य, भानु, आदि",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "शब्द-विचार (an example of a different concept)",
+                      "स्वर (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as वर्ण-विचार?",
+                    "options": [
+                      "वर्ण-विचार",
+                      "शब्द-विचार",
+                      "स्वर",
+                      "व्यंजन"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "वर्ण-विचार has no real-world applications. (True/False)",
+                    "question": "वर्ण-विचार has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -448,16 +489,17 @@
                     "question": "Define वर्ण-विचार in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "वर्ण-विचार और शब्द-विचार हिन्दी व्याकरण की नींव हैं। वर्ण-विचार में हम स्वर, व्यंजन, हलंत, मात्रा और अक्षर सीखते हैं, जो पढ़ने-लिखने की मूल कौशल हैं। "
                   },
                   {
-                    "question": "List any three key features of वर्ण-विचार.",
+                    "question": "List any three key features or characteristics of वर्ण-विचार.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between वर्ण-विचार and शब्द-विचार.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -481,7 +523,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'सूर्य के पर्यायवाची: रवि, आदित्य, भानु, आदि', explain how the concept of वर्ण-विचार applies.",
+                    "question": "Using the example 'सूर्य के पर्यायवाची: रवि, आदित्य, भानु, आदि', explain how the concept of वर्ण-विचार applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'एक 'शब्द-चार्ट' बनाइए: 4 स्तंभ (तत्सम, तदभव, पर्यायवाची, विल...' and explain what it demonstrates about वर्ण-विचार.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -916,15 +964,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: व्याकरण: संज्ञा और सर्वनाम Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: 10 वाक्य लिखिए जिनमें संज्ञा और सर्वनाम दोनों हों। संज्ञा के अीने प्रकार और लिंग लिखिए; सर्वनाम का पुरुष लिखिए। उदाहरण: 'राम (व्यक्तिवाचक, पुंल्लिंग) आया। उसने (तृतीय पुरुष) पढ़ा।'. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: संज्ञा के प्रकार vs लिंग",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'संज्ञा के प्रकार' and 'लिंग'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: संज्ञा के प्रकार features",
+                "Right column: लिंग features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include 'राम आया। राम ने पढ़ा।' → 'राम आया। उसने पढ़ा।', 'सेना' = सामूहिक संज्ञा; 'सत्य' = भाववाचक, नपुंसकलिंग.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include 'राम आया। राम ने पढ़ा।' → 'राम आया। उसने पढ़ा।', 'सेना' = सामूहिक संज्ञा; 'सत्य' = भाववाचक, नपुंसकलिंग. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -932,70 +1009,82 @@
             "FAQs": [
               {
                 "question": "What is संज्ञा के प्रकार?",
-                "answer": "संज्ञा और सर्वनाम हिन्दी वाक्य की रीढ़ हैं। संज्ञा को सही प्रकार (व्यक्तिवाचक, जातिवाचक, भाववाचक, सामूहिक, वस्तुवाचक) और सही लिंग (पुंल्लिंग, स्त्रीलिंग, उभयलिंग, नपुंसकलिंग) में पहचानना ज़रूरी है। उदाहरण: 'राम' (व्यक्तिवाचक, पुंल्लिंग), 'सुंदरता' (भ..."
+                "answer": "संज्ञा और सर्वनाम हिन्दी वाक्य की रीढ़ हैं। संज्ञा को सही प्रकार (व्यक्तिवाचक, जातिवाचक, भाववाचक, सामूहिक, वस्तुवाचक) और सही लिंग (पुंल्लिंग, स्त्रीलिंग, उभयलिंग, नपुंसकलिंग) में पहचानना ज़रूरी है। उदाहरण: 'राम' (व्यक्तिवाचक, पुंल्लिंग), 'सुंदरता' (भाववाचक, नपुंसकलिंग)। सर्वनाम स."
               },
               {
-                "question": " Why is संज्ञा के प्रकार important to learn?",
-                "answer": "संज्ञा के प्रकार is fundamental to understanding hindi because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is संज्ञा के प्रकार important to learn?",
+                "answer": "संज्ञा के प्रकार is important because it is a foundational idea in hindi such as 'राम आया। राम ने पढ़ा।' → 'राम आया। उसने पढ़ा।'; 'सेना' = सामूहिक संज्ञा; 'सत्य' = भाववाचक, नपुंसकलिंग. Without understanding संज्ञा के प्रकार, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see संज्ञा के प्रकार in everyday life?",
-                "answer": "You can observe संज्ञा के प्रकार in many daily activities. For example, 'राम आया। राम ने पढ़ा।' → 'राम आया। उसने पढ़ा।'. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see संज्ञा के प्रकार in everyday life in several ways. Real examples include: 'राम आया। राम ने पढ़ा।' → 'राम आया। उसने पढ़ा।'; 'सेना' = सामूहिक संज्ञा; 'सत्य' = भाववाचक, नपुंसकलिंग. Once you know what to look for, you will notice संज्ञा के प्रकार around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between संज्ञा के प्रकार and लिंग?",
-                "answer": "While both संज्ञा के प्रकार and लिंग are related to hindi, they differ in important ways. संज्ञा के प्रकार refers to the first concept, whereas लिंग refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between संज्ञा के प्रकार and लिंग?",
+                "answer": "संज्ञा के प्रकार and लिंग are both important in hindi, but they are not the same. Both are part of व्याकरण: संज्ञा और सर्वनाम. संज्ञा के प्रकार focuses on one aspect while लिंग focuses on another, as explained in this chapter. Learning the difference helps you understand व्याकरण: संज्ञा और सर्वनाम more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of संज्ञा के प्रकार?",
-                "answer": "Sure! 'राम आया। राम ने पढ़ा।' → 'राम आया। उसने पढ़ा।' This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see संज्ञा के प्रकार in action: 10 वाक्य लिखिए जिनमें संज्ञा और सर्वनाम दोनों हों। संज्ञा के अीने प्रकार और लिंग लिखिए; सर्वनाम का पुरुष लिखिए। उदाहरण: 'राम (व्यक्तिवाचक, पुंल्लिंग) आया। उसने (तृतीय पुरुष) पढ़ा।' Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "व्याकरण: संज्ञा और सर्वनाम",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes संज्ञा के प्रकार?",
                     "options": [
                       "The concept explained in this chapter about संज्ञा के प्रकार",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "लिंग",
+                      "वचन",
+                      "सर्वनाम के पुरुष"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of संज्ञा के प्रकार in hindi?",
+                    "question": "Why is संज्ञा के प्रकार important in hindi?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to संज्ञा के प्रकार",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to व्याकरण: संज्ञा और सर्वनाम",
+                      "It is the same as लिंग",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of संज्ञा के प्रकार?",
+                    "question": "Which of the following is an example of संज्ञा के प्रकार?",
                     "options": [
                       "'राम आया। राम ने पढ़ा।' → 'राम आया। उसने पढ़ा।'",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "लिंग (an example of a different concept)",
+                      "वचन (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as संज्ञा के प्रकार?",
+                    "options": [
+                      "संज्ञा के प्रकार",
+                      "लिंग",
+                      "वचन",
+                      "सर्वनाम के पुरुष"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "संज्ञा के प्रकार has no real-world applications. (True/False)",
+                    "question": "संज्ञा के प्रकार has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1006,16 +1095,17 @@
                     "question": "Define संज्ञा के प्रकार in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "संज्ञा और सर्वनाम हिन्दी वाक्य की रीढ़ हैं। संज्ञा को सही प्रकार (व्यक्तिवाचक, जातिवाचक, भाववाचक, सामूहिक, वस्तुवाचक) और सही लिंग (पुंल्लिंग, स्त्रीलि"
                   },
                   {
-                    "question": "List any three key features of संज्ञा के प्रकार.",
+                    "question": "List any three key features or characteristics of संज्ञा के प्रकार.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between संज्ञा के प्रकार and लिंग.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1039,7 +1129,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of ''राम आया। राम ने पढ़ा।' → 'राम आया। उसने पढ़ा।'', explain how the concept of संज्ञा के प्रकार applies.",
+                    "question": "Using the example ''राम आया। राम ने पढ़ा।' → 'राम आया। उसने पढ़ा।'', explain how the concept of संज्ञा के प्रकार applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment '10 वाक्य लिखिए जिनमें संज्ञा और सर्वनाम दोनों हों। संज्ञा के...' and explain what it demonstrates about संज्ञा के प्रकार.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -1474,15 +1570,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: व्याकरण: विशेषण और क्रिया Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: 10 वाक्‍य लिखिए जिनमें विशेषण और क्रिया दोनों हों। विशेषण का प्रकार और क्रिया का काल/वाच्य लिखिए। उदाहरण: 'सुंदर (गुणवाचक) फूल खिले (वत‍्र्‍मान काल)'।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: विशेषण के प्रकार vs क्रिया के प्रकार",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'विशेषण के प्रकार' and 'क्रिया के प्रकार'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: विशेषण के प्रकार features",
+                "Right column: क्रिया के प्रकार features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include 'सुंदर फूल खिले' - विशेषण + क्रिया, 'राम ने सेब खाया' - सकम‍र्‍क क्रिया.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include 'सुंदर फूल खिले' - विशेषण + क्रिया, 'राम ने सेब खाया' - सकम‍र्‍क क्रिया. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -1490,70 +1615,82 @@
             "FAQs": [
               {
                 "question": "What is विशेषण के प्रकार?",
-                "answer": "विशेषण और क्रिया वाक्‍य की आत्‍मा हैं। विशेषण सध्‍या/सर्वनाम को सजाता है; जैसे: 'सुंदर फूल', 'बड़ा घर', 'एक लड़का'। क्रिया कत‍र्‍ता की क्रिया बताती है; जैसे: 'राम पढ़ता है'। काल (वत‍्र्‍मान, भूत, भविष्य) समय को बताता है; वाच्य (कत‍र्‍तृ, कम‍र्‍, भाव)..."
+                "answer": "विशेषण और क्रिया वाक्‍य की आत्‍मा हैं। विशेषण सध्‍या/सर्वनाम को सजाता है; जैसे: 'सुंदर फूल', 'बड़ा घर', 'एक लड़का'। क्रिया कत‍र्‍ता की क्रिया बताती है; जैसे: 'राम पढ़ता है'। काल (वत‍्र्‍मान, भूत, भविष्य) समय को बताता है; वाच्य (कत‍र्‍तृ, कम‍र्‍, भाव) कत‍र्‍ता-कम‍र संबंध बताता है।."
               },
               {
-                "question": " Why is विशेषण के प्रकार important to learn?",
-                "answer": "विशेषण के प्रकार is fundamental to understanding hindi because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is विशेषण के प्रकार important to learn?",
+                "answer": "विशेषण के प्रकार is important because it is a foundational idea in hindi such as 'सुंदर फूल खिले' - विशेषण + क्रिया; 'राम ने सेब खाया' - सकम‍र्‍क क्रिया. Without understanding विशेषण के प्रकार, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see विशेषण के प्रकार in everyday life?",
-                "answer": "You can observe विशेषण के प्रकार in many daily activities. For example, 'सुंदर फूल खिले' - विशेषण + क्रिया. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see विशेषण के प्रकार in everyday life in several ways. Real examples include: 'सुंदर फूल खिले' - विशेषण + क्रिया; 'राम ने सेब खाया' - सकम‍र्‍क क्रिया. Once you know what to look for, you will notice विशेषण के प्रकार around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between विशेषण के प्रकार and क्रिया के प्रकार?",
-                "answer": "While both विशेषण के प्रकार and क्रिया के प्रकार are related to hindi, they differ in important ways. विशेषण के प्रकार refers to the first concept, whereas क्रिया के प्रकार refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between विशेषण के प्रकार and क्रिया के प्रकार?",
+                "answer": "विशेषण के प्रकार and क्रिया के प्रकार are both important in hindi, but they are not the same. Both are part of व्याकरण: विशेषण और क्रिया. विशेषण के प्रकार focuses on one aspect while क्रिया के प्रकार focuses on another, as explained in this chapter. Learning the difference helps you understand व्याकरण: विशेषण और क्रिया more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of विशेषण के प्रकार?",
-                "answer": "Sure! 'सुंदर फूल खिले' - विशेषण + क्रिया This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see विशेषण के प्रकार in action: 10 वाक्‍य लिखिए जिनमें विशेषण और क्रिया दोनों हों। विशेषण का प्रकार और क्रिया का काल/वाच्य लिखिए। उदाहरण: 'सुंदर (गुणवाचक) फूल खिले (वत‍्र्‍मान काल)'। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "व्याकरण: विशेषण और क्रिया",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes विशेषण के प्रकार?",
                     "options": [
                       "The concept explained in this chapter about विशेषण के प्रकार",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "क्रिया के प्रकार",
+                      "काल",
+                      "वाच्य"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of विशेषण के प्रकार in hindi?",
+                    "question": "Why is विशेषण के प्रकार important in hindi?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to विशेषण के प्रकार",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to व्याकरण: विशेषण और क्रिया",
+                      "It is the same as क्रिया के प्रकार",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of विशेषण के प्रकार?",
+                    "question": "Which of the following is an example of विशेषण के प्रकार?",
                     "options": [
                       "'सुंदर फूल खिले' - विशेषण + क्रिया",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "क्रिया के प्रकार (an example of a different concept)",
+                      "काल (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as विशेषण के प्रकार?",
+                    "options": [
+                      "विशेषण के प्रकार",
+                      "क्रिया के प्रकार",
+                      "काल",
+                      "वाच्य"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "विशेषण के प्रकार has no real-world applications. (True/False)",
+                    "question": "विशेषण के प्रकार has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1564,16 +1701,17 @@
                     "question": "Define विशेषण के प्रकार in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "विशेषण और क्रिया वाक्‍य की आत्‍मा हैं। विशेषण सध्‍या/सर्वनाम को सजाता है; जैसे: 'सुंदर फूल', 'बड़ा घर', 'एक लड़का'। क्रिया कत‍र्‍ता की क्रिया बताती है"
                   },
                   {
-                    "question": "List any three key features of विशेषण के प्रकार.",
+                    "question": "List any three key features or characteristics of विशेषण के प्रकार.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between विशेषण के प्रकार and क्रिया के प्रकार.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1597,7 +1735,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of ''सुंदर फूल खिले' - विशेषण + क्रिया', explain how the concept of विशेषण के प्रकार applies.",
+                    "question": "Using the example ''सुंदर फूल खिले' - विशेषण + क्रिया', explain how the concept of विशेषण के प्रकार applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment '10 वाक्‍य लिखिए जिनमें विशेषण और क्रिया दोनों हों। विशेषण का...' and explain what it demonstrates about विशेषण के प्रकार.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2032,15 +2176,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: व्‍याकरण: विराम चिह्न, अलंकार और रस Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: एक कविता या गद्‍य पद में 3 अलंकार और 2 रस खोजिए। उनके नाम और उदाहरण लिखिए। उदाहरण: 'चंद्र जैसा चेहरा' (उपमा), 'वीर योद्धा' (वीर रस)।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: अलंकार के प्रकार vs रस के प्रकार",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'अलंकार के प्रकार' and 'रस के प्रकार'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: अलंकार के प्रकार features",
+                "Right column: रस के प्रकार features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include 'चेहरा चंद्र जैसा' - उपमा अलंकार, 'वीर योद्धा लड़ा' - वीर रस.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include 'चेहरा चंद्र जैसा' - उपमा अलंकार, 'वीर योद्धा लड़ा' - वीर रस. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2048,70 +2221,82 @@
             "FAQs": [
               {
                 "question": "What is अलंकार के प्रकार?",
-                "answer": "अलंकार और रस साहित्‍य की सौंदर्‍य कला हैं। अलंकार (उपमा, रूपक, यमक, अनुप्रस, श्लेष) कविता/गद्‍य को सजाते हैं; जैसे: 'चेहरा चंद्र जैसा' (उपमा), 'चंद्र मुस्‍कुरा रहा है' (रूपक)। रस (नौ प्रकार: श्रृंगार, रौद‍्र, करुण, वीर, हास्य, भयानक, व्‍यंग्‍य, अद्भु..."
+                "answer": "अलंकार और रस साहित्‍य की सौंदर्‍य कला हैं। अलंकार (उपमा, रूपक, यमक, अनुप्रस, श्लेष) कविता/गद्‍य को सजाते हैं; जैसे: 'चेहरा चंद्र जैसा' (उपमा), 'चंद्र मुस्‍कुरा रहा है' (रूपक)। रस (नौ प्रकार: श्रृंगार, रौद‍्र, करुण, वीर, हास्य, भयानक, व्‍यंग्‍य, अद्भुत, शांत) पाठक में भाव उत्‍पन्न."
               },
               {
-                "question": " Why is अलंकार के प्रकार important to learn?",
-                "answer": "अलंकार के प्रकार is fundamental to understanding hindi because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is अलंकार के प्रकार important to learn?",
+                "answer": "अलंकार के प्रकार is important because it is a foundational idea in hindi such as 'चेहरा चंद्र जैसा' - उपमा अलंकार; 'वीर योद्धा लड़ा' - वीर रस. Without understanding अलंकार के प्रकार, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see अलंकार के प्रकार in everyday life?",
-                "answer": "You can observe अलंकार के प्रकार in many daily activities. For example, 'चेहरा चंद्र जैसा' - उपमा अलंकार. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see अलंकार के प्रकार in everyday life in several ways. Real examples include: 'चेहरा चंद्र जैसा' - उपमा अलंकार; 'वीर योद्धा लड़ा' - वीर रस. Once you know what to look for, you will notice अलंकार के प्रकार around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between अलंकार के प्रकार and रस के प्रकार?",
-                "answer": "While both अलंकार के प्रकार and रस के प्रकार are related to hindi, they differ in important ways. अलंकार के प्रकार refers to the first concept, whereas रस के प्रकार refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between अलंकार के प्रकार and रस के प्रकार?",
+                "answer": "अलंकार के प्रकार and रस के प्रकार are both important in hindi, but they are not the same. Both are part of व्‍याकरण: विराम चिह्न, अलंकार और रस. अलंकार के प्रकार focuses on one aspect while रस के प्रकार focuses on another, as explained in this chapter. Learning the difference helps you understand व्‍याकरण: विराम चिह्न, अलंकार और रस more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of अलंकार के प्रकार?",
-                "answer": "Sure! 'चेहरा चंद्र जैसा' - उपमा अलंकार This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see अलंकार के प्रकार in action: एक कविता या गद्‍य पद में 3 अलंकार और 2 रस खोजिए। उनके नाम और उदाहरण लिखिए। उदाहरण: 'चंद्र जैसा चेहरा' (उपमा), 'वीर योद्धा' (वीर रस)। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "व्‍याकरण: विराम चिह्न, अलंकार और रस",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes अलंकार के प्रकार?",
                     "options": [
                       "The concept explained in this chapter about अलंकार के प्रकार",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "रस के प्रकार",
+                      "उपमा",
+                      "रूपक"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of अलंकार के प्रकार in hindi?",
+                    "question": "Why is अलंकार के प्रकार important in hindi?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to अलंकार के प्रकार",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to व्‍याकरण: विराम चिह्न, अलंकार और रस",
+                      "It is the same as रस के प्रकार",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of अलंकार के प्रकार?",
+                    "question": "Which of the following is an example of अलंकार के प्रकार?",
                     "options": [
                       "'चेहरा चंद्र जैसा' - उपमा अलंकार",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "रस के प्रकार (an example of a different concept)",
+                      "उपमा (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as अलंकार के प्रकार?",
+                    "options": [
+                      "अलंकार के प्रकार",
+                      "रस के प्रकार",
+                      "उपमा",
+                      "रूपक"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "अलंकार के प्रकार has no real-world applications. (True/False)",
+                    "question": "अलंकार के प्रकार has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2122,16 +2307,17 @@
                     "question": "Define अलंकार के प्रकार in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "अलंकार और रस साहित्‍य की सौंदर्‍य कला हैं। अलंकार (उपमा, रूपक, यमक, अनुप्रस, श्लेष) कविता/गद्‍य को सजाते हैं; जैसे: 'चेहरा चंद्र जैसा' (उपमा), 'चंद्र "
                   },
                   {
-                    "question": "List any three key features of अलंकार के प्रकार.",
+                    "question": "List any three key features or characteristics of अलंकार के प्रकार.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between अलंकार के प्रकार and रस के प्रकार.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2155,7 +2341,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of ''चेहरा चंद्र जैसा' - उपमा अलंकार', explain how the concept of अलंकार के प्रकार applies.",
+                    "question": "Using the example ''चेहरा चंद्र जैसा' - उपमा अलंकार', explain how the concept of अलंकार के प्रकार applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'एक कविता या गद्‍य पद में 3 अलंकार और 2 रस खोजिए। उनके नाम और...' and explain what it demonstrates about अलंकार के प्रकार.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2590,15 +2782,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: साहित्‍य: गद्‍य (कहानी और स्‍मृति) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: एक छोटी कहानी लिखिए जिसमें किरदार, प्रसंग, कथानक और नैतिक शिक्‍षा हो। उदाहरण: 'एक गरीब लड़का मेहनत से पढ़ा और सफल हुआ - नैतिक शिक्‍षा: मेहनत का फल मीठा होता है'।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: गद्‍य के प्रकार vs कहानी के तत‍्व",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'गद्‍य के प्रकार' and 'कहानी के तत‍्व'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: गद्‍य के प्रकार features",
+                "Right column: कहानी के तत‍्व features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include प्रेमचंद की 'पंच परमेस‍्वर' - कहानी जिसमें नैतिक शिक्‍षा है, इंदिरा गांधी की 'एन्‍सिडेंट' - स्‍मृति.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include प्रेमचंद की 'पंच परमेस‍्वर' - कहानी जिसमें नैतिक शिक्‍षा है, इंदिरा गांधी की 'एन्‍सिडेंट' - स्‍मृति. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2606,70 +2827,82 @@
             "FAQs": [
               {
                 "question": "What is गद्‍य के प्रकार?",
-                "answer": "गद्‍य साहित्‍य (कहानी, स्‍मृति, निबंध) जीवन की सत्‍यता को दर्‍शाता है। कहानी किरदार, प्रसंग, कथानक और नैतिक शिक्‍षा से बनती है; जैसे प्रेमचंद की 'पंच परमेस‍्वर'। स्‍मृति में लेखक अपनी जीवन-अनुभवों की यादें बताता है; जैसे इंदिरा गांधी की 'एन्‍सिडेंट'।..."
+                "answer": "गद्‍य साहित्‍य (कहानी, स्‍मृति, निबंध) जीवन की सत्‍यता को दर्‍शाता है। कहानी किरदार, प्रसंग, कथानक और नैतिक शिक्‍षा से बनती है; जैसे प्रेमचंद की 'पंच परमेस‍्वर'। स्‍मृति में लेखक अपनी जीवन-अनुभवों की यादें बताता है; जैसे इंदिरा गांधी की 'एन्‍सिडेंट'। निबंध में किसी विषय पर विस्तृ."
               },
               {
-                "question": " Why is गद्‍य के प्रकार important to learn?",
-                "answer": "गद्‍य के प्रकार is fundamental to understanding hindi because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is गद्‍य के प्रकार important to learn?",
+                "answer": "गद्‍य के प्रकार is important because it is a foundational idea in hindi such as प्रेमचंद की 'पंच परमेस‍्वर' - कहानी जिसमें नैतिक शिक्‍षा है; इंदिरा गांधी की 'एन्‍सिडेंट' - स्‍मृति. Without understanding गद्‍य के प्रकार, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see गद्‍य के प्रकार in everyday life?",
-                "answer": "You can observe गद्‍य के प्रकार in many daily activities. For example, प्रेमचंद की 'पंच परमेस‍्वर' - कहानी जिसमें नैतिक शिक्‍षा है. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see गद्‍य के प्रकार in everyday life in several ways. Real examples include: प्रेमचंद की 'पंच परमेस‍्वर' - कहानी जिसमें नैतिक शिक्‍षा है; इंदिरा गांधी की 'एन्‍सिडेंट' - स्‍मृति. Once you know what to look for, you will notice गद्‍य के प्रकार around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between गद्‍य के प्रकार and कहानी के तत‍्व?",
-                "answer": "While both गद्‍य के प्रकार and कहानी के तत‍्व are related to hindi, they differ in important ways. गद्‍य के प्रकार refers to the first concept, whereas कहानी के तत‍्व refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between गद्‍य के प्रकार and कहानी के तत‍्व?",
+                "answer": "गद्‍य के प्रकार and कहानी के तत‍्व are both important in hindi, but they are not the same. Both are part of साहित्‍य: गद्‍य (कहानी और स्‍मृति). गद्‍य के प्रकार focuses on one aspect while कहानी के तत‍्व focuses on another, as explained in this chapter. Learning the difference helps you understand साहित्‍य: गद्‍य (कहानी और स्‍मृति) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of गद्‍य के प्रकार?",
-                "answer": "Sure! प्रेमचंद की 'पंच परमेस‍्वर' - कहानी जिसमें नैतिक शिक्‍षा है This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see गद्‍य के प्रकार in action: एक छोटी कहानी लिखिए जिसमें किरदार, प्रसंग, कथानक और नैतिक शिक्‍षा हो। उदाहरण: 'एक गरीब लड़का मेहनत से पढ़ा और सफल हुआ - नैतिक शिक्‍षा: मेहनत का फल मीठा होता है'। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "साहित्‍य: गद्‍य (कहानी और स्‍मृति)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes गद्‍य के प्रकार?",
                     "options": [
                       "The concept explained in this chapter about गद्‍य के प्रकार",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "कहानी के तत‍्व",
+                      "स्‍मृति",
+                      "निबंध"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of गद्‍य के प्रकार in hindi?",
+                    "question": "Why is गद्‍य के प्रकार important in hindi?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to गद्‍य के प्रकार",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to साहित्‍य: गद्‍य (कहानी और स्‍मृति)",
+                      "It is the same as कहानी के तत‍्व",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of गद्‍य के प्रकार?",
+                    "question": "Which of the following is an example of गद्‍य के प्रकार?",
                     "options": [
                       "प्रेमचंद की 'पंच परमेस‍्वर' - कहानी जिसमें नैतिक शिक्‍षा है",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "कहानी के तत‍्व (an example of a different concept)",
+                      "स्‍मृति (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as गद्‍य के प्रकार?",
+                    "options": [
+                      "गद्‍य के प्रकार",
+                      "कहानी के तत‍्व",
+                      "स्‍मृति",
+                      "निबंध"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "गद्‍य के प्रकार has no real-world applications. (True/False)",
+                    "question": "गद्‍य के प्रकार has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2680,16 +2913,17 @@
                     "question": "Define गद्‍य के प्रकार in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "गद्‍य साहित्‍य (कहानी, स्‍मृति, निबंध) जीवन की सत्‍यता को दर्‍शाता है। कहानी किरदार, प्रसंग, कथानक और नैतिक शिक्‍षा से बनती है; जैसे प्रेमचंद की 'पंच "
                   },
                   {
-                    "question": "List any three key features of गद्‍य के प्रकार.",
+                    "question": "List any three key features or characteristics of गद्‍य के प्रकार.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between गद्‍य के प्रकार and कहानी के तत‍्व.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2713,7 +2947,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'प्रेमचंद की 'पंच परमेस‍्वर' - कहानी जिसमें नैतिक शिक्‍षा है', explain how the concept of गद्‍य के प्रकार applies.",
+                    "question": "Using the example 'प्रेमचंद की 'पंच परमेस‍्वर' - कहानी जिसमें नैतिक शिक्‍षा है', explain how the concept of गद्‍य के प्रकार applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'एक छोटी कहानी लिखिए जिसमें किरदार, प्रसंग, कथानक और नैतिक शि...' and explain what it demonstrates about गद्‍य के प्रकार.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3148,15 +3388,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: साहित्‍य: कविता और रचना कौशल Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: एक छोटी कविता लिखिए जिसमें 4 पंक‍तियाँ हों और तुक हो। उदाहरण: 'फूल खिले बगीच में / चिड़ी गीत गाती है / पक्षी उड़े आसमान में / प्रकृति सुनहरी लगती है'।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: भक‍्ति काल vs छायावाद",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'भक‍्ति काल' and 'छायावाद'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: भक‍्ति काल features",
+                "Right column: छायावाद features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include कबीर के दोहे - भक‍्ति काल की प्रसिद्‍ध कविता, निराला की 'सीता' - छायावाद की प्रसिद्‍ध कविता.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include कबीर के दोहे - भक‍्ति काल की प्रसिद्‍ध कविता, निराला की 'सीता' - छायावाद की प्रसिद्‍ध कविता. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3164,70 +3433,82 @@
             "FAQs": [
               {
                 "question": "What is भक‍्ति काल?",
-                "answer": "हिन्‍दी कविता का इतिहास समृद्‍ध है। भक‍्ति काल (1400-1700) में कबीर, तुलसी, सूर, मीरा की भक‍्ति कविता हुई। रीति काल (1700-1900) में रसखान, विद्यापति की रीति कविता हुई। आधुनिक काल में: भारतेंदु काल (1850-1885), द्विवेदी युग (1900-1920), छायावाद (1920-..."
+                "answer": "हिन्‍दी कविता का इतिहास समृद्‍ध है। भक‍्ति काल (1400-1700) में कबीर, तुलसी, सूर, मीरा की भक‍्ति कविता हुई। रीति काल (1700-1900) में रसखान, विद्यापति की रीति कविता हुई। आधुनिक काल में: भारतेंदु काल (1850-1885), द्विवेदी युग (1900-1920), छायावाद (1920-1936 - निराला, धर, महadevi, जय."
               },
               {
-                "question": " Why is भक‍्ति काल important to learn?",
-                "answer": "भक‍्ति काल is fundamental to understanding hindi because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is भक‍्ति काल important to learn?",
+                "answer": "भक‍्ति काल is important because it is a foundational idea in hindi such as कबीर के दोहे - भक‍्ति काल की प्रसिद्‍ध कविता; निराला की 'सीता' - छायावाद की प्रसिद्‍ध कविता. Without understanding भक‍्ति काल, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see भक‍्ति काल in everyday life?",
-                "answer": "You can observe भक‍्ति काल in many daily activities. For example, कबीर के दोहे - भक‍्ति काल की प्रसिद्‍ध कविता. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see भक‍्ति काल in everyday life in several ways. Real examples include: कबीर के दोहे - भक‍्ति काल की प्रसिद्‍ध कविता; निराला की 'सीता' - छायावाद की प्रसिद्‍ध कविता. Once you know what to look for, you will notice भक‍्ति काल around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between भक‍्ति काल and छायावाद?",
-                "answer": "While both भक‍्ति काल and छायावाद are related to hindi, they differ in important ways. भक‍्ति काल refers to the first concept, whereas छायावाद refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between भक‍्ति काल and छायावाद?",
+                "answer": "भक‍्ति काल and छायावाद are both important in hindi, but they are not the same. Both are part of साहित्‍य: कविता और रचना कौशल. भक‍्ति काल focuses on one aspect while छायावाद focuses on another, as explained in this chapter. Learning the difference helps you understand साहित्‍य: कविता और रचना कौशल more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of भक‍्ति काल?",
-                "answer": "Sure! कबीर के दोहे - भक‍्ति काल की प्रसिद्‍ध कविता This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see भक‍्ति काल in action: एक छोटी कविता लिखिए जिसमें 4 पंक‍तियाँ हों और तुक हो। उदाहरण: 'फूल खिले बगीच में / चिड़ी गीत गाती है / पक्षी उड़े आसमान में / प्रकृति सुनहरी लगती है'। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "साहित्‍य: कविता और रचना कौशल",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes भक‍्ति काल?",
                     "options": [
                       "The concept explained in this chapter about भक‍्ति काल",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "छायावाद",
+                      "प्रगतिवाद",
+                      "नवरचनावाद"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of भक‍्ति काल in hindi?",
+                    "question": "Why is भक‍्ति काल important in hindi?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to भक‍्ति काल",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to साहित्‍य: कविता और रचना कौशल",
+                      "It is the same as छायावाद",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of भक‍्ति काल?",
+                    "question": "Which of the following is an example of भक‍्ति काल?",
                     "options": [
                       "कबीर के दोहे - भक‍्ति काल की प्रसिद्‍ध कविता",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "छायावाद (an example of a different concept)",
+                      "प्रगतिवाद (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as भक‍्ति काल?",
+                    "options": [
+                      "भक‍्ति काल",
+                      "छायावाद",
+                      "प्रगतिवाद",
+                      "नवरचनावाद"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "भक‍्ति काल has no real-world applications. (True/False)",
+                    "question": "भक‍्ति काल has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3238,16 +3519,17 @@
                     "question": "Define भक‍्ति काल in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "हिन्‍दी कविता का इतिहास समृद्‍ध है। भक‍्ति काल (1400-1700) में कबीर, तुलसी, सूर, मीरा की भक‍्ति कविता हुई। रीति काल (1700-1900) में रसखान, विद्यापति क"
                   },
                   {
-                    "question": "List any three key features of भक‍्ति काल.",
+                    "question": "List any three key features or characteristics of भक‍्ति काल.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between भक‍्ति काल and छायावाद.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3271,7 +3553,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'कबीर के दोहे - भक‍्ति काल की प्रसिद्‍ध कविता', explain how the concept of भक‍्ति काल applies.",
+                    "question": "Using the example 'कबीर के दोहे - भक‍्ति काल की प्रसिद्‍ध कविता', explain how the concept of भक‍्ति काल applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'एक छोटी कविता लिखिए जिसमें 4 पंक‍तियाँ हों और तुक हो। उदाहरण...' and explain what it demonstrates about भक‍्ति काल.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3706,15 +3994,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: रचना कौशल: पत्र-लेखन, अनुरोध पत्र, आवेदन पत्र Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: अपने प्रधानाचार्य को एक आवेदन पत्र लिखिए जिसमें छुट्टी मांगी गई हो। पत्र-विन्यास का पालन करिए: सिरलेख, तिथि, संबोधन, विषय, वस‍्तु, समापन, हस‍्ताक्षर।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: औपचारिक पत्र vs अनौपचारिक पत्र",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'औपचारिक पत्र' and 'अनौपचारिक पत्र'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: औपचारिक पत्र features",
+                "Right column: अनौपचारिक पत्र features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include औपचारिक: 'माननीय महोदय ... भवदीय', अनौपचारिक: 'प्रिय मित्र ... आपका प्रेमी'.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include औपचारिक: 'माननीय महोदय ... भवदीय', अनौपचारिक: 'प्रिय मित्र ... आपका प्रेमी'. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3722,70 +4039,82 @@
             "FAQs": [
               {
                 "question": "What is औपचारिक पत्र?",
-                "answer": "पत्र-लेखन संचार की महत्वपूर्‍ण कला है। औपचारिक पत्र (प्रधानाचार्य, संपादक, अधिकारी) में 'माननीय महोदय' संबोधन और 'भवदीय' समापन होता है। अनौपचारिक पत्र (मित्र, परिवार) में 'प्रिय मित्र' संबोधन और 'आपका प्रेमी' समापन होता है। पत्र-विन्यास: सिरलेख → तिथ..."
+                "answer": "पत्र-लेखन संचार की महत्वपूर्‍ण कला है। औपचारिक पत्र (प्रधानाचार्य, संपादक, अधिकारी) में 'माननीय महोदय' संबोधन और 'भवदीय' समापन होता है। अनौपचारिक पत्र (मित्र, परिवार) में 'प्रिय मित्र' संबोधन और 'आपका प्रेमी' समापन होता है। पत्र-विन्यास: सिरलेख → तिथि → संबोधन → विषय → वस‍्तु → स."
               },
               {
-                "question": " Why is औपचारिक पत्र important to learn?",
-                "answer": "औपचारिक पत्र is fundamental to understanding hindi because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is औपचारिक पत्र important to learn?",
+                "answer": "औपचारिक पत्र is important because it is a foundational idea in hindi such as औपचारिक: 'माननीय महोदय ... भवदीय'; अनौपचारिक: 'प्रिय मित्र ... आपका प्रेमी'. Without understanding औपचारिक पत्र, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see औपचारिक पत्र in everyday life?",
-                "answer": "You can observe औपचारिक पत्र in many daily activities. For example, औपचारिक: 'माननीय महोदय ... भवदीय'. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see औपचारिक पत्र in everyday life in several ways. Real examples include: औपचारिक: 'माननीय महोदय ... भवदीय'; अनौपचारिक: 'प्रिय मित्र ... आपका प्रेमी'. Once you know what to look for, you will notice औपचारिक पत्र around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between औपचारिक पत्र and अनौपचारिक पत्र?",
-                "answer": "While both औपचारिक पत्र and अनौपचारिक पत्र are related to hindi, they differ in important ways. औपचारिक पत्र refers to the first concept, whereas अनौपचारिक पत्र refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between औपचारिक पत्र and अनौपचारिक पत्र?",
+                "answer": "औपचारिक पत्र and अनौपचारिक पत्र are both important in hindi, but they are not the same. Both are part of रचना कौशल: पत्र-लेखन, अनुरोध पत्र, आवेदन पत्र. औपचारिक पत्र focuses on one aspect while अनौपचारिक पत्र focuses on another, as explained in this chapter. Learning the difference helps you understand रचना कौशल: पत्र-लेखन, अनुरोध पत्र, आवेदन पत्र more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of औपचारिक पत्र?",
-                "answer": "Sure! औपचारिक: 'माननीय महोदय ... भवदीय' This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see औपचारिक पत्र in action: अपने प्रधानाचार्य को एक आवेदन पत्र लिखिए जिसमें छुट्टी मांगी गई हो। पत्र-विन्यास का पालन करिए: सिरलेख, तिथि, संबोधन, विषय, वस‍्तु, समापन, हस‍्ताक्षर। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "रचना कौशल: पत्र-लेखन, अनुरोध पत्र, आवेदन पत्र",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes औपचारिक पत्र?",
                     "options": [
                       "The concept explained in this chapter about औपचारिक पत्र",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "अनौपचारिक पत्र",
+                      "पत्र-विन्यास",
+                      "आवेदन पत्र"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of औपचारिक पत्र in hindi?",
+                    "question": "Why is औपचारिक पत्र important in hindi?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to औपचारिक पत्र",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to रचना कौशल: पत्र-लेखन, अनुरोध पत्र, आवेदन पत्र",
+                      "It is the same as अनौपचारिक पत्र",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of औपचारिक पत्र?",
+                    "question": "Which of the following is an example of औपचारिक पत्र?",
                     "options": [
                       "औपचारिक: 'माननीय महोदय ... भवदीय'",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "अनौपचारिक पत्र (an example of a different concept)",
+                      "पत्र-विन्यास (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as औपचारिक पत्र?",
+                    "options": [
+                      "औपचारिक पत्र",
+                      "अनौपचारिक पत्र",
+                      "पत्र-विन्यास",
+                      "आवेदन पत्र"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "औपचारिक पत्र has no real-world applications. (True/False)",
+                    "question": "औपचारिक पत्र has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3796,16 +4125,17 @@
                     "question": "Define औपचारिक पत्र in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "पत्र-लेखन संचार की महत्वपूर्‍ण कला है। औपचारिक पत्र (प्रधानाचार्य, संपादक, अधिकारी) में 'माननीय महोदय' संबोधन और 'भवदीय' समापन होता है। अनौपचारिक पत्र"
                   },
                   {
-                    "question": "List any three key features of औपचारिक पत्र.",
+                    "question": "List any three key features or characteristics of औपचारिक पत्र.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between औपचारिक पत्र and अनौपचारिक पत्र.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3829,7 +4159,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'औपचारिक: 'माननीय महोदय ... भवदीय'', explain how the concept of औपचारिक पत्र applies.",
+                    "question": "Using the example 'औपचारिक: 'माननीय महोदय ... भवदीय'', explain how the concept of औपचारिक पत्र applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'अपने प्रधानाचार्य को एक आवेदन पत्र लिखिए जिसमें छुट्टी मांगी...' and explain what it demonstrates about औपचारिक पत्र.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -4264,15 +4600,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: शब्‍द-भंडार, मुहावरे और लोक-कथाएँ Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: 5 मुहावरे और उनके अर्थ लिखिए। 2 लोक-कथाओं का सार-संख्षेप लिखिए और उनकी नैतिक शिख्षा बताइए। उदाहरण: 'आँखों में धूल झोंकना' = धोखा देना; पंचतंत्र की कथा - नीति: सावधानी।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: मुहावरे vs लोक-कथाएँ",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'मुहावरे' and 'लोक-कथाएँ'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: मुहावरे features",
+                "Right column: लोक-कथाएँ features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include 'आँखों में धूल झोंकना' = धोखा देना, पंचतंत्र की कथा: 'दो मछल‍ी और एक मछल‍ी' - नीति: सावधानी.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include 'आँखों में धूल झोंकना' = धोखा देना, पंचतंत्र की कथा: 'दो मछल‍ी और एक मछल‍ी' - नीति: सावधानी. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -4280,70 +4645,82 @@
             "FAQs": [
               {
                 "question": "What is मुहावरे?",
-                "answer": "मुहावरे और लोक-कथाएँ भारतीय संस्‍कृति का खजाना हैं। मुहावरे शब्‍दों के अर्थ से अलग अर्थ देते हैं; जैसे: 'आँखों में धूल झोंकना' = धोखा देना, 'हाथ में पान‍ी भरना' = सहयोग करना। लोक-कथाएँ (पंचतंत्र, हितोपदेश) पुरातन काल से चली आ रही कहानी हैं जो नीति, स..."
+                "answer": "मुहावरे और लोक-कथाएँ भारतीय संस्‍कृति का खजाना हैं। मुहावरे शब्‍दों के अर्थ से अलग अर्थ देते हैं; जैसे: 'आँखों में धूल झोंकना' = धोखा देना, 'हाथ में पान‍ी भरना' = सहयोग करना। लोक-कथाएँ (पंचतंत्र, हितोपदेश) पुरातन काल से चली आ रही कहानी हैं जो नीति, संस्‍कृति और परंपरा सिखाती हैं।."
               },
               {
-                "question": " Why is मुहावरे important to learn?",
-                "answer": "मुहावरे is fundamental to understanding hindi because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is मुहावरे important to learn?",
+                "answer": "मुहावरे is important because it is a foundational idea in hindi such as 'आँखों में धूल झोंकना' = धोखा देना; पंचतंत्र की कथा: 'दो मछल‍ी और एक मछल‍ी' - नीति: सावधानी. Without understanding मुहावरे, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see मुहावरे in everyday life?",
-                "answer": "You can observe मुहावरे in many daily activities. For example, 'आँखों में धूल झोंकना' = धोखा देना. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see मुहावरे in everyday life in several ways. Real examples include: 'आँखों में धूल झोंकना' = धोखा देना; पंचतंत्र की कथा: 'दो मछल‍ी और एक मछल‍ी' - नीति: सावधानी. Once you know what to look for, you will notice मुहावरे around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between मुहावरे and लोक-कथाएँ?",
-                "answer": "While both मुहावरे and लोक-कथाएँ are related to hindi, they differ in important ways. मुहावरे refers to the first concept, whereas लोक-कथाएँ refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between मुहावरे and लोक-कथाएँ?",
+                "answer": "मुहावरे and लोक-कथाएँ are both important in hindi, but they are not the same. Both are part of शब्‍द-भंडार, मुहावरे और लोक-कथाएँ. मुहावरे focuses on one aspect while लोक-कथाएँ focuses on another, as explained in this chapter. Learning the difference helps you understand शब्‍द-भंडार, मुहावरे और लोक-कथाएँ more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of मुहावरे?",
-                "answer": "Sure! 'आँखों में धूल झोंकना' = धोखा देना This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see मुहावरे in action: 5 मुहावरे और उनके अर्थ लिखिए। 2 लोक-कथाओं का सार-संख्षेप लिखिए और उनकी नैतिक शिख्षा बताइए। उदाहरण: 'आँखों में धूल झोंकना' = धोखा देना; पंचतंत्र की कथा - नीति: सावधानी। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "शब्‍द-भंडार, मुहावरे और लोक-कथाएँ",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes मुहावरे?",
                     "options": [
                       "The concept explained in this chapter about मुहावरे",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "लोक-कथाएँ",
+                      "पंचतंत्र",
+                      "हितोपदेश"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of मुहावरे in hindi?",
+                    "question": "Why is मुहावरे important in hindi?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to मुहावरे",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to शब्‍द-भंडार, मुहावरे और लोक-कथाएँ",
+                      "It is the same as लोक-कथाएँ",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of मुहावरे?",
+                    "question": "Which of the following is an example of मुहावरे?",
                     "options": [
                       "'आँखों में धूल झोंकना' = धोखा देना",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "लोक-कथाएँ (an example of a different concept)",
+                      "पंचतंत्र (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as मुहावरे?",
+                    "options": [
+                      "मुहावरे",
+                      "लोक-कथाएँ",
+                      "पंचतंत्र",
+                      "हितोपदेश"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "मुहावरे has no real-world applications. (True/False)",
+                    "question": "मुहावरे has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -4354,16 +4731,17 @@
                     "question": "Define मुहावरे in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "मुहावरे और लोक-कथाएँ भारतीय संस्‍कृति का खजाना हैं। मुहावरे शब्‍दों के अर्थ से अलग अर्थ देते हैं; जैसे: 'आँखों में धूल झोंकना' = धोखा देना, 'हाथ में प"
                   },
                   {
-                    "question": "List any three key features of मुहावरे.",
+                    "question": "List any three key features or characteristics of मुहावरे.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between मुहावरे and लोक-कथाएँ.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -4387,7 +4765,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of ''आँखों में धूल झोंकना' = धोखा देना', explain how the concept of मुहावरे applies.",
+                    "question": "Using the example ''आँखों में धूल झोंकना' = धोखा देना', explain how the concept of मुहावरे applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment '5 मुहावरे और उनके अर्थ लिखिए। 2 लोक-कथाओं का सार-संख्षेप लिख...' and explain what it demonstrates about मुहावरे.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"

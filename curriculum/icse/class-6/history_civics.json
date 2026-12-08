@@ -359,15 +359,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: The River Valley Civilizations Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Compare the theories of decline and debate which you think is most likely, using evidence from town planning and artifacts.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: decline vs floods",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'decline' and 'floods'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: decline features",
+                "Right column: floods features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Shift of the Ghaggar-Hakra (Sarasvati) river course may have dried up agricultural land., Flood deposits found at Mohenjo-daro suggest repeated flooding..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Shift of the Ghaggar-Hakra (Sarasvati) river course may have dried up agricultural land., Flood deposits found at Mohenjo-daro suggest repeated flooding.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -375,70 +404,82 @@
             "FAQs": [
               {
                 "question": "What is decline?",
-                "answer": "Scholars propose several theories for the decline of the Harappan Civilization around 1750 BCE: (1) Floods and changes in the course of the Indus River; (2) Deforestation and soil exhaustion from over-farming; (3) Drought and climate change; (4) Inva..."
+                "answer": "Scholars propose several theories for the decline of the Harappan Civilization around 1750 BCE: (1) Floods and changes in the course of the Indus River; (2) Deforestation and soil exhaustion from over-farming; (3) Drought and climate change; (4) Invasion by Indo-Aryans (now large."
               },
               {
-                "question": " Why is decline important to learn?",
-                "answer": "decline is fundamental to understanding history & civics because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is decline important to learn?",
+                "answer": "decline is important because it is a foundational idea in history & civics such as Shift of the Ghaggar-Hakra (Sarasvati) river course may have dried up agricultural land.; Flood deposits found at Mohenjo-daro suggest repeated flooding.. Without understanding decline, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see decline in everyday life?",
-                "answer": "You can observe decline in many daily activities. For example, Shift of the Ghaggar-Hakra (Sarasvati) river course may have dried up agricultural land.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see decline in everyday life in several ways. Real examples include: Shift of the Ghaggar-Hakra (Sarasvati) river course may have dried up agricultural land.; Flood deposits found at Mohenjo-daro suggest repeated flooding.. Once you know what to look for, you will notice decline around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between decline and floods?",
-                "answer": "While both decline and floods are related to history & civics, they differ in important ways. decline refers to the first concept, whereas floods refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between decline and floods?",
+                "answer": "decline and floods are both important in history & civics, but they are not the same. Both are part of The River Valley Civilizations. decline focuses on one aspect while floods focuses on another, as explained in this chapter. Learning the difference helps you understand The River Valley Civilizations more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of decline?",
-                "answer": "Sure! Shift of the Ghaggar-Hakra (Sarasvati) river course may have dried up agricultural land. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see decline in action: Compare the theories of decline and debate which you think is most likely, using evidence from town planning and artifacts. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "The River Valley Civilizations",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes decline?",
                     "options": [
                       "The concept explained in this chapter about decline",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "floods",
+                      "drought",
+                      "deforestation"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of decline in history & civics?",
+                    "question": "Why is decline important in history & civics?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to decline",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to The River Valley Civilizations",
+                      "It is the same as floods",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of decline?",
+                    "question": "Which of the following is an example of decline?",
                     "options": [
                       "Shift of the Ghaggar-Hakra (Sarasvati) river course may have dried up agricultural land.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "floods (an example of a different concept)",
+                      "drought (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as decline?",
+                    "options": [
+                      "decline",
+                      "floods",
+                      "drought",
+                      "deforestation"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "decline has no real-world applications. (True/False)",
+                    "question": "decline has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -449,16 +490,17 @@
                     "question": "Define decline in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Scholars propose several theories for the decline of the Harappan Civilization around 1750 BCE: (1) Floods and changes in the course of the Indus Rive"
                   },
                   {
-                    "question": "List any three key features of decline.",
+                    "question": "List any three key features or characteristics of decline.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between decline and floods.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -482,7 +524,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Shift of the Ghaggar-Hakra (Sarasvati) river course may have dried up agricultural land.', explain how the concept of decline applies.",
+                    "question": "Using the example 'Shift of the Ghaggar-Hakra (Sarasvati) river course may have dried up agricultural land.', explain how the concept of decline applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Compare the theories of decline and debate which you think i...' and explain what it demonstrates about decline.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -906,15 +954,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: The River Valley Civilizations Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Map the trade routes of the Indus Valley Civilization, marking sources of copper, gold, and lapis lazuli.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: trade vs exports",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'trade' and 'exports'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: trade features",
+                "Right column: exports features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Indus seals found at Ur in Mesopotamia prove long-distance trade., Cotton is first attested in the world at Mehrgarh and the Indus Valley..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Indus seals found at Ur in Mesopotamia prove long-distance trade., Cotton is first attested in the world at Mehrgarh and the Indus Valley.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -922,70 +999,82 @@
             "FAQs": [
               {
                 "question": "What is trade?",
-                "answer": "The Indus people traded extensively with regions far and wide. They exported cotton textiles, beads, pottery, and timber, and imported raw materials like copper (from Rajasthan), gold (from Karnataka), lapis lazuli (from Afghanistan), and tin. Seals ..."
+                "answer": "The Indus people traded extensively with regions far and wide. They exported cotton textiles, beads, pottery, and timber, and imported raw materials like copper (from Rajasthan), gold (from Karnataka), lapis lazuli (from Afghanistan), and tin. Seals found in Mesopotamia suggest t."
               },
               {
-                "question": " Why is trade important to learn?",
-                "answer": "trade is fundamental to understanding history & civics because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is trade important to learn?",
+                "answer": "trade is important because it is a foundational idea in history & civics such as Indus seals found at Ur in Mesopotamia prove long-distance trade.; Cotton is first attested in the world at Mehrgarh and the Indus Valley.. Without understanding trade, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see trade in everyday life?",
-                "answer": "You can observe trade in many daily activities. For example, Indus seals found at Ur in Mesopotamia prove long-distance trade.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see trade in everyday life in several ways. Real examples include: Indus seals found at Ur in Mesopotamia prove long-distance trade.; Cotton is first attested in the world at Mehrgarh and the Indus Valley.. Once you know what to look for, you will notice trade around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between trade and exports?",
-                "answer": "While both trade and exports are related to history & civics, they differ in important ways. trade refers to the first concept, whereas exports refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between trade and exports?",
+                "answer": "trade and exports are both important in history & civics, but they are not the same. Both are part of The River Valley Civilizations. trade focuses on one aspect while exports focuses on another, as explained in this chapter. Learning the difference helps you understand The River Valley Civilizations more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of trade?",
-                "answer": "Sure! Indus seals found at Ur in Mesopotamia prove long-distance trade. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see trade in action: Map the trade routes of the Indus Valley Civilization, marking sources of copper, gold, and lapis lazuli. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "The River Valley Civilizations",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes trade?",
                     "options": [
                       "The concept explained in this chapter about trade",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "exports",
+                      "imports",
+                      "seals"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of trade in history & civics?",
+                    "question": "Why is trade important in history & civics?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to trade",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to The River Valley Civilizations",
+                      "It is the same as exports",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of trade?",
+                    "question": "Which of the following is an example of trade?",
                     "options": [
                       "Indus seals found at Ur in Mesopotamia prove long-distance trade.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "exports (an example of a different concept)",
+                      "imports (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as trade?",
+                    "options": [
+                      "trade",
+                      "exports",
+                      "imports",
+                      "seals"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "trade has no real-world applications. (True/False)",
+                    "question": "trade has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -996,16 +1085,17 @@
                     "question": "Define trade in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "The Indus people traded extensively with regions far and wide. They exported cotton textiles, beads, pottery, and timber, and imported raw materials l"
                   },
                   {
-                    "question": "List any three key features of trade.",
+                    "question": "List any three key features or characteristics of trade.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between trade and exports.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1029,7 +1119,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Indus seals found at Ur in Mesopotamia prove long-distance trade.', explain how the concept of trade applies.",
+                    "question": "Using the example 'Indus seals found at Ur in Mesopotamia prove long-distance trade.', explain how the concept of trade applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Map the trade routes of the Indus Valley Civilization, marki...' and explain what it demonstrates about trade.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -1464,15 +1560,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: The Vedic Civilization Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Compare the nature-god worship of the Rig Veda with the philosophical teachings of the Upanishads.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: Atman vs Brahman",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'Atman' and 'Brahman'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: Atman features",
+                "Right column: Brahman features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include 'Tat Tvam Asi' (Thou art That) - a Mahavakya from the Upanishads., The concept of karma influenced later religions like Jainism and Buddhism..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include 'Tat Tvam Asi' (Thou art That) - a Mahavakya from the Upanishads., The concept of karma influenced later religions like Jainism and Buddhism.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -1480,70 +1605,82 @@
             "FAQs": [
               {
                 "question": "What is Atman?",
-                "answer": "Early Vedic religion centered on nature worship and elaborate yajnas (sacrifices) to please gods like Indra, Agni, and Varuna. In the Later Vedic period, the Upanishads introduced deeper philosophical ideas: the identity of Atman (individual soul) wi..."
+                "answer": "Early Vedic religion centered on nature worship and elaborate yajnas (sacrifices) to please gods like Indra, Agni, and Varuna. In the Later Vedic period, the Upanishads introduced deeper philosophical ideas: the identity of Atman (individual soul) with Brahman (universal reality)."
               },
               {
-                "question": " Why is Atman important to learn?",
-                "answer": "Atman is fundamental to understanding history & civics because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is Atman important to learn?",
+                "answer": "Atman is important because it is a foundational idea in history & civics such as 'Tat Tvam Asi' (Thou art That) - a Mahavakya from the Upanishads.; The concept of karma influenced later religions like Jainism and Buddhism.. Without understanding Atman, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see Atman in everyday life?",
-                "answer": "You can observe Atman in many daily activities. For example, 'Tat Tvam Asi' (Thou art That) - a Mahavakya from the Upanishads.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see Atman in everyday life in several ways. Real examples include: 'Tat Tvam Asi' (Thou art That) - a Mahavakya from the Upanishads.; The concept of karma influenced later religions like Jainism and Buddhism.. Once you know what to look for, you will notice Atman around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between Atman and Brahman?",
-                "answer": "While both Atman and Brahman are related to history & civics, they differ in important ways. Atman refers to the first concept, whereas Brahman refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between Atman and Brahman?",
+                "answer": "Atman and Brahman are both important in history & civics, but they are not the same. Both are part of The Vedic Civilization. Atman focuses on one aspect while Brahman focuses on another, as explained in this chapter. Learning the difference helps you understand The Vedic Civilization more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of Atman?",
-                "answer": "Sure! 'Tat Tvam Asi' (Thou art That) - a Mahavakya from the Upanishads. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see Atman in action: Compare the nature-god worship of the Rig Veda with the philosophical teachings of the Upanishads. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "The Vedic Civilization",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes Atman?",
                     "options": [
                       "The concept explained in this chapter about Atman",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "Brahman",
+                      "karma",
+                      "Samsara"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of Atman in history & civics?",
+                    "question": "Why is Atman important in history & civics?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to Atman",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to The Vedic Civilization",
+                      "It is the same as Brahman",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of Atman?",
+                    "question": "Which of the following is an example of Atman?",
                     "options": [
                       "'Tat Tvam Asi' (Thou art That) - a Mahavakya from the Upanishads.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "Brahman (an example of a different concept)",
+                      "karma (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as Atman?",
+                    "options": [
+                      "Atman",
+                      "Brahman",
+                      "karma",
+                      "Samsara"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "Atman has no real-world applications. (True/False)",
+                    "question": "Atman has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1554,16 +1691,17 @@
                     "question": "Define Atman in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Early Vedic religion centered on nature worship and elaborate yajnas (sacrifices) to please gods like Indra, Agni, and Varuna. In the Later Vedic peri"
                   },
                   {
-                    "question": "List any three key features of Atman.",
+                    "question": "List any three key features or characteristics of Atman.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between Atman and Brahman.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1587,7 +1725,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of ''Tat Tvam Asi' (Thou art That) - a Mahavakya from the Upanishads.', explain how the concept of Atman applies.",
+                    "question": "Using the example ''Tat Tvam Asi' (Thou art That) - a Mahavakya from the Upanishads.', explain how the concept of Atman applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Compare the nature-god worship of the Rig Veda with the phil...' and explain what it demonstrates about Atman.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2022,15 +2166,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Mahavira & Buddha - Great Preachers Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a comparison table of Jainism and Buddhism covering founder, soul, path, and scriptures.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: comparison vs Atman vs Anatta",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'comparison' and 'Atman vs Anatta'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: comparison features",
+                "Right column: Atman vs Anatta features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Jain: extreme non-violence (monks sweep the ground to avoid killing insects)., Buddhist: Middle Path - avoid both self-indulgence and self-mortification..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Jain: extreme non-violence (monks sweep the ground to avoid killing insects)., Buddhist: Middle Path - avoid both self-indulgence and self-mortification.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2038,70 +2211,82 @@
             "FAQs": [
               {
                 "question": "What is comparison?",
-                "answer": "Both Jainism and Buddhism arose in the 6th century BCE, rejected the caste system and Vedic rituals, emphasized Ahimsa, karma, and liberation from Samsara. Differences: Jainism believes in an eternal soul (Atman); Buddhism teaches Anatta (no permanen..."
+                "answer": "Both Jainism and Buddhism arose in the 6th century BCE, rejected the caste system and Vedic rituals, emphasized Ahimsa, karma, and liberation from Samsara. Differences: Jainism believes in an eternal soul (Atman); Buddhism teaches Anatta (no permanent soul). Jains follow extreme."
               },
               {
-                "question": " Why is comparison important to learn?",
-                "answer": "comparison is fundamental to understanding history & civics because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is comparison important to learn?",
+                "answer": "comparison is important because it is a foundational idea in history & civics such as Jain: extreme non-violence (monks sweep the ground to avoid killing insects).; Buddhist: Middle Path - avoid both self-indulgence and self-mortification.. Without understanding comparison, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see comparison in everyday life?",
-                "answer": "You can observe comparison in many daily activities. For example, Jain: extreme non-violence (monks sweep the ground to avoid killing insects).. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see comparison in everyday life in several ways. Real examples include: Jain: extreme non-violence (monks sweep the ground to avoid killing insects).; Buddhist: Middle Path - avoid both self-indulgence and self-mortification.. Once you know what to look for, you will notice comparison around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between comparison and Atman vs Anatta?",
-                "answer": "While both comparison and Atman vs Anatta are related to history & civics, they differ in important ways. comparison refers to the first concept, whereas Atman vs Anatta refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between comparison and Atman vs Anatta?",
+                "answer": "comparison and Atman vs Anatta are both important in history & civics, but they are not the same. Both are part of Mahavira & Buddha - Great Preachers. comparison focuses on one aspect while Atman vs Anatta focuses on another, as explained in this chapter. Learning the difference helps you understand Mahavira & Buddha - Great Preachers more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of comparison?",
-                "answer": "Sure! Jain: extreme non-violence (monks sweep the ground to avoid killing insects). This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see comparison in action: Create a comparison table of Jainism and Buddhism covering founder, soul, path, and scriptures. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Mahavira & Buddha - Great Preachers",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes comparison?",
                     "options": [
                       "The concept explained in this chapter about comparison",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "Atman vs Anatta",
+                      "Middle Path",
+                      "asceticism"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of comparison in history & civics?",
+                    "question": "Why is comparison important in history & civics?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to comparison",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Mahavira & Buddha - Great Preachers",
+                      "It is the same as Atman vs Anatta",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of comparison?",
+                    "question": "Which of the following is an example of comparison?",
                     "options": [
                       "Jain: extreme non-violence (monks sweep the ground to avoid killing insects).",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "Atman vs Anatta (an example of a different concept)",
+                      "Middle Path (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as comparison?",
+                    "options": [
+                      "comparison",
+                      "Atman vs Anatta",
+                      "Middle Path",
+                      "asceticism"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "comparison has no real-world applications. (True/False)",
+                    "question": "comparison has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2112,16 +2297,17 @@
                     "question": "Define comparison in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Both Jainism and Buddhism arose in the 6th century BCE, rejected the caste system and Vedic rituals, emphasized Ahimsa, karma, and liberation from Sam"
                   },
                   {
-                    "question": "List any three key features of comparison.",
+                    "question": "List any three key features or characteristics of comparison.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between comparison and Atman vs Anatta.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2145,7 +2331,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Jain: extreme non-violence (monks sweep the ground to avoid killing insects).', explain how the concept of comparison applies.",
+                    "question": "Using the example 'Jain: extreme non-violence (monks sweep the ground to avoid killing insects).', explain how the concept of comparison applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a comparison table of Jainism and Buddhism covering f...' and explain what it demonstrates about comparison.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2580,15 +2772,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Rise of Kingdoms & Republicans Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Compare the decision-making in a monarchy vs a republic using examples from the Mahajanapada period.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: monarchy vs republic",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'monarchy' and 'republic'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: monarchy features",
+                "Right column: republic features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include The Vajji confederacy (with the Licchavis) was a powerful republic that Ajatashatru eventually defeated., The Malla republic had two capitals at Kushinara and Pava..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include The Vajji confederacy (with the Licchavis) was a powerful republic that Ajatashatru eventually defeated., The Malla republic had two capitals at Kushinara and Pava.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2596,70 +2817,82 @@
             "FAQs": [
               {
                 "question": "What is monarchy?",
-                "answer": "In the Mahajanapada period, some states were monarchies (ruled by a king, e.g., Magadha, Kosala) while others were republics or oligarchies (gana-sanghas, e.g., Vajji, Licchavi, Malla). In republics, decisions were made by an assembly of ruling clans..."
+                "answer": "In the Mahajanapada period, some states were monarchies (ruled by a king, e.g., Magadha, Kosala) while others were republics or oligarchies (gana-sanghas, e.g., Vajji, Licchavi, Malla). In republics, decisions were made by an assembly of ruling clans (gana) rather than a single k."
               },
               {
-                "question": " Why is monarchy important to learn?",
-                "answer": "monarchy is fundamental to understanding history & civics because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is monarchy important to learn?",
+                "answer": "monarchy is important because it is a foundational idea in history & civics such as The Vajji confederacy (with the Licchavis) was a powerful republic that Ajatashatru eventually defeated.; The Malla republic had two capitals at Kushinara and Pava.. Without understanding monarchy, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see monarchy in everyday life?",
-                "answer": "You can observe monarchy in many daily activities. For example, The Vajji confederacy (with the Licchavis) was a powerful republic that Ajatashatru eventually defeated.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see monarchy in everyday life in several ways. Real examples include: The Vajji confederacy (with the Licchavis) was a powerful republic that Ajatashatru eventually defeated.; The Malla republic had two capitals at Kushinara and Pava.. Once you know what to look for, you will notice monarchy around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between monarchy and republic?",
-                "answer": "While both monarchy and republic are related to history & civics, they differ in important ways. monarchy refers to the first concept, whereas republic refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between monarchy and republic?",
+                "answer": "monarchy and republic are both important in history & civics, but they are not the same. Both are part of Rise of Kingdoms & Republicans. monarchy focuses on one aspect while republic focuses on another, as explained in this chapter. Learning the difference helps you understand Rise of Kingdoms & Republicans more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of monarchy?",
-                "answer": "Sure! The Vajji confederacy (with the Licchavis) was a powerful republic that Ajatashatru eventually defeated. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see monarchy in action: Compare the decision-making in a monarchy vs a republic using examples from the Mahajanapada period. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Rise of Kingdoms & Republicans",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes monarchy?",
                     "options": [
                       "The concept explained in this chapter about monarchy",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "republic",
+                      "gana-sangha",
+                      "oligarchy"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of monarchy in history & civics?",
+                    "question": "Why is monarchy important in history & civics?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to monarchy",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Rise of Kingdoms & Republicans",
+                      "It is the same as republic",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of monarchy?",
+                    "question": "Which of the following is an example of monarchy?",
                     "options": [
                       "The Vajji confederacy (with the Licchavis) was a powerful republic that Ajatashatru eventually defeated.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "republic (an example of a different concept)",
+                      "gana-sangha (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as monarchy?",
+                    "options": [
+                      "monarchy",
+                      "republic",
+                      "gana-sangha",
+                      "oligarchy"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "monarchy has no real-world applications. (True/False)",
+                    "question": "monarchy has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2670,16 +2903,17 @@
                     "question": "Define monarchy in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "In the Mahajanapada period, some states were monarchies (ruled by a king, e.g., Magadha, Kosala) while others were republics or oligarchies (gana-sang"
                   },
                   {
-                    "question": "List any three key features of monarchy.",
+                    "question": "List any three key features or characteristics of monarchy.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between monarchy and republic.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2703,7 +2937,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'The Vajji confederacy (with the Licchavis) was a powerful republic that Ajatashatru eventually defeated.', explain how the concept of monarchy applies.",
+                    "question": "Using the example 'The Vajji confederacy (with the Licchavis) was a powerful republic that Ajatashatru eventually defeated.', explain how the concept of monarchy applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Compare the decision-making in a monarchy vs a republic usin...' and explain what it demonstrates about monarchy.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3138,15 +3378,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: The Mauryan Empire Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Find a map of Ashoka's edict locations and note how widespread his message was.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: edicts vs Dhamma Mahamatra",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'edicts' and 'Dhamma Mahamatra'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: edicts features",
+                "Right column: Dhamma Mahamatra features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Rock Edict II mentions medical care for humans and animals., Pillar Edict VII speaks of religious tolerance..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Rock Edict II mentions medical care for humans and animals., Pillar Edict VII speaks of religious tolerance.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3154,70 +3423,82 @@
             "FAQs": [
               {
                 "question": "What is edicts?",
-                "answer": "Ashoka's edicts are inscriptions on rocks and pillars found across the subcontinent (from Afghanistan to Karnataka). They communicate his Dhamma: respect for all religions, kindness to servants, non-violence, animal welfare (he banned animal sacrific..."
+                "answer": "Ashoka's edicts are inscriptions on rocks and pillars found across the subcontinent (from Afghanistan to Karnataka). They communicate his Dhamma: respect for all religions, kindness to servants, non-violence, animal welfare (he banned animal sacrifices), and public welfare works."
               },
               {
-                "question": " Why is edicts important to learn?",
-                "answer": "edicts is fundamental to understanding history & civics because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is edicts important to learn?",
+                "answer": "edicts is important because it is a foundational idea in history & civics such as Rock Edict II mentions medical care for humans and animals.; Pillar Edict VII speaks of religious tolerance.. Without understanding edicts, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see edicts in everyday life?",
-                "answer": "You can observe edicts in many daily activities. For example, Rock Edict II mentions medical care for humans and animals.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see edicts in everyday life in several ways. Real examples include: Rock Edict II mentions medical care for humans and animals.; Pillar Edict VII speaks of religious tolerance.. Once you know what to look for, you will notice edicts around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between edicts and Dhamma Mahamatra?",
-                "answer": "While both edicts and Dhamma Mahamatra are related to history & civics, they differ in important ways. edicts refers to the first concept, whereas Dhamma Mahamatra refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between edicts and Dhamma Mahamatra?",
+                "answer": "edicts and Dhamma Mahamatra are both important in history & civics, but they are not the same. Both are part of The Mauryan Empire. edicts focuses on one aspect while Dhamma Mahamatra focuses on another, as explained in this chapter. Learning the difference helps you understand The Mauryan Empire more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of edicts?",
-                "answer": "Sure! Rock Edict II mentions medical care for humans and animals. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see edicts in action: Find a map of Ashoka's edict locations and note how widespread his message was. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "The Mauryan Empire",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes edicts?",
                     "options": [
                       "The concept explained in this chapter about edicts",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "Dhamma Mahamatra",
+                      "Brahmi script",
+                      "welfare"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of edicts in history & civics?",
+                    "question": "Why is edicts important in history & civics?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to edicts",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to The Mauryan Empire",
+                      "It is the same as Dhamma Mahamatra",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of edicts?",
+                    "question": "Which of the following is an example of edicts?",
                     "options": [
                       "Rock Edict II mentions medical care for humans and animals.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "Dhamma Mahamatra (an example of a different concept)",
+                      "Brahmi script (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as edicts?",
+                    "options": [
+                      "edicts",
+                      "Dhamma Mahamatra",
+                      "Brahmi script",
+                      "welfare"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "edicts has no real-world applications. (True/False)",
+                    "question": "edicts has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3228,16 +3509,17 @@
                     "question": "Define edicts in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Ashoka's edicts are inscriptions on rocks and pillars found across the subcontinent (from Afghanistan to Karnataka). They communicate his Dhamma: resp"
                   },
                   {
-                    "question": "List any three key features of edicts.",
+                    "question": "List any three key features or characteristics of edicts.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between edicts and Dhamma Mahamatra.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3261,7 +3543,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Rock Edict II mentions medical care for humans and animals.', explain how the concept of edicts applies.",
+                    "question": "Using the example 'Rock Edict II mentions medical care for humans and animals.', explain how the concept of edicts applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Find a map of Ashoka's edict locations and note how widespre...' and explain what it demonstrates about edicts.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3696,15 +3984,58 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: The Golden Age - Gupta Empire Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Trace how the decimal system and zero spread from India to the Arab world and then to Europe.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: zero vs decimal system",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'zero' and 'decimal system'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: zero features",
+                "Right column: decimal system features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
+              "type": "formula_card",
+              "title": "Key Formula: The Golden Age - Gupta Empire",
+              "description": "An illustrated formula/equation card showing: pi ~= 3.1416 (Aryabhata); Decimal place-value notation. Display each formula large and clear, with variable definitions below.",
+              "style": "Clean formula card with large equation and legend",
+              "dimensions": "1200x800",
+              "elements": [
+                "Large, centered formula/equation",
+                "Legend defining each variable/symbol",
+                "Example calculation (optional)",
+                "Subject-themed border/background"
+              ]
+            },
+            {
+              "illustration_id": 5,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include The numeral '0' as a placeholder and number., Aryabhata's calculation of the Earth's circumference..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include The numeral '0' as a placeholder and number., Aryabhata's calculation of the Earth's circumference.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3712,70 +4043,82 @@
             "FAQs": [
               {
                 "question": "What is zero?",
-                "answer": "The Gupta period made foundational contributions: the decimal system and the concept of zero (shunya), which revolutionized mathematics worldwide. Aryabhata (476-550 CE) computed pi to four decimal places, explained eclipses scientifically, and propo..."
+                "answer": "The Gupta period made foundational contributions: the decimal system and the concept of zero (shunya), which revolutionized mathematics worldwide. Aryabhata (476-550 CE) computed pi to four decimal places, explained eclipses scientifically, and proposed the Earth's rotation. Vara."
               },
               {
-                "question": " Why is zero important to learn?",
-                "answer": "zero is fundamental to understanding history & civics because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is zero important to learn?",
+                "answer": "zero is important because it is a foundational idea in history & civics such as The numeral '0' as a placeholder and number.; Aryabhata's calculation of the Earth's circumference.. Without understanding zero, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see zero in everyday life?",
-                "answer": "You can observe zero in many daily activities. For example, The numeral '0' as a placeholder and number.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see zero in everyday life in several ways. Real examples include: The numeral '0' as a placeholder and number.; Aryabhata's calculation of the Earth's circumference.. Once you know what to look for, you will notice zero around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between zero and decimal system?",
-                "answer": "While both zero and decimal system are related to history & civics, they differ in important ways. zero refers to the first concept, whereas decimal system refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between zero and decimal system?",
+                "answer": "zero and decimal system are both important in history & civics, but they are not the same. Both are part of The Golden Age - Gupta Empire. zero focuses on one aspect while decimal system focuses on another, as explained in this chapter. Learning the difference helps you understand The Golden Age - Gupta Empire more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of zero?",
-                "answer": "Sure! The numeral '0' as a placeholder and number. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see zero in action: Trace how the decimal system and zero spread from India to the Arab world and then to Europe. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "The Golden Age - Gupta Empire",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes zero?",
                     "options": [
                       "The concept explained in this chapter about zero",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "decimal system",
+                      "pi",
+                      "Aryabhata"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of zero in history & civics?",
+                    "question": "Why is zero important in history & civics?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to zero",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to The Golden Age - Gupta Empire",
+                      "It is the same as decimal system",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of zero?",
+                    "question": "Which of the following is an example of zero?",
                     "options": [
                       "The numeral '0' as a placeholder and number.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "decimal system (an example of a different concept)",
+                      "pi (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as zero?",
+                    "options": [
+                      "zero",
+                      "decimal system",
+                      "pi",
+                      "Aryabhata"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "zero has no real-world applications. (True/False)",
+                    "question": "zero has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3786,16 +4129,17 @@
                     "question": "Define zero in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "The Gupta period made foundational contributions: the decimal system and the concept of zero (shunya), which revolutionized mathematics worldwide. Ary"
                   },
                   {
-                    "question": "List any three key features of zero.",
+                    "question": "List any three key features or characteristics of zero.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between zero and decimal system.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3819,7 +4163,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'The numeral '0' as a placeholder and number.', explain how the concept of zero applies.",
+                    "question": "Using the example 'The numeral '0' as a placeholder and number.', explain how the concept of zero applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Trace how the decimal system and zero spread from India to t...' and explain what it demonstrates about zero.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -4254,15 +4604,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Rural Local Self Government (Panchayati Raj) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Visit or research your local Gram Panchayat: what are its functions, who is the Sarpanch, and what projects has it undertaken?. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: decentralization vs 73rd Amendment",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'decentralization' and '73rd Amendment'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: decentralization features",
+                "Right column: 73rd Amendment features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Kerala's People's Campaign for Decentralized Planning is a model of successful Panchayati Raj., Over 3 million elected representatives in Panchayats, many of them women..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Kerala's People's Campaign for Decentralized Planning is a model of successful Panchayati Raj., Over 3 million elected representatives in Panchayats, many of them women.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -4270,70 +4649,82 @@
             "FAQs": [
               {
                 "question": "What is decentralization?",
-                "answer": "Panchayati Raj is the heart of democratic decentralization - transferring power from the central/state governments to local bodies. The 73rd Amendment (1992) made it a constitutional right, ensuring regular elections, reservations for SC/ST and women..."
+                "answer": "Panchayati Raj is the heart of democratic decentralization - transferring power from the central/state governments to local bodies. The 73rd Amendment (1992) made it a constitutional right, ensuring regular elections, reservations for SC/ST and women, and a State Election Commiss."
               },
               {
-                "question": " Why is decentralization important to learn?",
-                "answer": "decentralization is fundamental to understanding history & civics because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is decentralization important to learn?",
+                "answer": "decentralization is important because it is a foundational idea in history & civics such as Kerala's People's Campaign for Decentralized Planning is a model of successful Panchayati Raj.; Over 3 million elected representatives in Panchayats, many of them women.. Without understanding decentralization, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see decentralization in everyday life?",
-                "answer": "You can observe decentralization in many daily activities. For example, Kerala's People's Campaign for Decentralized Planning is a model of successful Panchayati Raj.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see decentralization in everyday life in several ways. Real examples include: Kerala's People's Campaign for Decentralized Planning is a model of successful Panchayati Raj.; Over 3 million elected representatives in Panchayats, many of them women.. Once you know what to look for, you will notice decentralization around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between decentralization and 73rd Amendment?",
-                "answer": "While both decentralization and 73rd Amendment are related to history & civics, they differ in important ways. decentralization refers to the first concept, whereas 73rd Amendment refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between decentralization and 73rd Amendment?",
+                "answer": "decentralization and 73rd Amendment are both important in history & civics, but they are not the same. Both are part of Rural Local Self Government (Panchayati Raj). decentralization focuses on one aspect while 73rd Amendment focuses on another, as explained in this chapter. Learning the difference helps you understand Rural Local Self Government (Panchayati Raj) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of decentralization?",
-                "answer": "Sure! Kerala's People's Campaign for Decentralized Planning is a model of successful Panchayati Raj. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see decentralization in action: Visit or research your local Gram Panchayat: what are its functions, who is the Sarpanch, and what projects has it undertaken? Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Rural Local Self Government (Panchayati Raj)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes decentralization?",
                     "options": [
                       "The concept explained in this chapter about decentralization",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "73rd Amendment",
+                      "Gram Sabha",
+                      "reservation"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of decentralization in history & civics?",
+                    "question": "Why is decentralization important in history & civics?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to decentralization",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Rural Local Self Government (Panchayati Raj)",
+                      "It is the same as 73rd Amendment",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of decentralization?",
+                    "question": "Which of the following is an example of decentralization?",
                     "options": [
                       "Kerala's People's Campaign for Decentralized Planning is a model of successful Panchayati Raj.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "73rd Amendment (an example of a different concept)",
+                      "Gram Sabha (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as decentralization?",
+                    "options": [
+                      "decentralization",
+                      "73rd Amendment",
+                      "Gram Sabha",
+                      "reservation"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "decentralization has no real-world applications. (True/False)",
+                    "question": "decentralization has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -4344,16 +4735,17 @@
                     "question": "Define decentralization in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Panchayati Raj is the heart of democratic decentralization - transferring power from the central/state governments to local bodies. The 73rd Amendment"
                   },
                   {
-                    "question": "List any three key features of decentralization.",
+                    "question": "List any three key features or characteristics of decentralization.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between decentralization and 73rd Amendment.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -4377,7 +4769,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Kerala's People's Campaign for Decentralized Planning is a model of successful Panchayati Raj.', explain how the concept of decentralization applies.",
+                    "question": "Using the example 'Kerala's People's Campaign for Decentralized Planning is a model of successful Panchayati Raj.', explain how the concept of decentralization applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Visit or research your local Gram Panchayat: what are its fu...' and explain what it demonstrates about decentralization.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -4812,15 +5210,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Urban Local Self Government (Municipal Corporations) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Research one urban challenge in your city and propose how the Municipal Corporation could address it.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: urbanization vs pollution",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'urbanization' and 'pollution'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: urbanization features",
+                "Right column: pollution features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Delhi's air pollution in winter; Mumbai's flooding during monsoons., Swachh Bharat Mission improved sanitation and reduced open defecation..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Delhi's air pollution in winter; Mumbai's flooding during monsoons., Swachh Bharat Mission improved sanitation and reduced open defecation.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -4828,70 +5255,82 @@
             "FAQs": [
               {
                 "question": "What is urbanization?",
-                "answer": "India's cities face rapid urbanization, with over 30% of the population now urban. Challenges include traffic congestion, air and water pollution, inadequate water supply and sanitation, slum development, and waste management. Urban Local Bodies (Mun..."
+                "answer": "India's cities face rapid urbanization, with over 30% of the population now urban. Challenges include traffic congestion, air and water pollution, inadequate water supply and sanitation, slum development, and waste management. Urban Local Bodies (Municipal Corporations) are taske."
               },
               {
-                "question": " Why is urbanization important to learn?",
-                "answer": "urbanization is fundamental to understanding history & civics because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is urbanization important to learn?",
+                "answer": "urbanization is important because it is a foundational idea in history & civics such as Delhi's air pollution in winter; Mumbai's flooding during monsoons.; Swachh Bharat Mission improved sanitation and reduced open defecation.. Without understanding urbanization, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see urbanization in everyday life?",
-                "answer": "You can observe urbanization in many daily activities. For example, Delhi's air pollution in winter; Mumbai's flooding during monsoons.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see urbanization in everyday life in several ways. Real examples include: Delhi's air pollution in winter; Mumbai's flooding during monsoons.; Swachh Bharat Mission improved sanitation and reduced open defecation.. Once you know what to look for, you will notice urbanization around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between urbanization and pollution?",
-                "answer": "While both urbanization and pollution are related to history & civics, they differ in important ways. urbanization refers to the first concept, whereas pollution refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between urbanization and pollution?",
+                "answer": "urbanization and pollution are both important in history & civics, but they are not the same. Both are part of Urban Local Self Government (Municipal Corporations). urbanization focuses on one aspect while pollution focuses on another, as explained in this chapter. Learning the difference helps you understand Urban Local Self Government (Municipal Corporations) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of urbanization?",
-                "answer": "Sure! Delhi's air pollution in winter; Mumbai's flooding during monsoons. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see urbanization in action: Research one urban challenge in your city and propose how the Municipal Corporation could address it. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Urban Local Self Government (Municipal Corporations)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes urbanization?",
                     "options": [
                       "The concept explained in this chapter about urbanization",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "pollution",
+                      "waste management",
+                      "Smart Cities"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of urbanization in history & civics?",
+                    "question": "Why is urbanization important in history & civics?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to urbanization",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Urban Local Self Government (Municipal Corporations)",
+                      "It is the same as pollution",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of urbanization?",
+                    "question": "Which of the following is an example of urbanization?",
                     "options": [
                       "Delhi's air pollution in winter; Mumbai's flooding during monsoons.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "pollution (an example of a different concept)",
+                      "waste management (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as urbanization?",
+                    "options": [
+                      "urbanization",
+                      "pollution",
+                      "waste management",
+                      "Smart Cities"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "urbanization has no real-world applications. (True/False)",
+                    "question": "urbanization has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -4902,16 +5341,17 @@
                     "question": "Define urbanization in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "India's cities face rapid urbanization, with over 30% of the population now urban. Challenges include traffic congestion, air and water pollution, ina"
                   },
                   {
-                    "question": "List any three key features of urbanization.",
+                    "question": "List any three key features or characteristics of urbanization.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between urbanization and pollution.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -4935,7 +5375,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Delhi's air pollution in winter; Mumbai's flooding during monsoons.', explain how the concept of urbanization applies.",
+                    "question": "Using the example 'Delhi's air pollution in winter; Mumbai's flooding during monsoons.', explain how the concept of urbanization applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Research one urban challenge in your city and propose how th...' and explain what it demonstrates about urbanization.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"

@@ -741,7 +741,7 @@ def build_audio_narration(topic: dict, chapter_title: str, subject_key: str) -> 
 # ===========================================================================
 
 def build_illustrations(topic: dict, chapter_title: str, subject_key: str) -> list:
-    """Production-ready illustration briefs."""
+    """Production-ready illustration briefs — cover, labeled diagrams, process diagram, comparison, infographic."""
     concepts = topic.get("key_concepts", [])
     if isinstance(concepts, str):
         concepts = [c.strip() for c in concepts.split(",") if c.strip()]
@@ -753,58 +753,129 @@ def build_illustrations(topic: dict, chapter_title: str, subject_key: str) -> li
     examples = topic.get("examples", [])
     if isinstance(examples, str):
         examples = [examples]
+    experiment = topic.get("experiment", "")
+    formulas = topic.get("formulas", [])
+    if isinstance(formulas, str):
+        formulas = [f.strip() for f in formulas.split(";") if f.strip()]
 
-    illustrations = [
-        {
-            "illustration_id": 1,
-            "type": "cover",
-            "title": f"Cover: {chapter_title}",
-            "description": f"A vibrant, child-friendly cover illustration for the topic '{chapter_title}'. "
-                          f"Include visual metaphors related to {subject_lower(subject_key)} and the key concept '{concepts[0] if concepts else chapter_title}'. "
-                          f"Use bright, engaging colors that appeal to 11-12 year olds.",
-            "style": "Flat vector illustration, colorful, clean lines",
-            "dimensions": "1920x1080 (landscape) or 1080x1920 (vertical)",
-            "elements": [
-                "Topic title prominently displayed",
-                "Subject-themed background",
-                "Friendly mascot or character (optional)",
-                "ICSE Class 6 branding"
-            ]
-        },
-    ]
+    illustrations = []
+    ill_id = 1
 
-    for i, (term, desc) in enumerate(defs[:4], start=2):
+    # 1. Cover illustration
+    illustrations.append({
+        "illustration_id": ill_id,
+        "type": "cover",
+        "title": f"Cover: {chapter_title}",
+        "description": f"A vibrant, child-friendly cover illustration for the topic '{chapter_title}'. "
+                      f"Include visual metaphors related to {subject_lower(subject_key)} and the key concept '{concepts[0] if concepts else chapter_title}'. "
+                      f"Use bright, engaging colors that appeal to 11-12 year olds.",
+        "style": "Flat vector illustration, colorful, clean lines",
+        "dimensions": "1920x1080 (landscape) or 1080x1920 (vertical)",
+        "elements": [
+            "Topic title prominently displayed",
+            "Subject-themed background",
+            "Friendly mascot or character (optional)",
+            "ICSE Class 6 branding"
+        ]
+    })
+    ill_id += 1
+
+    # 2. Labeled diagram for each key definition (up to 4)
+    for term, desc in defs[:4]:
+        if isinstance(desc, str):
+            illustrations.append({
+                "illustration_id": ill_id,
+                "type": "labeled_diagram",
+                "title": f"Diagram: {term}",
+                "description": f"An educational labeled diagram illustrating '{term}'. {desc} "
+                              f"Show the main structure/components with clear labels and callouts. "
+                              f"Use color coding to distinguish different parts.",
+                "style": "Educational diagram, clean and labeled, color-coded",
+                "dimensions": "1200x800",
+                "elements": [
+                    f"Central subject: {term}",
+                    "Labeled parts with leader lines",
+                    "Brief descriptions next to each label",
+                    "Color-coded sections for clarity"
+                ]
+            })
+            ill_id += 1
+
+    # 3. Process/flow diagram (if experiment or steps exist)
+    if experiment:
         illustrations.append({
-            "illustration_id": i,
-            "type": "diagram",
-            "title": f"Diagram: {term}",
-            "description": f"An educational diagram illustrating '{term}'. {desc} "
-                          f"Use labels, arrows, and clear visual hierarchy to explain the concept.",
-            "style": "Educational diagram, clean and labeled",
-            "dimensions": "1200x800",
+            "illustration_id": ill_id,
+            "type": "process_diagram",
+            "title": f"Process: {chapter_title} Experiment",
+            "description": f"A step-by-step process/flow diagram showing the experiment: {experiment}. "
+                          f"Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+            "style": "Flowchart / step diagram, numbered, with arrows",
+            "dimensions": "1600x900",
             "elements": [
-                f"Central concept: {term}",
-                "Supporting elements with labels",
-                "Arrows showing relationships/processes",
-                "Color-coded sections"
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
             ]
         })
+        ill_id += 1
 
+    # 4. Comparison diagram (if multiple concepts)
+    if len(concepts) > 1:
+        illustrations.append({
+            "illustration_id": ill_id,
+            "type": "comparison_diagram",
+            "title": f"Comparison: {concepts[0]} vs {concepts[1]}",
+            "description": f"A side-by-side comparison diagram showing the differences and similarities between "
+                          f"'{concepts[0]}' and '{concepts[1]}'. Use a two-column layout with a Venn diagram or table.",
+            "style": "Two-column comparison or Venn diagram",
+            "dimensions": "1400x900",
+            "elements": [
+                f"Left column: {concepts[0]} features",
+                f"Right column: {concepts[1]} features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+            ]
+        })
+        ill_id += 1
+
+    # 5. Formula/equation illustration (science/math subjects)
+    if formulas:
+        illustrations.append({
+            "illustration_id": ill_id,
+            "type": "formula_card",
+            "title": f"Key Formula: {chapter_title}",
+            "description": f"An illustrated formula/equation card showing: {'; '.join(formulas[:3])}. "
+                          f"Display each formula large and clear, with variable definitions below.",
+            "style": "Clean formula card with large equation and legend",
+            "dimensions": "1200x800",
+            "elements": [
+                "Large, centered formula/equation",
+                "Legend defining each variable/symbol",
+                "Example calculation (optional)",
+                "Subject-themed border/background"
+            ]
+        })
+        ill_id += 1
+
+    # 6. Real-world examples infographic
     if examples:
         illustrations.append({
-            "illustration_id": len(illustrations) + 1,
+            "illustration_id": ill_id,
             "type": "infographic",
             "title": "Real-World Examples",
             "description": f"An infographic showing real-world examples of the concept. "
-                          f"Include {', '.join(str(e) for e in examples[:2])}.",
-            "style": "Infographic style, icon-based",
+                          f"Include {', '.join(str(e) for e in examples[:3])}. Use icons and short captions.",
+            "style": "Infographic style, icon-based, vertical",
             "dimensions": "1080x1920 (vertical for social/mobile)",
             "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
             ]
         })
+        ill_id += 1
 
     return illustrations
 
@@ -813,8 +884,17 @@ def build_illustrations(topic: dict, chapter_title: str, subject_key: str) -> li
 # IMPORTANT KEY POINTS (nested section)
 # ===========================================================================
 
+def _clean(s: str) -> str:
+    """Clean up a definition/explanation string for use in answers."""
+    if not s:
+        return ""
+    s = s.strip()
+    # Remove leading "X is/are" redundancy if answer already starts with concept
+    return s
+
+
 def build_faqs(topic: dict, chapter_title: str, subject_key: str) -> list:
-    """Generate 5 substantive FAQs aligned with learning objectives."""
+    """Generate 5 substantive FAQs with detailed, topic-specific answers drawn from definitions/content."""
     concepts = topic.get("key_concepts", [])
     if isinstance(concepts, str):
         concepts = [c.strip() for c in concepts.split(",") if c.strip()]
@@ -822,66 +902,143 @@ def build_faqs(topic: dict, chapter_title: str, subject_key: str) -> list:
     definitions = topic.get("definitions", {})
     if isinstance(definitions, dict):
         term_list = list(definitions.keys())
+        defs_dict = definitions
     else:
         term_list = []
+        defs_dict = {}
     examples = topic.get("examples", [])
     if isinstance(examples, str):
         examples = [examples]
+    experiment = topic.get("experiment", "")
+
+    first_concept = concepts[0] if concepts else chapter_title
+
+    # FAQ 1: What is it? — use the actual definition if available, else detailed content
+    if first_concept in defs_dict and isinstance(defs_dict[first_concept], str) and defs_dict[first_concept].strip():
+        def_text = defs_dict[first_concept].strip()
+        # Ensure it reads as a full answer
+        if not def_text.endswith("."):
+            def_text += "."
+        answer1 = f"{first_concept} means {def_text}"
+        if detailed and detailed not in def_text:
+            answer1 += f" In this chapter on {chapter_title}, it is explained as: {detailed[:180].strip()}."
+    elif detailed:
+        answer1 = detailed[:280].strip()
+        if not answer1.endswith("."):
+            answer1 += "."
+    else:
+        answer1 = f"{first_concept} is a key concept in {subject_lower(subject_key)} that is covered in this chapter on {chapter_title}."
+
+    # FAQ 2: Why important? — connect to subject and real life concretely
+    if examples:
+        ex_phrase = " such as " + "; ".join(str(e) for e in examples[:2]) + "."
+    else:
+        ex_phrase = " in the study of " + subject_lower(subject_key) + "."
+    answer2 = (
+        f"{first_concept} is important because it is a foundational idea in {subject_lower(subject_key)}{ex_phrase} "
+        f"Without understanding {first_concept}, it becomes difficult to grasp later topics that build on it. "
+        f"Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
+    )
+
+    # FAQ 3: Everyday life — concrete examples from the topic
+    if examples:
+        ex_list = "; ".join(str(e) for e in examples[:3])
+        answer3 = (
+            f"You can see {first_concept} in everyday life in several ways. "
+            f"Real examples include: {ex_list}. "
+            f"Once you know what to look for, you will notice {first_concept} around you — at home, in nature, and in everyday objects."
+        )
+    elif detailed:
+        answer3 = (
+            f"{first_concept} appears in many everyday situations. "
+            f"From the content of this topic ({detailed[:120].strip()}...), you can find examples in your daily routine. "
+            f"Try observing your surroundings to spot {first_concept} in action."
+        )
+    else:
+        answer3 = (
+            f"{first_concept} appears in many everyday situations. "
+            f"Think about your daily routine and the world around you — {first_concept} plays a role in many of them. "
+            f"Try observing your surroundings with this concept in mind!"
+        )
 
     faqs = [
-        {
-            "question": f"What is {concepts[0] if concepts else chapter_title}?",
-            "answer": detailed[:250] + ("..." if len(detailed) > 250 else "") or f"{concepts[0] if concepts else chapter_title} is a key concept in {subject_lower(subject_key)} covered in this chapter."
-        },
-        {
-            "question": f" Why is {concepts[0] if concepts else chapter_title} important to learn?",
-            "answer": f"{concepts[0] if concepts else chapter_title} is fundamental to understanding {subject_lower(subject_key)} because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
-        },
-        {
-            "question": f"Where do we see {concepts[0] if concepts else chapter_title} in everyday life?",
-            "answer": (
-                f"You can observe {concepts[0] if concepts else chapter_title} in many daily activities. "
-                + (f"For example, {examples[0]}. " if examples else "")
-                + "Pay attention to your surroundings and you'll find examples everywhere!"
-            )
-        },
+        {"question": f"What is {first_concept}?", "answer": answer1},
+        {"question": f"Why is {first_concept} important to learn?", "answer": answer2},
+        {"question": f"Where do we see {first_concept} in everyday life?", "answer": answer3},
     ]
 
+    # FAQ 4: Difference between two concepts — use actual definitions
     if len(concepts) > 1:
-        faqs.append({
-            "question": f" What is the difference between {concepts[0]} and {concepts[1]}?",
-            "answer": (
-                f"While both {concepts[0]} and {concepts[1]} are related to {subject_lower(subject_key)}, "
-                f"they differ in important ways. {concepts[0]} refers to {term_list[0] if term_list else 'the first concept'}, "
-                f"whereas {concepts[1]} refers to {term_list[1] if len(term_list) > 1 else 'a related but distinct concept'}. "
-                "Understanding both helps you build a complete picture of the topic."
-            )
-        })
-
-    faqs.append({
-        "question": f"Can you give a simple example of {concepts[0] if concepts else chapter_title}?",
-        "answer": (
-            f"Sure! {examples[0] if examples else 'A simple example is observing the concept in action around you.'} "
-            "This shows how the concept applies in a real situation."
+        c1, c2 = concepts[0], concepts[1]
+        d1 = defs_dict.get(c1, "").strip() if c1 in defs_dict else ""
+        d2 = defs_dict.get(c2, "").strip() if c2 in defs_dict else ""
+        diff = ""
+        if d1 and d2:
+            diff = f"{c1} means {d1} In contrast, {c2} means {d2}"
+        elif d1:
+            diff = f"{c1} means {d1} {c2}, on the other hand, is a related but distinct idea covered in this topic."
+        elif detailed:
+            diff = f"Both are part of {chapter_title}. {c1} focuses on one aspect while {c2} focuses on another, as explained in this chapter."
+        answer4 = (
+            f"{c1} and {c2} are both important in {subject_lower(subject_key)}, but they are not the same. {diff} "
+            f"Learning the difference helps you understand {chapter_title} more deeply and avoid confusing the two."
         )
-    })
+        faqs.append({"question": f"What is the difference between {c1} and {c2}?", "answer": answer4})
+    elif term_list and len(term_list) > 1:
+        d1 = defs_dict.get(term_list[0], "").strip() if term_list[0] in defs_dict else ""
+        d2 = defs_dict.get(term_list[1], "").strip() if term_list[1] in defs_dict else ""
+        diff = ""
+        if d1 and d2:
+            diff = f"{d1} {d2}"
+        answer4 = (
+            f"{term_list[0]} and {term_list[1]} are related concepts in {subject_lower(subject_key)}. "
+            + (f"{diff} " if diff else f"{term_list[0]} refers to one aspect of {chapter_title}, while {term_list[1]} refers to another. ")
+            + "Understanding both gives you a complete picture of the topic."
+        )
+        faqs.append({"question": f"What is the difference between {term_list[0]} and {term_list[1]}?", "answer": answer4})
+
+    # FAQ 5: Simple example / experiment — concrete
+    if experiment:
+        answer5 = (
+            f"Here's a simple way to see {first_concept} in action: {experiment} "
+            f"Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
+        )
+    elif examples:
+        answer5 = (
+            f"Sure! A simple example is: {examples[0]}. "
+            f"This shows how {first_concept} works in a real situation you can relate to."
+        )
+    else:
+        answer5 = (
+            f"Sure! Think about everyday situations related to {chapter_title}. "
+            f"{first_concept} shows up in many common activities — observe your surroundings to find examples."
+        )
+    faqs.append({"question": f"Can you give a simple example of {first_concept}?", "answer": answer5})
 
     return faqs
 
 
 def build_question_bank(topic: dict, chapter_title: str, subject_key: str) -> dict:
-    """Generate a substantive 10-question bank aligned with Bloom's levels."""
+    """Generate a substantive question bank aligned with Bloom's levels.
+    MCQ distractors are drawn from actual concepts in the topic (not generic filler).
+    """
     concepts = topic.get("key_concepts", [])
     if isinstance(concepts, str):
         concepts = [c.strip() for c in concepts.split(",") if c.strip()]
+    detailed = topic.get("detailed_content", "")
     definitions = topic.get("definitions", {})
     if isinstance(definitions, dict):
         defs = list(definitions.items())
+        defs_dict = definitions
     else:
         defs = []
+        defs_dict = {}
     examples = topic.get("examples", [])
     if isinstance(examples, str):
         examples = [examples]
+    experiment = topic.get("experiment", "")
+
+    first_concept = concepts[0] if concepts else chapter_title
 
     questions = {
         "multiple_choice": [],
@@ -891,83 +1048,155 @@ def build_question_bank(topic: dict, chapter_title: str, subject_key: str) -> di
         "application": []
     }
 
-    # MCQs (3-4 options, aligned to Remember/Understand/Apply)
-    if concepts:
+    # --- Build a pool of plausible distractors from other concepts/terms in the topic ---
+    distractor_pool = [c for c in concepts[1:5]] + [t for t in list(defs_dict.keys())[1:5]]
+    distractor_pool = [d for d in distractor_pool if d != first_concept]
+
+    def distractor(i):
+        """Return a topic-relevant distractor, or a generic-but-plausible one."""
+        if distractor_pool and i < len(distractor_pool):
+            return distractor_pool[i]
+        generic = [
+            f"A concept from a different chapter of {subject_lower(subject_key)}",
+            f"An unrelated term not covered in this topic",
+            "A term from a completely different subject",
+        ]
+        return generic[i % len(generic)]
+
+    # --- MCQs (3-4 options each, distractors from topic) ---
+    # MCQ 1: Definition recall
+    questions["multiple_choice"].append({
+        "question": f"Which of the following best describes {first_concept}?",
+        "options": [
+            _clean(defs_dict.get(first_concept, "")) if first_concept in defs_dict else f"The concept explained in this chapter about {first_concept}",
+            distractor(0),
+            distractor(1),
+            distractor(2)
+        ],
+        "correct_answer": 0,
+        "difficulty": "easy",
+        "bloom_level": "Remember"
+    })
+
+    # MCQ 2: Understanding significance
+    questions["multiple_choice"].append({
+        "question": f"Why is {first_concept} important in {subject_lower(subject_key)}?",
+        "options": [
+            f"It is a foundational concept that helps explain other ideas related to {chapter_title}",
+            f"It is the same as {distractor(0) if distractor_pool else 'another unrelated term'}",
+            "It has no significance in the subject",
+            "It is only a historical term with no modern use"
+        ],
+        "correct_answer": 0,
+        "difficulty": "medium",
+        "bloom_level": "Understand"
+    })
+
+    # MCQ 3: Application / example
+    if examples:
         questions["multiple_choice"].append({
-            "question": f"Which of the following best describes {concepts[0]}?",
+            "question": f"Which of the following is an example of {first_concept}?",
             "options": [
-                f"The concept explained in this chapter about {concepts[0]}",
-                "An unrelated concept from a different topic",
-                "A completely different subject",
+                str(examples[0]),
+                distractor(0) + " (an example of a different concept)",
+                distractor(1) + " (unrelated to this topic)",
                 "None of the above"
             ],
             "correct_answer": 0,
-            "difficulty": "easy",
-            "bloom_level": "Remember"
+            "difficulty": "medium",
+            "bloom_level": "Apply"
         })
+    elif concepts:
         questions["multiple_choice"].append({
-            "question": f"What is the significance of {concepts[0]} in {subject_lower(subject_key)}?",
+            "question": f"Which statement about {first_concept} is correct?",
             "options": [
-                f"It is a fundamental concept that explains many phenomena related to {concepts[0]}",
-                "It has no practical significance",
-                "It is only theoretical and never observed",
-                "It is unrelated to the subject"
+                f"{first_concept} is related to {chapter_title} and is important in {subject_lower(subject_key)}",
+                f"{first_concept} is the same as {distractor(0) if distractor_pool else 'an unrelated term'}",
+                f"{first_concept} has no connection to {subject_lower(subject_key)}",
+                "None of the above"
             ],
             "correct_answer": 0,
             "difficulty": "medium",
             "bloom_level": "Understand"
         })
-        if examples:
-            questions["multiple_choice"].append({
-                "question": f"Which of these is an example of {concepts[0]}?",
-                "options": [
-                    f"{examples[0]}",
-                    "A completely unrelated phenomenon",
-                    "Something from a different subject",
-                    "None of the above"
-                ],
-                "correct_answer": 0,
-                "difficulty": "medium",
-                "bloom_level": "Apply"
-            })
 
-    # True/False (factual recall, avoid absolutes)
-    for term, desc in defs[:2]:
-        questions["true_false"].append({
-            "question": f"{desc} (True/False)",
-            "correct_answer": "True",
-            "difficulty": "medium",
-            "bloom_level": "Remember"
-        })
-    questions["true_false"].append({
-        "question": f"{concepts[0] if concepts else chapter_title} has no real-world applications. (True/False)",
-        "correct_answer": "False",
-        "difficulty": "easy",
-        "bloom_level": "Understand"
-    })
-
-    # Short answer (recall + application)
-    if concepts:
-        questions["short_answer"].append({
-            "question": f"Define {concepts[0]} in your own words.",
-            "expected_length": "2-3 sentences",
-            "difficulty": "easy",
-            "bloom_level": "Remember"
-        })
-        questions["short_answer"].append({
-            "question": f"List any three key features of {concepts[0] if concepts else chapter_title}.",
-            "expected_length": "Bullet points",
-            "difficulty": "easy",
-            "bloom_level": "Remember"
-        })
-        questions["short_answer"].append({
-            "question": f"Explain the difference between two related concepts in this topic.",
-            "expected_length": "3-4 sentences",
+    # MCQ 4: Comparison (if multiple concepts)
+    if len(concepts) > 1:
+        questions["multiple_choice"].append({
+            "question": f"Which of these is NOT the same as {concepts[0]}?",
+            "options": [
+                concepts[0],
+                concepts[1] if len(concepts) > 1 else distractor(0),
+                concepts[2] if len(concepts) > 2 else distractor(1),
+                distractor(0) if len(concepts) <= 2 else concepts[3] if len(concepts) > 3 else distractor(2)
+            ],
+            "correct_answer": 1,
             "difficulty": "medium",
             "bloom_level": "Analyze"
         })
 
-    # Long answer (synthesis/evaluation)
+    # --- True/False (factual recall from definitions, avoid absolutes) ---
+    tf_count = 0
+    for term, desc in defs[:2]:
+        if isinstance(desc, str) and desc.strip():
+            questions["true_false"].append({
+                "question": f"{desc.strip()} (True/False)",
+                "correct_answer": "True",
+                "difficulty": "medium",
+                "bloom_level": "Remember"
+            })
+            tf_count += 1
+    # Add a false statement based on a common misconception
+    questions["true_false"].append({
+        "question": f"{first_concept} has no real-world applications and is only a theoretical idea. (True/False)",
+        "correct_answer": "False",
+        "difficulty": "easy",
+        "bloom_level": "Understand"
+    })
+    tf_count += 1
+    # Add another true statement if available
+    if len(defs) > 2:
+        term, desc = defs[2]
+        if isinstance(desc, str) and desc.strip():
+            questions["true_false"].append({
+                "question": f"{desc.strip()} (True/False)",
+                "correct_answer": "True",
+                "difficulty": "medium",
+                "bloom_level": "Remember"
+            })
+            tf_count += 1
+
+    # --- Short answer (recall + application) ---
+    if concepts:
+        questions["short_answer"].append({
+            "question": f"Define {first_concept} in your own words.",
+            "expected_length": "2-3 sentences",
+            "difficulty": "easy",
+            "bloom_level": "Remember",
+            "sample_answer": defs_dict.get(first_concept, "") if first_concept in defs_dict else detailed[:150]
+        })
+        questions["short_answer"].append({
+            "question": f"List any three key features or characteristics of {first_concept}.",
+            "expected_length": "Bullet points",
+            "difficulty": "easy",
+            "bloom_level": "Remember"
+        })
+        if len(concepts) > 1:
+            questions["short_answer"].append({
+                "question": f"Explain the difference between {concepts[0]} and {concepts[1]}.",
+                "expected_length": "3-4 sentences",
+                "difficulty": "medium",
+                "bloom_level": "Analyze"
+            })
+        else:
+            questions["short_answer"].append({
+                "question": f"Explain why {first_concept} is important in {subject_lower(subject_key)}.",
+                "expected_length": "3-4 sentences",
+                "difficulty": "medium",
+                "bloom_level": "Understand"
+            })
+
+    # --- Long answer (synthesis/evaluation) ---
     questions["long_answer"].append({
         "question": f"Explain {chapter_title} in detail with suitable examples.",
         "expected_length": "150-200 words",
@@ -976,23 +1205,30 @@ def build_question_bank(topic: dict, chapter_title: str, subject_key: str) -> di
         "bloom_level": "Evaluate"
     })
     questions["long_answer"].append({
-        "question": f"Describe the importance of {concepts[0] if concepts else chapter_title} in {subject_lower(subject_key)} with real-life examples.",
+        "question": f"Describe the importance of {first_concept} in {subject_lower(subject_key)} with real-life examples.",
         "expected_length": "200-250 words",
         "difficulty": "hard",
         "marks": 5,
         "bloom_level": "Evaluate"
     })
 
-    # Application (create/apply)
+    # --- Application (create/apply) ---
     if examples:
         questions["application"].append({
-            "question": f"Using the example of '{examples[0]}', explain how the concept of {concepts[0] if concepts else chapter_title} applies.",
+            "question": f"Using the example '{examples[0]}', explain how the concept of {first_concept} applies.",
+            "difficulty": "hard",
+            "marks": 5,
+            "bloom_level": "Apply"
+        })
+    if experiment:
+        questions["application"].append({
+            "question": f"Describe the experiment '{experiment[:60]}...' and explain what it demonstrates about {first_concept}.",
             "difficulty": "hard",
             "marks": 5,
             "bloom_level": "Apply"
         })
     questions["application"].append({
-        "question": f"Think of a situation in your daily life where {concepts[0] if concepts else chapter_title} is relevant. Describe it and explain the connection.",
+        "question": f"Think of a situation in your daily life where {first_concept} is relevant. Describe it and explain the connection.",
         "difficulty": "hard",
         "marks": 5,
         "bloom_level": "Create"

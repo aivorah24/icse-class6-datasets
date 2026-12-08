@@ -358,15 +358,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: वयं वर्णमालां पठामः (Vayam Varnamalaṃ Paṭhāmaḥ) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: वर्णमालां पट्टिकायां लिखत — स्वराः एके स्तम्भे, व्यञ्जनानि अन्ये स्तम्भे। ततः स्वरसहकृतानि व्यञ्जनानि पठत — क, का, कि, कू, कृ।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: स्वराः vs व्यञ्जनानि",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'स्वराः' and 'व्यञ्जनानि'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: स्वराः features",
+                "Right column: व्यञ्जनानि features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include अ+क = क, आ+क = का.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include अ+क = क, आ+क = का, इ+क = कि. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -374,70 +403,82 @@
             "FAQs": [
               {
                 "question": "What is स्वराः?",
-                "answer": "वर्णमाला संसकृतस्य आधारः अस्ति। स्वराः (अ आ इ ई उ ऊ ऋ ॠ ए ऐ ओ औ अं अः) एव ध्वनयः येन वचनं भवति। व्यञ्जनानि (कवर्गात् हपर्यन्तानि) स्वरसहकृतानि भवति। एतानां ज्ञानेन वयं संसकृतं पठितुं, लिखितुं, वदितुं शक्यम्। संसकृतं 'देवभाषा' इति उच्यते — एतस्य उच्चा..."
+                "answer": "वर्णमाला संसकृतस्य आधारः अस्ति। स्वराः (अ आ इ ई उ ऊ ऋ ॠ ए ऐ ओ औ अं अः) एव ध्वनयः येन वचनं भवति। व्यञ्जनानि (कवर्गात् हपर्यन्तानि) स्वरसहकृतानि भवति। एतानां ज्ञानेन वयं संसकृतं पठितुं, लिखितुं, वदितुं शक्यम्। संसकृतं 'देवभाषा' इति उच्यते — एतस्य उच्चारणं शुद्धं भवति।."
               },
               {
-                "question": " Why is स्वराः important to learn?",
-                "answer": "स्वराः is fundamental to understanding sanskrit because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is स्वराः important to learn?",
+                "answer": "स्वराः is important because it is a foundational idea in sanskrit such as अ+क = क; आ+क = का. Without understanding स्वराः, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see स्वराः in everyday life?",
-                "answer": "You can observe स्वराः in many daily activities. For example, अ+क = क. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see स्वराः in everyday life in several ways. Real examples include: अ+क = क; आ+क = का; इ+क = कि. Once you know what to look for, you will notice स्वराः around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between स्वराः and व्यञ्जनानि?",
-                "answer": "While both स्वराः and व्यञ्जनानि are related to sanskrit, they differ in important ways. स्वराः refers to the first concept, whereas व्यञ्जनानि refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between स्वराः and व्यञ्जनानि?",
+                "answer": "स्वराः and व्यञ्जनानि are both important in sanskrit, but they are not the same. Both are part of वयं वर्णमालां पठामः (Vayam Varnamalaṃ Paṭhāmaḥ). स्वराः focuses on one aspect while व्यञ्जनानि focuses on another, as explained in this chapter. Learning the difference helps you understand वयं वर्णमालां पठामः (Vayam Varnamalaṃ Paṭhāmaḥ) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of स्वराः?",
-                "answer": "Sure! अ+क = क This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see स्वराः in action: वर्णमालां पट्टिकायां लिखत — स्वराः एके स्तम्भे, व्यञ्जनानि अन्ये स्तम्भे। ततः स्वरसहकृतानि व्यञ्जनानि पठत — क, का, कि, कू, कृ। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "वयं वर्णमालां पठामः (Vayam Varnamalaṃ Paṭhāmaḥ)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes स्वराः?",
                     "options": [
                       "The concept explained in this chapter about स्वराः",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "व्यञ्जनानि",
+                      "मातृकालिपि",
+                      "शुद्धध्वनयः"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of स्वराः in sanskrit?",
+                    "question": "Why is स्वराः important in sanskrit?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to स्वराः",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to वयं वर्णमालां पठामः (Vayam Varnamalaṃ Paṭhāmaḥ)",
+                      "It is the same as व्यञ्जनानि",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of स्वराः?",
+                    "question": "Which of the following is an example of स्वराः?",
                     "options": [
                       "अ+क = क",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "व्यञ्जनानि (an example of a different concept)",
+                      "मातृकालिपि (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as स्वराः?",
+                    "options": [
+                      "स्वराः",
+                      "व्यञ्जनानि",
+                      "मातृकालिपि",
+                      "शुद्धध्वनयः"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "स्वराः has no real-world applications. (True/False)",
+                    "question": "स्वराः has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -448,16 +489,17 @@
                     "question": "Define स्वराः in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "वर्णमाला संसकृतस्य आधारः अस्ति। स्वराः (अ आ इ ई उ ऊ ऋ ॠ ए ऐ ओ औ अं अः) एव ध्वनयः येन वचनं भवति। व्यञ्जनानि (कवर्गात् हपर्यन्तानि) स्वरसहकृतानि भवति। ए"
                   },
                   {
-                    "question": "List any three key features of स्वराः.",
+                    "question": "List any three key features or characteristics of स्वराः.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between स्वराः and व्यञ्जनानि.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -481,7 +523,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'अ+क = क', explain how the concept of स्वराः applies.",
+                    "question": "Using the example 'अ+क = क', explain how the concept of स्वराः applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'वर्णमालां पट्टिकायां लिखत — स्वराः एके स्तम्भे, व्यञ्जनानि अ...' and explain what it demonstrates about स्वराः.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -916,15 +964,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: संयुक्त-व्यञ्जनानि (Saṃyukta-Vyañjanāni) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: पञ्चानि संयुक्तव्यञ्जनानि पट्टिकायां लिखत — क्त, त्र, श्र, ज्ञ, क्ष। ततः पदानि रचयत — गतः, त्रिभुज, श्रम, ज्ञान, क्षत्रिय।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: संयुक्तव्यञ्जनानि vs हलन्तः",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'संयुक्तव्यञ्जनानि' and 'हलन्तः'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: संयुक्तव्यञ्जनानि features",
+                "Right column: हलन्तः features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include क्त = क् + त (रामः गतः), श्र = श + र (श्रमः).",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include क्त = क् + त (रामः गतः), श्र = श + र (श्रमः), ज्ञ = ज + ञ (ज्ञानम्). Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -932,70 +1009,82 @@
             "FAQs": [
               {
                 "question": "What is संयुक्तव्यञ्जनानि?",
-                "answer": "संयुक्तव्यञ्जनानि संसकृतपदरचनायां महत् भूमिकां निभर्ति। द्वौ व्यञ्जनौ मिलित्वा नूतनं ध्वनिं जनयति — क्त (कृत), त्र (त्रि), श्र (श्रम)। एतानि पदरचनायां, संधौ, विकारे च उपयुज्यते। हलन्तस्य सहाय्येन व्यञ्जनानि स्वररहितानि भवति, ततः संयुग्मनं भवति।"
+                "answer": "संयुक्तव्यञ्जनानि संसकृतपदरचनायां महत् भूमिकां निभर्ति। द्वौ व्यञ्जनौ मिलित्वा नूतनं ध्वनिं जनयति — क्त (कृत), त्र (त्रि), श्र (श्रम)। एतानि पदरचनायां, संधौ, विकारे च उपयुज्यते। हलन्तस्य सहाय्येन व्यञ्जनानि स्वररहितानि भवति, ततः संयुग्मनं भवति।."
               },
               {
-                "question": " Why is संयुक्तव्यञ्जनानि important to learn?",
-                "answer": "संयुक्तव्यञ्जनानि is fundamental to understanding sanskrit because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is संयुक्तव्यञ्जनानि important to learn?",
+                "answer": "संयुक्तव्यञ्जनानि is important because it is a foundational idea in sanskrit such as क्त = क् + त (रामः गतः); श्र = श + र (श्रमः). Without understanding संयुक्तव्यञ्जनानि, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see संयुक्तव्यञ्जनानि in everyday life?",
-                "answer": "You can observe संयुक्तव्यञ्जनानि in many daily activities. For example, क्त = क् + त (रामः गतः). Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see संयुक्तव्यञ्जनानि in everyday life in several ways. Real examples include: क्त = क् + त (रामः गतः); श्र = श + र (श्रमः); ज्ञ = ज + ञ (ज्ञानम्). Once you know what to look for, you will notice संयुक्तव्यञ्जनानि around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between संयुक्तव्यञ्जनानि and हलन्तः?",
-                "answer": "While both संयुक्तव्यञ्जनानि and हलन्तः are related to sanskrit, they differ in important ways. संयुक्तव्यञ्जनानि refers to the first concept, whereas हलन्तः refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between संयुक्तव्यञ्जनानि and हलन्तः?",
+                "answer": "संयुक्तव्यञ्जनानि and हलन्तः are both important in sanskrit, but they are not the same. Both are part of संयुक्त-व्यञ्जनानि (Saṃyukta-Vyañjanāni). संयुक्तव्यञ्जनानि focuses on one aspect while हलन्तः focuses on another, as explained in this chapter. Learning the difference helps you understand संयुक्त-व्यञ्जनानि (Saṃyukta-Vyañjanāni) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of संयुक्तव्यञ्जनानि?",
-                "answer": "Sure! क्त = क् + त (रामः गतः) This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see संयुक्तव्यञ्जनानि in action: पञ्चानि संयुक्तव्यञ्जनानि पट्टिकायां लिखत — क्त, त्र, श्र, ज्ञ, क्ष। ततः पदानि रचयत — गतः, त्रिभुज, श्रम, ज्ञान, क्षत्रिय। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "संयुक्त-व्यञ्जनानि (Saṃyukta-Vyañjanāni)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes संयुक्तव्यञ्जनानि?",
                     "options": [
                       "The concept explained in this chapter about संयुक्तव्यञ्जनानि",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "हलन्तः",
+                      "पदरचन",
+                      "संधि"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of संयुक्तव्यञ्जनानि in sanskrit?",
+                    "question": "Why is संयुक्तव्यञ्जनानि important in sanskrit?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to संयुक्तव्यञ्जनानि",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to संयुक्त-व्यञ्जनानि (Saṃyukta-Vyañjanāni)",
+                      "It is the same as हलन्तः",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of संयुक्तव्यञ्जनानि?",
+                    "question": "Which of the following is an example of संयुक्तव्यञ्जनानि?",
                     "options": [
                       "क्त = क् + त (रामः गतः)",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "हलन्तः (an example of a different concept)",
+                      "पदरचन (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as संयुक्तव्यञ्जनानि?",
+                    "options": [
+                      "संयुक्तव्यञ्जनानि",
+                      "हलन्तः",
+                      "पदरचन",
+                      "संधि"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "संयुक्तव्यञ्जनानि has no real-world applications. (True/False)",
+                    "question": "संयुक्तव्यञ्जनानि has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1006,16 +1095,17 @@
                     "question": "Define संयुक्तव्यञ्जनानि in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "संयुक्तव्यञ्जनानि संसकृतपदरचनायां महत् भूमिकां निभर्ति। द्वौ व्यञ्जनौ मिलित्वा नूतनं ध्वनिं जनयति — क्त (कृत), त्र (त्रि), श्र (श्रम)। एतानि पदरचनायां"
                   },
                   {
-                    "question": "List any three key features of संयुक्तव्यञ्जनानि.",
+                    "question": "List any three key features or characteristics of संयुक्तव्यञ्जनानि.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between संयुक्तव्यञ्जनानि and हलन्तः.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1039,7 +1129,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'क्त = क् + त (रामः गतः)', explain how the concept of संयुक्तव्यञ्जनानि applies.",
+                    "question": "Using the example 'क्त = क् + त (रामः गतः)', explain how the concept of संयुक्तव्यञ्जनानि applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'पञ्चानि संयुक्तव्यञ्जनानि पट्टिकायां लिखत — क्त, त्र, श्र, ज...' and explain what it demonstrates about संयुक्तव्यञ्जनानि.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -1474,15 +1570,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: एषः कः? एषा का? एतत् किं? (Eṣaḥ Kaḥ? Eṣā Kā? Etat Kiṃ?) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: पञ्चानि प्रश्नान् रचयत — कः आगच्छति?, का पठति?, किं करोति?, कस्य पुस्तकं?, कस्मै ददासि?।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: प्रश्नसर्वनामानि vs लिङ्गानुसारः",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'प्रश्नसर्वनामानि' and 'लिङ्गानुसारः'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: प्रश्नसर्वनामानि features",
+                "Right column: लिङ्गानुसारः features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include कः आगच्छति? = Who comes?, का गच्छति? = Who goes?.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include कः आगच्छति? = Who comes?, का गच्छति? = Who goes?, किं पठति? = What reads?. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -1490,70 +1615,82 @@
             "FAQs": [
               {
                 "question": "What is प्रश्नसर्वनामानि?",
-                "answer": "प्रश्नसर्वनामानि (कः, का, किं) संसकृतप्रश्नरचनायाम् आवश्यकानि भवन्ति। एतानि लिङ्गानुसारेण विवर्यन्ते — कः (पुं), का (स्री), किं (नपुं)। सप्तविभक्तयः गृह्णन्ति — कः, कस्य, कस्मै, कस्मात्, कस्मिं, कैः, केषाम्। एतानां ज्ञानेन वयं संसकृतप्रश्नान् रचयितुं..."
+                "answer": "प्रश्नसर्वनामानि (कः, का, किं) संसकृतप्रश्नरचनायाम् आवश्यकानि भवन्ति। एतानि लिङ्गानुसारेण विवर्यन्ते — कः (पुं), का (स्री), किं (नपुं)। सप्तविभक्तयः गृह्णन्ति — कः, कस्य, कस्मै, कस्मात्, कस्मिं, कैः, केषाम्। एतानां ज्ञानेन वयं संसकृतप्रश्नान् रचयितुं शक्यामः।."
               },
               {
-                "question": " Why is प्रश्नसर्वनामानि important to learn?",
-                "answer": "प्रश्नसर्वनामानि is fundamental to understanding sanskrit because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is प्रश्नसर्वनामानि important to learn?",
+                "answer": "प्रश्नसर्वनामानि is important because it is a foundational idea in sanskrit such as कः आगच्छति? = Who comes?; का गच्छति? = Who goes?. Without understanding प्रश्नसर्वनामानि, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see प्रश्नसर्वनामानि in everyday life?",
-                "answer": "You can observe प्रश्नसर्वनामानि in many daily activities. For example, कः आगच्छति? = Who comes?. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see प्रश्नसर्वनामानि in everyday life in several ways. Real examples include: कः आगच्छति? = Who comes?; का गच्छति? = Who goes?; किं पठति? = What reads?. Once you know what to look for, you will notice प्रश्नसर्वनामानि around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between प्रश्नसर्वनामानि and लिङ्गानुसारः?",
-                "answer": "While both प्रश्नसर्वनामानि and लिङ्गानुसारः are related to sanskrit, they differ in important ways. प्रश्नसर्वनामानि refers to the first concept, whereas लिङ्गानुसारः refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between प्रश्नसर्वनामानि and लिङ्गानुसारः?",
+                "answer": "प्रश्नसर्वनामानि and लिङ्गानुसारः are both important in sanskrit, but they are not the same. Both are part of एषः कः? एषा का? एतत् किं? (Eṣaḥ Kaḥ? Eṣā Kā? Etat Kiṃ?). प्रश्नसर्वनामानि focuses on one aspect while लिङ्गानुसारः focuses on another, as explained in this chapter. Learning the difference helps you understand एषः कः? एषा का? एतत् किं? (Eṣaḥ Kaḥ? Eṣā Kā? Etat Kiṃ?) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of प्रश्नसर्वनामानि?",
-                "answer": "Sure! कः आगच्छति? = Who comes? This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see प्रश्नसर्वनामानि in action: पञ्चानि प्रश्नान् रचयत — कः आगच्छति?, का पठति?, किं करोति?, कस्य पुस्तकं?, कस्मै ददासि?। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "एषः कः? एषा का? एतत् किं? (Eṣaḥ Kaḥ? Eṣā Kā? Etat Kiṃ?)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes प्रश्नसर्वनामानि?",
                     "options": [
                       "The concept explained in this chapter about प्रश्नसर्वनामानि",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "लिङ्गानुसारः",
+                      "सप्तविभक्तयः",
+                      "प्रश्नरचन"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of प्रश्नसर्वनामानि in sanskrit?",
+                    "question": "Why is प्रश्नसर्वनामानि important in sanskrit?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to प्रश्नसर्वनामानि",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to एषः कः? एषा का? एतत् किं? (Eṣaḥ Kaḥ? Eṣā Kā? Etat Kiṃ?)",
+                      "It is the same as लिङ्गानुसारः",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of प्रश्नसर्वनामानि?",
+                    "question": "Which of the following is an example of प्रश्नसर्वनामानि?",
                     "options": [
                       "कः आगच्छति? = Who comes?",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "लिङ्गानुसारः (an example of a different concept)",
+                      "सप्तविभक्तयः (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as प्रश्नसर्वनामानि?",
+                    "options": [
+                      "प्रश्नसर्वनामानि",
+                      "लिङ्गानुसारः",
+                      "सप्तविभक्तयः",
+                      "प्रश्नरचन"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "प्रश्नसर्वनामानि has no real-world applications. (True/False)",
+                    "question": "प्रश्नसर्वनामानि has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1564,16 +1701,17 @@
                     "question": "Define प्रश्नसर्वनामानि in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "प्रश्नसर्वनामानि (कः, का, किं) संसकृतप्रश्नरचनायाम् आवश्यकानि भवन्ति। एतानि लिङ्गानुसारेण विवर्यन्ते — कः (पुं), का (स्री), किं (नपुं)। सप्तविभक्तयः ग"
                   },
                   {
-                    "question": "List any three key features of प्रश्नसर्वनामानि.",
+                    "question": "List any three key features or characteristics of प्रश्नसर्वनामानि.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between प्रश्नसर्वनामानि and लिङ्गानुसारः.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1597,7 +1735,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'कः आगच्छति? = Who comes?', explain how the concept of प्रश्नसर्वनामानि applies.",
+                    "question": "Using the example 'कः आगच्छति? = Who comes?', explain how the concept of प्रश्नसर्वनामानि applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'पञ्चानि प्रश्नान् रचयत — कः आगच्छति?, का पठति?, किं करोति?, ...' and explain what it demonstrates about प्रश्नसर्वनामानि.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2032,15 +2176,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: अहं च त्वं च (Ahaṃ Ca Tvaṃ Ca) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: त्रयः पुरुषाः पट्टिकायाम् लिखत — अहं, त्वं, सः। ततः क्रियापदानि मिलित्वा वाक्यानि रचयत — अहं गच्छामि, त्वं गच्छसि, सः गच्छति।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: उत्तमपुरुषः vs मध्यमपुरुषः",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'उत्तमपुरुषः' and 'मध्यमपुरुषः'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: उत्तमपुरुषः features",
+                "Right column: मध्यमपुरुषः features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include अहं पठामि = I read, त्वं पठसि = You read.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include अहं पठामि = I read, त्वं पठसि = You read, सः पठति = He reads. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2048,70 +2221,82 @@
             "FAQs": [
               {
                 "question": "What is उत्तमपुरुषः?",
-                "answer": "संसकृतवचनपे पुरुषाः त्रयः सन्ति — उत्तमपुरुषः (I, We), मध्यमपुरुषः (You, You two, You all), प्रथमपुरुषः (He, She, It, They)। उत्तमपुरुषस्य विभक्तयः — अहं, मम, म्भ्य, म्भ्य, म्भ्या, म्भ्यः, मयि। मध्यमपुरुषस्य विभक्तयः — त्वं, तव, त्वभ्य, त्वभ्य, त्वभ्..."
+                "answer": "संसकृतवचनपे पुरुषाः त्रयः सन्ति — उत्तमपुरुषः (I, We), मध्यमपुरुषः (You, You two, You all), प्रथमपुरुषः (He, She, It, They)। उत्तमपुरुषस्य विभक्तयः — अहं, मम, म्भ्य, म्भ्य, म्भ्या, म्भ्यः, मयि। मध्यमपुरुषस्य विभक्तयः — त्वं, तव, त्वभ्य, त्वभ्य, त्वभ्या, त्वभ्यः, त्वयि। पुरुषपदानि."
               },
               {
-                "question": " Why is उत्तमपुरुषः important to learn?",
-                "answer": "उत्तमपुरुषः is fundamental to understanding sanskrit because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is उत्तमपुरुषः important to learn?",
+                "answer": "उत्तमपुरुषः is important because it is a foundational idea in sanskrit such as अहं पठामि = I read; त्वं पठसि = You read. Without understanding उत्तमपुरुषः, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see उत्तमपुरुषः in everyday life?",
-                "answer": "You can observe उत्तमपुरुषः in many daily activities. For example, अहं पठामि = I read. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see उत्तमपुरुषः in everyday life in several ways. Real examples include: अहं पठामि = I read; त्वं पठसि = You read; सः पठति = He reads. Once you know what to look for, you will notice उत्तमपुरुषः around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between उत्तमपुरुषः and मध्यमपुरुषः?",
-                "answer": "While both उत्तमपुरुषः and मध्यमपुरुषः are related to sanskrit, they differ in important ways. उत्तमपुरुषः refers to the first concept, whereas मध्यमपुरुषः refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between उत्तमपुरुषः and मध्यमपुरुषः?",
+                "answer": "उत्तमपुरुषः and मध्यमपुरुषः are both important in sanskrit, but they are not the same. Both are part of अहं च त्वं च (Ahaṃ Ca Tvaṃ Ca). उत्तमपुरुषः focuses on one aspect while मध्यमपुरुषः focuses on another, as explained in this chapter. Learning the difference helps you understand अहं च त्वं च (Ahaṃ Ca Tvaṃ Ca) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of उत्तमपुरुषः?",
-                "answer": "Sure! अहं पठामि = I read This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see उत्तमपुरुषः in action: त्रयः पुरुषाः पट्टिकायाम् लिखत — अहं, त्वं, सः। ततः क्रियापदानि मिलित्वा वाक्यानि रचयत — अहं गच्छामि, त्वं गच्छसि, सः गच्छति। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "अहं च त्वं च (Ahaṃ Ca Tvaṃ Ca)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes उत्तमपुरुषः?",
                     "options": [
                       "The concept explained in this chapter about उत्तमपुरुषः",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "मध्यमपुरुषः",
+                      "प्रथमपुरुषः",
+                      "विभक्तयः"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of उत्तमपुरुषः in sanskrit?",
+                    "question": "Why is उत्तमपुरुषः important in sanskrit?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to उत्तमपुरुषः",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to अहं च त्वं च (Ahaṃ Ca Tvaṃ Ca)",
+                      "It is the same as मध्यमपुरुषः",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of उत्तमपुरुषः?",
+                    "question": "Which of the following is an example of उत्तमपुरुषः?",
                     "options": [
                       "अहं पठामि = I read",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "मध्यमपुरुषः (an example of a different concept)",
+                      "प्रथमपुरुषः (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as उत्तमपुरुषः?",
+                    "options": [
+                      "उत्तमपुरुषः",
+                      "मध्यमपुरुषः",
+                      "प्रथमपुरुषः",
+                      "विभक्तयः"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "उत्तमपुरुषः has no real-world applications. (True/False)",
+                    "question": "उत्तमपुरुषः has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2122,16 +2307,17 @@
                     "question": "Define उत्तमपुरुषः in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "संसकृतवचनपे पुरुषाः त्रयः सन्ति — उत्तमपुरुषः (I, We), मध्यमपुरुषः (You, You two, You all), प्रथमपुरुषः (He, She, It, They)। उत्तमपुरुषस्य विभक्तयः — "
                   },
                   {
-                    "question": "List any three key features of उत्तमपुरुषः.",
+                    "question": "List any three key features or characteristics of उत्तमपुरुषः.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between उत्तमपुरुषः and मध्यमपुरुषः.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2155,7 +2341,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'अहं पठामि = I read', explain how the concept of उत्तमपुरुषः applies.",
+                    "question": "Using the example 'अहं पठामि = I read', explain how the concept of उत्तमपुरुषः applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'त्रयः पुरुषाः पट्टिकायाम् लिखत — अहं, त्वं, सः। ततः क्रियापद...' and explain what it demonstrates about उत्तमपुरुषः.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2590,15 +2782,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: संख्यागणनाननु सरल (Saṃkhyāgaṇanā Nanu Saralā) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: १-२० पर्यन्तं मूलसंख्याः पट्टिकायाम् लिखत। ततः क्रमसंख्याः लिखत — प्रथम, द्िवतीय, तृतीय...।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: मूलसंख्या vs क्रमसंख्या",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'मूलसंख्या' and 'क्रमसंख्या'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: मूलसंख्या features",
+                "Right column: क्रमसंख्या features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include एक = 1, द्िव = 2, त्रि = 3, प्रथम = 1st, द्िवतीय = 2nd.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include एक = 1, द्िव = 2, त्रि = 3, प्रथम = 1st, द्िवतीय = 2nd, दश = 10, विमशति = 20. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2606,70 +2827,82 @@
             "FAQs": [
               {
                 "question": "What is मूलसंख्या?",
-                "answer": "संख्यागणनं संसकृतस्य मूलभूतं कौशलं अस्ति। मूलसंख्याः (एक, द्िव, त्रि...) वस्तूनां सङ्ख्यां व्यक्तं कुर्वन्ति। क्रमसंख्याः (प्रथम, द्िवतीय, तृतीय...) क्रमं व्यक्तं कुर्वन्ति। दशकसंख्याः (दश, विमशति, त्रिंशत्...) दशसंख्यां व्यक्तं कुर्वन्ति। आर्यभटः शू..."
+                "answer": "संख्यागणनं संसकृतस्य मूलभूतं कौशलं अस्ति। मूलसंख्याः (एक, द्िव, त्रि...) वस्तूनां सङ्ख्यां व्यक्तं कुर्वन्ति। क्रमसंख्याः (प्रथम, द्िवतीय, तृतीय...) क्रमं व्यक्तं कुर्वन्ति। दशकसंख्याः (दश, विमशति, त्रिंशत्...) दशसंख्यां व्यक्तं कुर्वन्ति। आर्यभटः शून्यस्य आविष्कारकः — एतस्य ज्ञा."
               },
               {
-                "question": " Why is मूलसंख्या important to learn?",
-                "answer": "मूलसंख्या is fundamental to understanding sanskrit because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is मूलसंख्या important to learn?",
+                "answer": "मूलसंख्या is important because it is a foundational idea in sanskrit such as एक = 1, द्िव = 2, त्रि = 3; प्रथम = 1st, द्िवतीय = 2nd. Without understanding मूलसंख्या, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see मूलसंख्या in everyday life?",
-                "answer": "You can observe मूलसंख्या in many daily activities. For example, एक = 1, द्िव = 2, त्रि = 3. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see मूलसंख्या in everyday life in several ways. Real examples include: एक = 1, द्िव = 2, त्रि = 3; प्रथम = 1st, द्िवतीय = 2nd; दश = 10, विमशति = 20. Once you know what to look for, you will notice मूलसंख्या around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between मूलसंख्या and क्रमसंख्या?",
-                "answer": "While both मूलसंख्या and क्रमसंख्या are related to sanskrit, they differ in important ways. मूलसंख्या refers to the first concept, whereas क्रमसंख्या refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between मूलसंख्या and क्रमसंख्या?",
+                "answer": "मूलसंख्या and क्रमसंख्या are both important in sanskrit, but they are not the same. Both are part of संख्यागणनाननु सरल (Saṃkhyāgaṇanā Nanu Saralā). मूलसंख्या focuses on one aspect while क्रमसंख्या focuses on another, as explained in this chapter. Learning the difference helps you understand संख्यागणनाननु सरल (Saṃkhyāgaṇanā Nanu Saralā) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of मूलसंख्या?",
-                "answer": "Sure! एक = 1, द्िव = 2, त्रि = 3 This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see मूलसंख्या in action: १-२० पर्यन्तं मूलसंख्याः पट्टिकायाम् लिखत। ततः क्रमसंख्याः लिखत — प्रथम, द्िवतीय, तृतीय...। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "संख्यागणनाननु सरल (Saṃkhyāgaṇanā Nanu Saralā)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes मूलसंख्या?",
                     "options": [
                       "The concept explained in this chapter about मूलसंख्या",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "क्रमसंख्या",
+                      "दशकसंख्या",
+                      "शून्य"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of मूलसंख्या in sanskrit?",
+                    "question": "Why is मूलसंख्या important in sanskrit?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to मूलसंख्या",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to संख्यागणनाननु सरल (Saṃkhyāgaṇanā Nanu Saralā)",
+                      "It is the same as क्रमसंख्या",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of मूलसंख्या?",
+                    "question": "Which of the following is an example of मूलसंख्या?",
                     "options": [
                       "एक = 1, द्िव = 2, त्रि = 3",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "क्रमसंख्या (an example of a different concept)",
+                      "दशकसंख्या (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as मूलसंख्या?",
+                    "options": [
+                      "मूलसंख्या",
+                      "क्रमसंख्या",
+                      "दशकसंख्या",
+                      "शून्य"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "मूलसंख्या has no real-world applications. (True/False)",
+                    "question": "मूलसंख्या has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2680,16 +2913,17 @@
                     "question": "Define मूलसंख्या in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "संख्यागणनं संसकृतस्य मूलभूतं कौशलं अस्ति। मूलसंख्याः (एक, द्िव, त्रि...) वस्तूनां सङ्ख्यां व्यक्तं कुर्वन्ति। क्रमसंख्याः (प्रथम, द्िवतीय, तृतीय...) क"
                   },
                   {
-                    "question": "List any three key features of मूलसंख्या.",
+                    "question": "List any three key features or characteristics of मूलसंख्या.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between मूलसंख्या and क्रमसंख्या.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2713,7 +2947,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'एक = 1, द्िव = 2, त्रि = 3', explain how the concept of मूलसंख्या applies.",
+                    "question": "Using the example 'एक = 1, द्िव = 2, त्रि = 3', explain how the concept of मूलसंख्या applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment '१-२० पर्यन्तं मूलसंख्याः पट्टिकायाम् लिखत। ततः क्रमसंख्याः ल...' and explain what it demonstrates about मूलसंख्या.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3148,15 +3388,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: अहं प्रातः उत्थिष्ठामि (Ahaṃ Prātaḥ Uttiṣṭhāmi) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: स्वस्य दिनचर्यां वर्णयत — प्रातः उत्थानं, स्नानं, पठनं, भोजनं। ततः वत्तमानकाले पठत — अहं उत्थाय, अहं स्नात्, अहं पठामि।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: दिनचर्या vs वत्तमानकालः",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'दिनचर्या' and 'वत्तमानकालः'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: दिनचर्या features",
+                "Right column: वत्तमानकालः features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include अहं पठामि = I read, अहं गच्छामि = I go.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include अहं पठामि = I read, अहं गच्छामि = I go, अहं पिबामि = I drink. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3164,70 +3433,82 @@
             "FAQs": [
               {
                 "question": "What is दिनचर्या?",
-                "answer": "दिनचर्या आयुर्वेदस्य मूलभूतं अंशं अस्ति। प्रातः उत्थानं, स्नानं, पठनं, भोजनं — एतानि स्वास्थ्यस्य कारणं भवन्ति। चरकः, सुश्रुतः, वाग्भटः दिनचर्यां विवृतवन्तः। वत्तमानकाले क्रियापदानि व्यवह्रियन्ति — अहं पठामि, अहं गच्छामि, अहं पिबामि। एतानां ज्ञानेन व..."
+                "answer": "दिनचर्या आयुर्वेदस्य मूलभूतं अंशं अस्ति। प्रातः उत्थानं, स्नानं, पठनं, भोजनं — एतानि स्वास्थ्यस्य कारणं भवन्ति। चरकः, सुश्रुतः, वाग्भटः दिनचर्यां विवृतवन्तः। वत्तमानकाले क्रियापदानि व्यवह्रियन्ति — अहं पठामि, अहं गच्छामि, अहं पिबामि। एतानां ज्ञानेन वयं दिनचर्यां वर्णयितुं शक्यामः."
               },
               {
-                "question": " Why is दिनचर्या important to learn?",
-                "answer": "दिनचर्या is fundamental to understanding sanskrit because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is दिनचर्या important to learn?",
+                "answer": "दिनचर्या is important because it is a foundational idea in sanskrit such as अहं पठामि = I read; अहं गच्छामि = I go. Without understanding दिनचर्या, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see दिनचर्या in everyday life?",
-                "answer": "You can observe दिनचर्या in many daily activities. For example, अहं पठामि = I read. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see दिनचर्या in everyday life in several ways. Real examples include: अहं पठामि = I read; अहं गच्छामि = I go; अहं पिबामि = I drink. Once you know what to look for, you will notice दिनचर्या around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between दिनचर्या and वत्तमानकालः?",
-                "answer": "While both दिनचर्या and वत्तमानकालः are related to sanskrit, they differ in important ways. दिनचर्या refers to the first concept, whereas वत्तमानकालः refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between दिनचर्या and वत्तमानकालः?",
+                "answer": "दिनचर्या and वत्तमानकालः are both important in sanskrit, but they are not the same. Both are part of अहं प्रातः उत्थिष्ठामि (Ahaṃ Prātaḥ Uttiṣṭhāmi). दिनचर्या focuses on one aspect while वत्तमानकालः focuses on another, as explained in this chapter. Learning the difference helps you understand अहं प्रातः उत्थिष्ठामि (Ahaṃ Prātaḥ Uttiṣṭhāmi) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of दिनचर्या?",
-                "answer": "Sure! अहं पठामि = I read This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see दिनचर्या in action: स्वस्य दिनचर्यां वर्णयत — प्रातः उत्थानं, स्नानं, पठनं, भोजनं। ततः वत्तमानकाले पठत — अहं उत्थाय, अहं स्नात्, अहं पठामि। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "अहं प्रातः उत्थिष्ठामि (Ahaṃ Prātaḥ Uttiṣṭhāmi)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes दिनचर्या?",
                     "options": [
                       "The concept explained in this chapter about दिनचर्या",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "वत्तमानकालः",
+                      "क्रियापदानि",
+                      "आयुर्वेद"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of दिनचर्या in sanskrit?",
+                    "question": "Why is दिनचर्या important in sanskrit?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to दिनचर्या",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to अहं प्रातः उत्थिष्ठामि (Ahaṃ Prātaḥ Uttiṣṭhāmi)",
+                      "It is the same as वत्तमानकालः",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of दिनचर्या?",
+                    "question": "Which of the following is an example of दिनचर्या?",
                     "options": [
                       "अहं पठामि = I read",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "वत्तमानकालः (an example of a different concept)",
+                      "क्रियापदानि (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as दिनचर्या?",
+                    "options": [
+                      "दिनचर्या",
+                      "वत्तमानकालः",
+                      "क्रियापदानि",
+                      "आयुर्वेद"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "दिनचर्या has no real-world applications. (True/False)",
+                    "question": "दिनचर्या has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3238,16 +3519,17 @@
                     "question": "Define दिनचर्या in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "दिनचर्या आयुर्वेदस्य मूलभूतं अंशं अस्ति। प्रातः उत्थानं, स्नानं, पठनं, भोजनं — एतानि स्वास्थ्यस्य कारणं भवन्ति। चरकः, सुश्रुतः, वाग्भटः दिनचर्यां विवृ"
                   },
                   {
-                    "question": "List any three key features of दिनचर्या.",
+                    "question": "List any three key features or characteristics of दिनचर्या.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between दिनचर्या and वत्तमानकालः.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3271,7 +3553,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'अहं पठामि = I read', explain how the concept of दिनचर्या applies.",
+                    "question": "Using the example 'अहं पठामि = I read', explain how the concept of दिनचर्या applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'स्वस्य दिनचर्यां वर्णयत — प्रातः उत्थानं, स्नानं, पठनं, भोजन...' and explain what it demonstrates about दिनचर्या.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3706,15 +3994,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: शूराः वयं धीराः वयं (Śūrāḥ Vayaṃ Dhīrāḥ Vayam) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: स्वस्य सद्गुणान् गणयत — दय, करुण, सतय, अहिंस, श्रम, धैर्य। ततः पञ्चानां सद्गुणानां वृद्धाय उपायान् रचयत।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: सद्गुण vs सत्वगुण",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'सद्गुण' and 'सत्वगुण'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: सद्गुण features",
+                "Right column: सत्वगुण features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include शूरः बालकः = Brave boy, धीरः योद्ध = Wise warrior.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include शूरः बालकः = Brave boy, धीरः योद्ध = Wise warrior, सुन्दरं पुष्पं = Beautiful flower. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3722,70 +4039,82 @@
             "FAQs": [
               {
                 "question": "What is सद्गुण?",
-                "answer": "सद्गुणानां वृद्धिः चरित्रस्य श्रेष्ठतायै भवति। शूरः बालकः, धीरः योद्ध, सुन्दरं पुष्पं — एतैः नाम्नः गुणः ज्ञायत इ। सत्वगुण = दय, करुण, सतय, अहिंस — एतैः चरित्रस्य वृद्धिः भवति। रजोगुण = काम, क्रोध, लोभ — एतैः चित्तस्य अशान्तिः भवति। तमोगुण = मोह, अहं..."
+                "answer": "सद्गुणानां वृद्धिः चरित्रस्य श्रेष्ठतायै भवति। शूरः बालकः, धीरः योद्ध, सुन्दरं पुष्पं — एतैः नाम्नः गुणः ज्ञायत इ। सत्वगुण = दय, करुण, सतय, अहिंस — एतैः चरित्रस्य वृद्धिः भवति। रजोगुण = काम, क्रोध, लोभ — एतैः चित्तस्य अशान्तिः भवति। तमोगुण = मोह, अहंकर, ईर्षा — एतैः ज्ञानस्य नाशः."
               },
               {
-                "question": " Why is सद्गुण important to learn?",
-                "answer": "सद्गुण is fundamental to understanding sanskrit because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is सद्गुण important to learn?",
+                "answer": "सद्गुण is important because it is a foundational idea in sanskrit such as शूरः बालकः = Brave boy; धीरः योद्ध = Wise warrior. Without understanding सद्गुण, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see सद्गुण in everyday life?",
-                "answer": "You can observe सद्गुण in many daily activities. For example, शूरः बालकः = Brave boy. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see सद्गुण in everyday life in several ways. Real examples include: शूरः बालकः = Brave boy; धीरः योद्ध = Wise warrior; सुन्दरं पुष्पं = Beautiful flower. Once you know what to look for, you will notice सद्गुण around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between सद्गुण and सत्वगुण?",
-                "answer": "While both सद्गुण and सत्वगुण are related to sanskrit, they differ in important ways. सद्गुण refers to the first concept, whereas सत्वगुण refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between सद्गुण and सत्वगुण?",
+                "answer": "सद्गुण and सत्वगुण are both important in sanskrit, but they are not the same. Both are part of शूराः वयं धीराः वयं (Śūrāḥ Vayaṃ Dhīrāḥ Vayam). सद्गुण focuses on one aspect while सत्वगुण focuses on another, as explained in this chapter. Learning the difference helps you understand शूराः वयं धीराः वयं (Śūrāḥ Vayaṃ Dhīrāḥ Vayam) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of सद्गुण?",
-                "answer": "Sure! शूरः बालकः = Brave boy This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see सद्गुण in action: स्वस्य सद्गुणान् गणयत — दय, करुण, सतय, अहिंस, श्रम, धैर्य। ततः पञ्चानां सद्गुणानां वृद्धाय उपायान् रचयत। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "शूराः वयं धीराः वयं (Śūrāḥ Vayaṃ Dhīrāḥ Vayam)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes सद्गुण?",
                     "options": [
                       "The concept explained in this chapter about सद्गुण",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "सत्वगुण",
+                      "रजोगुण",
+                      "तमोगुण"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of सद्गुण in sanskrit?",
+                    "question": "Why is सद्गुण important in sanskrit?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to सद्गुण",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to शूराः वयं धीराः वयं (Śūrāḥ Vayaṃ Dhīrāḥ Vayam)",
+                      "It is the same as सत्वगुण",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of सद्गुण?",
+                    "question": "Which of the following is an example of सद्गुण?",
                     "options": [
                       "शूरः बालकः = Brave boy",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "सत्वगुण (an example of a different concept)",
+                      "रजोगुण (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as सद्गुण?",
+                    "options": [
+                      "सद्गुण",
+                      "सत्वगुण",
+                      "रजोगुण",
+                      "तमोगुण"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "सद्गुण has no real-world applications. (True/False)",
+                    "question": "सद्गुण has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3796,16 +4125,17 @@
                     "question": "Define सद्गुण in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "सद्गुणानां वृद्धिः चरित्रस्य श्रेष्ठतायै भवति। शूरः बालकः, धीरः योद्ध, सुन्दरं पुष्पं — एतैः नाम्नः गुणः ज्ञायत इ। सत्वगुण = दय, करुण, सतय, अहिंस — एत"
                   },
                   {
-                    "question": "List any three key features of सद्गुण.",
+                    "question": "List any three key features or characteristics of सद्गुण.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between सद्गुण and सत्वगुण.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3829,7 +4159,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'शूरः बालकः = Brave boy', explain how the concept of सद्गुण applies.",
+                    "question": "Using the example 'शूरः बालकः = Brave boy', explain how the concept of सद्गुण applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'स्वस्य सद्गुणान् गणयत — दय, करुण, सतय, अहिंस, श्रम, धैर्य। त...' and explain what it demonstrates about सद्गुण.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -4264,15 +4600,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: बुद्धिः सर्वार्थसाधिक (Buddhiḥ Sarvārthasādhikā) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: बुद्धेः महत्वं पट्टिकायाम् लिखत — ज्ञानं, विवेक, सिद्धिः। ततः पञ्चानां ज्ञानसिद्धीनां उदाहरणानि रचयत।. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: बुद्धिः vs ज्ञानशक्तिः",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'बुद्धिः' and 'ज्ञानशक्तिः'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: बुद्धिः features",
+                "Right column: ज्ञानशक्तिः features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include बुद्धिः सर्वार्थसाधिक = Intellect achieves all, ज्ञानेन सर्वं सिद्धत इ = All achieved by knowledge.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include बुद्धिः सर्वार्थसाधिक = Intellect achieves all, ज्ञानेन सर्वं सिद्धत इ = All achieved by knowledge, चाणक्यः — नीतिशास्र. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -4280,70 +4645,82 @@
             "FAQs": [
               {
                 "question": "What is बुद्धिः?",
-                "answer": "बुद्धिः सर्वार्थसाधिक — ज्ञानशक्त्यै सर्वं सिद्धत इ। चाणक्यः नीतिशास्रं रचयित्, आर्यभटः शून्यं आविष्कृत, श्रीकृष्णः गीतायाम् ज्ञानोपदेशं ददौ। एतैः ज्ञानेन सर्वं सिद्धम्। ज्ञानं अज्ञानं नश्यत, सतयं प्रकटत इ। श्लोकः छन्दोबद्धं पदं भवति — ३२ अक्षराणि। द..."
+                "answer": "बुद्धिः सर्वार्थसाधिक — ज्ञानशक्त्यै सर्वं सिद्धत इ। चाणक्यः नीतिशास्रं रचयित्, आर्यभटः शून्यं आविष्कृत, श्रीकृष्णः गीतायाम् ज्ञानोपदेशं ददौ। एतैः ज्ञानेन सर्वं सिद्धम्। ज्ञानं अज्ञानं नश्यत, सतयं प्रकटत इ। श्लोकः छन्दोबद्धं पदं भवति — ३२ अक्षराणि। दृष्ठान्तेन उपमनं भवत — यथा..."
               },
               {
-                "question": " Why is बुद्धिः important to learn?",
-                "answer": "बुद्धिः is fundamental to understanding sanskrit because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is बुद्धिः important to learn?",
+                "answer": "बुद्धिः is important because it is a foundational idea in sanskrit such as बुद्धिः सर्वार्थसाधिक = Intellect achieves all; ज्ञानेन सर्वं सिद्धत इ = All achieved by knowledge. Without understanding बुद्धिः, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see बुद्धिः in everyday life?",
-                "answer": "You can observe बुद्धिः in many daily activities. For example, बुद्धिः सर्वार्थसाधिक = Intellect achieves all. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see बुद्धिः in everyday life in several ways. Real examples include: बुद्धिः सर्वार्थसाधिक = Intellect achieves all; ज्ञानेन सर्वं सिद्धत इ = All achieved by knowledge; चाणक्यः — नीतिशास्र. Once you know what to look for, you will notice बुद्धिः around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between बुद्धिः and ज्ञानशक्तिः?",
-                "answer": "While both बुद्धिः and ज्ञानशक्तिः are related to sanskrit, they differ in important ways. बुद्धिः refers to the first concept, whereas ज्ञानशक्तिः refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between बुद्धिः and ज्ञानशक्तिः?",
+                "answer": "बुद्धिः and ज्ञानशक्तिः are both important in sanskrit, but they are not the same. Both are part of बुद्धिः सर्वार्थसाधिक (Buddhiḥ Sarvārthasādhikā). बुद्धिः focuses on one aspect while ज्ञानशक्तिः focuses on another, as explained in this chapter. Learning the difference helps you understand बुद्धिः सर्वार्थसाधिक (Buddhiḥ Sarvārthasādhikā) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of बुद्धिः?",
-                "answer": "Sure! बुद्धिः सर्वार्थसाधिक = Intellect achieves all This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see बुद्धिः in action: बुद्धेः महत्वं पट्टिकायाम् लिखत — ज्ञानं, विवेक, सिद्धिः। ततः पञ्चानां ज्ञानसिद्धीनां उदाहरणानि रचयत। Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "बुद्धिः सर्वार्थसाधिक (Buddhiḥ Sarvārthasādhikā)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes बुद्धिः?",
                     "options": [
                       "The concept explained in this chapter about बुद्धिः",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "ज्ञानशक्तिः",
+                      "सिद्धिः",
+                      "श्लोक"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of बुद्धिः in sanskrit?",
+                    "question": "Why is बुद्धिः important in sanskrit?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to बुद्धिः",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to बुद्धिः सर्वार्थसाधिक (Buddhiḥ Sarvārthasādhikā)",
+                      "It is the same as ज्ञानशक्तिः",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of बुद्धिः?",
+                    "question": "Which of the following is an example of बुद्धिः?",
                     "options": [
                       "बुद्धिः सर्वार्थसाधिक = Intellect achieves all",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "ज्ञानशक्तिः (an example of a different concept)",
+                      "सिद्धिः (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as बुद्धिः?",
+                    "options": [
+                      "बुद्धिः",
+                      "ज्ञानशक्तिः",
+                      "सिद्धिः",
+                      "श्लोक"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "बुद्धिः has no real-world applications. (True/False)",
+                    "question": "बुद्धिः has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -4354,16 +4731,17 @@
                     "question": "Define बुद्धिः in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "बुद्धिः सर्वार्थसाधिक — ज्ञानशक्त्यै सर्वं सिद्धत इ। चाणक्यः नीतिशास्रं रचयित्, आर्यभटः शून्यं आविष्कृत, श्रीकृष्णः गीतायाम् ज्ञानोपदेशं ददौ। एतैः ज्ञ"
                   },
                   {
-                    "question": "List any three key features of बुद्धिः.",
+                    "question": "List any three key features or characteristics of बुद्धिः.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between बुद्धिः and ज्ञानशक्तिः.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -4387,7 +4765,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'बुद्धिः सर्वार्थसाधिक = Intellect achieves all', explain how the concept of बुद्धिः applies.",
+                    "question": "Using the example 'बुद्धिः सर्वार्थसाधिक = Intellect achieves all', explain how the concept of बुद्धिः applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'बुद्धेः महत्वं पट्टिकायाम् लिखत — ज्ञानं, विवेक, सिद्धिः। तत...' and explain what it demonstrates about बुद्धिः.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"

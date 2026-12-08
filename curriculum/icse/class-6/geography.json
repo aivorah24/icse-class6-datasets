@@ -358,15 +358,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Representation of Geographical Features (Maps) Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Find three different types of maps (physical, political, thematic) and compare what each shows about the same region.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: physical map vs political map",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'physical map' and 'political map'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: physical map features",
+                "Right column: political map features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include A physical map of India shows the Himalayas and the Deccan Plateau., A thematic map of India showing rainfall distribution..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include A physical map of India shows the Himalayas and the Deccan Plateau., A thematic map of India showing rainfall distribution.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -374,70 +403,82 @@
             "FAQs": [
               {
                 "question": "What is physical map?",
-                "answer": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps focus on a specific theme like population, climate, o..."
+                "answer": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states, and cities with boundaries; (3) Thematic maps focus on a specific theme like population, climate, or resources. By scale: large-s."
               },
               {
-                "question": " Why is physical map important to learn?",
-                "answer": "physical map is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is physical map important to learn?",
+                "answer": "physical map is important because it is a foundational idea in geography such as A physical map of India shows the Himalayas and the Deccan Plateau.; A thematic map of India showing rainfall distribution.. Without understanding physical map, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see physical map in everyday life?",
-                "answer": "You can observe physical map in many daily activities. For example, A physical map of India shows the Himalayas and the Deccan Plateau.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see physical map in everyday life in several ways. Real examples include: A physical map of India shows the Himalayas and the Deccan Plateau.; A thematic map of India showing rainfall distribution.. Once you know what to look for, you will notice physical map around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between physical map and political map?",
-                "answer": "While both physical map and political map are related to geography, they differ in important ways. physical map refers to the first concept, whereas political map refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between physical map and political map?",
+                "answer": "physical map and political map are both important in geography, but they are not the same. Both are part of Representation of Geographical Features (Maps). physical map focuses on one aspect while political map focuses on another, as explained in this chapter. Learning the difference helps you understand Representation of Geographical Features (Maps) more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of physical map?",
-                "answer": "Sure! A physical map of India shows the Himalayas and the Deccan Plateau. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see physical map in action: Find three different types of maps (physical, political, thematic) and compare what each shows about the same region. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Representation of Geographical Features (Maps)",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes physical map?",
                     "options": [
                       "The concept explained in this chapter about physical map",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "political map",
+                      "thematic map",
+                      "scale"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of physical map in geography?",
+                    "question": "Why is physical map important in geography?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to physical map",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Representation of Geographical Features (Maps)",
+                      "It is the same as political map",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of physical map?",
+                    "question": "Which of the following is an example of physical map?",
                     "options": [
                       "A physical map of India shows the Himalayas and the Deccan Plateau.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "political map (an example of a different concept)",
+                      "thematic map (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as physical map?",
+                    "options": [
+                      "physical map",
+                      "political map",
+                      "thematic map",
+                      "scale"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "physical map has no real-world applications. (True/False)",
+                    "question": "physical map has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -448,16 +489,17 @@
                     "question": "Define physical map in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Maps are classified by purpose: (1) Physical maps show natural features like mountains, rivers, and plains; (2) Political maps show countries, states,"
                   },
                   {
-                    "question": "List any three key features of physical map.",
+                    "question": "List any three key features or characteristics of physical map.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between physical map and political map.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -481,7 +523,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'A physical map of India shows the Himalayas and the Deccan Plateau.', explain how the concept of physical map applies.",
+                    "question": "Using the example 'A physical map of India shows the Himalayas and the Deccan Plateau.', explain how the concept of physical map applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Find three different types of maps (physical, political, the...' and explain what it demonstrates about physical map.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -916,15 +964,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Landforms Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Compare the population density and main occupations of a mountain region vs a plain region in India.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: settlement vs agriculture",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'settlement' and 'agriculture'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: settlement features",
+                "Right column: agriculture features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include The Himalayas feed major rivers like the Ganga and Indus, supporting millions., The Deccan Plateau's black soil is ideal for cotton..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include The Himalayas feed major rivers like the Ganga and Indus, supporting millions., The Deccan Plateau's black soil is ideal for cotton.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -932,70 +1009,82 @@
             "FAQs": [
               {
                 "question": "What is settlement?",
-                "answer": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the..."
+                "answer": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm and build on. Plateaus are mineral-rich and good for mining; some support agriculture. Plains are the most densely populated due to."
               },
               {
-                "question": " Why is settlement important to learn?",
-                "answer": "settlement is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is settlement important to learn?",
+                "answer": "settlement is important because it is a foundational idea in geography such as The Himalayas feed major rivers like the Ganga and Indus, supporting millions.; The Deccan Plateau's black soil is ideal for cotton.. Without understanding settlement, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see settlement in everyday life?",
-                "answer": "You can observe settlement in many daily activities. For example, The Himalayas feed major rivers like the Ganga and Indus, supporting millions.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see settlement in everyday life in several ways. Real examples include: The Himalayas feed major rivers like the Ganga and Indus, supporting millions.; The Deccan Plateau's black soil is ideal for cotton.. Once you know what to look for, you will notice settlement around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between settlement and agriculture?",
-                "answer": "While both settlement and agriculture are related to geography, they differ in important ways. settlement refers to the first concept, whereas agriculture refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between settlement and agriculture?",
+                "answer": "settlement and agriculture are both important in geography, but they are not the same. Both are part of Landforms. settlement focuses on one aspect while agriculture focuses on another, as explained in this chapter. Learning the difference helps you understand Landforms more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of settlement?",
-                "answer": "Sure! The Himalayas feed major rivers like the Ganga and Indus, supporting millions. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see settlement in action: Compare the population density and main occupations of a mountain region vs a plain region in India. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Landforms",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes settlement?",
                     "options": [
                       "The concept explained in this chapter about settlement",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "agriculture",
+                      "mining",
+                      "tourism"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of settlement in geography?",
+                    "question": "Why is settlement important in geography?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to settlement",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Landforms",
+                      "It is the same as agriculture",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of settlement?",
+                    "question": "Which of the following is an example of settlement?",
                     "options": [
                       "The Himalayas feed major rivers like the Ganga and Indus, supporting millions.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "agriculture (an example of a different concept)",
+                      "mining (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as settlement?",
+                    "options": [
+                      "settlement",
+                      "agriculture",
+                      "mining",
+                      "tourism"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "settlement has no real-world applications. (True/False)",
+                    "question": "settlement has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1006,16 +1095,17 @@
                     "question": "Define settlement in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Landforms strongly influence human activities. Mountains provide water (rivers originate there), minerals, timber, and tourism, but are hard to farm a"
                   },
                   {
-                    "question": "List any three key features of settlement.",
+                    "question": "List any three key features or characteristics of settlement.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between settlement and agriculture.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1039,7 +1129,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'The Himalayas feed major rivers like the Ganga and Indus, supporting millions.', explain how the concept of settlement applies.",
+                    "question": "Using the example 'The Himalayas feed major rivers like the Ganga and Indus, supporting millions.', explain how the concept of settlement applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Compare the population density and main occupations of a mou...' and explain what it demonstrates about settlement.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -1474,15 +1570,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Water Bodies: Oceans, Seas, Lakes and Rivers Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: pollution vs overfishing",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'pollution' and 'overfishing'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: pollution features",
+                "Right column: overfishing features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific., Coral reefs support 25% of marine life but are dying due to warming..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific., Coral reefs support 25% of marine life but are dying due to warming.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -1490,70 +1615,82 @@
             "FAQs": [
               {
                 "question": "What is pollution?",
-                "answer": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and ..."
+                "answer": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include fish, oil, gas, and minerals (manganese nodules). Sustainable fishing, reducing plastic waste, and protecting marine ecosystems (."
               },
               {
-                "question": " Why is pollution important to learn?",
-                "answer": "pollution is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is pollution important to learn?",
+                "answer": "pollution is important because it is a foundational idea in geography such as The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.; Coral reefs support 25% of marine life but are dying due to warming.. Without understanding pollution, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see pollution in everyday life?",
-                "answer": "You can observe pollution in many daily activities. For example, The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see pollution in everyday life in several ways. Real examples include: The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.; Coral reefs support 25% of marine life but are dying due to warming.. Once you know what to look for, you will notice pollution around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between pollution and overfishing?",
-                "answer": "While both pollution and overfishing are related to geography, they differ in important ways. pollution refers to the first concept, whereas overfishing refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between pollution and overfishing?",
+                "answer": "pollution and overfishing are both important in geography, but they are not the same. Both are part of Water Bodies: Oceans, Seas, Lakes and Rivers. pollution focuses on one aspect while overfishing focuses on another, as explained in this chapter. Learning the difference helps you understand Water Bodies: Oceans, Seas, Lakes and Rivers more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of pollution?",
-                "answer": "Sure! The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see pollution in action: Research one threat to oceans (e.g., plastic pollution) and propose three ways to reduce it. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Water Bodies: Oceans, Seas, Lakes and Rivers",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes pollution?",
                     "options": [
                       "The concept explained in this chapter about pollution",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "overfishing",
+                      "marine resources",
+                      "conservation"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of pollution in geography?",
+                    "question": "Why is pollution important in geography?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to pollution",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Water Bodies: Oceans, Seas, Lakes and Rivers",
+                      "It is the same as overfishing",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of pollution?",
+                    "question": "Which of the following is an example of pollution?",
                     "options": [
                       "The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "overfishing (an example of a different concept)",
+                      "marine resources (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as pollution?",
+                    "options": [
+                      "pollution",
+                      "overfishing",
+                      "marine resources",
+                      "conservation"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "pollution has no real-world applications. (True/False)",
+                    "question": "pollution has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1564,16 +1701,17 @@
                     "question": "Define pollution in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Oceans are vital but face threats: pollution (plastic, oil spills), overfishing, and climate change (warming, acidification). Marine resources include"
                   },
                   {
-                    "question": "List any three key features of pollution.",
+                    "question": "List any three key features or characteristics of pollution.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between pollution and overfishing.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1597,7 +1735,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.', explain how the concept of pollution applies.",
+                    "question": "Using the example 'The Great Pacific Garbage Patch is a huge accumulation of plastic in the Pacific.', explain how the concept of pollution applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Research one threat to oceans (e.g., plastic pollution) and ...' and explain what it demonstrates about pollution.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2032,15 +2176,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Agriculture Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: sustainable vs organic farming",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'sustainable' and 'organic farming'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: sustainable features",
+                "Right column: organic farming features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Organic farming avoids chemical fertilizers and pesticides., Crop rotation (e.g., legumes after cereals) restores soil nitrogen..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Organic farming avoids chemical fertilizers and pesticides., Crop rotation (e.g., legumes after cereals) restores soil nitrogen.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2048,70 +2221,82 @@
             "FAQs": [
               {
                 "question": "What is sustainable?",
-                "answer": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses tec..."
+                "answer": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, mixed farming, and conservation tillage help protect the environment. Precision agriculture uses technology (GPS, sensors) to opti."
               },
               {
-                "question": " Why is sustainable important to learn?",
-                "answer": "sustainable is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is sustainable important to learn?",
+                "answer": "sustainable is important because it is a foundational idea in geography such as Organic farming avoids chemical fertilizers and pesticides.; Crop rotation (e.g., legumes after cereals) restores soil nitrogen.. Without understanding sustainable, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see sustainable in everyday life?",
-                "answer": "You can observe sustainable in many daily activities. For example, Organic farming avoids chemical fertilizers and pesticides.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see sustainable in everyday life in several ways. Real examples include: Organic farming avoids chemical fertilizers and pesticides.; Crop rotation (e.g., legumes after cereals) restores soil nitrogen.. Once you know what to look for, you will notice sustainable around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between sustainable and organic farming?",
-                "answer": "While both sustainable and organic farming are related to geography, they differ in important ways. sustainable refers to the first concept, whereas organic farming refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between sustainable and organic farming?",
+                "answer": "sustainable and organic farming are both important in geography, but they are not the same. Both are part of Agriculture. sustainable focuses on one aspect while organic farming focuses on another, as explained in this chapter. Learning the difference helps you understand Agriculture more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of sustainable?",
-                "answer": "Sure! Organic farming avoids chemical fertilizers and pesticides. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see sustainable in action: Compare the yield and cost of organic vs conventional farming for a crop like wheat or vegetables. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Agriculture",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes sustainable?",
                     "options": [
                       "The concept explained in this chapter about sustainable",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "organic farming",
+                      "crop rotation",
+                      "food security"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of sustainable in geography?",
+                    "question": "Why is sustainable important in geography?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to sustainable",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Agriculture",
+                      "It is the same as organic farming",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of sustainable?",
+                    "question": "Which of the following is an example of sustainable?",
                     "options": [
                       "Organic farming avoids chemical fertilizers and pesticides.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "organic farming (an example of a different concept)",
+                      "crop rotation (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as sustainable?",
+                    "options": [
+                      "sustainable",
+                      "organic farming",
+                      "crop rotation",
+                      "food security"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "sustainable has no real-world applications. (True/False)",
+                    "question": "sustainable has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2122,16 +2307,17 @@
                     "question": "Define sustainable in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Modern agriculture faces challenges: soil degradation, water scarcity, and climate change. Sustainable practices like organic farming, crop rotation, "
                   },
                   {
-                    "question": "List any three key features of sustainable.",
+                    "question": "List any three key features or characteristics of sustainable.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between sustainable and organic farming.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2155,7 +2341,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Organic farming avoids chemical fertilizers and pesticides.', explain how the concept of sustainable applies.",
+                    "question": "Using the example 'Organic farming avoids chemical fertilizers and pesticides.', explain how the concept of sustainable applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Compare the yield and cost of organic vs conventional farmin...' and explain what it demonstrates about sustainable.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2590,15 +2782,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Minerals Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: conservation vs recycling",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'conservation' and 'recycling'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: conservation features",
+                "Right column: recycling features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Recycling aluminium saves 95% of the energy needed to make new aluminium., India's target of 500 GW of non-fossil energy by 2030..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Recycling aluminium saves 95% of the energy needed to make new aluminium., India's target of 500 GW of non-fossil energy by 2030.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2606,70 +2827,82 @@
             "FAQs": [
               {
                 "question": "What is conservation?",
-                "answer": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternativ..."
+                "answer": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal. Conserving minerals involves recycling metals, using efficient technologies, and finding alternatives. India promotes solar power."
               },
               {
-                "question": " Why is conservation important to learn?",
-                "answer": "conservation is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is conservation important to learn?",
+                "answer": "conservation is important because it is a foundational idea in geography such as Recycling aluminium saves 95% of the energy needed to make new aluminium.; India's target of 500 GW of non-fossil energy by 2030.. Without understanding conservation, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see conservation in everyday life?",
-                "answer": "You can observe conservation in many daily activities. For example, Recycling aluminium saves 95% of the energy needed to make new aluminium.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see conservation in everyday life in several ways. Real examples include: Recycling aluminium saves 95% of the energy needed to make new aluminium.; India's target of 500 GW of non-fossil energy by 2030.. Once you know what to look for, you will notice conservation around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between conservation and recycling?",
-                "answer": "While both conservation and recycling are related to geography, they differ in important ways. conservation refers to the first concept, whereas recycling refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between conservation and recycling?",
+                "answer": "conservation and recycling are both important in geography, but they are not the same. Both are part of Minerals. conservation focuses on one aspect while recycling focuses on another, as explained in this chapter. Learning the difference helps you understand Minerals more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of conservation?",
-                "answer": "Sure! Recycling aluminium saves 95% of the energy needed to make new aluminium. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see conservation in action: Research how much energy is saved by recycling one material (e.g., aluminium or steel) vs producing it from raw ore. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Minerals",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes conservation?",
                     "options": [
                       "The concept explained in this chapter about conservation",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "recycling",
+                      "renewable energy",
+                      "solar"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of conservation in geography?",
+                    "question": "Why is conservation important in geography?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to conservation",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Minerals",
+                      "It is the same as recycling",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of conservation?",
+                    "question": "Which of the following is an example of conservation?",
                     "options": [
                       "Recycling aluminium saves 95% of the energy needed to make new aluminium.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "recycling (an example of a different concept)",
+                      "renewable energy (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as conservation?",
+                    "options": [
+                      "conservation",
+                      "recycling",
+                      "renewable energy",
+                      "solar"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "conservation has no real-world applications. (True/False)",
+                    "question": "conservation has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2680,16 +2913,17 @@
                     "question": "Define conservation in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Mineral fuels (coal, oil, gas) cause pollution and climate change. The world is transitioning to renewable energy: solar, wind, hydro, and geothermal."
                   },
                   {
-                    "question": "List any three key features of conservation.",
+                    "question": "List any three key features or characteristics of conservation.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between conservation and recycling.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2713,7 +2947,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Recycling aluminium saves 95% of the energy needed to make new aluminium.', explain how the concept of conservation applies.",
+                    "question": "Using the example 'Recycling aluminium saves 95% of the energy needed to make new aluminium.', explain how the concept of conservation applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Research how much energy is saved by recycling one material ...' and explain what it demonstrates about conservation.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3148,15 +3388,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Study of Continents: North America and South America Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Research the impact of deforestation on the Amazon and propose three ways to protect it.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: biodiversity vs deforestation",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'biodiversity' and 'deforestation'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: biodiversity features",
+                "Right column: deforestation features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include The Amazon holds about 390 billion individual trees., Deforestation releases stored carbon, contributing to climate change..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include The Amazon holds about 390 billion individual trees., Deforestation releases stored carbon, contributing to climate change.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3164,70 +3433,82 @@
             "FAQs": [
               {
                 "question": "What is biodiversity?",
-                "answer": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycl..."
+                "answer": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, including jaguars, sloths, toucans, and countless plants. It plays a critical role in the global carbon cycle and climate regulation. Thre."
               },
               {
-                "question": " Why is biodiversity important to learn?",
-                "answer": "biodiversity is fundamental to understanding geography because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is biodiversity important to learn?",
+                "answer": "biodiversity is important because it is a foundational idea in geography such as The Amazon holds about 390 billion individual trees.; Deforestation releases stored carbon, contributing to climate change.. Without understanding biodiversity, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see biodiversity in everyday life?",
-                "answer": "You can observe biodiversity in many daily activities. For example, The Amazon holds about 390 billion individual trees.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see biodiversity in everyday life in several ways. Real examples include: The Amazon holds about 390 billion individual trees.; Deforestation releases stored carbon, contributing to climate change.. Once you know what to look for, you will notice biodiversity around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between biodiversity and deforestation?",
-                "answer": "While both biodiversity and deforestation are related to geography, they differ in important ways. biodiversity refers to the first concept, whereas deforestation refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between biodiversity and deforestation?",
+                "answer": "biodiversity and deforestation are both important in geography, but they are not the same. Both are part of Study of Continents: North America and South America. biodiversity focuses on one aspect while deforestation focuses on another, as explained in this chapter. Learning the difference helps you understand Study of Continents: North America and South America more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of biodiversity?",
-                "answer": "Sure! The Amazon holds about 390 billion individual trees. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see biodiversity in action: Research the impact of deforestation on the Amazon and propose three ways to protect it. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Study of Continents: North America and South America",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes biodiversity?",
                     "options": [
                       "The concept explained in this chapter about biodiversity",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "deforestation",
+                      "carbon cycle",
+                      "conservation"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of biodiversity in geography?",
+                    "question": "Why is biodiversity important in geography?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to biodiversity",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Study of Continents: North America and South America",
+                      "It is the same as deforestation",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of biodiversity?",
+                    "question": "Which of the following is an example of biodiversity?",
                     "options": [
                       "The Amazon holds about 390 billion individual trees.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "deforestation (an example of a different concept)",
+                      "carbon cycle (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as biodiversity?",
+                    "options": [
+                      "biodiversity",
+                      "deforestation",
+                      "carbon cycle",
+                      "conservation"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "biodiversity has no real-world applications. (True/False)",
+                    "question": "biodiversity has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3238,16 +3519,17 @@
                     "question": "Define biodiversity in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "The Amazon rainforest is the largest tropical rainforest, spanning nine countries (mostly Brazil). It hosts 10% of the world's known species, includin"
                   },
                   {
-                    "question": "List any three key features of biodiversity.",
+                    "question": "List any three key features or characteristics of biodiversity.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between biodiversity and deforestation.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3271,7 +3553,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'The Amazon holds about 390 billion individual trees.', explain how the concept of biodiversity applies.",
+                    "question": "Using the example 'The Amazon holds about 390 billion individual trees.', explain how the concept of biodiversity applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Research the impact of deforestation on the Amazon and propo...' and explain what it demonstrates about biodiversity.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"

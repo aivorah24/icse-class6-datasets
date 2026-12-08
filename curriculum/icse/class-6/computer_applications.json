@@ -358,15 +358,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Categories of Computers and Computer Languages Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a timeline chart showing the 5 generations of computers with their key technology, example machines, and years.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: vacuum tube vs transistor",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'vacuum tube' and 'transistor'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: vacuum tube features",
+                "Right column: transistor features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons., Modern smartphones use 5th generation technology with AI capabilities..",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons., Modern smartphones use 5th generation technology with AI capabilities.. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -374,70 +403,82 @@
             "FAQs": [
               {
                 "question": "What is vacuum tube?",
-                "answer": "Computers have evolved through 5 generations: (1) 1st Gen (1940-56) used vacuum tubes — huge, slow, generated heat (ENIAC, UNIVAC); (2) 2nd Gen (1956-63) used transistors — smaller, faster, more reliable; (3) 3rd Gen (1964-71) used Integrated Circuit..."
+                "answer": "Computers have evolved through 5 generations: (1) 1st Gen (1940-56) used vacuum tubes — huge, slow, generated heat (ENIAC, UNIVAC); (2) 2nd Gen (1956-63) used transistors — smaller, faster, more reliable; (3) 3rd Gen (1964-71) used Integrated Circuits (ICs) — even smaller, keyboa."
               },
               {
-                "question": " Why is vacuum tube important to learn?",
-                "answer": "vacuum tube is fundamental to understanding computer applications because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is vacuum tube important to learn?",
+                "answer": "vacuum tube is important because it is a foundational idea in computer applications such as ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons.; Modern smartphones use 5th generation technology with AI capabilities.. Without understanding vacuum tube, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see vacuum tube in everyday life?",
-                "answer": "You can observe vacuum tube in many daily activities. For example, ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons.. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see vacuum tube in everyday life in several ways. Real examples include: ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons.; Modern smartphones use 5th generation technology with AI capabilities.. Once you know what to look for, you will notice vacuum tube around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between vacuum tube and transistor?",
-                "answer": "While both vacuum tube and transistor are related to computer applications, they differ in important ways. vacuum tube refers to the first concept, whereas transistor refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between vacuum tube and transistor?",
+                "answer": "vacuum tube and transistor are both important in computer applications, but they are not the same. Both are part of Categories of Computers and Computer Languages. vacuum tube focuses on one aspect while transistor focuses on another, as explained in this chapter. Learning the difference helps you understand Categories of Computers and Computer Languages more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of vacuum tube?",
-                "answer": "Sure! ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons. This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see vacuum tube in action: Create a timeline chart showing the 5 generations of computers with their key technology, example machines, and years. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Categories of Computers and Computer Languages",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes vacuum tube?",
                     "options": [
                       "The concept explained in this chapter about vacuum tube",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "transistor",
+                      "integrated circuit",
+                      "microprocessor"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of vacuum tube in computer applications?",
+                    "question": "Why is vacuum tube important in computer applications?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to vacuum tube",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Categories of Computers and Computer Languages",
+                      "It is the same as transistor",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of vacuum tube?",
+                    "question": "Which of the following is an example of vacuum tube?",
                     "options": [
                       "ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons.",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "transistor (an example of a different concept)",
+                      "integrated circuit (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as vacuum tube?",
+                    "options": [
+                      "vacuum tube",
+                      "transistor",
+                      "integrated circuit",
+                      "microprocessor"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "vacuum tube has no real-world applications. (True/False)",
+                    "question": "vacuum tube has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -448,16 +489,17 @@
                     "question": "Define vacuum tube in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Computers have evolved through 5 generations: (1) 1st Gen (1940-56) used vacuum tubes — huge, slow, generated heat (ENIAC, UNIVAC); (2) 2nd Gen (1956-"
                   },
                   {
-                    "question": "List any three key features of vacuum tube.",
+                    "question": "List any three key features or characteristics of vacuum tube.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between vacuum tube and transistor.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -481,7 +523,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons.', explain how the concept of vacuum tube applies.",
+                    "question": "Using the example 'ENIAC (1st gen) used 18,000 vacuum tubes and weighed 30 tons.', explain how the concept of vacuum tube applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a timeline chart showing the 5 generations of compute...' and explain what it demonstrates about vacuum tube.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -916,15 +964,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: File Management: Organisation of Data Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a folder hierarchy for your school work: Main folder 'My School Work' with subfolders for each subject, and place sample files in them.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: folder hierarchy vs descriptive naming",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'folder hierarchy' and 'descriptive naming'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: folder hierarchy features",
+                "Right column: descriptive naming features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include A student's folder structure: Documents → School → Class6 → [Math, Science, English folders], Naming convention: ProjectName_Version_Date (e.g., Report_v2_2026-12-01.docx).",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include A student's folder structure: Documents → School → Class6 → [Math, Science, English folders], Naming convention: ProjectName_Version_Date (e.g., Report_v2_2026-12-01.docx). Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -932,70 +1009,82 @@
             "FAQs": [
               {
                 "question": "What is folder hierarchy?",
-                "answer": "Good file organization saves time and prevents data loss. Strategies include: (1) Create a logical folder hierarchy (e.g., Documents → School → Class 6 → Subjects); (2) Use descriptive file names with dates (e.g., 'Essay_Draft_2026-12-01.docx'); (3) ..."
+                "answer": "Good file organization saves time and prevents data loss. Strategies include: (1) Create a logical folder hierarchy (e.g., Documents → School → Class 6 → Subjects); (2) Use descriptive file names with dates (e.g., 'Essay_Draft_2026-12-01.docx'); (3) Group related files in the sam."
               },
               {
-                "question": " Why is folder hierarchy important to learn?",
-                "answer": "folder hierarchy is fundamental to understanding computer applications because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is folder hierarchy important to learn?",
+                "answer": "folder hierarchy is important because it is a foundational idea in computer applications such as A student's folder structure: Documents → School → Class6 → [Math, Science, English folders]; Naming convention: ProjectName_Version_Date (e.g., Report_v2_2026-12-01.docx). Without understanding folder hierarchy, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see folder hierarchy in everyday life?",
-                "answer": "You can observe folder hierarchy in many daily activities. For example, A student's folder structure: Documents → School → Class6 → [Math, Science, English folders]. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see folder hierarchy in everyday life in several ways. Real examples include: A student's folder structure: Documents → School → Class6 → [Math, Science, English folders]; Naming convention: ProjectName_Version_Date (e.g., Report_v2_2026-12-01.docx). Once you know what to look for, you will notice folder hierarchy around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between folder hierarchy and descriptive naming?",
-                "answer": "While both folder hierarchy and descriptive naming are related to computer applications, they differ in important ways. folder hierarchy refers to the first concept, whereas descriptive naming refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between folder hierarchy and descriptive naming?",
+                "answer": "folder hierarchy and descriptive naming are both important in computer applications, but they are not the same. Both are part of File Management: Organisation of Data. folder hierarchy focuses on one aspect while descriptive naming focuses on another, as explained in this chapter. Learning the difference helps you understand File Management: Organisation of Data more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of folder hierarchy?",
-                "answer": "Sure! A student's folder structure: Documents → School → Class6 → [Math, Science, English folders] This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see folder hierarchy in action: Create a folder hierarchy for your school work: Main folder 'My School Work' with subfolders for each subject, and place sample files in them. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "File Management: Organisation of Data",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes folder hierarchy?",
                     "options": [
                       "The concept explained in this chapter about folder hierarchy",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "descriptive naming",
+                      "backup",
+                      "organization"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of folder hierarchy in computer applications?",
+                    "question": "Why is folder hierarchy important in computer applications?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to folder hierarchy",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to File Management: Organisation of Data",
+                      "It is the same as descriptive naming",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of folder hierarchy?",
+                    "question": "Which of the following is an example of folder hierarchy?",
                     "options": [
                       "A student's folder structure: Documents → School → Class6 → [Math, Science, English folders]",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "descriptive naming (an example of a different concept)",
+                      "backup (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as folder hierarchy?",
+                    "options": [
+                      "folder hierarchy",
+                      "descriptive naming",
+                      "backup",
+                      "organization"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "folder hierarchy has no real-world applications. (True/False)",
+                    "question": "folder hierarchy has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1006,16 +1095,17 @@
                     "question": "Define folder hierarchy in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Good file organization saves time and prevents data loss. Strategies include: (1) Create a logical folder hierarchy (e.g., Documents → School → Class "
                   },
                   {
-                    "question": "List any three key features of folder hierarchy.",
+                    "question": "List any three key features or characteristics of folder hierarchy.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between folder hierarchy and descriptive naming.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1039,7 +1129,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'A student's folder structure: Documents → School → Class6 → [Math, Science, English folders]', explain how the concept of folder hierarchy applies.",
+                    "question": "Using the example 'A student's folder structure: Documents → School → Class6 → [Math, Science, English folders]', explain how the concept of folder hierarchy applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a folder hierarchy for your school work: Main folder ...' and explain what it demonstrates about folder hierarchy.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -1474,15 +1570,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Word Processor: Tabular Presentation Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a table showing your weekly timetable with days as columns and periods as rows. Apply a professional style with a shaded header row.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: header row vs alignment",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'header row' and 'alignment'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: header row features",
+                "Right column: alignment features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors, A timetable table with days as columns and periods as rows.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors, A timetable table with days as columns and periods as rows. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -1490,70 +1615,82 @@
             "FAQs": [
               {
                 "question": "What is header row?",
-                "answer": "Well-designed tables improve readability and communication. Best practices: (1) Use a clear, descriptive title above the table; (2) Include a header row with bold text and shading; (3) Keep column widths proportional to content; (4) Use consistent al..."
+                "answer": "Well-designed tables improve readability and communication. Best practices: (1) Use a clear, descriptive title above the table; (2) Include a header row with bold text and shading; (3) Keep column widths proportional to content; (4) Use consistent alignment (numbers right-aligned."
               },
               {
-                "question": " Why is header row important to learn?",
-                "answer": "header row is fundamental to understanding computer applications because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is header row important to learn?",
+                "answer": "header row is important because it is a foundational idea in computer applications such as A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors; A timetable table with days as columns and periods as rows. Without understanding header row, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see header row in everyday life?",
-                "answer": "You can observe header row in many daily activities. For example, A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see header row in everyday life in several ways. Real examples include: A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors; A timetable table with days as columns and periods as rows. Once you know what to look for, you will notice header row around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between header row and alignment?",
-                "answer": "While both header row and alignment are related to computer applications, they differ in important ways. header row refers to the first concept, whereas alignment refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between header row and alignment?",
+                "answer": "header row and alignment are both important in computer applications, but they are not the same. Both are part of Word Processor: Tabular Presentation. header row focuses on one aspect while alignment focuses on another, as explained in this chapter. Learning the difference helps you understand Word Processor: Tabular Presentation more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of header row?",
-                "answer": "Sure! A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see header row in action: Create a table showing your weekly timetable with days as columns and periods as rows. Apply a professional style with a shaded header row. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Word Processor: Tabular Presentation",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes header row?",
                     "options": [
                       "The concept explained in this chapter about header row",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "alignment",
+                      "shading",
+                      "borders"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of header row in computer applications?",
+                    "question": "Why is header row important in computer applications?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to header row",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Word Processor: Tabular Presentation",
+                      "It is the same as alignment",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of header row?",
+                    "question": "Which of the following is an example of header row?",
                     "options": [
                       "A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "alignment (an example of a different concept)",
+                      "shading (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as header row?",
+                    "options": [
+                      "header row",
+                      "alignment",
+                      "shading",
+                      "borders"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "header row has no real-world applications. (True/False)",
+                    "question": "header row has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1564,16 +1701,17 @@
                     "question": "Define header row in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Well-designed tables improve readability and communication. Best practices: (1) Use a clear, descriptive title above the table; (2) Include a header r"
                   },
                   {
-                    "question": "List any three key features of header row.",
+                    "question": "List any three key features or characteristics of header row.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between header row and alignment.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1597,7 +1735,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors', explain how the concept of header row applies.",
+                    "question": "Using the example 'A student marks table with headers: Subject, Marks, Grade — with shaded header row and alternating colors', explain how the concept of header row applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a table showing your weekly timetable with days as co...' and explain what it demonstrates about header row.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2032,15 +2176,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Word Processor: Mail Merge Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a mail merge: Make a main document (invitation letter) and an Excel data source with 5 students' names and addresses. Merge to generate 5 personalized letters.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: personalization vs efficiency",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'personalization' and 'efficiency'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: personalization features",
+                "Right column: efficiency features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include A school sends 200 personalized holiday greeting letters to parents using mail merge, A company generates 500 salary slips from an Excel payroll sheet.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include A school sends 200 personalized holiday greeting letters to parents using mail merge, A company generates 500 salary slips from an Excel payroll sheet. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2048,70 +2221,82 @@
             "FAQs": [
               {
                 "question": "What is personalization?",
-                "answer": "Mail merge is widely used in business and education: (1) Schools send personalized report cards or invitation letters to parents; (2) Businesses send bulk invoices, salary slips, or marketing letters; (3) Organizations send event invitations with per..."
+                "answer": "Mail merge is widely used in business and education: (1) Schools send personalized report cards or invitation letters to parents; (2) Businesses send bulk invoices, salary slips, or marketing letters; (3) Organizations send event invitations with personalized greetings; (4) Gover."
               },
               {
-                "question": " Why is personalization important to learn?",
-                "answer": "personalization is fundamental to understanding computer applications because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is personalization important to learn?",
+                "answer": "personalization is important because it is a foundational idea in computer applications such as A school sends 200 personalized holiday greeting letters to parents using mail merge; A company generates 500 salary slips from an Excel payroll sheet. Without understanding personalization, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see personalization in everyday life?",
-                "answer": "You can observe personalization in many daily activities. For example, A school sends 200 personalized holiday greeting letters to parents using mail merge. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see personalization in everyday life in several ways. Real examples include: A school sends 200 personalized holiday greeting letters to parents using mail merge; A company generates 500 salary slips from an Excel payroll sheet. Once you know what to look for, you will notice personalization around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between personalization and efficiency?",
-                "answer": "While both personalization and efficiency are related to computer applications, they differ in important ways. personalization refers to the first concept, whereas efficiency refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between personalization and efficiency?",
+                "answer": "personalization and efficiency are both important in computer applications, but they are not the same. Both are part of Word Processor: Mail Merge. personalization focuses on one aspect while efficiency focuses on another, as explained in this chapter. Learning the difference helps you understand Word Processor: Mail Merge more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of personalization?",
-                "answer": "Sure! A school sends 200 personalized holiday greeting letters to parents using mail merge This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see personalization in action: Create a mail merge: Make a main document (invitation letter) and an Excel data source with 5 students' names and addresses. Merge to generate 5 personalized letters. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Word Processor: Mail Merge",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes personalization?",
                     "options": [
                       "The concept explained in this chapter about personalization",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "efficiency",
+                      "bulk mailing",
+                      "conditional content"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of personalization in computer applications?",
+                    "question": "Why is personalization important in computer applications?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to personalization",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Word Processor: Mail Merge",
+                      "It is the same as efficiency",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of personalization?",
+                    "question": "Which of the following is an example of personalization?",
                     "options": [
                       "A school sends 200 personalized holiday greeting letters to parents using mail merge",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "efficiency (an example of a different concept)",
+                      "bulk mailing (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as personalization?",
+                    "options": [
+                      "personalization",
+                      "efficiency",
+                      "bulk mailing",
+                      "conditional content"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "personalization has no real-world applications. (True/False)",
+                    "question": "personalization has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2122,16 +2307,17 @@
                     "question": "Define personalization in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Mail merge is widely used in business and education: (1) Schools send personalized report cards or invitation letters to parents; (2) Businesses send "
                   },
                   {
-                    "question": "List any three key features of personalization.",
+                    "question": "List any three key features or characteristics of personalization.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between personalization and efficiency.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2155,7 +2341,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'A school sends 200 personalized holiday greeting letters to parents using mail merge', explain how the concept of personalization applies.",
+                    "question": "Using the example 'A school sends 200 personalized holiday greeting letters to parents using mail merge', explain how the concept of personalization applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a mail merge: Make a main document (invitation letter...' and explain what it demonstrates about personalization.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2590,15 +2782,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Presentation Software: Visual Effects Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a 5-slide presentation about your favorite hobby. Use a theme, add images, apply one transition, and add animations to your text.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: simplicity vs readability",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'simplicity' and 'readability'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: simplicity features",
+                "Right column: readability features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include A science project presentation with one image per slide and 3-4 bullet points, A book report with a cover slide, summary, characters, and conclusion.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include A science project presentation with one image per slide and 3-4 bullet points, A book report with a cover slide, summary, characters, and conclusion. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2606,70 +2827,82 @@
             "FAQs": [
               {
                 "question": "What is simplicity?",
-                "answer": "A good presentation communicates clearly and keeps the audience engaged. Key principles: (1) Keep slides simple — avoid too much text (use bullet points, not paragraphs); (2) Use large, readable fonts (at least 24pt for body text); (3) Apply a consis..."
+                "answer": "A good presentation communicates clearly and keeps the audience engaged. Key principles: (1) Keep slides simple — avoid too much text (use bullet points, not paragraphs); (2) Use large, readable fonts (at least 24pt for body text); (3) Apply a consistent theme and color scheme; (."
               },
               {
-                "question": " Why is simplicity important to learn?",
-                "answer": "simplicity is fundamental to understanding computer applications because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is simplicity important to learn?",
+                "answer": "simplicity is important because it is a foundational idea in computer applications such as A science project presentation with one image per slide and 3-4 bullet points; A book report with a cover slide, summary, characters, and conclusion. Without understanding simplicity, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see simplicity in everyday life?",
-                "answer": "You can observe simplicity in many daily activities. For example, A science project presentation with one image per slide and 3-4 bullet points. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see simplicity in everyday life in several ways. Real examples include: A science project presentation with one image per slide and 3-4 bullet points; A book report with a cover slide, summary, characters, and conclusion. Once you know what to look for, you will notice simplicity around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between simplicity and readability?",
-                "answer": "While both simplicity and readability are related to computer applications, they differ in important ways. simplicity refers to the first concept, whereas readability refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between simplicity and readability?",
+                "answer": "simplicity and readability are both important in computer applications, but they are not the same. Both are part of Presentation Software: Visual Effects. simplicity focuses on one aspect while readability focuses on another, as explained in this chapter. Learning the difference helps you understand Presentation Software: Visual Effects more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of simplicity?",
-                "answer": "Sure! A science project presentation with one image per slide and 3-4 bullet points This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see simplicity in action: Create a 5-slide presentation about your favorite hobby. Use a theme, add images, apply one transition, and add animations to your text. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Presentation Software: Visual Effects",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes simplicity?",
                     "options": [
                       "The concept explained in this chapter about simplicity",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "readability",
+                      "consistency",
+                      "visual aids"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of simplicity in computer applications?",
+                    "question": "Why is simplicity important in computer applications?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to simplicity",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Presentation Software: Visual Effects",
+                      "It is the same as readability",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of simplicity?",
+                    "question": "Which of the following is an example of simplicity?",
                     "options": [
                       "A science project presentation with one image per slide and 3-4 bullet points",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "readability (an example of a different concept)",
+                      "consistency (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as simplicity?",
+                    "options": [
+                      "simplicity",
+                      "readability",
+                      "consistency",
+                      "visual aids"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "simplicity has no real-world applications. (True/False)",
+                    "question": "simplicity has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2680,16 +2913,17 @@
                     "question": "Define simplicity in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "A good presentation communicates clearly and keeps the audience engaged. Key principles: (1) Keep slides simple — avoid too much text (use bullet poin"
                   },
                   {
-                    "question": "List any three key features of simplicity.",
+                    "question": "List any three key features or characteristics of simplicity.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between simplicity and readability.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2713,7 +2947,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'A science project presentation with one image per slide and 3-4 bullet points', explain how the concept of simplicity applies.",
+                    "question": "Using the example 'A science project presentation with one image per slide and 3-4 bullet points', explain how the concept of simplicity applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a 5-slide presentation about your favorite hobby. Use...' and explain what it demonstrates about simplicity.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3148,15 +3388,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Scratch Programming: Game Creation Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a simple game: Make a sprite move left/right with arrow keys and catch a falling object. Add a score variable that increases by 1 each time the object is caught.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: game design vs planning",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'game design' and 'planning'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: game design features",
+                "Right column: planning features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include A 'catch the apple' game: player moves a basket, catches falling apples, scores points, A 'maze' game: player navigates a sprite through a maze without touching walls.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include A 'catch the apple' game: player moves a basket, catches falling apples, scores points, A 'maze' game: player navigates a sprite through a maze without touching walls. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3164,70 +3433,82 @@
             "FAQs": [
               {
                 "question": "What is game design?",
-                "answer": "Creating a game in Scratch follows a design process: (1) Plan — decide the game idea, characters, and rules; (2) Set up — choose backdrops and sprites; (3) Code the player — add movement controls (arrow keys) using 'when key pressed' and 'change x/y ..."
+                "answer": "Creating a game in Scratch follows a design process: (1) Plan — decide the game idea, characters, and rules; (2) Set up — choose backdrops and sprites; (3) Code the player — add movement controls (arrow keys) using 'when key pressed' and 'change x/y by'; (4) Add a goal — create a."
               },
               {
-                "question": " Why is game design important to learn?",
-                "answer": "game design is fundamental to understanding computer applications because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is game design important to learn?",
+                "answer": "game design is important because it is a foundational idea in computer applications such as A 'catch the apple' game: player moves a basket, catches falling apples, scores points; A 'maze' game: player navigates a sprite through a maze without touching walls. Without understanding game design, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see game design in everyday life?",
-                "answer": "You can observe game design in many daily activities. For example, A 'catch the apple' game: player moves a basket, catches falling apples, scores points. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see game design in everyday life in several ways. Real examples include: A 'catch the apple' game: player moves a basket, catches falling apples, scores points; A 'maze' game: player navigates a sprite through a maze without touching walls. Once you know what to look for, you will notice game design around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between game design and planning?",
-                "answer": "While both game design and planning are related to computer applications, they differ in important ways. game design refers to the first concept, whereas planning refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between game design and planning?",
+                "answer": "game design and planning are both important in computer applications, but they are not the same. Both are part of Scratch Programming: Game Creation. game design focuses on one aspect while planning focuses on another, as explained in this chapter. Learning the difference helps you understand Scratch Programming: Game Creation more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of game design?",
-                "answer": "Sure! A 'catch the apple' game: player moves a basket, catches falling apples, scores points This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see game design in action: Create a simple game: Make a sprite move left/right with arrow keys and catch a falling object. Add a score variable that increases by 1 each time the object is caught. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Scratch Programming: Game Creation",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes game design?",
                     "options": [
                       "The concept explained in this chapter about game design",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "planning",
+                      "player controls",
+                      "scoring"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of game design in computer applications?",
+                    "question": "Why is game design important in computer applications?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to game design",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Scratch Programming: Game Creation",
+                      "It is the same as planning",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of game design?",
+                    "question": "Which of the following is an example of game design?",
                     "options": [
                       "A 'catch the apple' game: player moves a basket, catches falling apples, scores points",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "planning (an example of a different concept)",
+                      "player controls (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as game design?",
+                    "options": [
+                      "game design",
+                      "planning",
+                      "player controls",
+                      "scoring"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "game design has no real-world applications. (True/False)",
+                    "question": "game design has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3238,16 +3519,17 @@
                     "question": "Define game design in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Creating a game in Scratch follows a design process: (1) Plan — decide the game idea, characters, and rules; (2) Set up — choose backdrops and sprites"
                   },
                   {
-                    "question": "List any three key features of game design.",
+                    "question": "List any three key features or characteristics of game design.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between game design and planning.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3271,7 +3553,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'A 'catch the apple' game: player moves a basket, catches falling apples, scores points', explain how the concept of game design applies.",
+                    "question": "Using the example 'A 'catch the apple' game: player moves a basket, catches falling apples, scores points', explain how the concept of game design applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a simple game: Make a sprite move left/right with arr...' and explain what it demonstrates about game design.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3706,15 +3994,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: HTML: An Introduction Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a simple web page about yourself: Add your name as a heading, a paragraph about your hobbies, an image, and a link to a website you like. Save it as 'aboutme.html' and open in a browser.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: web page structure vs text editor",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'web page structure' and 'text editor'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: web page structure features",
+                "Right column: text editor features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a>, A school project page with a title, description, images, and references.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a>, A school project page with a title, description, images, and references. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3722,70 +4039,82 @@
             "FAQs": [
               {
                 "question": "What is web page structure?",
-                "answer": "Creating a web page involves: (1) Open a text editor (Notepad, VS Code); (2) Write the HTML structure: <!DOCTYPE html>, <html>, <head> with <title>, <body> with content; (3) Add headings (<h1> to <h6>), paragraphs (<p>), images (<img>), and links (<a..."
+                "answer": "Creating a web page involves: (1) Open a text editor (Notepad, VS Code); (2) Write the HTML structure: <!DOCTYPE html>, <html>, <head> with <title>, <body> with content; (3) Add headings (<h1> to <h6>), paragraphs (<p>), images (<img>), and links (<a>); (4) Save the file with a ."
               },
               {
-                "question": " Why is web page structure important to learn?",
-                "answer": "web page structure is fundamental to understanding computer applications because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is web page structure important to learn?",
+                "answer": "web page structure is important because it is a foundational idea in computer applications such as A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a>; A school project page with a title, description, images, and references. Without understanding web page structure, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see web page structure in everyday life?",
-                "answer": "You can observe web page structure in many daily activities. For example, A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a>. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see web page structure in everyday life in several ways. Real examples include: A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a>; A school project page with a title, description, images, and references. Once you know what to look for, you will notice web page structure around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between web page structure and text editor?",
-                "answer": "While both web page structure and text editor are related to computer applications, they differ in important ways. web page structure refers to the first concept, whereas text editor refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between web page structure and text editor?",
+                "answer": "web page structure and text editor are both important in computer applications, but they are not the same. Both are part of HTML: An Introduction. web page structure focuses on one aspect while text editor focuses on another, as explained in this chapter. Learning the difference helps you understand HTML: An Introduction more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of web page structure?",
-                "answer": "Sure! A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a> This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see web page structure in action: Create a simple web page about yourself: Add your name as a heading, a paragraph about your hobbies, an image, and a link to a website you like. Save it as 'aboutme.html' and open in a browser. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "HTML: An Introduction",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes web page structure?",
                     "options": [
                       "The concept explained in this chapter about web page structure",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "text editor",
+                      "headings",
+                      "paragraphs"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of web page structure in computer applications?",
+                    "question": "Why is web page structure important in computer applications?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to web page structure",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to HTML: An Introduction",
+                      "It is the same as text editor",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of web page structure?",
+                    "question": "Which of the following is an example of web page structure?",
                     "options": [
                       "A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a>",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "text editor (an example of a different concept)",
+                      "headings (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as web page structure?",
+                    "options": [
+                      "web page structure",
+                      "text editor",
+                      "headings",
+                      "paragraphs"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "web page structure has no real-world applications. (True/False)",
+                    "question": "web page structure has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3796,16 +4125,17 @@
                     "question": "Define web page structure in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Creating a web page involves: (1) Open a text editor (Notepad, VS Code); (2) Write the HTML structure: <!DOCTYPE html>, <html>, <head> with <title>, <"
                   },
                   {
-                    "question": "List any three key features of web page structure.",
+                    "question": "List any three key features or characteristics of web page structure.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between web page structure and text editor.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3829,7 +4159,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a>', explain how the concept of web page structure applies.",
+                    "question": "Using the example 'A personal page: <h1>My Name</h1> <p>About me...</p> <img src='me.jpg'> <a href='https://...'>My Favorite Site</a>', explain how the concept of web page structure applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a simple web page about yourself: Add your name as a ...' and explain what it demonstrates about web page structure.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -4264,15 +4600,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Internet: Online Surfing Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a strong password for a hypothetical account. Check if a website you visit uses HTTPS (look for the padlock icon). Review the privacy settings on a social media account.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: strong passwords vs 2FA",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'strong passwords' and '2FA'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: strong passwords features",
+                "Right column: 2FA features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols), Recognizing phishing: An email asking for your password with a suspicious link.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols), Recognizing phishing: An email asking for your password with a suspicious link. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -4280,70 +4645,82 @@
             "FAQs": [
               {
                 "question": "What is strong passwords?",
-                "answer": "Being safe online requires awareness and good habits: (1) Use strong, unique passwords for each account (mix letters, numbers, symbols); (2) Enable two-factor authentication (2FA) where available; (3) Never share personal information (address, phone,..."
+                "answer": "Being safe online requires awareness and good habits: (1) Use strong, unique passwords for each account (mix letters, numbers, symbols); (2) Enable two-factor authentication (2FA) where available; (3) Never share personal information (address, phone, bank details) with strangers;."
               },
               {
-                "question": " Why is strong passwords important to learn?",
-                "answer": "strong passwords is fundamental to understanding computer applications because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is strong passwords important to learn?",
+                "answer": "strong passwords is important because it is a foundational idea in computer applications such as A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols); Recognizing phishing: An email asking for your password with a suspicious link. Without understanding strong passwords, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see strong passwords in everyday life?",
-                "answer": "You can observe strong passwords in many daily activities. For example, A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols). Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see strong passwords in everyday life in several ways. Real examples include: A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols); Recognizing phishing: An email asking for your password with a suspicious link. Once you know what to look for, you will notice strong passwords around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between strong passwords and 2FA?",
-                "answer": "While both strong passwords and 2FA are related to computer applications, they differ in important ways. strong passwords refers to the first concept, whereas 2FA refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between strong passwords and 2FA?",
+                "answer": "strong passwords and 2FA are both important in computer applications, but they are not the same. Both are part of Internet: Online Surfing. strong passwords focuses on one aspect while 2FA focuses on another, as explained in this chapter. Learning the difference helps you understand Internet: Online Surfing more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of strong passwords?",
-                "answer": "Sure! A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols) This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see strong passwords in action: Create a strong password for a hypothetical account. Check if a website you visit uses HTTPS (look for the padlock icon). Review the privacy settings on a social media account. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Internet: Online Surfing",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes strong passwords?",
                     "options": [
                       "The concept explained in this chapter about strong passwords",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "2FA",
+                      "phishing",
+                      "digital footprint"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of strong passwords in computer applications?",
+                    "question": "Why is strong passwords important in computer applications?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to strong passwords",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Internet: Online Surfing",
+                      "It is the same as 2FA",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of strong passwords?",
+                    "question": "Which of the following is an example of strong passwords?",
                     "options": [
                       "A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols)",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "2FA (an example of a different concept)",
+                      "phishing (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as strong passwords?",
+                    "options": [
+                      "strong passwords",
+                      "2FA",
+                      "phishing",
+                      "digital footprint"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "strong passwords has no real-world applications. (True/False)",
+                    "question": "strong passwords has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -4354,16 +4731,17 @@
                     "question": "Define strong passwords in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Being safe online requires awareness and good habits: (1) Use strong, unique passwords for each account (mix letters, numbers, symbols); (2) Enable tw"
                   },
                   {
-                    "question": "List any three key features of strong passwords.",
+                    "question": "List any three key features or characteristics of strong passwords.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between strong passwords and 2FA.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -4387,7 +4765,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols)', explain how the concept of strong passwords applies.",
+                    "question": "Using the example 'A strong password: 'K9$mP2!xQ7' (mix of uppercase, lowercase, numbers, symbols)', explain how the concept of strong passwords applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a strong password for a hypothetical account. Check i...' and explain what it demonstrates about strong passwords.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"

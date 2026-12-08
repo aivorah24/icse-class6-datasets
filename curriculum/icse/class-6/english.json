@@ -358,15 +358,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Parts of Speech: The Noun Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a 'Noun Chart' with 5 columns (Common, Proper, Collective, Material, Abstract). Write 5 examples in each column from your daily life. Share it with your class.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: five types of nouns vs countable vs uncountable",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'five types of nouns' and 'countable vs uncountable'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: five types of nouns features",
+                "Right column: countable vs uncountable features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery, Collective nouns: a flock of birds, a herd of cattle, a swarm of bees.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery, Collective nouns: a flock of birds, a herd of cattle, a swarm of bees. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -374,70 +403,82 @@
             "FAQs": [
               {
                 "question": "What is five types of nouns?",
-                "answer": "Nouns are the foundation of English grammar. To master them: (1) Learn the 5 types — Common (boy), Proper (Ravi), Collective (team), Material (gold), Abstract (honesty); (2) Understand countable vs uncountable — countable nouns take 'a/an' and have p..."
+                "answer": "Nouns are the foundation of English grammar. To master them: (1) Learn the 5 types — Common (boy), Proper (Ravi), Collective (team), Material (gold), Abstract (honesty); (2) Understand countable vs uncountable — countable nouns take 'a/an' and have plurals; uncountable nouns don'."
               },
               {
-                "question": " Why is five types of nouns important to learn?",
-                "answer": "five types of nouns is fundamental to understanding english because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is five types of nouns important to learn?",
+                "answer": "five types of nouns is important because it is a foundational idea in english such as Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery; Collective nouns: a flock of birds, a herd of cattle, a swarm of bees. Without understanding five types of nouns, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see five types of nouns in everyday life?",
-                "answer": "You can observe five types of nouns in many daily activities. For example, Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see five types of nouns in everyday life in several ways. Real examples include: Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery; Collective nouns: a flock of birds, a herd of cattle, a swarm of bees. Once you know what to look for, you will notice five types of nouns around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between five types of nouns and countable vs uncountable?",
-                "answer": "While both five types of nouns and countable vs uncountable are related to english, they differ in important ways. five types of nouns refers to the first concept, whereas countable vs uncountable refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between five types of nouns and countable vs uncountable?",
+                "answer": "five types of nouns and countable vs uncountable are both important in english, but they are not the same. Both are part of Parts of Speech: The Noun. five types of nouns focuses on one aspect while countable vs uncountable focuses on another, as explained in this chapter. Learning the difference helps you understand Parts of Speech: The Noun more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of five types of nouns?",
-                "answer": "Sure! Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see five types of nouns in action: Create a 'Noun Chart' with 5 columns (Common, Proper, Collective, Material, Abstract). Write 5 examples in each column from your daily life. Share it with your class. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Parts of Speech: The Noun",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes five types of nouns?",
                     "options": [
                       "The concept explained in this chapter about five types of nouns",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "countable vs uncountable",
+                      "irregular plurals",
+                      "gender pairs"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of five types of nouns in english?",
+                    "question": "Why is five types of nouns important in english?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to five types of nouns",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Parts of Speech: The Noun",
+                      "It is the same as countable vs uncountable",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of five types of nouns?",
+                    "question": "Which of the following is an example of five types of nouns?",
                     "options": [
                       "Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "countable vs uncountable (an example of a different concept)",
+                      "irregular plurals (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as five types of nouns?",
+                    "options": [
+                      "five types of nouns",
+                      "countable vs uncountable",
+                      "irregular plurals",
+                      "gender pairs"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "five types of nouns has no real-world applications. (True/False)",
+                    "question": "five types of nouns has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -448,16 +489,17 @@
                     "question": "Define five types of nouns in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Nouns are the foundation of English grammar. To master them: (1) Learn the 5 types — Common (boy), Proper (Ravi), Collective (team), Material (gold), "
                   },
                   {
-                    "question": "List any three key features of five types of nouns.",
+                    "question": "List any three key features or characteristics of five types of nouns.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between five types of nouns and countable vs uncountable.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -481,7 +523,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery', explain how the concept of five types of nouns applies.",
+                    "question": "Using the example 'Abstract nouns from adjectives: happy→happiness, kind→kindness, brave→bravery', explain how the concept of five types of nouns applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a 'Noun Chart' with 5 columns (Common, Proper, Collec...' and explain what it demonstrates about five types of nouns.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -916,15 +964,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Parts of Speech: The Pronoun Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Write 10 sentences using different types of pronouns (personal, reflexive, demonstrative, interrogative, relative, indefinite). Underline the pronouns and identify their type and antecedent.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: pronoun agreement vs antecedent",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'pronoun agreement' and 'antecedent'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: pronoun agreement features",
+                "Right column: antecedent features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.', Incorrect: 'Me and my friend went.' Correct: 'My friend and I went.'.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.', Incorrect: 'Me and my friend went.' Correct: 'My friend and I went.'. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -932,70 +1009,82 @@
             "FAQs": [
               {
                 "question": "What is pronoun agreement?",
-                "answer": "Pronouns must agree with their antecedents in number, gender, and person. Common mistakes: (1) 'Each of the boys did their work' — incorrect; should be 'his work' (each is singular); (2) 'Someone left their bag' — in formal writing, use 'his or her b..."
+                "answer": "Pronouns must agree with their antecedents in number, gender, and person. Common mistakes: (1) 'Each of the boys did their work' — incorrect; should be 'his work' (each is singular); (2) 'Someone left their bag' — in formal writing, use 'his or her bag'; (3) 'Me and my friend wen."
               },
               {
-                "question": " Why is pronoun agreement important to learn?",
-                "answer": "pronoun agreement is fundamental to understanding english because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is pronoun agreement important to learn?",
+                "answer": "pronoun agreement is important because it is a foundational idea in english such as Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.'; Incorrect: 'Me and my friend went.' Correct: 'My friend and I went.'. Without understanding pronoun agreement, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see pronoun agreement in everyday life?",
-                "answer": "You can observe pronoun agreement in many daily activities. For example, Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.'. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see pronoun agreement in everyday life in several ways. Real examples include: Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.'; Incorrect: 'Me and my friend went.' Correct: 'My friend and I went.'. Once you know what to look for, you will notice pronoun agreement around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between pronoun agreement and antecedent?",
-                "answer": "While both pronoun agreement and antecedent are related to english, they differ in important ways. pronoun agreement refers to the first concept, whereas antecedent refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between pronoun agreement and antecedent?",
+                "answer": "pronoun agreement and antecedent are both important in english, but they are not the same. Both are part of Parts of Speech: The Pronoun. pronoun agreement focuses on one aspect while antecedent focuses on another, as explained in this chapter. Learning the difference helps you understand Parts of Speech: The Pronoun more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of pronoun agreement?",
-                "answer": "Sure! Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.' This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see pronoun agreement in action: Write 10 sentences using different types of pronouns (personal, reflexive, demonstrative, interrogative, relative, indefinite). Underline the pronouns and identify their type and antecedent. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Parts of Speech: The Pronoun",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes pronoun agreement?",
                     "options": [
                       "The concept explained in this chapter about pronoun agreement",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "antecedent",
+                      "subject vs object pronouns",
+                      "reflexive pronouns"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of pronoun agreement in english?",
+                    "question": "Why is pronoun agreement important in english?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to pronoun agreement",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Parts of Speech: The Pronoun",
+                      "It is the same as antecedent",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of pronoun agreement?",
+                    "question": "Which of the following is an example of pronoun agreement?",
                     "options": [
                       "Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.'",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "antecedent (an example of a different concept)",
+                      "subject vs object pronouns (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as pronoun agreement?",
+                    "options": [
+                      "pronoun agreement",
+                      "antecedent",
+                      "subject vs object pronouns",
+                      "reflexive pronouns"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "pronoun agreement has no real-world applications. (True/False)",
+                    "question": "pronoun agreement has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1006,16 +1095,17 @@
                     "question": "Define pronoun agreement in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Pronouns must agree with their antecedents in number, gender, and person. Common mistakes: (1) 'Each of the boys did their work' — incorrect; should b"
                   },
                   {
-                    "question": "List any three key features of pronoun agreement.",
+                    "question": "List any three key features or characteristics of pronoun agreement.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between pronoun agreement and antecedent.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1039,7 +1129,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.'', explain how the concept of pronoun agreement applies.",
+                    "question": "Using the example 'Incorrect: 'Each of the boys did their work.' Correct: 'Each of the boys did his work.'', explain how the concept of pronoun agreement applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Write 10 sentences using different types of pronouns (person...' and explain what it demonstrates about pronoun agreement.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -1474,15 +1570,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Parts of Speech: The Verb and Tenses Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Write 12 sentences about your daily routine, one in each tense. For example: 'I wake up at 6 AM' (Simple Present), 'I am waking up now' (Present Continuous), 'I woke up at 6 AM yesterday' (Simple Past).. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: 12 tenses vs present simple",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between '12 tenses' and 'present simple'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: 12 tenses features",
+                "Right column: present simple features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Present Perfect: 'I have finished my homework.' (completed with present relevance), Past Perfect: 'I had eaten before he came.' (completed before another past action).",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Present Perfect: 'I have finished my homework.' (completed with present relevance), Past Perfect: 'I had eaten before he came.' (completed before another past action). Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -1490,70 +1615,82 @@
             "FAQs": [
               {
                 "question": "What is 12 tenses?",
-                "answer": "English has 12 tenses formed by 3 times (Present, Past, Future) × 4 aspects (Simple, Continuous, Perfect, Perfect Continuous). Present: Simple (habits, truths), Continuous (happening now), Perfect (completed with present relevance), Perfect Continuou..."
+                "answer": "English has 12 tenses formed by 3 times (Present, Past, Future) × 4 aspects (Simple, Continuous, Perfect, Perfect Continuous). Present: Simple (habits, truths), Continuous (happening now), Perfect (completed with present relevance), Perfect Continuous (started in past, continuing."
               },
               {
-                "question": " Why is 12 tenses important to learn?",
-                "answer": "12 tenses is fundamental to understanding english because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is 12 tenses important to learn?",
+                "answer": "12 tenses is important because it is a foundational idea in english such as Present Perfect: 'I have finished my homework.' (completed with present relevance); Past Perfect: 'I had eaten before he came.' (completed before another past action). Without understanding 12 tenses, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see 12 tenses in everyday life?",
-                "answer": "You can observe 12 tenses in many daily activities. For example, Present Perfect: 'I have finished my homework.' (completed with present relevance). Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see 12 tenses in everyday life in several ways. Real examples include: Present Perfect: 'I have finished my homework.' (completed with present relevance); Past Perfect: 'I had eaten before he came.' (completed before another past action). Once you know what to look for, you will notice 12 tenses around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between 12 tenses and present simple?",
-                "answer": "While both 12 tenses and present simple are related to english, they differ in important ways. 12 tenses refers to the first concept, whereas present simple refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between 12 tenses and present simple?",
+                "answer": "12 tenses and present simple are both important in english, but they are not the same. Both are part of Parts of Speech: The Verb and Tenses. 12 tenses focuses on one aspect while present simple focuses on another, as explained in this chapter. Learning the difference helps you understand Parts of Speech: The Verb and Tenses more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of 12 tenses?",
-                "answer": "Sure! Present Perfect: 'I have finished my homework.' (completed with present relevance) This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see 12 tenses in action: Write 12 sentences about your daily routine, one in each tense. For example: 'I wake up at 6 AM' (Simple Present), 'I am waking up now' (Present Continuous), 'I woke up at 6 AM yesterday' (Simple Past). Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Parts of Speech: The Verb and Tenses",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes 12 tenses?",
                     "options": [
                       "The concept explained in this chapter about 12 tenses",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "present simple",
+                      "present continuous",
+                      "past perfect"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of 12 tenses in english?",
+                    "question": "Why is 12 tenses important in english?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to 12 tenses",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Parts of Speech: The Verb and Tenses",
+                      "It is the same as present simple",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of 12 tenses?",
+                    "question": "Which of the following is an example of 12 tenses?",
                     "options": [
                       "Present Perfect: 'I have finished my homework.' (completed with present relevance)",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "present simple (an example of a different concept)",
+                      "present continuous (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as 12 tenses?",
+                    "options": [
+                      "12 tenses",
+                      "present simple",
+                      "present continuous",
+                      "past perfect"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "12 tenses has no real-world applications. (True/False)",
+                    "question": "12 tenses has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -1564,16 +1701,17 @@
                     "question": "Define 12 tenses in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "English has 12 tenses formed by 3 times (Present, Past, Future) × 4 aspects (Simple, Continuous, Perfect, Perfect Continuous). Present: Simple (habits"
                   },
                   {
-                    "question": "List any three key features of 12 tenses.",
+                    "question": "List any three key features or characteristics of 12 tenses.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between 12 tenses and present simple.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -1597,7 +1735,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Present Perfect: 'I have finished my homework.' (completed with present relevance)', explain how the concept of 12 tenses applies.",
+                    "question": "Using the example 'Present Perfect: 'I have finished my homework.' (completed with present relevance)', explain how the concept of 12 tenses applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Write 12 sentences about your daily routine, one in each ten...' and explain what it demonstrates about 12 tenses.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2032,15 +2176,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Parts of Speech: Adjectives, Adverbs, and Prepositions Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Describe your favorite place using at least 5 adjectives and 3 adverbs. For example: 'My beautiful, peaceful, green garden is always quiet and serene. The birds sing happily in the morning.'. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: adjective types vs adverb formation",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'adjective types' and 'adverb formation'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: adjective types features",
+                "Right column: adverb formation features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives), Instead of 'She ran', write 'She ran quickly and gracefully' (adverbs of manner).",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives), Instead of 'She ran', write 'She ran quickly and gracefully' (adverbs of manner). Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2048,70 +2221,82 @@
             "FAQs": [
               {
                 "question": "What is adjective types?",
-                "answer": "Adjectives and adverbs make your writing vivid and precise. Adjectives describe nouns: instead of 'a dog', say 'a fierce, loyal, brown dog'. Adverbs describe verbs: instead of 'She ran', say 'She ran quickly and gracefully'. Key rules: (1) Form adver..."
+                "answer": "Adjectives and adverbs make your writing vivid and precise. Adjectives describe nouns: instead of 'a dog', say 'a fierce, loyal, brown dog'. Adverbs describe verbs: instead of 'She ran', say 'She ran quickly and gracefully'. Key rules: (1) Form adverbs by adding '-ly' (quick→quic."
               },
               {
-                "question": " Why is adjective types important to learn?",
-                "answer": "adjective types is fundamental to understanding english because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is adjective types important to learn?",
+                "answer": "adjective types is important because it is a foundational idea in english such as Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives); Instead of 'She ran', write 'She ran quickly and gracefully' (adverbs of manner). Without understanding adjective types, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see adjective types in everyday life?",
-                "answer": "You can observe adjective types in many daily activities. For example, Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives). Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see adjective types in everyday life in several ways. Real examples include: Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives); Instead of 'She ran', write 'She ran quickly and gracefully' (adverbs of manner). Once you know what to look for, you will notice adjective types around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between adjective types and adverb formation?",
-                "answer": "While both adjective types and adverb formation are related to english, they differ in important ways. adjective types refers to the first concept, whereas adverb formation refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between adjective types and adverb formation?",
+                "answer": "adjective types and adverb formation are both important in english, but they are not the same. Both are part of Parts of Speech: Adjectives, Adverbs, and Prepositions. adjective types focuses on one aspect while adverb formation focuses on another, as explained in this chapter. Learning the difference helps you understand Parts of Speech: Adjectives, Adverbs, and Prepositions more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of adjective types?",
-                "answer": "Sure! Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives) This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see adjective types in action: Describe your favorite place using at least 5 adjectives and 3 adverbs. For example: 'My beautiful, peaceful, green garden is always quiet and serene. The birds sing happily in the morning.' Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Parts of Speech: Adjectives, Adverbs, and Prepositions",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes adjective types?",
                     "options": [
                       "The concept explained in this chapter about adjective types",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "adverb formation",
+                      "comparative and superlative",
+                      "prepositions of time and place"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of adjective types in english?",
+                    "question": "Why is adjective types important in english?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to adjective types",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Parts of Speech: Adjectives, Adverbs, and Prepositions",
+                      "It is the same as adverb formation",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of adjective types?",
+                    "question": "Which of the following is an example of adjective types?",
                     "options": [
                       "Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives)",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "adverb formation (an example of a different concept)",
+                      "comparative and superlative (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as adjective types?",
+                    "options": [
+                      "adjective types",
+                      "adverb formation",
+                      "comparative and superlative",
+                      "prepositions of time and place"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "adjective types has no real-world applications. (True/False)",
+                    "question": "adjective types has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2122,16 +2307,17 @@
                     "question": "Define adjective types in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Adjectives and adverbs make your writing vivid and precise. Adjectives describe nouns: instead of 'a dog', say 'a fierce, loyal, brown dog'. Adverbs d"
                   },
                   {
-                    "question": "List any three key features of adjective types.",
+                    "question": "List any three key features or characteristics of adjective types.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between adjective types and adverb formation.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2155,7 +2341,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives)', explain how the concept of adjective types applies.",
+                    "question": "Using the example 'Instead of 'a dog', write 'a fierce, loyal, brown dog' (multiple adjectives)', explain how the concept of adjective types applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Describe your favorite place using at least 5 adjectives and...' and explain what it demonstrates about adjective types.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -2590,15 +2782,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Reading Comprehension and Story Writing Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Read a short story or news article. Write: (1) the main idea in one sentence, (2) three supporting details, (3) a 3-sentence summary, (4) two new words you learned and their meanings.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: comprehension strategies vs main idea",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'comprehension strategies' and 'main idea'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: comprehension strategies features",
+                "Right column: main idea features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Read the passage twice: first for general understanding, then for details, For inference: use text clues + your own knowledge to draw conclusions.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Read the passage twice: first for general understanding, then for details, For inference: use text clues + your own knowledge to draw conclusions. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -2606,70 +2827,82 @@
             "FAQs": [
               {
                 "question": "What is comprehension strategies?",
-                "answer": "To master reading comprehension: (1) Read the passage twice — once for general understanding, once for details; (2) Identify the main idea (what is it mostly about?); (3) Note key supporting details and examples; (4) Underline unfamiliar words and gu..."
+                "answer": "To master reading comprehension: (1) Read the passage twice — once for general understanding, once for details; (2) Identify the main idea (what is it mostly about?); (3) Note key supporting details and examples; (4) Underline unfamiliar words and guess their meaning from context."
               },
               {
-                "question": " Why is comprehension strategies important to learn?",
-                "answer": "comprehension strategies is fundamental to understanding english because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is comprehension strategies important to learn?",
+                "answer": "comprehension strategies is important because it is a foundational idea in english such as Read the passage twice: first for general understanding, then for details; For inference: use text clues + your own knowledge to draw conclusions. Without understanding comprehension strategies, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see comprehension strategies in everyday life?",
-                "answer": "You can observe comprehension strategies in many daily activities. For example, Read the passage twice: first for general understanding, then for details. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see comprehension strategies in everyday life in several ways. Real examples include: Read the passage twice: first for general understanding, then for details; For inference: use text clues + your own knowledge to draw conclusions. Once you know what to look for, you will notice comprehension strategies around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between comprehension strategies and main idea?",
-                "answer": "While both comprehension strategies and main idea are related to english, they differ in important ways. comprehension strategies refers to the first concept, whereas main idea refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between comprehension strategies and main idea?",
+                "answer": "comprehension strategies and main idea are both important in english, but they are not the same. Both are part of Reading Comprehension and Story Writing. comprehension strategies focuses on one aspect while main idea focuses on another, as explained in this chapter. Learning the difference helps you understand Reading Comprehension and Story Writing more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of comprehension strategies?",
-                "answer": "Sure! Read the passage twice: first for general understanding, then for details This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see comprehension strategies in action: Read a short story or news article. Write: (1) the main idea in one sentence, (2) three supporting details, (3) a 3-sentence summary, (4) two new words you learned and their meanings. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Reading Comprehension and Story Writing",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes comprehension strategies?",
                     "options": [
                       "The concept explained in this chapter about comprehension strategies",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "main idea",
+                      "inference",
+                      "summary"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of comprehension strategies in english?",
+                    "question": "Why is comprehension strategies important in english?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to comprehension strategies",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Reading Comprehension and Story Writing",
+                      "It is the same as main idea",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of comprehension strategies?",
+                    "question": "Which of the following is an example of comprehension strategies?",
                     "options": [
                       "Read the passage twice: first for general understanding, then for details",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "main idea (an example of a different concept)",
+                      "inference (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as comprehension strategies?",
+                    "options": [
+                      "comprehension strategies",
+                      "main idea",
+                      "inference",
+                      "summary"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "comprehension strategies has no real-world applications. (True/False)",
+                    "question": "comprehension strategies has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -2680,16 +2913,17 @@
                     "question": "Define comprehension strategies in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "To master reading comprehension: (1) Read the passage twice — once for general understanding, once for details; (2) Identify the main idea (what is it"
                   },
                   {
-                    "question": "List any three key features of comprehension strategies.",
+                    "question": "List any three key features or characteristics of comprehension strategies.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between comprehension strategies and main idea.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -2713,7 +2947,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Read the passage twice: first for general understanding, then for details', explain how the concept of comprehension strategies applies.",
+                    "question": "Using the example 'Read the passage twice: first for general understanding, then for details', explain how the concept of comprehension strategies applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Read a short story or news article. Write: (1) the main idea...' and explain what it demonstrates about comprehension strategies.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3148,15 +3388,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Writing Skills: Letters, Notices, Emails, and Paragraphs Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Write: (1) A formal letter to your principal requesting a library extension, (2) An informal letter to a friend about your holidays, (3) A notice about a school event. Compare the tone and format of each.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: formal vs informal tone vs letter format",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'formal vs informal tone' and 'letter format'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: formal vs informal tone features",
+                "Right column: letter format features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?', Notice: 'NOTICE — Annual Picnic on Dec 20. All students welcome. Meet at school gate at 8 AM.' — P. Sharma, Coordinator.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?', Notice: 'NOTICE — Annual Picnic on Dec 20. All students welcome. Meet at school gate at 8 AM.' — P. Sharma, Coordinator. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3164,70 +3433,82 @@
             "FAQs": [
               {
                 "question": "What is formal vs informal tone?",
-                "answer": "Effective writing requires adapting your tone to the audience. Formal writing (letters to principals, editors, managers) uses: polite language, full sentences, no contractions, standard grammar, and a clear structure. Informal writing (letters to fri..."
+                "answer": "Effective writing requires adapting your tone to the audience. Formal writing (letters to principals, editors, managers) uses: polite language, full sentences, no contractions, standard grammar, and a clear structure. Informal writing (letters to friends, family) uses: casual ton."
               },
               {
-                "question": " Why is formal vs informal tone important to learn?",
-                "answer": "formal vs informal tone is fundamental to understanding english because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is formal vs informal tone important to learn?",
+                "answer": "formal vs informal tone is important because it is a foundational idea in english such as Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?'; Notice: 'NOTICE — Annual Picnic on Dec 20. All students welcome. Meet at school gate at 8 AM.' — P. Sharma, Coordinator. Without understanding formal vs informal tone, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see formal vs informal tone in everyday life?",
-                "answer": "You can observe formal vs informal tone in many daily activities. For example, Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?'. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see formal vs informal tone in everyday life in several ways. Real examples include: Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?'; Notice: 'NOTICE — Annual Picnic on Dec 20. All students welcome. Meet at school gate at 8 AM.' — P. Sharma, Coordinator. Once you know what to look for, you will notice formal vs informal tone around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between formal vs informal tone and letter format?",
-                "answer": "While both formal vs informal tone and letter format are related to english, they differ in important ways. formal vs informal tone refers to the first concept, whereas letter format refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between formal vs informal tone and letter format?",
+                "answer": "formal vs informal tone and letter format are both important in english, but they are not the same. Both are part of Writing Skills: Letters, Notices, Emails, and Paragraphs. formal vs informal tone focuses on one aspect while letter format focuses on another, as explained in this chapter. Learning the difference helps you understand Writing Skills: Letters, Notices, Emails, and Paragraphs more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of formal vs informal tone?",
-                "answer": "Sure! Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?' This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see formal vs informal tone in action: Write: (1) A formal letter to your principal requesting a library extension, (2) An informal letter to a friend about your holidays, (3) A notice about a school event. Compare the tone and format of each. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Writing Skills: Letters, Notices, Emails, and Paragraphs",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes formal vs informal tone?",
                     "options": [
                       "The concept explained in this chapter about formal vs informal tone",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "letter format",
+                      "notice writing",
+                      "email etiquette"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of formal vs informal tone in english?",
+                    "question": "Why is formal vs informal tone important in english?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to formal vs informal tone",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Writing Skills: Letters, Notices, Emails, and Paragraphs",
+                      "It is the same as letter format",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of formal vs informal tone?",
+                    "question": "Which of the following is an example of formal vs informal tone?",
                     "options": [
                       "Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?'",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "letter format (an example of a different concept)",
+                      "notice writing (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as formal vs informal tone?",
+                    "options": [
+                      "formal vs informal tone",
+                      "letter format",
+                      "notice writing",
+                      "email etiquette"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "formal vs informal tone has no real-world applications. (True/False)",
+                    "question": "formal vs informal tone has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3238,16 +3519,17 @@
                     "question": "Define formal vs informal tone in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "Effective writing requires adapting your tone to the audience. Formal writing (letters to principals, editors, managers) uses: polite language, full s"
                   },
                   {
-                    "question": "List any three key features of formal vs informal tone.",
+                    "question": "List any three key features or characteristics of formal vs informal tone.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between formal vs informal tone and letter format.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3271,7 +3553,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?'', explain how the concept of formal vs informal tone applies.",
+                    "question": "Using the example 'Formal: 'I would like to request a leave of absence.' Informal: 'Can I take a day off?'', explain how the concept of formal vs informal tone applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Write: (1) A formal letter to your principal requesting a li...' and explain what it demonstrates about formal vs informal tone.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -3706,15 +3994,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Literature: Poetry and Prose Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Choose a poem you like. Read it aloud. Identify: (1) the speaker, (2) the subject, (3) one figure of speech, (4) the rhyme scheme, (5) the mood. Write a short paragraph about what the poem makes you feel.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: poetry appreciation vs imagery",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'poetry appreciation' and 'imagery'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: poetry appreciation features",
+                "Right column: imagery features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing, Identify: 'The fog comes on little cat feet' (Carl Sandburg) — metaphor and imagery.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing, Identify: 'The fog comes on little cat feet' (Carl Sandburg) — metaphor and imagery. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -3722,70 +4039,82 @@
             "FAQs": [
               {
                 "question": "What is poetry appreciation?",
-                "answer": "To appreciate poetry: (1) Read the poem aloud — hear the rhythm, rhyme, and sound; (2) Identify the speaker and subject — who is speaking and what is it about?; (3) Look for imagery — what pictures does the poet create?; (4) Find figures of speech — ..."
+                "answer": "To appreciate poetry: (1) Read the poem aloud — hear the rhythm, rhyme, and sound; (2) Identify the speaker and subject — who is speaking and what is it about?; (3) Look for imagery — what pictures does the poet create?; (4) Find figures of speech — similes, metaphors, personific."
               },
               {
-                "question": " Why is poetry appreciation important to learn?",
-                "answer": "poetry appreciation is fundamental to understanding english because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is poetry appreciation important to learn?",
+                "answer": "poetry appreciation is important because it is a foundational idea in english such as Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing; Identify: 'The fog comes on little cat feet' (Carl Sandburg) — metaphor and imagery. Without understanding poetry appreciation, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see poetry appreciation in everyday life?",
-                "answer": "You can observe poetry appreciation in many daily activities. For example, Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see poetry appreciation in everyday life in several ways. Real examples include: Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing; Identify: 'The fog comes on little cat feet' (Carl Sandburg) — metaphor and imagery. Once you know what to look for, you will notice poetry appreciation around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between poetry appreciation and imagery?",
-                "answer": "While both poetry appreciation and imagery are related to english, they differ in important ways. poetry appreciation refers to the first concept, whereas imagery refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between poetry appreciation and imagery?",
+                "answer": "poetry appreciation and imagery are both important in english, but they are not the same. Both are part of Literature: Poetry and Prose. poetry appreciation focuses on one aspect while imagery focuses on another, as explained in this chapter. Learning the difference helps you understand Literature: Poetry and Prose more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of poetry appreciation?",
-                "answer": "Sure! Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see poetry appreciation in action: Choose a poem you like. Read it aloud. Identify: (1) the speaker, (2) the subject, (3) one figure of speech, (4) the rhyme scheme, (5) the mood. Write a short paragraph about what the poem makes you feel. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Literature: Poetry and Prose",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes poetry appreciation?",
                     "options": [
                       "The concept explained in this chapter about poetry appreciation",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "imagery",
+                      "figures of speech",
+                      "rhyme scheme"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of poetry appreciation in english?",
+                    "question": "Why is poetry appreciation important in english?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to poetry appreciation",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Literature: Poetry and Prose",
+                      "It is the same as imagery",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of poetry appreciation?",
+                    "question": "Which of the following is an example of poetry appreciation?",
                     "options": [
                       "Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "imagery (an example of a different concept)",
+                      "figures of speech (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as poetry appreciation?",
+                    "options": [
+                      "poetry appreciation",
+                      "imagery",
+                      "figures of speech",
+                      "rhyme scheme"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "poetry appreciation has no real-world applications. (True/False)",
+                    "question": "poetry appreciation has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -3796,16 +4125,17 @@
                     "question": "Define poetry appreciation in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "To appreciate poetry: (1) Read the poem aloud — hear the rhythm, rhyme, and sound; (2) Identify the speaker and subject — who is speaking and what is "
                   },
                   {
-                    "question": "List any three key features of poetry appreciation.",
+                    "question": "List any three key features or characteristics of poetry appreciation.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between poetry appreciation and imagery.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -3829,7 +4159,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing', explain how the concept of poetry appreciation applies.",
+                    "question": "Using the example 'Read aloud: 'Daffodils' by Wordsworth — notice the rhythm and imagery of flowers dancing', explain how the concept of poetry appreciation applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Choose a poem you like. Read it aloud. Identify: (1) the spe...' and explain what it demonstrates about poetry appreciation.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
@@ -4264,15 +4600,44 @@
             },
             {
               "illustration_id": 2,
+              "type": "process_diagram",
+              "title": "Process: Vocabulary, Spelling, and Figures of Speech Experiment",
+              "description": "A step-by-step process/flow diagram showing the experiment: Create a 'Word Journal' with 10 new words you learn this week. For each word, write: the word, its meaning, a synonym, an antonym, and a sentence using it. Review it every day.. Use numbered boxes with arrows showing the sequence. Include materials and expected results.",
+              "style": "Flowchart / step diagram, numbered, with arrows",
+              "dimensions": "1600x900",
+              "elements": [
+                "Numbered step boxes in sequence",
+                "Arrows showing flow/direction",
+                "Materials list in a side panel",
+                "Expected result / observation callout"
+              ]
+            },
+            {
+              "illustration_id": 3,
+              "type": "comparison_diagram",
+              "title": "Comparison: vocabulary building vs prefixes and suffixes",
+              "description": "A side-by-side comparison diagram showing the differences and similarities between 'vocabulary building' and 'prefixes and suffixes'. Use a two-column layout with a Venn diagram or table.",
+              "style": "Two-column comparison or Venn diagram",
+              "dimensions": "1400x900",
+              "elements": [
+                "Left column: vocabulary building features",
+                "Right column: prefixes and suffixes features",
+                "Shared characteristics in the middle (if Venn)",
+                "Icons for quick visual reference"
+              ]
+            },
+            {
+              "illustration_id": 4,
               "type": "infographic",
               "title": "Real-World Examples",
-              "description": "An infographic showing real-world examples of the concept. Include Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph, Use context: 'The opaque glass let no light through' — opaque means not transparent.",
-              "style": "Infographic style, icon-based",
+              "description": "An infographic showing real-world examples of the concept. Include Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph, Use context: 'The opaque glass let no light through' — opaque means not transparent. Use icons and short captions.",
+              "style": "Infographic style, icon-based, vertical",
               "dimensions": "1080x1920 (vertical for social/mobile)",
               "elements": [
                 "Icons representing each example",
-                "Short captions",
-                "Connecting visual flow"
+                "Short captions under each icon",
+                "Connecting visual flow",
+                "Header: 'Where You See This'"
               ]
             }
           ],
@@ -4280,70 +4645,82 @@
             "FAQs": [
               {
                 "question": "What is vocabulary building?",
-                "answer": "A strong vocabulary improves reading, writing, and communication. Strategies: (1) Read daily — books, articles, poems — and note unfamiliar words; (2) Use a dictionary — look up meanings, pronunciations, and example sentences; (3) Learn word roots, p..."
+                "answer": "A strong vocabulary improves reading, writing, and communication. Strategies: (1) Read daily — books, articles, poems — and note unfamiliar words; (2) Use a dictionary — look up meanings, pronunciations, and example sentences; (3) Learn word roots, prefixes, and suffixes — 'un-'."
               },
               {
-                "question": " Why is vocabulary building important to learn?",
-                "answer": "vocabulary building is fundamental to understanding english because it forms the basis for many other concepts you will learn later. It helps explain how things work in the natural world and in everyday life."
+                "question": "Why is vocabulary building important to learn?",
+                "answer": "vocabulary building is important because it is a foundational idea in english such as Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph; Use context: 'The opaque glass let no light through' — opaque means not transparent. Without understanding vocabulary building, it becomes difficult to grasp later topics that build on it. Mastering this concept helps you answer questions, solve problems, and connect what you learn to real-world situations."
               },
               {
                 "question": "Where do we see vocabulary building in everyday life?",
-                "answer": "You can observe vocabulary building in many daily activities. For example, Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph. Pay attention to your surroundings and you'll find examples everywhere!"
+                "answer": "You can see vocabulary building in everyday life in several ways. Real examples include: Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph; Use context: 'The opaque glass let no light through' — opaque means not transparent. Once you know what to look for, you will notice vocabulary building around you — at home, in nature, and in everyday objects."
               },
               {
-                "question": " What is the difference between vocabulary building and prefixes and suffixes?",
-                "answer": "While both vocabulary building and prefixes and suffixes are related to english, they differ in important ways. vocabulary building refers to the first concept, whereas prefixes and suffixes refers to a related but distinct concept. Understanding both helps you build a complete picture of the topic."
+                "question": "What is the difference between vocabulary building and prefixes and suffixes?",
+                "answer": "vocabulary building and prefixes and suffixes are both important in english, but they are not the same. Both are part of Vocabulary, Spelling, and Figures of Speech. vocabulary building focuses on one aspect while prefixes and suffixes focuses on another, as explained in this chapter. Learning the difference helps you understand Vocabulary, Spelling, and Figures of Speech more deeply and avoid confusing the two."
               },
               {
                 "question": "Can you give a simple example of vocabulary building?",
-                "answer": "Sure! Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph This shows how the concept applies in a real situation."
+                "answer": "Here's a simple way to see vocabulary building in action: Create a 'Word Journal' with 10 new words you learn this week. For each word, write: the word, its meaning, a synonym, an antonym, and a sentence using it. Review it every day. Try this experiment (with supervision) to observe the concept yourself and confirm what you have learned."
               }
             ],
             "Question Bank": {
               "chapter": "Vocabulary, Spelling, and Figures of Speech",
-              "total_questions": 11,
+              "total_questions": 13,
               "questions": {
                 "multiple_choice": [
                   {
                     "question": "Which of the following best describes vocabulary building?",
                     "options": [
                       "The concept explained in this chapter about vocabulary building",
-                      "An unrelated concept from a different topic",
-                      "A completely different subject",
-                      "None of the above"
+                      "prefixes and suffixes",
+                      "word roots",
+                      "context clues"
                     ],
                     "correct_answer": 0,
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "What is the significance of vocabulary building in english?",
+                    "question": "Why is vocabulary building important in english?",
                     "options": [
-                      "It is a fundamental concept that explains many phenomena related to vocabulary building",
-                      "It has no practical significance",
-                      "It is only theoretical and never observed",
-                      "It is unrelated to the subject"
+                      "It is a foundational concept that helps explain other ideas related to Vocabulary, Spelling, and Figures of Speech",
+                      "It is the same as prefixes and suffixes",
+                      "It has no significance in the subject",
+                      "It is only a historical term with no modern use"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Understand"
                   },
                   {
-                    "question": "Which of these is an example of vocabulary building?",
+                    "question": "Which of the following is an example of vocabulary building?",
                     "options": [
                       "Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph",
-                      "A completely unrelated phenomenon",
-                      "Something from a different subject",
+                      "prefixes and suffixes (an example of a different concept)",
+                      "word roots (unrelated to this topic)",
                       "None of the above"
                     ],
                     "correct_answer": 0,
                     "difficulty": "medium",
                     "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Which of these is NOT the same as vocabulary building?",
+                    "options": [
+                      "vocabulary building",
+                      "prefixes and suffixes",
+                      "word roots",
+                      "context clues"
+                    ],
+                    "correct_answer": 1,
+                    "difficulty": "medium",
+                    "bloom_level": "Analyze"
                   }
                 ],
                 "true_false": [
                   {
-                    "question": "vocabulary building has no real-world applications. (True/False)",
+                    "question": "vocabulary building has no real-world applications and is only a theoretical idea. (True/False)",
                     "correct_answer": "False",
                     "difficulty": "easy",
                     "bloom_level": "Understand"
@@ -4354,16 +4731,17 @@
                     "question": "Define vocabulary building in your own words.",
                     "expected_length": "2-3 sentences",
                     "difficulty": "easy",
-                    "bloom_level": "Remember"
+                    "bloom_level": "Remember",
+                    "sample_answer": "A strong vocabulary improves reading, writing, and communication. Strategies: (1) Read daily — books, articles, poems — and note unfamiliar words; (2)"
                   },
                   {
-                    "question": "List any three key features of vocabulary building.",
+                    "question": "List any three key features or characteristics of vocabulary building.",
                     "expected_length": "Bullet points",
                     "difficulty": "easy",
                     "bloom_level": "Remember"
                   },
                   {
-                    "question": "Explain the difference between two related concepts in this topic.",
+                    "question": "Explain the difference between vocabulary building and prefixes and suffixes.",
                     "expected_length": "3-4 sentences",
                     "difficulty": "medium",
                     "bloom_level": "Analyze"
@@ -4387,7 +4765,13 @@
                 ],
                 "application": [
                   {
-                    "question": "Using the example of 'Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph', explain how the concept of vocabulary building applies.",
+                    "question": "Using the example 'Learn roots: 'bio' (life) → biology, biography, biography; 'graph' (write) → graphic, autograph', explain how the concept of vocabulary building applies.",
+                    "difficulty": "hard",
+                    "marks": 5,
+                    "bloom_level": "Apply"
+                  },
+                  {
+                    "question": "Describe the experiment 'Create a 'Word Journal' with 10 new words you learn this wee...' and explain what it demonstrates about vocabulary building.",
                     "difficulty": "hard",
                     "marks": 5,
                     "bloom_level": "Apply"
