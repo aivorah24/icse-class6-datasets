@@ -14,12 +14,20 @@
       "chapter_index": 1,
       "chapter": "Introduction to Chemistry",
       "total_topics": 10,
+      "topic_names": [
+        "Branches of Chemistry",
+        "Chemical Change vs Physical Change",
+        "Laboratory Apparatus",
+        "States of Matter - Molecular Arrangement",
+        "Science and Chemistry Definitions",
+        "History of Chemistry - Alchemy",
+        "Famous Chemists and Discoveries",
+        "Chemistry in Industry and Daily Life",
+        "Exercise - Objective Type Questions",
+        "Exercise - True/False Corrections"
+      ],
       "topics": [
         {
-          "topic_id": "introduction-to-chemistry-branches-of-chemistry",
-          "topic_index": 1,
-          "topic": "Branches of Chemistry",
-          "sub_topic": "Main Branches",
           "Learning objectives": [
             "Define and explain the concept of inorganic chemistry as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between inorganic chemistry and organic chemistry.",
@@ -530,10 +538,6 @@
           }
         },
         {
-          "topic_id": "introduction-to-chemistry-chemical-change-vs-physical-change",
-          "topic_index": 2,
-          "topic": "Chemical Change vs Physical Change",
-          "sub_topic": "Detailed Comparison",
           "Learning objectives": [
             "Define and explain the concept of physical change as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between physical change and chemical change.",
@@ -1044,10 +1048,6 @@
           }
         },
         {
-          "topic_id": "introduction-to-chemistry-laboratory-apparatus",
-          "topic_index": 3,
-          "topic": "Laboratory Apparatus",
-          "sub_topic": "Common Glassware and Tools",
           "Learning objectives": [
             "Define and explain the concept of test tube as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between test tube and beaker.",
@@ -1558,10 +1558,6 @@
           }
         },
         {
-          "topic_id": "introduction-to-chemistry-states-of-matter-molecular-arrangement",
-          "topic_index": 4,
-          "topic": "States of Matter - Molecular Arrangement",
-          "sub_topic": "Particle Model",
           "Learning objectives": [
             "Define and explain the concept of particle model as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between particle model and lattice.",
@@ -2072,10 +2068,6 @@
           }
         },
         {
-          "topic_id": "introduction-to-chemistry-science-and-chemistry-definitions",
-          "topic_index": 5,
-          "topic": "Science and Chemistry Definitions",
-          "sub_topic": "Core Definitions",
           "Learning objectives": [
             "Define and explain the concept of science as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between science and chemistry.",
@@ -2586,10 +2578,6 @@
           }
         },
         {
-          "topic_id": "introduction-to-chemistry-history-of-chemistry-alchemy",
-          "topic_index": 6,
-          "topic": "History of Chemistry - Alchemy",
-          "sub_topic": "Philosopher's Stone and Alchemy",
           "Learning objectives": [
             "Define and explain the concept of alchemy as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between alchemy and philosopher's stone.",
@@ -3100,10 +3088,6 @@
           }
         },
         {
-          "topic_id": "introduction-to-chemistry-famous-chemists-and-discoveries",
-          "topic_index": 7,
-          "topic": "Famous Chemists and Discoveries",
-          "sub_topic": "Scientists Table",
           "Learning objectives": [
             "Define and explain the concept of Dalton as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between Dalton and Priestley.",
@@ -3614,10 +3598,6 @@
           }
         },
         {
-          "topic_id": "introduction-to-chemistry-chemistry-in-industry-and-daily-life",
-          "topic_index": 8,
-          "topic": "Chemistry in Industry and Daily Life",
-          "sub_topic": "Applications",
           "Learning objectives": [
             "Define and explain the concept of industry as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between industry and synthetic fibres.",
@@ -4128,10 +4108,6 @@
           }
         },
         {
-          "topic_id": "introduction-to-chemistry-exercise-objective-type-questions",
-          "topic_index": 9,
-          "topic": "Exercise - Objective Type Questions",
-          "sub_topic": "MCQs and Fill in the Blanks",
           "Learning objectives": [
             "Define and explain the concept of TNT as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between TNT and aldrin.",
@@ -4642,10 +4618,6 @@
           }
         },
         {
-          "topic_id": "introduction-to-chemistry-exercise-truefalse-corrections",
-          "topic_index": 10,
-          "topic": "Exercise - True/False Corrections",
-          "sub_topic": "Statement Corrections",
           "Learning objectives": [
             "Define and explain the concept of antibiotics as it relates to Introduction to Chemistry in chemistry.",
             "Identify and describe the relationship between antibiotics and D.D.T..",
@@ -5162,12 +5134,23 @@
       "chapter_index": 2,
       "chapter": "Elements, Compounds and Mixtures",
       "total_topics": 13,
+      "topic_names": [
+        "Chemical Formulae",
+        "Alloys",
+        "Distillation",
+        "Chromatography",
+        "Winnowing and Centrifugation",
+        "Pure Substances",
+        "Four Types of Elements",
+        "Important Element Symbols",
+        "Chemical Formulae of Compounds",
+        "Metals vs Non-metals Comparison",
+        "Compounds vs Mixtures",
+        "Separation Techniques - Detailed",
+        "Separation of Common Salt from Sea Water"
+      ],
       "topics": [
         {
-          "topic_id": "elements-compounds-and-mixtures-chemical-formulae",
-          "topic_index": 1,
-          "topic": "Chemical Formulae",
-          "sub_topic": "Writing and Interpreting Formulae",
           "Learning objectives": [
             "Define and explain the concept of chemical formula as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between chemical formula and subscript.",
@@ -5678,10 +5661,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-alloys",
-          "topic_index": 2,
-          "topic": "Alloys",
-          "sub_topic": "Metallic Mixtures",
           "Learning objectives": [
             "Define and explain the concept of alloy as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between alloy and homogeneous mixture.",
@@ -6192,10 +6171,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-distillation",
-          "topic_index": 3,
-          "topic": "Distillation",
-          "sub_topic": "Simple and Fractional",
           "Learning objectives": [
             "Define and explain the concept of distillation as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between distillation and condenser.",
@@ -6706,10 +6681,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-chromatography",
-          "topic_index": 4,
-          "topic": "Chromatography",
-          "sub_topic": "Separation by Movement Rates",
           "Learning objectives": [
             "Define and explain the concept of chromatography as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between chromatography and paper chromatography.",
@@ -7220,10 +7191,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-winnowing-and-centrifugation",
-          "topic_index": 5,
-          "topic": "Winnowing and Centrifugation",
-          "sub_topic": "Additional Separation Methods",
           "Learning objectives": [
             "Define and explain the concept of winnowing as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between winnowing and centrifugation.",
@@ -7734,10 +7701,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-pure-substances",
-          "topic_index": 6,
-          "topic": "Pure Substances",
-          "sub_topic": "Elements and Compounds",
           "Learning objectives": [
             "Define and explain the concept of pure substance as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between pure substance and element.",
@@ -8248,10 +8211,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-four-types-of-elements",
-          "topic_index": 7,
-          "topic": "Four Types of Elements",
-          "sub_topic": "Metals, Non-metals, Metalloids, Noble Gases",
           "Learning objectives": [
             "Define and explain the concept of metals as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between metals and non-metals.",
@@ -8762,10 +8721,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-important-element-symbols",
-          "topic_index": 8,
-          "topic": "Important Element Symbols",
-          "sub_topic": "Symbols from Latin Names",
           "Learning objectives": [
             "Define and explain the concept of symbols as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between symbols and Latin names.",
@@ -9276,10 +9231,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-chemical-formulae-of-compounds",
-          "topic_index": 9,
-          "topic": "Chemical Formulae of Compounds",
-          "sub_topic": "Common Compounds Table",
           "Learning objectives": [
             "Define and explain the concept of formula as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between formula and molecule.",
@@ -9790,10 +9741,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-metals-vs-non-metals-comparison",
-          "topic_index": 10,
-          "topic": "Metals vs Non-metals Comparison",
-          "sub_topic": "Detailed Differences",
           "Learning objectives": [
             "Define and explain the concept of lustrous as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between lustrous and conductors.",
@@ -10304,10 +10251,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-compounds-vs-mixtures",
-          "topic_index": 11,
-          "topic": "Compounds vs Mixtures",
-          "sub_topic": "Detailed Comparison Table",
           "Learning objectives": [
             "Define and explain the concept of compound as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between compound and mixture.",
@@ -10818,10 +10761,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-separation-techniques-detailed",
-          "topic_index": 12,
-          "topic": "Separation Techniques - Detailed",
-          "sub_topic": "Methods and Principles",
           "Learning objectives": [
             "Define and explain the concept of handpicking as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between handpicking and sieving.",
@@ -11332,10 +11271,6 @@
           }
         },
         {
-          "topic_id": "elements-compounds-and-mixtures-separation-of-common-salt-from-sea-water",
-          "topic_index": 13,
-          "topic": "Separation of Common Salt from Sea Water",
-          "sub_topic": "Multi-step Process",
           "Learning objectives": [
             "Define and explain the concept of evaporation as it relates to Elements, Compounds and Mixtures in chemistry.",
             "Identify and describe the relationship between evaporation and crystallisation.",
@@ -11852,12 +11787,20 @@
       "chapter_index": 3,
       "chapter": "Matter",
       "total_topics": 10,
+      "topic_names": [
+        "Latent Heat",
+        "Diffusion in Different States",
+        "Effects of Temperature on State",
+        "Definitions - Matter, Mass, Volume",
+        "Classification of Matter",
+        "Three States of Matter - Comparison",
+        "Terms Related to Particles",
+        "Change of State - Interconversion",
+        "Atom vs Molecule",
+        "Effects of Heat on Matter"
+      ],
       "topics": [
         {
-          "topic_id": "matter-latent-heat",
-          "topic_index": 1,
-          "topic": "Latent Heat",
-          "sub_topic": "Heat Absorbed/Released During State Change",
           "Learning objectives": [
             "Define and explain the concept of latent heat as it relates to Matter in chemistry.",
             "Identify and describe the relationship between latent heat and fusion.",
@@ -12368,10 +12311,6 @@
           }
         },
         {
-          "topic_id": "matter-diffusion-in-different-states",
-          "topic_index": 2,
-          "topic": "Diffusion in Different States",
-          "sub_topic": "Rate of Diffusion",
           "Learning objectives": [
             "Define and explain the concept of diffusion as it relates to Matter in chemistry.",
             "Identify and describe the relationship between diffusion and rate of diffusion.",
@@ -12882,10 +12821,6 @@
           }
         },
         {
-          "topic_id": "matter-effects-of-temperature-on-state",
-          "topic_index": 3,
-          "topic": "Effects of Temperature on State",
-          "sub_topic": "Heating and Cooling Curves",
           "Learning objectives": [
             "Define and explain the concept of heating curve as it relates to Matter in chemistry.",
             "Identify and describe the relationship between heating curve and cooling curve.",
@@ -13396,10 +13331,6 @@
           }
         },
         {
-          "topic_id": "matter-definitions-matter-mass-volume",
-          "topic_index": 4,
-          "topic": "Definitions - Matter, Mass, Volume",
-          "sub_topic": "Core Concepts",
           "Learning objectives": [
             "Define and explain the concept of matter as it relates to Matter in chemistry.",
             "Identify and describe the relationship between matter and mass.",
@@ -13910,10 +13841,6 @@
           }
         },
         {
-          "topic_id": "matter-classification-of-matter",
-          "topic_index": 5,
-          "topic": "Classification of Matter",
-          "sub_topic": "Living/Non-living and Natural/Man-made",
           "Learning objectives": [
             "Define and explain the concept of living matter as it relates to Matter in chemistry.",
             "Identify and describe the relationship between living matter and non-living matter.",
@@ -14424,10 +14351,6 @@
           }
         },
         {
-          "topic_id": "matter-three-states-of-matter-comparison",
-          "topic_index": 6,
-          "topic": "Three States of Matter - Comparison",
-          "sub_topic": "Detailed Properties Table",
           "Learning objectives": [
             "Define and explain the concept of solid as it relates to Matter in chemistry.",
             "Identify and describe the relationship between solid and liquid.",
@@ -14938,10 +14861,6 @@
           }
         },
         {
-          "topic_id": "matter-terms-related-to-particles",
-          "topic_index": 7,
-          "topic": "Terms Related to Particles",
-          "sub_topic": "Intermolecular Concepts",
           "Learning objectives": [
             "Define and explain the concept of intermolecular force as it relates to Matter in chemistry.",
             "Identify and describe the relationship between intermolecular force and intermolecular space.",
@@ -15452,10 +15371,6 @@
           }
         },
         {
-          "topic_id": "matter-change-of-state-interconversion",
-          "topic_index": 8,
-          "topic": "Change of State - Interconversion",
-          "sub_topic": "All Transitions",
           "Learning objectives": [
             "Define and explain the concept of melting as it relates to Matter in chemistry.",
             "Identify and describe the relationship between melting and fusion.",
@@ -15966,10 +15881,6 @@
           }
         },
         {
-          "topic_id": "matter-atom-vs-molecule",
-          "topic_index": 9,
-          "topic": "Atom vs Molecule",
-          "sub_topic": "Key Differences",
           "Learning objectives": [
             "Define and explain the concept of atom as it relates to Matter in chemistry.",
             "Identify and describe the relationship between atom and molecule.",
@@ -16480,10 +16391,6 @@
           }
         },
         {
-          "topic_id": "matter-effects-of-heat-on-matter",
-          "topic_index": 10,
-          "topic": "Effects of Heat on Matter",
-          "sub_topic": "Three Main Effects",
           "Learning objectives": [
             "Define and explain the concept of heat effects as it relates to Matter in chemistry.",
             "Identify and describe the relationship between heat effects and state change.",
@@ -17000,12 +16907,22 @@
       "chapter_index": 4,
       "chapter": "Water",
       "total_topics": 12,
+      "topic_names": [
+        "Hard and Soft Water",
+        "Water of Crystallisation",
+        "Deliquescence, Efflorescence, Hygroscopy",
+        "Solubility and Temperature",
+        "Water Cycle",
+        "Dissolved Gases in Water",
+        "Water Definitions",
+        "Potable Water and Purification",
+        "Water Cycle and Atmospheric Phenomena",
+        "Water Sources",
+        "Factors Affecting Solubility",
+        "Water Pollution and Conservation"
+      ],
       "topics": [
         {
-          "topic_id": "water-hard-and-soft-water",
-          "topic_index": 1,
-          "topic": "Hard and Soft Water",
-          "sub_topic": "Difference and Causes",
           "Learning objectives": [
             "Define and explain the concept of hard water as it relates to Water in chemistry.",
             "Identify and describe the relationship between hard water and soft water.",
@@ -17516,10 +17433,6 @@
           }
         },
         {
-          "topic_id": "water-water-of-crystallisation",
-          "topic_index": 2,
-          "topic": "Water of Crystallisation",
-          "sub_topic": "Hydrated and Anhydrous Salts",
           "Learning objectives": [
             "Define and explain the concept of water of crystallisation as it relates to Water in chemistry.",
             "Identify and describe the relationship between water of crystallisation and hydrated salt.",
@@ -18030,10 +17943,6 @@
           }
         },
         {
-          "topic_id": "water-deliquescence-efflorescence-hygroscopy",
-          "topic_index": 3,
-          "topic": "Deliquescence, Efflorescence, Hygroscopy",
-          "sub_topic": "Water Absorption Phenomena",
           "Learning objectives": [
             "Define and explain the concept of deliquescence as it relates to Water in chemistry.",
             "Identify and describe the relationship between deliquescence and efflorescence.",
@@ -18544,10 +18453,6 @@
           }
         },
         {
-          "topic_id": "water-solubility-and-temperature",
-          "topic_index": 4,
-          "topic": "Solubility and Temperature",
-          "sub_topic": "Effect of Temperature on Solubility",
           "Learning objectives": [
             "Define and explain the concept of solubility as it relates to Water in chemistry.",
             "Identify and describe the relationship between solubility and temperature effect.",
@@ -19058,10 +18963,6 @@
           }
         },
         {
-          "topic_id": "water-water-cycle",
-          "topic_index": 5,
-          "topic": "Water Cycle",
-          "sub_topic": "Stages and Importance",
           "Learning objectives": [
             "Define and explain the concept of water cycle as it relates to Water in chemistry.",
             "Identify and describe the relationship between water cycle and evaporation.",
@@ -19572,10 +19473,6 @@
           }
         },
         {
-          "topic_id": "water-dissolved-gases-in-water",
-          "topic_index": 6,
-          "topic": "Dissolved Gases in Water",
-          "sub_topic": "Importance for Aquatic Life",
           "Learning objectives": [
             "Define and explain the concept of dissolved oxygen as it relates to Water in chemistry.",
             "Identify and describe the relationship between dissolved oxygen and dissolved CO₂.",
@@ -20086,10 +19983,6 @@
           }
         },
         {
-          "topic_id": "water-water-definitions",
-          "topic_index": 7,
-          "topic": "Water Definitions",
-          "sub_topic": "Core Concepts",
           "Learning objectives": [
             "Define and explain the concept of water as it relates to Water in chemistry.",
             "Identify and describe the relationship between water and universal solvent.",
@@ -20600,10 +20493,6 @@
           }
         },
         {
-          "topic_id": "water-potable-water-and-purification",
-          "topic_index": 8,
-          "topic": "Potable Water and Purification",
-          "sub_topic": "City Water Supply Process",
           "Learning objectives": [
             "Define and explain the concept of potable water as it relates to Water in chemistry.",
             "Identify and describe the relationship between potable water and loading.",
@@ -21114,10 +21003,6 @@
           }
         },
         {
-          "topic_id": "water-water-cycle-and-atmospheric-phenomena",
-          "topic_index": 9,
-          "topic": "Water Cycle and Atmospheric Phenomena",
-          "sub_topic": "Continuous Circulation",
           "Learning objectives": [
             "Define and explain the concept of water cycle as it relates to Water in chemistry.",
             "Identify and describe the relationship between water cycle and evaporation.",
@@ -21628,10 +21513,6 @@
           }
         },
         {
-          "topic_id": "water-water-sources",
-          "topic_index": 10,
-          "topic": "Water Sources",
-          "sub_topic": "Surface and Underground",
           "Learning objectives": [
             "Define and explain the concept of surface water as it relates to Water in chemistry.",
             "Identify and describe the relationship between surface water and underground water.",
@@ -22142,10 +22023,6 @@
           }
         },
         {
-          "topic_id": "water-factors-affecting-solubility",
-          "topic_index": 11,
-          "topic": "Factors Affecting Solubility",
-          "sub_topic": "Temperature, Stirring, Particle Size",
           "Learning objectives": [
             "Define and explain the concept of solubility as it relates to Water in chemistry.",
             "Identify and describe the relationship between solubility and temperature.",
@@ -22656,10 +22533,6 @@
           }
         },
         {
-          "topic_id": "water-water-pollution-and-conservation",
-          "topic_index": 12,
-          "topic": "Water Pollution and Conservation",
-          "sub_topic": "Causes, Effects, Prevention",
           "Learning objectives": [
             "Define and explain the concept of water pollution as it relates to Water in chemistry.",
             "Identify and describe the relationship between water pollution and sewage.",
@@ -23176,12 +23049,25 @@
       "chapter_index": 5,
       "chapter": "Air and Atmosphere",
       "total_topics": 15,
+      "topic_names": [
+        "Proof of Air Components",
+        "Combustion and Oxygen",
+        "Photosynthesis and Respiration",
+        "Acid Rain",
+        "Greenhouse Effect and Global Warming",
+        "Ozone Layer Depletion",
+        "Uses of Noble Gases",
+        "Atmosphere and Air Definitions",
+        "Composition of Air",
+        "Respiration, Photosynthesis, Combustion",
+        "Uses of Air Components",
+        "Air Pollution",
+        "Candle in Inverted Jar Experiment",
+        "Greenhouse Effect and Global Warming",
+        "Ozone Layer and Depletion"
+      ],
       "topics": [
         {
-          "topic_id": "air-and-atmosphere-proof-of-air-components",
-          "topic_index": 1,
-          "topic": "Proof of Air Components",
-          "sub_topic": "Experimental Evidence",
           "Learning objectives": [
             "Define and explain the concept of oxygen test as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between oxygen test and CO₂ test.",
@@ -23692,10 +23578,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-combustion-and-oxygen",
-          "topic_index": 2,
-          "topic": "Combustion and Oxygen",
-          "sub_topic": "Role of Oxygen in Burning",
           "Learning objectives": [
             "Define and explain the concept of combustion as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between combustion and fire triangle.",
@@ -24206,10 +24088,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-photosynthesis-and-respiration",
-          "topic_index": 3,
-          "topic": "Photosynthesis and Respiration",
-          "sub_topic": "Gas Exchange Balance",
           "Learning objectives": [
             "Define and explain the concept of photosynthesis as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between photosynthesis and respiration.",
@@ -24720,10 +24598,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-acid-rain",
-          "topic_index": 4,
-          "topic": "Acid Rain",
-          "sub_topic": "Formation and Effects",
           "Learning objectives": [
             "Define and explain the concept of acid rain as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between acid rain and SO₂.",
@@ -25234,10 +25108,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-greenhouse-effect-and-global-warming",
-          "topic_index": 5,
-          "topic": "Greenhouse Effect and Global Warming",
-          "sub_topic": "Mechanism and Consequences",
           "Learning objectives": [
             "Define and explain the concept of greenhouse effect as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between greenhouse effect and greenhouse gases.",
@@ -25748,10 +25618,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-ozone-layer-depletion",
-          "topic_index": 6,
-          "topic": "Ozone Layer Depletion",
-          "sub_topic": "CFCs and the Montreal Protocol",
           "Learning objectives": [
             "Define and explain the concept of ozone layer as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between ozone layer and CFCs.",
@@ -26262,10 +26128,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-uses-of-noble-gases",
-          "topic_index": 7,
-          "topic": "Uses of Noble Gases",
-          "sub_topic": "Inert Gases Applications",
           "Learning objectives": [
             "Define and explain the concept of noble gases as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between noble gases and inert.",
@@ -26776,10 +26638,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-atmosphere-and-air-definitions",
-          "topic_index": 8,
-          "topic": "Atmosphere and Air Definitions",
-          "sub_topic": "Core Concepts",
           "Learning objectives": [
             "Define and explain the concept of atmosphere as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between atmosphere and air.",
@@ -27290,10 +27148,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-composition-of-air",
-          "topic_index": 9,
-          "topic": "Composition of Air",
-          "sub_topic": "Percentage by Volume",
           "Learning objectives": [
             "Define and explain the concept of nitrogen as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between nitrogen and oxygen.",
@@ -27804,10 +27658,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-respiration-photosynthesis-combustion",
-          "topic_index": 10,
-          "topic": "Respiration, Photosynthesis, Combustion",
-          "sub_topic": "Key Chemical Processes",
           "Learning objectives": [
             "Define and explain the concept of respiration as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between respiration and photosynthesis.",
@@ -28318,10 +28168,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-uses-of-air-components",
-          "topic_index": 11,
-          "topic": "Uses of Air Components",
-          "sub_topic": "Practical Applications",
           "Learning objectives": [
             "Define and explain the concept of oxygen uses as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between oxygen uses and nitrogen uses.",
@@ -28832,10 +28678,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-air-pollution",
-          "topic_index": 12,
-          "topic": "Air Pollution",
-          "sub_topic": "Causes, Pollutants, Control",
           "Learning objectives": [
             "Define and explain the concept of air pollution as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between air pollution and acid rain.",
@@ -29346,10 +29188,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-candle-in-inverted-jar-experiment",
-          "topic_index": 13,
-          "topic": "Candle in Inverted Jar Experiment",
-          "sub_topic": "Proof of Oxygen Content",
           "Learning objectives": [
             "Define and explain the concept of oxygen test as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between oxygen test and active air.",
@@ -29860,10 +29698,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-greenhouse-effect-and-global-warming",
-          "topic_index": 14,
-          "topic": "Greenhouse Effect and Global Warming",
-          "sub_topic": "Mechanism and Control",
           "Learning objectives": [
             "Define and explain the concept of greenhouse effect as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between greenhouse effect and greenhouse gases.",
@@ -30374,10 +30208,6 @@
           }
         },
         {
-          "topic_id": "air-and-atmosphere-ozone-layer-and-depletion",
-          "topic_index": 15,
-          "topic": "Ozone Layer and Depletion",
-          "sub_topic": "CFCs and Montreal Protocol",
           "Learning objectives": [
             "Define and explain the concept of ozone layer as it relates to Air and Atmosphere in chemistry.",
             "Identify and describe the relationship between ozone layer and CFCs.",

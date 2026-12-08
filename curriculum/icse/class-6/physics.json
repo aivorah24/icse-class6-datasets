@@ -14,12 +14,15 @@
       "chapter_index": 1,
       "chapter": "Matter",
       "total_topics": 5,
+      "topic_names": [
+        "Intermolecular Spacing",
+        "Diffusion",
+        "Cohesion vs Adhesion",
+        "State Changes",
+        "Properties of Gases"
+      ],
       "topics": [
         {
-          "topic_id": "matter-intermolecular-spacing",
-          "topic_index": 1,
-          "topic": "Intermolecular Spacing",
-          "sub_topic": "Scale of Molecular Distance",
           "Learning objectives": [
             "Define and explain the concept of nanometre as it relates to Matter in physics.",
             "Identify and describe the relationship between nanometre and 10⁻⁹ m.",
@@ -530,10 +533,6 @@
           }
         },
         {
-          "topic_id": "matter-diffusion",
-          "topic_index": 2,
-          "topic": "Diffusion",
-          "sub_topic": "Definition and Mechanism",
           "Learning objectives": [
             "Define and explain the concept of diffusion as it relates to Matter in physics.",
             "Identify and describe the relationship between diffusion and random motion.",
@@ -1044,10 +1043,6 @@
           }
         },
         {
-          "topic_id": "matter-cohesion-vs-adhesion",
-          "topic_index": 3,
-          "topic": "Cohesion vs Adhesion",
-          "sub_topic": "Comparison Table",
           "Learning objectives": [
             "Define and explain the concept of cohesion as it relates to Matter in physics.",
             "Identify and describe the relationship between cohesion and adhesion.",
@@ -1558,10 +1553,6 @@
           }
         },
         {
-          "topic_id": "matter-state-changes",
-          "topic_index": 4,
-          "topic": "State Changes",
-          "sub_topic": "Melting Point and Boiling Point",
           "Learning objectives": [
             "Define and explain the concept of melting point as it relates to Matter in physics.",
             "Identify and describe the relationship between melting point and boiling point.",
@@ -2072,10 +2063,6 @@
           }
         },
         {
-          "topic_id": "matter-properties-of-gases",
-          "topic_index": 5,
-          "topic": "Properties of Gases",
-          "sub_topic": "Compressibility and Expansion",
           "Learning objectives": [
             "Define and explain the concept of compressibility as it relates to Matter in physics.",
             "Identify and describe the relationship between compressibility and expansion.",
@@ -2592,12 +2579,15 @@
       "chapter_index": 2,
       "chapter": "Physical Quantities and Measurement",
       "total_topics": 5,
+      "topic_names": [
+        "SI Units",
+        "Measurement of Length",
+        "Measurement of Volume",
+        "Measurement of Mass",
+        "Measurement of Time"
+      ],
       "topics": [
         {
-          "topic_id": "physical-quantities-and-measurement-si-units",
-          "topic_index": 1,
-          "topic": "SI Units",
-          "sub_topic": "Base Units Table",
           "Learning objectives": [
             "Define and explain the concept of SI units as it relates to Physical Quantities and Measurement in physics.",
             "Identify and describe the relationship between SI units and base units.",
@@ -3108,10 +3098,6 @@
           }
         },
         {
-          "topic_id": "physical-quantities-and-measurement-measurement-of-length",
-          "topic_index": 2,
-          "topic": "Measurement of Length",
-          "sub_topic": "Least Count of a Scale",
           "Learning objectives": [
             "Define and explain the concept of least count as it relates to Physical Quantities and Measurement in physics.",
             "Identify and describe the relationship between least count and parallax error.",
@@ -3622,10 +3608,6 @@
           }
         },
         {
-          "topic_id": "physical-quantities-and-measurement-measurement-of-volume",
-          "topic_index": 3,
-          "topic": "Measurement of Volume",
-          "sub_topic": "Volume of Irregular Solids",
           "Learning objectives": [
             "Define and explain the concept of water displacement as it relates to Physical Quantities and Measurement in physics.",
             "Identify and describe the relationship between water displacement and graduated cylinder.",
@@ -4136,10 +4118,6 @@
           }
         },
         {
-          "topic_id": "physical-quantities-and-measurement-measurement-of-mass",
-          "topic_index": 4,
-          "topic": "Measurement of Mass",
-          "sub_topic": "Units and Conversion",
           "Learning objectives": [
             "Define and explain the concept of mass as it relates to Physical Quantities and Measurement in physics.",
             "Identify and describe the relationship between mass and kilogram.",
@@ -4650,10 +4628,6 @@
           }
         },
         {
-          "topic_id": "physical-quantities-and-measurement-measurement-of-time",
-          "topic_index": 5,
-          "topic": "Measurement of Time",
-          "sub_topic": "Units and Instruments",
           "Learning objectives": [
             "Define and explain the concept of time units as it relates to Physical Quantities and Measurement in physics.",
             "Identify and describe the relationship between time units and second.",
@@ -5170,12 +5144,15 @@
       "chapter_index": 3,
       "chapter": "Force",
       "total_topics": 5,
+      "topic_names": [
+        "Types of Forces",
+        "Friction",
+        "Friction",
+        "Gravitational Force",
+        "Effects of Force"
+      ],
       "topics": [
         {
-          "topic_id": "force-types-of-forces",
-          "topic_index": 1,
-          "topic": "Types of Forces",
-          "sub_topic": "Contact vs Non-Contact Forces",
           "Learning objectives": [
             "Define and explain the concept of contact force as it relates to Force in physics.",
             "Identify and describe the relationship between contact force and non-contact force.",
@@ -5686,10 +5663,6 @@
           }
         },
         {
-          "topic_id": "force-friction",
-          "topic_index": 2,
-          "topic": "Friction",
-          "sub_topic": "Types of Friction",
           "Learning objectives": [
             "Define and explain the concept of static friction as it relates to Force in physics.",
             "Identify and describe the relationship between static friction and sliding friction.",
@@ -6200,10 +6173,6 @@
           }
         },
         {
-          "topic_id": "force-friction",
-          "topic_index": 3,
-          "topic": "Friction",
-          "sub_topic": "Advantages and Disadvantages",
           "Learning objectives": [
             "Define and explain the concept of advantages of friction as it relates to Force in physics.",
             "Identify and describe the relationship between advantages of friction and disadvantages of friction.",
@@ -6714,10 +6683,6 @@
           }
         },
         {
-          "topic_id": "force-gravitational-force",
-          "topic_index": 4,
-          "topic": "Gravitational Force",
-          "sub_topic": "Weight and Mass Relationship",
           "Learning objectives": [
             "Define and explain the concept of weight as it relates to Force in physics.",
             "Identify and describe the relationship between weight and gravitational force.",
@@ -7228,10 +7193,6 @@
           }
         },
         {
-          "topic_id": "force-effects-of-force",
-          "topic_index": 5,
-          "topic": "Effects of Force",
-          "sub_topic": "Six Effects of Force",
           "Learning objectives": [
             "Define and explain the concept of effects of force as it relates to Force in physics.",
             "Identify and describe the relationship between effects of force and motion.",
@@ -7748,12 +7709,14 @@
       "chapter_index": 4,
       "chapter": "Simple Machines (Energy)",
       "total_topics": 4,
+      "topic_names": [
+        "Simple Machines",
+        "Lever",
+        "Pulley",
+        "Inclined Plane"
+      ],
       "topics": [
         {
-          "topic_id": "simple-machines-energy-simple-machines",
-          "topic_index": 1,
-          "topic": "Simple Machines",
-          "sub_topic": "Six Types and Examples",
           "Learning objectives": [
             "Define and explain the concept of lever as it relates to Simple Machines (Energy) in physics.",
             "Identify and describe the relationship between lever and wheel and axle.",
@@ -8264,10 +8227,6 @@
           }
         },
         {
-          "topic_id": "simple-machines-energy-lever",
-          "topic_index": 2,
-          "topic": "Lever",
-          "sub_topic": "Three Classes of Levers",
           "Learning objectives": [
             "Define and explain the concept of Class I lever as it relates to Simple Machines (Energy) in physics.",
             "Identify and describe the relationship between Class I lever and Class II lever.",
@@ -8778,10 +8737,6 @@
           }
         },
         {
-          "topic_id": "simple-machines-energy-pulley",
-          "topic_index": 3,
-          "topic": "Pulley",
-          "sub_topic": "Fixed and Movable Pulley",
           "Learning objectives": [
             "Define and explain the concept of fixed pulley as it relates to Simple Machines (Energy) in physics.",
             "Identify and describe the relationship between fixed pulley and movable pulley.",
@@ -9292,10 +9247,6 @@
           }
         },
         {
-          "topic_id": "simple-machines-energy-inclined-plane",
-          "topic_index": 4,
-          "topic": "Inclined Plane",
-          "sub_topic": "Mechanical Advantage",
           "Learning objectives": [
             "Define and explain the concept of inclined plane as it relates to Simple Machines (Energy) in physics.",
             "Identify and describe the relationship between inclined plane and ramp.",
@@ -9812,12 +9763,15 @@
       "chapter_index": 5,
       "chapter": "Light",
       "total_topics": 5,
+      "topic_names": [
+        "Rectilinear Propagation",
+        "Shadows",
+        "Pinhole Camera",
+        "Eclipses",
+        "Reflection of Light"
+      ],
       "topics": [
         {
-          "topic_id": "light-rectilinear-propagation",
-          "topic_index": 1,
-          "topic": "Rectilinear Propagation",
-          "sub_topic": "Light Travels in Straight Lines",
           "Learning objectives": [
             "Define and explain the concept of rectilinear propagation as it relates to Light in physics.",
             "Identify and describe the relationship between rectilinear propagation and ray of light.",
@@ -10328,10 +10282,6 @@
           }
         },
         {
-          "topic_id": "light-shadows",
-          "topic_index": 2,
-          "topic": "Shadows",
-          "sub_topic": "Umbra and Penumbra",
           "Learning objectives": [
             "Define and explain the concept of umbra as it relates to Light in physics.",
             "Identify and describe the relationship between umbra and penumbra.",
@@ -10842,10 +10792,6 @@
           }
         },
         {
-          "topic_id": "light-pinhole-camera",
-          "topic_index": 3,
-          "topic": "Pinhole Camera",
-          "sub_topic": "Working and Image Characteristics",
           "Learning objectives": [
             "Define and explain the concept of pinhole camera as it relates to Light in physics.",
             "Identify and describe the relationship between pinhole camera and inverted image.",
@@ -11356,10 +11302,6 @@
           }
         },
         {
-          "topic_id": "light-eclipses",
-          "topic_index": 4,
-          "topic": "Eclipses",
-          "sub_topic": "Solar and Lunar Eclipse",
           "Learning objectives": [
             "Define and explain the concept of solar eclipse as it relates to Light in physics.",
             "Identify and describe the relationship between solar eclipse and lunar eclipse.",
@@ -11870,10 +11812,6 @@
           }
         },
         {
-          "topic_id": "light-reflection-of-light",
-          "topic_index": 5,
-          "topic": "Reflection of Light",
-          "sub_topic": "Laws of Reflection",
           "Learning objectives": [
             "Define and explain the concept of reflection as it relates to Light in physics.",
             "Identify and describe the relationship between reflection and angle of incidence.",
@@ -12390,12 +12328,14 @@
       "chapter_index": 6,
       "chapter": "Magnetism",
       "total_topics": 4,
+      "topic_names": [
+        "Magnetic Field",
+        "Magnetic Materials",
+        "Making Magnets",
+        "Uses of Magnets"
+      ],
       "topics": [
         {
-          "topic_id": "magnetism-magnetic-field",
-          "topic_index": 1,
-          "topic": "Magnetic Field",
-          "sub_topic": "Field Lines and Properties",
           "Learning objectives": [
             "Define and explain the concept of magnetic field as it relates to Magnetism in physics.",
             "Identify and describe the relationship between magnetic field and field lines.",
@@ -12906,10 +12846,6 @@
           }
         },
         {
-          "topic_id": "magnetism-magnetic-materials",
-          "topic_index": 2,
-          "topic": "Magnetic Materials",
-          "sub_topic": "Ferromagnetic, Paramagnetic, Diamagnetic",
           "Learning objectives": [
             "Define and explain the concept of ferromagnetic as it relates to Magnetism in physics.",
             "Identify and describe the relationship between ferromagnetic and paramagnetic.",
@@ -13420,10 +13356,6 @@
           }
         },
         {
-          "topic_id": "magnetism-making-magnets",
-          "topic_index": 3,
-          "topic": "Making Magnets",
-          "sub_topic": "Methods of Magnetisation",
           "Learning objectives": [
             "Define and explain the concept of stroking method as it relates to Magnetism in physics.",
             "Identify and describe the relationship between stroking method and electrical method.",
@@ -13934,10 +13866,6 @@
           }
         },
         {
-          "topic_id": "magnetism-uses-of-magnets",
-          "topic_index": 4,
-          "topic": "Uses of Magnets",
-          "sub_topic": "Practical Applications",
           "Learning objectives": [
             "Define and explain the concept of electric motor as it relates to Magnetism in physics.",
             "Identify and describe the relationship between electric motor and generator.",

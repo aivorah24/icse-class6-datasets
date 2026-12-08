@@ -14,12 +14,11 @@
       "chapter_index": 1,
       "chapter": "व्याकरण: भाषा, वर्ण-विचार और शब्द-विचार",
       "total_topics": 1,
+      "topic_names": [
+        "वर्ण-विचार और शब्द-विचार का महत्व"
+      ],
       "topics": [
         {
-          "topic_id": "वयकरण-भष-वरण-वचर-और-शबद-वचर-वरण-वचर-और-शबद-वचर-क-महतव",
-          "topic_index": 1,
-          "topic": "वर्ण-विचार और शब्द-विचार का महत्व",
-          "sub_topic": "हिन्दी व्याकरण की नींव",
           "Learning objectives": [
             "Define and explain the concept of वर्ण-विचार as it relates to व्याकरण: भाषा, वर्ण-विचार और शब्द-विचार in hindi.",
             "Identify and describe the relationship between वर्ण-विचार and शब्द-विचार.",
@@ -534,12 +533,11 @@
       "chapter_index": 2,
       "chapter": "व्याकरण: संज्ञा और सर्वनाम",
       "total_topics": 1,
+      "topic_names": [
+        "संज्ञा और सर्वनाम का वाक्य में प्रयोग"
+      ],
       "topics": [
         {
-          "topic_id": "वयकरण-सजञ-और-सरवनम-सजञ-और-सरवनम-क-वकय-म-परयग",
-          "topic_index": 1,
-          "topic": "संज्ञा और सर्वनाम का वाक्य में प्रयोग",
-          "sub_topic": "सही व्याकरण के लिए महत्वपूर्ण",
           "Learning objectives": [
             "Define and explain the concept of संज्ञा के प्रकार as it relates to व्याकरण: संज्ञा और सर्वनाम in hindi.",
             "Identify and describe the relationship between संज्ञा के प्रकार and लिंग.",
@@ -1054,12 +1052,11 @@
       "chapter_index": 3,
       "chapter": "व्याकरण: विशेषण और क्रिया",
       "total_topics": 1,
+      "topic_names": [
+        "विशेषण और क्रिया का वाक्‍य में सही प्रयोग"
+      ],
       "topics": [
         {
-          "topic_id": "वयकरण-वशषण-और-करय-वशषण-और-करय-क-वकय-म-सह-परयग",
-          "topic_index": 1,
-          "topic": "विशेषण और क्रिया का वाक्‍य में सही प्रयोग",
-          "sub_topic": "सुंदर और सटीक वाक्‍य रचना",
           "Learning objectives": [
             "Define and explain the concept of विशेषण के प्रकार as it relates to व्याकरण: विशेषण और क्रिया in hindi.",
             "Identify and describe the relationship between विशेषण के प्रकार and क्रिया के प्रकार.",
@@ -1574,12 +1571,11 @@
       "chapter_index": 4,
       "chapter": "व्‍याकरण: विराम चिह्न, अलंकार और रस",
       "total_topics": 1,
+      "topic_names": [
+        "अलंकार और रस: साहित्‍य की सौंदर्‍य कला"
+      ],
       "topics": [
         {
-          "topic_id": "वयकरण-वरम-चहन-अलकर-और-रस-अलकर-और-रस-सहतय-क-सदरय-कल",
-          "topic_index": 1,
-          "topic": "अलंकार और रस: साहित्‍य की सौंदर्‍य कला",
-          "sub_topic": "कविता और गद्‍य को सजाने की कला",
           "Learning objectives": [
             "Define and explain the concept of अलंकार के प्रकार as it relates to व्‍याकरण: विराम चिह्न, अलंकार और रस in hindi.",
             "Identify and describe the relationship between अलंकार के प्रकार and रस के प्रकार.",
@@ -2094,12 +2090,11 @@
       "chapter_index": 5,
       "chapter": "साहित्‍य: गद्‍य (कहानी और स्‍मृति)",
       "total_topics": 1,
+      "topic_names": [
+        "गद्‍य साहित्‍य का महत्व"
+      ],
       "topics": [
         {
-          "topic_id": "सहतय-गदय-कहन-और-समत-गदय-सहतय-क-महतव",
-          "topic_index": 1,
-          "topic": "गद्‍य साहित्‍य का महत्व",
-          "sub_topic": "कहानी, स्‍मृति और निबंध की शिक्‍षा",
           "Learning objectives": [
             "Define and explain the concept of गद्‍य के प्रकार as it relates to साहित्‍य: गद्‍य (कहानी और स्‍मृति) in hindi.",
             "Identify and describe the relationship between गद्‍य के प्रकार and कहानी के तत‍्व.",
@@ -2614,12 +2609,11 @@
       "chapter_index": 6,
       "chapter": "साहित्‍य: कविता और रचना कौशल",
       "total_topics": 1,
+      "topic_names": [
+        "हिन्‍दी कविता का इतिहास"
+      ],
       "topics": [
         {
-          "topic_id": "सहतय-कवत-और-रचन-कशल-हनद-कवत-क-इतहस",
-          "topic_index": 1,
-          "topic": "हिन्‍दी कविता का इतिहास",
-          "sub_topic": "भक‍्ति काल से आधुनिक काल तक",
           "Learning objectives": [
             "Define and explain the concept of भक‍्ति काल as it relates to साहित्‍य: कविता और रचना कौशल in hindi.",
             "Identify and describe the relationship between भक‍्ति काल and छायावाद.",
@@ -3134,12 +3128,11 @@
       "chapter_index": 7,
       "chapter": "रचना कौशल: पत्र-लेखन, अनुरोध पत्र, आवेदन पत्र",
       "total_topics": 1,
+      "topic_names": [
+        "पत्र-लेखन की कला"
+      ],
       "topics": [
         {
-          "topic_id": "रचन-कशल-पतर-लखन-अनरध-पतर-आवदन-पतर-पतर-लखन-क-कल",
-          "topic_index": 1,
-          "topic": "पत्र-लेखन की कला",
-          "sub_topic": "औपचारिक और अनौपचारिक पत्र लिखना",
           "Learning objectives": [
             "Define and explain the concept of औपचारिक पत्र as it relates to रचना कौशल: पत्र-लेखन, अनुरोध पत्र, आवेदन पत्र in hindi.",
             "Identify and describe the relationship between औपचारिक पत्र and अनौपचारिक पत्र.",
@@ -3654,12 +3647,11 @@
       "chapter_index": 8,
       "chapter": "शब्‍द-भंडार, मुहावरे और लोक-कथाएँ",
       "total_topics": 1,
+      "topic_names": [
+        "मुहावरे और लोक-कथाएँ: भारतीय संस्‍कृति का खजाना"
+      ],
       "topics": [
         {
-          "topic_id": "शबद-भडर-महवर-और-लक-कथए-महवर-और-लक-कथए-भरतय-ससकत-क-खजन",
-          "topic_index": 1,
-          "topic": "मुहावरे और लोक-कथाएँ: भारतीय संस्‍कृति का खजाना",
-          "sub_topic": "शब्‍द-भंडार और नीति-ज्ञान का स्रोत",
           "Learning objectives": [
             "Define and explain the concept of मुहावरे as it relates to शब्‍द-भंडार, मुहावरे और लोक-कथाएँ in hindi.",
             "Identify and describe the relationship between मुहावरे and लोक-कथाएँ.",

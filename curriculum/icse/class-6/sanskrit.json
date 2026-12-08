@@ -14,12 +14,11 @@
       "chapter_index": 1,
       "chapter": "वयं वर्णमालां पठामः (Vayam Varnamalaṃ Paṭhāmaḥ)",
       "total_topics": 1,
+      "topic_names": [
+        "वर्णमालास्य महत्"
+      ],
       "topics": [
         {
-          "topic_id": "वय-वरणमल-पठम-vayam-varnamalaṃ-paṭhāmaḥ-वरणमलसय-महत",
-          "topic_index": 1,
-          "topic": "वर्णमालास्य महत्",
-          "sub_topic": "संसकृतव्यवहारस्य आरम्भः",
           "Learning objectives": [
             "Define and explain the concept of स्वराः as it relates to वयं वर्णमालां पठामः (Vayam Varnamalaṃ Paṭhāmaḥ) in sanskrit.",
             "Identify and describe the relationship between स्वराः and व्यञ्जनानि.",
@@ -534,12 +533,11 @@
       "chapter_index": 2,
       "chapter": "संयुक्त-व्यञ्जनानि (Saṃyukta-Vyañjanāni)",
       "total_topics": 1,
+      "topic_names": [
+        "संयुक्तव्यञ्जनानां महत्"
+      ],
       "topics": [
         {
-          "topic_id": "सयकत-वयञजनन-saṃyukta-vyañjanāni-सयकतवयञजनन-महत",
-          "topic_index": 1,
-          "topic": "संयुक्तव्यञ्जनानां महत्",
-          "sub_topic": "संसकृतपदरचनायां संयोगः",
           "Learning objectives": [
             "Define and explain the concept of संयुक्तव्यञ्जनानि as it relates to संयुक्त-व्यञ्जनानि (Saṃyukta-Vyañjanāni) in sanskrit.",
             "Identify and describe the relationship between संयुक्तव्यञ्जनानि and हलन्तः.",
@@ -1054,12 +1052,11 @@
       "chapter_index": 3,
       "chapter": "एषः कः? एषा का? एतत् किं? (Eṣaḥ Kaḥ? Eṣā Kā? Etat Kiṃ?)",
       "total_topics": 1,
+      "topic_names": [
+        "प्रश्नसर्वनामानां महत्"
+      ],
       "topics": [
         {
-          "topic_id": "एष-क-एष-क-एतत-क-eṣaḥ-kaḥ-eṣā-kā-etat-kiṃ-परशनसरवनमन-महत",
-          "topic_index": 1,
-          "topic": "प्रश्नसर्वनामानां महत्",
-          "sub_topic": "संसकृतप्रश्नरचन",
           "Learning objectives": [
             "Define and explain the concept of प्रश्नसर्वनामानि as it relates to एषः कः? एषा का? एतत् किं? (Eṣaḥ Kaḥ? Eṣā Kā? Etat Kiṃ?) in sanskrit.",
             "Identify and describe the relationship between प्रश्नसर्वनामानि and लिङ्गानुसारः.",
@@ -1574,12 +1571,11 @@
       "chapter_index": 4,
       "chapter": "अहं च त्वं च (Ahaṃ Ca Tvaṃ Ca)",
       "total_topics": 1,
+      "topic_names": [
+        "पुरुषपदानां प्रयोगः"
+      ],
       "topics": [
         {
-          "topic_id": "अह-च-तव-च-ahaṃ-ca-tvaṃ-ca-परषपदन-परयग",
-          "topic_index": 1,
-          "topic": "पुरुषपदानां प्रयोगः",
-          "sub_topic": "संसकृतवचनपे पुरुषाः",
           "Learning objectives": [
             "Define and explain the concept of उत्तमपुरुषः as it relates to अहं च त्वं च (Ahaṃ Ca Tvaṃ Ca) in sanskrit.",
             "Identify and describe the relationship between उत्तमपुरुषः and मध्यमपुरुषः.",
@@ -2094,12 +2090,11 @@
       "chapter_index": 5,
       "chapter": "संख्यागणनाननु सरल (Saṃkhyāgaṇanā Nanu Saralā)",
       "total_topics": 1,
+      "topic_names": [
+        "संख्यागणनस्य महत्"
+      ],
       "topics": [
         {
-          "topic_id": "सखयगणननन-सरल-saṃkhyāgaṇanā-nanu-saralā-सखयगणनसय-महत",
-          "topic_index": 1,
-          "topic": "संख्यागणनस्य महत्",
-          "sub_topic": "संसकृतसंख्याव्यवहार",
           "Learning objectives": [
             "Define and explain the concept of मूलसंख्या as it relates to संख्यागणनाननु सरल (Saṃkhyāgaṇanā Nanu Saralā) in sanskrit.",
             "Identify and describe the relationship between मूलसंख्या and क्रमसंख्या.",
@@ -2614,12 +2609,11 @@
       "chapter_index": 6,
       "chapter": "अहं प्रातः उत्थिष्ठामि (Ahaṃ Prātaḥ Uttiṣṭhāmi)",
       "total_topics": 1,
+      "topic_names": [
+        "दिनचर्यास्य महत्"
+      ],
       "topics": [
         {
-          "topic_id": "अह-परत-उतथषठम-ahaṃ-prātaḥ-uttiṣṭhāmi-दनचरयसय-महत",
-          "topic_index": 1,
-          "topic": "दिनचर्यास्य महत्",
-          "sub_topic": "आयुर्वेदस्य दिनचर्या",
           "Learning objectives": [
             "Define and explain the concept of दिनचर्या as it relates to अहं प्रातः उत्थिष्ठामि (Ahaṃ Prātaḥ Uttiṣṭhāmi) in sanskrit.",
             "Identify and describe the relationship between दिनचर्या and वत्तमानकालः.",
@@ -3134,12 +3128,11 @@
       "chapter_index": 7,
       "chapter": "शूराः वयं धीराः वयं (Śūrāḥ Vayaṃ Dhīrāḥ Vayam)",
       "total_topics": 1,
+      "topic_names": [
+        "सद्गुणानां वृद्धिः"
+      ],
       "topics": [
         {
-          "topic_id": "शर-वय-धर-वय-śūrāḥ-vayaṃ-dhīrāḥ-vayam-सदगणन-वदध",
-          "topic_index": 1,
-          "topic": "सद्गुणानां वृद्धिः",
-          "sub_topic": "चरित्रस्य श्रेष्ठत",
           "Learning objectives": [
             "Define and explain the concept of सद्गुण as it relates to शूराः वयं धीराः वयं (Śūrāḥ Vayaṃ Dhīrāḥ Vayam) in sanskrit.",
             "Identify and describe the relationship between सद्गुण and सत्वगुण.",
@@ -3654,12 +3647,11 @@
       "chapter_index": 8,
       "chapter": "बुद्धिः सर्वार्थसाधिक (Buddhiḥ Sarvārthasādhikā)",
       "total_topics": 1,
+      "topic_names": [
+        "बुद्धेः सर्वार्थसाधित्व"
+      ],
       "topics": [
         {
-          "topic_id": "बदध-सरवरथसधक-buddhiḥ-sarvārthasādhikā-बदध-सरवरथसधतव",
-          "topic_index": 1,
-          "topic": "बुद्धेः सर्वार्थसाधित्व",
-          "sub_topic": "ज्ञानस्य सिद्धिशक्तिः",
           "Learning objectives": [
             "Define and explain the concept of बुद्धिः as it relates to बुद्धिः सर्वार्थसाधिक (Buddhiḥ Sarvārthasādhikā) in sanskrit.",
             "Identify and describe the relationship between बुद्धिः and ज्ञानशक्तिः.",

@@ -14,12 +14,12 @@
       "chapter_index": 1,
       "chapter": "Number System (Including Estimation and Approximation)",
       "total_topics": 2,
+      "topic_names": [
+        "Indian and International Number Systems",
+        "Rounding Off Numbers"
+      ],
       "topics": [
         {
-          "topic_id": "number-system-including-estimation-and-approximation-indian-and-international-number-systems",
-          "topic_index": 1,
-          "topic": "Indian and International Number Systems",
-          "sub_topic": "Place Value Comparison",
           "Learning objectives": [
             "Define and explain the concept of lakhs as it relates to Number System (Including Estimation and Approximation) in mathematics.",
             "Identify and describe the relationship between lakhs and crores.",
@@ -528,10 +528,6 @@
           }
         },
         {
-          "topic_id": "number-system-including-estimation-and-approximation-rounding-off-numbers",
-          "topic_index": 2,
-          "topic": "Rounding Off Numbers",
-          "sub_topic": "Rules and Applications",
           "Learning objectives": [
             "Define and explain the concept of rounding as it relates to Number System (Including Estimation and Approximation) in mathematics.",
             "Identify and describe the relationship between rounding and nearest 10.",
@@ -1046,12 +1042,11 @@
       "chapter_index": 2,
       "chapter": "Numbers in Indian and International Systems (With Comparison)",
       "total_topics": 1,
+      "topic_names": [
+        "Reading Large Numbers"
+      ],
       "topics": [
         {
-          "topic_id": "numbers-in-indian-and-international-systems-with-comparison-reading-large-numbers",
-          "topic_index": 1,
-          "topic": "Reading Large Numbers",
-          "sub_topic": "Word Form Conversion",
           "Learning objectives": [
             "Define and explain the concept of reading numbers as it relates to Numbers in Indian and International Systems (With Comparison) in mathematics.",
             "Identify and describe the relationship between reading numbers and word form.",
@@ -1566,12 +1561,11 @@
       "chapter_index": 3,
       "chapter": "Natural Numbers and Whole Numbers (Including Number Line and Patterns)",
       "total_topics": 1,
+      "topic_names": [
+        "Number Patterns"
+      ],
       "topics": [
         {
-          "topic_id": "natural-numbers-and-whole-numbers-including-number-line-and-patterns-number-patterns",
-          "topic_index": 1,
-          "topic": "Number Patterns",
-          "sub_topic": "Recognizing and Extending Patterns",
           "Learning objectives": [
             "Define and explain the concept of arithmetic pattern as it relates to Natural Numbers and Whole Numbers (Including Number Line and Patterns) in mathematics.",
             "Identify and describe the relationship between arithmetic pattern and geometric pattern.",
@@ -2086,12 +2080,11 @@
       "chapter_index": 4,
       "chapter": "Negative Numbers and Integers",
       "total_topics": 1,
+      "topic_names": [
+        "Real-World Applications of Integers"
+      ],
       "topics": [
         {
-          "topic_id": "negative-numbers-and-integers-real-world-applications-of-integers",
-          "topic_index": 1,
-          "topic": "Real-World Applications of Integers",
-          "sub_topic": "Temperature, Altitude, and Finance",
           "Learning objectives": [
             "Define and explain the concept of temperature as it relates to Negative Numbers and Integers in mathematics.",
             "Identify and describe the relationship between temperature and altitude.",
@@ -2606,12 +2599,11 @@
       "chapter_index": 5,
       "chapter": "Sets",
       "total_topics": 1,
+      "topic_names": [
+        "Representation of Sets"
+      ],
       "topics": [
         {
-          "topic_id": "sets-representation-of-sets",
-          "topic_index": 1,
-          "topic": "Representation of Sets",
-          "sub_topic": "Roster vs Set-Builder Form",
           "Learning objectives": [
             "Define and explain the concept of roster form as it relates to Sets in mathematics.",
             "Identify and describe the relationship between roster form and set-builder form.",
@@ -3126,12 +3118,11 @@
       "chapter_index": 6,
       "chapter": "Fractions",
       "total_topics": 1,
+      "topic_names": [
+        "Comparing Fractions"
+      ],
       "topics": [
         {
-          "topic_id": "fractions-comparing-fractions",
-          "topic_index": 1,
-          "topic": "Comparing Fractions",
-          "sub_topic": "Methods of Comparison",
           "Learning objectives": [
             "Define and explain the concept of comparing as it relates to Fractions in mathematics.",
             "Identify and describe the relationship between comparing and like fractions.",
@@ -3646,12 +3637,11 @@
       "chapter_index": 7,
       "chapter": "Decimal Fractions",
       "total_topics": 1,
+      "topic_names": [
+        "Recurring Decimals to Fractions"
+      ],
       "topics": [
         {
-          "topic_id": "decimal-fractions-recurring-decimals-to-fractions",
-          "topic_index": 1,
-          "topic": "Recurring Decimals to Fractions",
-          "sub_topic": "Algebraic Conversion",
           "Learning objectives": [
             "Define and explain the concept of recurring decimal as it relates to Decimal Fractions in mathematics.",
             "Identify and describe the relationship between recurring decimal and algebra.",
@@ -4166,12 +4156,11 @@
       "chapter_index": 8,
       "chapter": "Playing with Numbers (Including H.C.F. and L.C.M.)",
       "total_topics": 1,
+      "topic_names": [
+        "Applications of HCF and LCM"
+      ],
       "topics": [
         {
-          "topic_id": "playing-with-numbers-including-hcf-and-lcm-applications-of-hcf-and-lcm",
-          "topic_index": 1,
-          "topic": "Applications of HCF and LCM",
-          "sub_topic": "Word Problems",
           "Learning objectives": [
             "Define and explain the concept of word problems as it relates to Playing with Numbers (Including H.C.F. and L.C.M.) in mathematics.",
             "Identify and describe the relationship between word problems and grouping.",
@@ -4686,12 +4675,11 @@
       "chapter_index": 9,
       "chapter": "Ratio and Proportion (Including Unitary Method)",
       "total_topics": 1,
+      "topic_names": [
+        "Direct and Inverse Variation"
+      ],
       "topics": [
         {
-          "topic_id": "ratio-and-proportion-including-unitary-method-direct-and-inverse-variation",
-          "topic_index": 1,
-          "topic": "Direct and Inverse Variation",
-          "sub_topic": "Understanding Relationships",
           "Learning objectives": [
             "Define and explain the concept of direct variation as it relates to Ratio and Proportion (Including Unitary Method) in mathematics.",
             "Identify and describe the relationship between direct variation and inverse variation.",
@@ -5206,12 +5194,11 @@
       "chapter_index": 10,
       "chapter": "Percent (Percentage)",
       "total_topics": 1,
+      "topic_names": [
+        "Percentage in Real Life"
+      ],
       "topics": [
         {
-          "topic_id": "percent-percentage-percentage-in-real-life",
-          "topic_index": 1,
-          "topic": "Percentage in Real Life",
-          "sub_topic": "Discounts, Tax, and Interest",
           "Learning objectives": [
             "Define and explain the concept of discount as it relates to Percent (Percentage) in mathematics.",
             "Identify and describe the relationship between discount and GST.",
@@ -5726,12 +5713,11 @@
       "chapter_index": 11,
       "chapter": "Idea of Speed, Distance and Time",
       "total_topics": 1,
+      "topic_names": [
+        "Relative Speed"
+      ],
       "topics": [
         {
-          "topic_id": "idea-of-speed-distance-and-time-relative-speed",
-          "topic_index": 1,
-          "topic": "Relative Speed",
-          "sub_topic": "Objects Moving Together",
           "Learning objectives": [
             "Define and explain the concept of relative speed as it relates to Idea of Speed, Distance and Time in mathematics.",
             "Identify and describe the relationship between relative speed and same direction.",
@@ -6246,12 +6232,11 @@
       "chapter_index": 12,
       "chapter": "Fundamental Concepts (With Operations on Algebraic Expressions)",
       "total_topics": 1,
+      "topic_names": [
+        "Forming Expressions from Word Problems"
+      ],
       "topics": [
         {
-          "topic_id": "fundamental-concepts-with-operations-on-algebraic-expressions-forming-expressions-from-word-problems",
-          "topic_index": 1,
-          "topic": "Forming Expressions from Word Problems",
-          "sub_topic": "Translating Words to Algebra",
           "Learning objectives": [
             "Define and explain the concept of word to algebra as it relates to Fundamental Concepts (With Operations on Algebraic Expressions) in mathematics.",
             "Identify and describe the relationship between word to algebra and phrases.",
@@ -6766,12 +6751,11 @@
       "chapter_index": 13,
       "chapter": "Framing Algebraic Expressions (Including Substitution and Linear Equations)",
       "total_topics": 1,
+      "topic_names": [
+        "Solving Word Problems with Equations"
+      ],
       "topics": [
         {
-          "topic_id": "framing-algebraic-expressions-including-substitution-and-linear-equations-solving-word-problems-with-equations",
-          "topic_index": 1,
-          "topic": "Solving Word Problems with Equations",
-          "sub_topic": "Step-by-Step Approach",
           "Learning objectives": [
             "Define and explain the concept of word problems as it relates to Framing Algebraic Expressions (Including Substitution and Linear Equations) in mathematics.",
             "Identify and describe the relationship between word problems and framing equations.",
@@ -7286,12 +7270,11 @@
       "chapter_index": 14,
       "chapter": "Fundamental Concepts (Including Angles and Their Properties)",
       "total_topics": 1,
+      "topic_names": [
+        "Pairs of Angles"
+      ],
       "topics": [
         {
-          "topic_id": "fundamental-concepts-including-angles-and-their-properties-pairs-of-angles",
-          "topic_index": 1,
-          "topic": "Pairs of Angles",
-          "sub_topic": "Linear Pairs and Vertical Angles",
           "Learning objectives": [
             "Define and explain the concept of linear pair as it relates to Fundamental Concepts (Including Angles and Their Properties) in mathematics.",
             "Identify and describe the relationship between linear pair and vertically opposite.",
@@ -7806,12 +7789,11 @@
       "chapter_index": 15,
       "chapter": "Triangles (Including Types and Properties of Triangles)",
       "total_topics": 1,
+      "topic_names": [
+        "Pythagoras Theorem"
+      ],
       "topics": [
         {
-          "topic_id": "triangles-including-types-and-properties-of-triangles-pythagoras-theorem",
-          "topic_index": 1,
-          "topic": "Pythagoras Theorem",
-          "sub_topic": "Right Triangles",
           "Learning objectives": [
             "Define and explain the concept of hypotenuse as it relates to Triangles (Including Types and Properties of Triangles) in mathematics.",
             "Identify and describe the relationship between hypotenuse and right triangle.",
@@ -8326,12 +8308,11 @@
       "chapter_index": 16,
       "chapter": "Quadrilateral",
       "total_topics": 1,
+      "topic_names": [
+        "Hierarchy of Quadrilaterals"
+      ],
       "topics": [
         {
-          "topic_id": "quadrilateral-hierarchy-of-quadrilaterals",
-          "topic_index": 1,
-          "topic": "Hierarchy of Quadrilaterals",
-          "sub_topic": "How Shapes Relate",
           "Learning objectives": [
             "Define and explain the concept of hierarchy as it relates to Quadrilateral in mathematics.",
             "Identify and describe the relationship between hierarchy and classification.",
@@ -8846,12 +8827,11 @@
       "chapter_index": 17,
       "chapter": "Circles",
       "total_topics": 1,
+      "topic_names": [
+        "Parts of a Circle"
+      ],
       "topics": [
         {
-          "topic_id": "circles-parts-of-a-circle",
-          "topic_index": 1,
-          "topic": "Parts of a Circle",
-          "sub_topic": "Arcs, Sectors, and Segments",
           "Learning objectives": [
             "Define and explain the concept of arc as it relates to Circles in mathematics.",
             "Identify and describe the relationship between arc and sector.",
@@ -9366,12 +9346,11 @@
       "chapter_index": 18,
       "chapter": "Symmetry",
       "total_topics": 1,
+      "topic_names": [
+        "Symmetry in Nature and Art"
+      ],
       "topics": [
         {
-          "topic_id": "symmetry-symmetry-in-nature-and-art",
-          "topic_index": 1,
-          "topic": "Symmetry in Nature and Art",
-          "sub_topic": "Real-World Examples",
           "Learning objectives": [
             "Define and explain the concept of bilateral as it relates to Symmetry in mathematics.",
             "Identify and describe the relationship between bilateral and radial.",
@@ -9886,12 +9865,11 @@
       "chapter_index": 19,
       "chapter": "Constructions",
       "total_topics": 1,
+      "topic_names": [
+        "Basic Constructions Summary"
+      ],
       "topics": [
         {
-          "topic_id": "constructions-basic-constructions-summary",
-          "topic_index": 1,
-          "topic": "Basic Constructions Summary",
-          "sub_topic": "What Can Be Constructed",
           "Learning objectives": [
             "Define and explain the concept of compass as it relates to Constructions in mathematics.",
             "Identify and describe the relationship between compass and straightedge.",
@@ -10406,12 +10384,11 @@
       "chapter_index": 20,
       "chapter": "Recognition of Solids",
       "total_topics": 1,
+      "topic_names": [
+        "Nets of Solids"
+      ],
       "topics": [
         {
-          "topic_id": "recognition-of-solids-nets-of-solids",
-          "topic_index": 1,
-          "topic": "Nets of Solids",
-          "sub_topic": "From 2D to 3D",
           "Learning objectives": [
             "Define and explain the concept of net as it relates to Recognition of Solids in mathematics.",
             "Identify and describe the relationship between net and folding.",
@@ -10926,12 +10903,11 @@
       "chapter_index": 21,
       "chapter": "Perimeter and Area of Plane Figures",
       "total_topics": 1,
+      "topic_names": [
+        "Composite Figures"
+      ],
       "topics": [
         {
-          "topic_id": "perimeter-and-area-of-plane-figures-composite-figures",
-          "topic_index": 1,
-          "topic": "Composite Figures",
-          "sub_topic": "Combining Shapes",
           "Learning objectives": [
             "Define and explain the concept of composite as it relates to Perimeter and Area of Plane Figures in mathematics.",
             "Identify and describe the relationship between composite and split.",
@@ -11446,12 +11422,11 @@
       "chapter_index": 22,
       "chapter": "Data Handling (Including Mean and Median)",
       "total_topics": 1,
+      "topic_names": [
+        "Choosing the Right Average"
+      ],
       "topics": [
         {
-          "topic_id": "data-handling-including-mean-and-median-choosing-the-right-average",
-          "topic_index": 1,
-          "topic": "Choosing the Right Average",
-          "sub_topic": "Mean vs Median vs Mode",
           "Learning objectives": [
             "Define and explain the concept of mean as it relates to Data Handling (Including Mean and Median) in mathematics.",
             "Identify and describe the relationship between mean and median.",

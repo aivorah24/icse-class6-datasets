@@ -14,12 +14,11 @@
       "chapter_index": 1,
       "chapter": "Our Universe: Space and the Solar System",
       "total_topics": 1,
+      "topic_names": [
+        "Exploring Space: Missions and Discoveries"
+      ],
       "topics": [
         {
-          "topic_id": "our-universe-space-and-the-solar-system-exploring-space-missions-and-discoveries",
-          "topic_index": 1,
-          "topic": "Exploring Space: Missions and Discoveries",
-          "sub_topic": "How Humanity Has Studied the Cosmos",
           "Learning objectives": [
             "Define and explain the concept of space exploration as it relates to Our Universe: Space and the Solar System in general knowledge.",
             "Identify and describe the relationship between space exploration and Apollo missions.",
@@ -534,12 +533,11 @@
       "chapter_index": 2,
       "chapter": "Science and Technology: Inventions and Discoveries",
       "total_topics": 1,
+      "topic_names": [
+        "India's Contribution to Science and Technology"
+      ],
       "topics": [
         {
-          "topic_id": "science-and-technology-inventions-and-discoveries-indias-contribution-to-science-and-technology",
-          "topic_index": 1,
-          "topic": "India's Contribution to Science and Technology",
-          "sub_topic": "Indian Scientists and Space Missions",
           "Learning objectives": [
             "Define and explain the concept of ISRO as it relates to Science and Technology: Inventions and Discoveries in general knowledge.",
             "Identify and describe the relationship between ISRO and Chandrayaan.",
@@ -1054,12 +1052,11 @@
       "chapter_index": 3,
       "chapter": "Indian Culture and Heritage",
       "total_topics": 1,
+      "topic_names": [
+        "Festivals of India: A Celebration of Diversity"
+      ],
       "topics": [
         {
-          "topic_id": "indian-culture-and-heritage-festivals-of-india-a-celebration-of-diversity",
-          "topic_index": 1,
-          "topic": "Festivals of India: A Celebration of Diversity",
-          "sub_topic": "How Different Communities Celebrate Together",
           "Learning objectives": [
             "Define and explain the concept of Diwali as it relates to Indian Culture and Heritage in general knowledge.",
             "Identify and describe the relationship between Diwali and Holi.",
@@ -1574,12 +1571,11 @@
       "chapter_index": 4,
       "chapter": "World Geography and Famous Landmarks",
       "total_topics": 1,
+      "topic_names": [
+        "The Seven Wonders of the World"
+      ],
       "topics": [
         {
-          "topic_id": "world-geography-and-famous-landmarks-the-seven-wonders-of-the-world",
-          "topic_index": 1,
-          "topic": "The Seven Wonders of the World",
-          "sub_topic": "Ancient and Modern Marvels of Human Achievement",
           "Learning objectives": [
             "Define and explain the concept of ancient wonders as it relates to World Geography and Famous Landmarks in general knowledge.",
             "Identify and describe the relationship between ancient wonders and new7wonders.",
@@ -2094,12 +2090,11 @@
       "chapter_index": 5,
       "chapter": "Sports and Games",
       "total_topics": 1,
+      "topic_names": [
+        "India's Golden Legacy in Sports"
+      ],
       "topics": [
         {
-          "topic_id": "sports-and-games-indias-golden-legacy-in-sports",
-          "topic_index": 1,
-          "topic": "India's Golden Legacy in Sports",
-          "sub_topic": "From Hockey Dominance to Olympic Glory",
           "Learning objectives": [
             "Define and explain the concept of hockey legacy as it relates to Sports and Games in general knowledge.",
             "Identify and describe the relationship between hockey legacy and Dhyan Chand.",
@@ -2614,12 +2609,11 @@
       "chapter_index": 6,
       "chapter": "Famous Personalities and Awards",
       "total_topics": 1,
+      "topic_names": [
+        "Indian Nobel Laureates"
+      ],
       "topics": [
         {
-          "topic_id": "famous-personalities-and-awards-indian-nobel-laureates",
-          "topic_index": 1,
-          "topic": "Indian Nobel Laureates",
-          "sub_topic": "Indians Who Won the World's Most Prestigious Award",
           "Learning objectives": [
             "Define and explain the concept of Nobel Prize as it relates to Famous Personalities and Awards in general knowledge.",
             "Identify and describe the relationship between Nobel Prize and Tagore.",
@@ -3134,12 +3128,11 @@
       "chapter_index": 7,
       "chapter": "Current Affairs and Environment",
       "total_topics": 1,
+      "topic_names": [
+        "The Climate Crisis: Causes, Effects, and Solutions"
+      ],
       "topics": [
         {
-          "topic_id": "current-affairs-and-environment-the-climate-crisis-causes-effects-and-solutions",
-          "topic_index": 1,
-          "topic": "The Climate Crisis: Causes, Effects, and Solutions",
-          "sub_topic": "Understanding and Fighting Global Warming",
           "Learning objectives": [
             "Define and explain the concept of climate change as it relates to Current Affairs and Environment in general knowledge.",
             "Identify and describe the relationship between climate change and greenhouse gases.",
@@ -3654,12 +3647,11 @@
       "chapter_index": 8,
       "chapter": "Brain Teasers and World Facts",
       "total_topics": 1,
+      "topic_names": [
+        "Amazing World Records and Facts"
+      ],
       "topics": [
         {
-          "topic_id": "brain-teasers-and-world-facts-amazing-world-records-and-facts",
-          "topic_index": 1,
-          "topic": "Amazing World Records and Facts",
-          "sub_topic": "The Extraordinary and the Unbelievable",
           "Learning objectives": [
             "Define and explain the concept of world records as it relates to Brain Teasers and World Facts in general knowledge.",
             "Identify and describe the relationship between world records and Guinness.",

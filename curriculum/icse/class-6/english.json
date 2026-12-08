@@ -14,12 +14,11 @@
       "chapter_index": 1,
       "chapter": "Parts of Speech: The Noun",
       "total_topics": 1,
+      "topic_names": [
+        "Mastering Nouns: A Complete Guide"
+      ],
       "topics": [
         {
-          "topic_id": "parts-of-speech-the-noun-mastering-nouns-a-complete-guide",
-          "topic_index": 1,
-          "topic": "Mastering Nouns: A Complete Guide",
-          "sub_topic": "Understanding All Types and Their Uses",
           "Learning objectives": [
             "Define and explain the concept of five types of nouns as it relates to Parts of Speech: The Noun in english.",
             "Identify and describe the relationship between five types of nouns and countable vs uncountable.",
@@ -534,12 +533,11 @@
       "chapter_index": 2,
       "chapter": "Parts of Speech: The Pronoun",
       "total_topics": 1,
+      "topic_names": [
+        "Pronoun Agreement and Usage"
+      ],
       "topics": [
         {
-          "topic_id": "parts-of-speech-the-pronoun-pronoun-agreement-and-usage",
-          "topic_index": 1,
-          "topic": "Pronoun Agreement and Usage",
-          "sub_topic": "Avoiding Common Mistakes with Pronouns",
           "Learning objectives": [
             "Define and explain the concept of pronoun agreement as it relates to Parts of Speech: The Pronoun in english.",
             "Identify and describe the relationship between pronoun agreement and antecedent.",
@@ -1054,12 +1052,11 @@
       "chapter_index": 3,
       "chapter": "Parts of Speech: The Verb and Tenses",
       "total_topics": 1,
+      "topic_names": [
+        "Mastering the 12 Tenses"
+      ],
       "topics": [
         {
-          "topic_id": "parts-of-speech-the-verb-and-tenses-mastering-the-12-tenses",
-          "topic_index": 1,
-          "topic": "Mastering the 12 Tenses",
-          "sub_topic": "A Complete Guide to English Verb Tenses",
           "Learning objectives": [
             "Define and explain the concept of 12 tenses as it relates to Parts of Speech: The Verb and Tenses in english.",
             "Identify and describe the relationship between 12 tenses and present simple.",
@@ -1574,12 +1571,11 @@
       "chapter_index": 4,
       "chapter": "Parts of Speech: Adjectives, Adverbs, and Prepositions",
       "total_topics": 1,
+      "topic_names": [
+        "Adjectives and Adverbs: Precision in Description"
+      ],
       "topics": [
         {
-          "topic_id": "parts-of-speech-adjectives-adverbs-and-prepositions-adjectives-and-adverbs-precision-in-description",
-          "topic_index": 1,
-          "topic": "Adjectives and Adverbs: Precision in Description",
-          "sub_topic": "Enhancing Your Writing with Descriptive Words",
           "Learning objectives": [
             "Define and explain the concept of adjective types as it relates to Parts of Speech: Adjectives, Adverbs, and Prepositions in english.",
             "Identify and describe the relationship between adjective types and adverb formation.",
@@ -2094,12 +2090,11 @@
       "chapter_index": 5,
       "chapter": "Reading Comprehension and Story Writing",
       "total_topics": 1,
+      "topic_names": [
+        "Becoming a Skilled Comprehension Reader"
+      ],
       "topics": [
         {
-          "topic_id": "reading-comprehension-and-story-writing-becoming-a-skilled-comprehension-reader",
-          "topic_index": 1,
-          "topic": "Becoming a Skilled Comprehension Reader",
-          "sub_topic": "Strategies for Understanding Any Passage",
           "Learning objectives": [
             "Define and explain the concept of comprehension strategies as it relates to Reading Comprehension and Story Writing in english.",
             "Identify and describe the relationship between comprehension strategies and main idea.",
@@ -2614,12 +2609,11 @@
       "chapter_index": 6,
       "chapter": "Writing Skills: Letters, Notices, Emails, and Paragraphs",
       "total_topics": 1,
+      "topic_names": [
+        "Mastering Formal and Informal Writing"
+      ],
       "topics": [
         {
-          "topic_id": "writing-skills-letters-notices-emails-and-paragraphs-mastering-formal-and-informal-writing",
-          "topic_index": 1,
-          "topic": "Mastering Formal and Informal Writing",
-          "sub_topic": "Adapting Your Tone for Different Audiences",
           "Learning objectives": [
             "Define and explain the concept of formal vs informal tone as it relates to Writing Skills: Letters, Notices, Emails, and Paragraphs in english.",
             "Identify and describe the relationship between formal vs informal tone and letter format.",
@@ -3134,12 +3128,11 @@
       "chapter_index": 7,
       "chapter": "Literature: Poetry and Prose",
       "total_topics": 1,
+      "topic_names": [
+        "Appreciating Poetry: A Reader's Guide"
+      ],
       "topics": [
         {
-          "topic_id": "literature-poetry-and-prose-appreciating-poetry-a-readers-guide",
-          "topic_index": 1,
-          "topic": "Appreciating Poetry: A Reader's Guide",
-          "sub_topic": "Understanding and Enjoying Poems",
           "Learning objectives": [
             "Define and explain the concept of poetry appreciation as it relates to Literature: Poetry and Prose in english.",
             "Identify and describe the relationship between poetry appreciation and imagery.",
@@ -3654,12 +3647,11 @@
       "chapter_index": 8,
       "chapter": "Vocabulary, Spelling, and Figures of Speech",
       "total_topics": 1,
+      "topic_names": [
+        "Building a Strong Vocabulary"
+      ],
       "topics": [
         {
-          "topic_id": "vocabulary-spelling-and-figures-of-speech-building-a-strong-vocabulary",
-          "topic_index": 1,
-          "topic": "Building a Strong Vocabulary",
-          "sub_topic": "Strategies for Learning and Remembering New Words",
           "Learning objectives": [
             "Define and explain the concept of vocabulary building as it relates to Vocabulary, Spelling, and Figures of Speech in english.",
             "Identify and describe the relationship between vocabulary building and prefixes and suffixes.",

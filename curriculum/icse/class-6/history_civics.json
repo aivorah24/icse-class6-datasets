@@ -14,12 +14,12 @@
       "chapter_index": 1,
       "chapter": "The River Valley Civilizations",
       "total_topics": 2,
+      "topic_names": [
+        "Decline of the Indus Valley Civilization",
+        "Indus Valley Trade and Economy"
+      ],
       "topics": [
         {
-          "topic_id": "the-river-valley-civilizations-decline-of-the-indus-valley-civilization",
-          "topic_index": 1,
-          "topic": "Decline of the Indus Valley Civilization",
-          "sub_topic": "Theories of Decline",
           "Learning objectives": [
             "Define and explain the concept of decline as it relates to The River Valley Civilizations in history & civics.",
             "Identify and describe the relationship between decline and floods.",
@@ -528,10 +528,6 @@
           }
         },
         {
-          "topic_id": "the-river-valley-civilizations-indus-valley-trade-and-economy",
-          "topic_index": 2,
-          "topic": "Indus Valley Trade and Economy",
-          "sub_topic": "Long-Distance Trade Networks",
           "Learning objectives": [
             "Define and explain the concept of trade as it relates to The River Valley Civilizations in history & civics.",
             "Identify and describe the relationship between trade and exports.",
@@ -1046,12 +1042,11 @@
       "chapter_index": 2,
       "chapter": "The Vedic Civilization",
       "total_topics": 1,
+      "topic_names": [
+        "Vedic Religion and Philosophy"
+      ],
       "topics": [
         {
-          "topic_id": "the-vedic-civilization-vedic-religion-and-philosophy",
-          "topic_index": 1,
-          "topic": "Vedic Religion and Philosophy",
-          "sub_topic": "From Ritual to Spirituality",
           "Learning objectives": [
             "Define and explain the concept of Atman as it relates to The Vedic Civilization in history & civics.",
             "Identify and describe the relationship between Atman and Brahman.",
@@ -1566,12 +1561,11 @@
       "chapter_index": 3,
       "chapter": "Mahavira & Buddha - Great Preachers",
       "total_topics": 1,
+      "topic_names": [
+        "Comparison of Jainism and Buddhism"
+      ],
       "topics": [
         {
-          "topic_id": "mahavira-buddha-great-preachers-comparison-of-jainism-and-buddhism",
-          "topic_index": 1,
-          "topic": "Comparison of Jainism and Buddhism",
-          "sub_topic": "Similarities and Differences",
           "Learning objectives": [
             "Define and explain the concept of comparison as it relates to Mahavira & Buddha - Great Preachers in history & civics.",
             "Identify and describe the relationship between comparison and Atman vs Anatta.",
@@ -2086,12 +2080,11 @@
       "chapter_index": 4,
       "chapter": "Rise of Kingdoms & Republicans",
       "total_topics": 1,
+      "topic_names": [
+        "Monarchies vs Republics in Ancient India"
+      ],
       "topics": [
         {
-          "topic_id": "rise-of-kingdoms-republicans-monarchies-vs-republics-in-ancient-india",
-          "topic_index": 1,
-          "topic": "Monarchies vs Republics in Ancient India",
-          "sub_topic": "Two Forms of Government",
           "Learning objectives": [
             "Define and explain the concept of monarchy as it relates to Rise of Kingdoms & Republicans in history & civics.",
             "Identify and describe the relationship between monarchy and republic.",
@@ -2606,12 +2599,11 @@
       "chapter_index": 5,
       "chapter": "The Mauryan Empire",
       "total_topics": 1,
+      "topic_names": [
+        "Ashoka's Edicts and Their Message"
+      ],
       "topics": [
         {
-          "topic_id": "the-mauryan-empire-ashokas-edicts-and-their-message",
-          "topic_index": 1,
-          "topic": "Ashoka's Edicts and Their Message",
-          "sub_topic": "Rock and Pillar Inscriptions",
           "Learning objectives": [
             "Define and explain the concept of edicts as it relates to The Mauryan Empire in history & civics.",
             "Identify and describe the relationship between edicts and Dhamma Mahamatra.",
@@ -3126,12 +3118,11 @@
       "chapter_index": 6,
       "chapter": "The Golden Age - Gupta Empire",
       "total_topics": 1,
+      "topic_names": [
+        "Science and Mathematics in the Gupta Age"
+      ],
       "topics": [
         {
-          "topic_id": "the-golden-age-gupta-empire-science-and-mathematics-in-the-gupta-age",
-          "topic_index": 1,
-          "topic": "Science and Mathematics in the Gupta Age",
-          "sub_topic": "Foundations of Modern Math",
           "Learning objectives": [
             "Define and explain the concept of zero as it relates to The Golden Age - Gupta Empire in history & civics.",
             "Identify and describe the relationship between zero and decimal system.",
@@ -3646,12 +3637,11 @@
       "chapter_index": 7,
       "chapter": "Rural Local Self Government (Panchayati Raj)",
       "total_topics": 1,
+      "topic_names": [
+        "Panchayati Raj and Democratic Decentralization"
+      ],
       "topics": [
         {
-          "topic_id": "rural-local-self-government-panchayati-raj-panchayati-raj-and-democratic-decentralization",
-          "topic_index": 1,
-          "topic": "Panchayati Raj and Democratic Decentralization",
-          "sub_topic": "Power to the People",
           "Learning objectives": [
             "Define and explain the concept of decentralization as it relates to Rural Local Self Government (Panchayati Raj) in history & civics.",
             "Identify and describe the relationship between decentralization and 73rd Amendment.",
@@ -4166,12 +4156,11 @@
       "chapter_index": 8,
       "chapter": "Urban Local Self Government (Municipal Corporations)",
       "total_topics": 1,
+      "topic_names": [
+        "Challenges of Urban Governance in India"
+      ],
       "topics": [
         {
-          "topic_id": "urban-local-self-government-municipal-corporations-challenges-of-urban-governance-in-india",
-          "topic_index": 1,
-          "topic": "Challenges of Urban Governance in India",
-          "sub_topic": "Managing Rapid Urbanization",
           "Learning objectives": [
             "Define and explain the concept of urbanization as it relates to Urban Local Self Government (Municipal Corporations) in history & civics.",
             "Identify and describe the relationship between urbanization and pollution.",

@@ -14,12 +14,17 @@
       "chapter_index": 1,
       "chapter": "Plant Life",
       "total_topics": 7,
+      "topic_names": [
+        "Photosynthesis Process",
+        "Transpiration",
+        "Parts of a Flower",
+        "Pollination and Fertilization",
+        "Fruit and Seed Formation",
+        "Seed Germination",
+        "Vegetative Propagation"
+      ],
       "topics": [
         {
-          "topic_id": "plant-life-photosynthesis-process",
-          "topic_index": 1,
-          "topic": "Photosynthesis Process",
-          "sub_topic": "Detailed Equation and Conditions",
           "Learning objectives": [
             "Define and explain the concept of photosynthesis as it relates to Plant Life in biology.",
             "Identify and describe the relationship between photosynthesis and glucose.",
@@ -530,10 +535,6 @@
           }
         },
         {
-          "topic_id": "plant-life-transpiration",
-          "topic_index": 2,
-          "topic": "Transpiration",
-          "sub_topic": "Types and Importance",
           "Learning objectives": [
             "Define and explain the concept of transpiration as it relates to Plant Life in biology.",
             "Identify and describe the relationship between transpiration and stomata.",
@@ -1044,10 +1045,6 @@
           }
         },
         {
-          "topic_id": "plant-life-parts-of-a-flower",
-          "topic_index": 3,
-          "topic": "Parts of a Flower",
-          "sub_topic": "Four Whorls Detailed",
           "Learning objectives": [
             "Define and explain the concept of calyx as it relates to Plant Life in biology.",
             "Identify and describe the relationship between calyx and corolla.",
@@ -1558,10 +1555,6 @@
           }
         },
         {
-          "topic_id": "plant-life-pollination-and-fertilization",
-          "topic_index": 4,
-          "topic": "Pollination and Fertilization",
-          "sub_topic": "Process and Types",
           "Learning objectives": [
             "Define and explain the concept of pollination as it relates to Plant Life in biology.",
             "Identify and describe the relationship between pollination and self-pollination.",
@@ -2072,10 +2065,6 @@
           }
         },
         {
-          "topic_id": "plant-life-fruit-and-seed-formation",
-          "topic_index": 5,
-          "topic": "Fruit and Seed Formation",
-          "sub_topic": "After Fertilization Changes",
           "Learning objectives": [
             "Define and explain the concept of fruit as it relates to Plant Life in biology.",
             "Identify and describe the relationship between fruit and seed.",
@@ -2586,10 +2575,6 @@
           }
         },
         {
-          "topic_id": "plant-life-seed-germination",
-          "topic_index": 6,
-          "topic": "Seed Germination",
-          "sub_topic": "Conditions and Types",
           "Learning objectives": [
             "Define and explain the concept of germination as it relates to Plant Life in biology.",
             "Identify and describe the relationship between germination and imbibition.",
@@ -3100,10 +3085,6 @@
           }
         },
         {
-          "topic_id": "plant-life-vegetative-propagation",
-          "topic_index": 7,
-          "topic": "Vegetative Propagation",
-          "sub_topic": "Natural and Artificial Methods",
           "Learning objectives": [
             "Define and explain the concept of vegetative propagation as it relates to Plant Life in biology.",
             "Identify and describe the relationship between vegetative propagation and cutting.",
@@ -3620,12 +3601,14 @@
       "chapter_index": 2,
       "chapter": "The Cell",
       "total_topics": 4,
+      "topic_names": [
+        "Cell Theory and History",
+        "Cell Organelles Detailed",
+        "Chromosomes and Genes",
+        "Microscope and Cell Observation"
+      ],
       "topics": [
         {
-          "topic_id": "the-cell-cell-theory-and-history",
-          "topic_index": 1,
-          "topic": "Cell Theory and History",
-          "sub_topic": "Scientists and Discoveries",
           "Learning objectives": [
             "Define and explain the concept of cell theory as it relates to The Cell in biology.",
             "Identify and describe the relationship between cell theory and Schleiden.",
@@ -4136,10 +4119,6 @@
           }
         },
         {
-          "topic_id": "the-cell-cell-organelles-detailed",
-          "topic_index": 2,
-          "topic": "Cell Organelles Detailed",
-          "sub_topic": "Structure and Functions",
           "Learning objectives": [
             "Define and explain the concept of nucleus as it relates to The Cell in biology.",
             "Identify and describe the relationship between nucleus and mitochondria.",
@@ -4650,10 +4629,6 @@
           }
         },
         {
-          "topic_id": "the-cell-chromosomes-and-genes",
-          "topic_index": 3,
-          "topic": "Chromosomes and Genes",
-          "sub_topic": "Heredity Basics",
           "Learning objectives": [
             "Define and explain the concept of chromosomes as it relates to The Cell in biology.",
             "Identify and describe the relationship between chromosomes and genes.",
@@ -5164,10 +5139,6 @@
           }
         },
         {
-          "topic_id": "the-cell-microscope-and-cell-observation",
-          "topic_index": 4,
-          "topic": "Microscope and Cell Observation",
-          "sub_topic": "Types and Usage",
           "Learning objectives": [
             "Define and explain the concept of microscope as it relates to The Cell in biology.",
             "Identify and describe the relationship between microscope and simple.",
@@ -5684,12 +5655,16 @@
       "chapter_index": 3,
       "chapter": "Human Body",
       "total_topics": 6,
+      "topic_names": [
+        "Five Steps of Nutrition",
+        "Digestive Enzymes",
+        "Teeth Structure and Types",
+        "Breathing Mechanism",
+        "Gas Exchange in Alveoli",
+        "Blood Circulation and Heart"
+      ],
       "topics": [
         {
-          "topic_id": "human-body-five-steps-of-nutrition",
-          "topic_index": 1,
-          "topic": "Five Steps of Nutrition",
-          "sub_topic": "Ingestion to Egestion",
           "Learning objectives": [
             "Define and explain the concept of nutrition as it relates to Human Body in biology.",
             "Identify and describe the relationship between nutrition and ingestion.",
@@ -6200,10 +6175,6 @@
           }
         },
         {
-          "topic_id": "human-body-digestive-enzymes",
-          "topic_index": 2,
-          "topic": "Digestive Enzymes",
-          "sub_topic": "Enzymes and Their Actions",
           "Learning objectives": [
             "Define and explain the concept of enzymes as it relates to Human Body in biology.",
             "Identify and describe the relationship between enzymes and amylase.",
@@ -6714,10 +6685,6 @@
           }
         },
         {
-          "topic_id": "human-body-teeth-structure-and-types",
-          "topic_index": 3,
-          "topic": "Teeth Structure and Types",
-          "sub_topic": "Detailed Anatomy",
           "Learning objectives": [
             "Define and explain the concept of teeth as it relates to Human Body in biology.",
             "Identify and describe the relationship between teeth and incisors.",
@@ -7228,10 +7195,6 @@
           }
         },
         {
-          "topic_id": "human-body-breathing-mechanism",
-          "topic_index": 4,
-          "topic": "Breathing Mechanism",
-          "sub_topic": "Inhalation and Exhalation",
           "Learning objectives": [
             "Define and explain the concept of breathing as it relates to Human Body in biology.",
             "Identify and describe the relationship between breathing and inhalation.",
@@ -7742,10 +7705,6 @@
           }
         },
         {
-          "topic_id": "human-body-gas-exchange-in-alveoli",
-          "topic_index": 5,
-          "topic": "Gas Exchange in Alveoli",
-          "sub_topic": "Oxygen and Carbon Dioxide Transfer",
           "Learning objectives": [
             "Define and explain the concept of alveoli as it relates to Human Body in biology.",
             "Identify and describe the relationship between alveoli and gas exchange.",
@@ -8256,10 +8215,6 @@
           }
         },
         {
-          "topic_id": "human-body-blood-circulation-and-heart",
-          "topic_index": 6,
-          "topic": "Blood Circulation and Heart",
-          "sub_topic": "Double Circulation",
           "Learning objectives": [
             "Define and explain the concept of heart as it relates to Human Body in biology.",
             "Identify and describe the relationship between heart and atria.",
@@ -8776,12 +8731,13 @@
       "chapter_index": 4,
       "chapter": "Health and Hygiene",
       "total_topics": 3,
+      "topic_names": [
+        "Balanced Diet and Nutrients",
+        "Vaccination and Immunity",
+        "First Aid Basics"
+      ],
       "topics": [
         {
-          "topic_id": "health-and-hygiene-balanced-diet-and-nutrients",
-          "topic_index": 1,
-          "topic": "Balanced Diet and Nutrients",
-          "sub_topic": "Functions and Sources",
           "Learning objectives": [
             "Define and explain the concept of balanced diet as it relates to Health and Hygiene in biology.",
             "Identify and describe the relationship between balanced diet and carbohydrates.",
@@ -9292,10 +9248,6 @@
           }
         },
         {
-          "topic_id": "health-and-hygiene-vaccination-and-immunity",
-          "topic_index": 2,
-          "topic": "Vaccination and Immunity",
-          "sub_topic": "Prevention of Diseases",
           "Learning objectives": [
             "Define and explain the concept of vaccination as it relates to Health and Hygiene in biology.",
             "Identify and describe the relationship between vaccination and vaccine.",
@@ -9806,10 +9758,6 @@
           }
         },
         {
-          "topic_id": "health-and-hygiene-first-aid-basics",
-          "topic_index": 3,
-          "topic": "First Aid Basics",
-          "sub_topic": "Common Emergencies",
           "Learning objectives": [
             "Define and explain the concept of first aid as it relates to Health and Hygiene in biology.",
             "Identify and describe the relationship between first aid and cuts.",
@@ -10326,12 +10274,16 @@
       "chapter_index": 5,
       "chapter": "Adaptation",
       "total_topics": 6,
+      "topic_names": [
+        "Adaptation Concepts",
+        "Aquatic Plant Adaptations",
+        "Fish Adaptations",
+        "Desert Plant and Animal Adaptations",
+        "Mountain and Aerial Adaptations",
+        "Polar and Grassland Adaptations"
+      ],
       "topics": [
         {
-          "topic_id": "adaptation-adaptation-concepts",
-          "topic_index": 1,
-          "topic": "Adaptation Concepts",
-          "sub_topic": "Structural, Functional, Behavioural",
           "Learning objectives": [
             "Define and explain the concept of adaptation as it relates to Adaptation in biology.",
             "Identify and describe the relationship between adaptation and structural.",
@@ -10842,10 +10794,6 @@
           }
         },
         {
-          "topic_id": "adaptation-aquatic-plant-adaptations",
-          "topic_index": 2,
-          "topic": "Aquatic Plant Adaptations",
-          "sub_topic": "Floating, Submerged, Fixed",
           "Learning objectives": [
             "Define and explain the concept of aquatic plants as it relates to Adaptation in biology.",
             "Identify and describe the relationship between aquatic plants and floating.",
@@ -11356,10 +11304,6 @@
           }
         },
         {
-          "topic_id": "adaptation-fish-adaptations",
-          "topic_index": 3,
-          "topic": "Fish Adaptations",
-          "sub_topic": "Aquatic Animal Features",
           "Learning objectives": [
             "Define and explain the concept of fish as it relates to Adaptation in biology.",
             "Identify and describe the relationship between fish and streamlined.",
@@ -11870,10 +11814,6 @@
           }
         },
         {
-          "topic_id": "adaptation-desert-plant-and-animal-adaptations",
-          "topic_index": 4,
-          "topic": "Desert Plant and Animal Adaptations",
-          "sub_topic": "Cactus and Camel",
           "Learning objectives": [
             "Define and explain the concept of desert as it relates to Adaptation in biology.",
             "Identify and describe the relationship between desert and xerophyte.",
@@ -12384,10 +12324,6 @@
           }
         },
         {
-          "topic_id": "adaptation-mountain-and-aerial-adaptations",
-          "topic_index": 5,
-          "topic": "Mountain and Aerial Adaptations",
-          "sub_topic": "Trees, Animals, Birds",
           "Learning objectives": [
             "Define and explain the concept of mountain as it relates to Adaptation in biology.",
             "Identify and describe the relationship between mountain and aerial.",
@@ -12898,10 +12834,6 @@
           }
         },
         {
-          "topic_id": "adaptation-polar-and-grassland-adaptations",
-          "topic_index": 6,
-          "topic": "Polar and Grassland Adaptations",
-          "sub_topic": "Arctic and Savanna",
           "Learning objectives": [
             "Define and explain the concept of polar as it relates to Adaptation in biology.",
             "Identify and describe the relationship between polar and arctic.",

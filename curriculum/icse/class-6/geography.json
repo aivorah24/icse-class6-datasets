@@ -14,12 +14,11 @@
       "chapter_index": 1,
       "chapter": "Representation of Geographical Features (Maps)",
       "total_topics": 1,
+      "topic_names": [
+        "Types of Maps and Their Uses"
+      ],
       "topics": [
         {
-          "topic_id": "representation-of-geographical-features-maps-types-of-maps-and-their-uses",
-          "topic_index": 1,
-          "topic": "Types of Maps and Their Uses",
-          "sub_topic": "Physical, Political, and Thematic Maps",
           "Learning objectives": [
             "Define and explain the concept of physical map as it relates to Representation of Geographical Features (Maps) in geography.",
             "Identify and describe the relationship between physical map and political map.",
@@ -534,12 +533,11 @@
       "chapter_index": 2,
       "chapter": "Landforms",
       "total_topics": 1,
+      "topic_names": [
+        "Landforms and Human Life"
+      ],
       "topics": [
         {
-          "topic_id": "landforms-landforms-and-human-life",
-          "topic_index": 1,
-          "topic": "Landforms and Human Life",
-          "sub_topic": "How Terrain Shapes Settlement and Economy",
           "Learning objectives": [
             "Define and explain the concept of settlement as it relates to Landforms in geography.",
             "Identify and describe the relationship between settlement and agriculture.",
@@ -1054,12 +1052,11 @@
       "chapter_index": 3,
       "chapter": "Water Bodies: Oceans, Seas, Lakes and Rivers",
       "total_topics": 1,
+      "topic_names": [
+        "Ocean Conservation and Marine Resources"
+      ],
       "topics": [
         {
-          "topic_id": "water-bodies-oceans-seas-lakes-and-rivers-ocean-conservation-and-marine-resources",
-          "topic_index": 1,
-          "topic": "Ocean Conservation and Marine Resources",
-          "sub_topic": "Protecting Our Oceans",
           "Learning objectives": [
             "Define and explain the concept of pollution as it relates to Water Bodies: Oceans, Seas, Lakes and Rivers in geography.",
             "Identify and describe the relationship between pollution and overfishing.",
@@ -1574,12 +1571,11 @@
       "chapter_index": 4,
       "chapter": "Agriculture",
       "total_topics": 1,
+      "topic_names": [
+        "Sustainable Agriculture and Food Security"
+      ],
       "topics": [
         {
-          "topic_id": "agriculture-sustainable-agriculture-and-food-security",
-          "topic_index": 1,
-          "topic": "Sustainable Agriculture and Food Security",
-          "sub_topic": "Farming for the Future",
           "Learning objectives": [
             "Define and explain the concept of sustainable as it relates to Agriculture in geography.",
             "Identify and describe the relationship between sustainable and organic farming.",
@@ -2094,12 +2090,11 @@
       "chapter_index": 5,
       "chapter": "Minerals",
       "total_topics": 1,
+      "topic_names": [
+        "Mineral Conservation and Renewable Energy"
+      ],
       "topics": [
         {
-          "topic_id": "minerals-mineral-conservation-and-renewable-energy",
-          "topic_index": 1,
-          "topic": "Mineral Conservation and Renewable Energy",
-          "sub_topic": "Transitioning Away from Fossil Fuels",
           "Learning objectives": [
             "Define and explain the concept of conservation as it relates to Minerals in geography.",
             "Identify and describe the relationship between conservation and recycling.",
@@ -2614,12 +2609,11 @@
       "chapter_index": 6,
       "chapter": "Study of Continents: North America and South America",
       "total_topics": 1,
+      "topic_names": [
+        "The Amazon Rainforest - Earth's Green Lungs"
+      ],
       "topics": [
         {
-          "topic_id": "study-of-continents-north-america-and-south-america-the-amazon-rainforest-earths-green-lungs",
-          "topic_index": 1,
-          "topic": "The Amazon Rainforest - Earth's Green Lungs",
-          "sub_topic": "Biodiversity and Conservation",
           "Learning objectives": [
             "Define and explain the concept of biodiversity as it relates to Study of Continents: North America and South America in geography.",
             "Identify and describe the relationship between biodiversity and deforestation.",

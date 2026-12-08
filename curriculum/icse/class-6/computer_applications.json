@@ -14,12 +14,11 @@
       "chapter_index": 1,
       "chapter": "Categories of Computers and Computer Languages",
       "total_topics": 1,
+      "topic_names": [
+        "Evolution of Computers Through Generations"
+      ],
       "topics": [
         {
-          "topic_id": "categories-of-computers-and-computer-languages-evolution-of-computers-through-generations",
-          "topic_index": 1,
-          "topic": "Evolution of Computers Through Generations",
-          "sub_topic": "From Vacuum Tubes to Artificial Intelligence",
           "Learning objectives": [
             "Define and explain the concept of vacuum tube as it relates to Categories of Computers and Computer Languages in computer applications.",
             "Identify and describe the relationship between vacuum tube and transistor.",
@@ -534,12 +533,11 @@
       "chapter_index": 2,
       "chapter": "File Management: Organisation of Data",
       "total_topics": 1,
+      "topic_names": [
+        "Effective File Organization Strategies"
+      ],
       "topics": [
         {
-          "topic_id": "file-management-organisation-of-data-effective-file-organization-strategies",
-          "topic_index": 1,
-          "topic": "Effective File Organization Strategies",
-          "sub_topic": "Keeping Your Digital Workspace Tidy",
           "Learning objectives": [
             "Define and explain the concept of folder hierarchy as it relates to File Management: Organisation of Data in computer applications.",
             "Identify and describe the relationship between folder hierarchy and descriptive naming.",
@@ -1054,12 +1052,11 @@
       "chapter_index": 3,
       "chapter": "Word Processor: Tabular Presentation",
       "total_topics": 1,
+      "topic_names": [
+        "Designing Professional Tables"
+      ],
       "topics": [
         {
-          "topic_id": "word-processor-tabular-presentation-designing-professional-tables",
-          "topic_index": 1,
-          "topic": "Designing Professional Tables",
-          "sub_topic": "Best Practices for Readable and Attractive Tables",
           "Learning objectives": [
             "Define and explain the concept of header row as it relates to Word Processor: Tabular Presentation in computer applications.",
             "Identify and describe the relationship between header row and alignment.",
@@ -1574,12 +1571,11 @@
       "chapter_index": 4,
       "chapter": "Word Processor: Mail Merge",
       "total_topics": 1,
+      "topic_names": [
+        "Real-World Applications of Mail Merge"
+      ],
       "topics": [
         {
-          "topic_id": "word-processor-mail-merge-real-world-applications-of-mail-merge",
-          "topic_index": 1,
-          "topic": "Real-World Applications of Mail Merge",
-          "sub_topic": "Using Mail Merge for Efficiency in Daily Tasks",
           "Learning objectives": [
             "Define and explain the concept of personalization as it relates to Word Processor: Mail Merge in computer applications.",
             "Identify and describe the relationship between personalization and efficiency.",
@@ -2094,12 +2090,11 @@
       "chapter_index": 5,
       "chapter": "Presentation Software: Visual Effects",
       "total_topics": 1,
+      "topic_names": [
+        "Creating Effective Presentations"
+      ],
       "topics": [
         {
-          "topic_id": "presentation-software-visual-effects-creating-effective-presentations",
-          "topic_index": 1,
-          "topic": "Creating Effective Presentations",
-          "sub_topic": "Design Principles for Engaging Slide Shows",
           "Learning objectives": [
             "Define and explain the concept of simplicity as it relates to Presentation Software: Visual Effects in computer applications.",
             "Identify and describe the relationship between simplicity and readability.",
@@ -2614,12 +2609,11 @@
       "chapter_index": 6,
       "chapter": "Scratch Programming: Game Creation",
       "total_topics": 1,
+      "topic_names": [
+        "Building a Simple Scratch Game"
+      ],
       "topics": [
         {
-          "topic_id": "scratch-programming-game-creation-building-a-simple-scratch-game",
-          "topic_index": 1,
-          "topic": "Building a Simple Scratch Game",
-          "sub_topic": "Step-by-Step Game Design Process",
           "Learning objectives": [
             "Define and explain the concept of game design as it relates to Scratch Programming: Game Creation in computer applications.",
             "Identify and describe the relationship between game design and planning.",
@@ -3134,12 +3128,11 @@
       "chapter_index": 7,
       "chapter": "HTML: An Introduction",
       "total_topics": 1,
+      "topic_names": [
+        "Building Your First Web Page"
+      ],
       "topics": [
         {
-          "topic_id": "html-an-introduction-building-your-first-web-page",
-          "topic_index": 1,
-          "topic": "Building Your First Web Page",
-          "sub_topic": "Step-by-Step HTML Basics",
           "Learning objectives": [
             "Define and explain the concept of web page structure as it relates to HTML: An Introduction in computer applications.",
             "Identify and describe the relationship between web page structure and text editor.",
@@ -3654,12 +3647,11 @@
       "chapter_index": 8,
       "chapter": "Internet: Online Surfing",
       "total_topics": 1,
+      "topic_names": [
+        "Staying Safe and Responsible Online"
+      ],
       "topics": [
         {
-          "topic_id": "internet-online-surfing-staying-safe-and-responsible-online",
-          "topic_index": 1,
-          "topic": "Staying Safe and Responsible Online",
-          "sub_topic": "Cyber Safety and Digital Citizenship",
           "Learning objectives": [
             "Define and explain the concept of strong passwords as it relates to Internet: Online Surfing in computer applications.",
             "Identify and describe the relationship between strong passwords and 2FA.",
